@@ -1,0 +1,42 @@
+name: T39 selective content evidence
+on:
+  push:
+    branches: [lsat-t39-selective-content-evidence]
+    paths: ['tools/t39_selective.py','.github/workflows/t39-selective.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v7
+        with:
+          name: t34-continuous-audit
+          run-id: 46975608010
+          github-token: ${{ github.token }}
+          path: t34_frozen
+      - uses: actions/download-artifact@v7
+        with:
+          name: t32-bottleneck-audit
+          run-id: 46969475795
+          github-token: ${{ github.token }}
+          path: t32_frozen
+      - name: Install CPU research runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Learn calibrated content evidence
+        run: python tools/t39_selective.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t39-selective-audit
+          path: audit_t39/
+          retention-days: 3
+          if-no-files-found: error
