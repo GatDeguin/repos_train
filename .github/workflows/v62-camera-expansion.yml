@@ -1,7 +1,7 @@
-name: T1 fresh RGB and development expansion
+name: T2 frozen RGB and complete extraction
 on:
   push:
-    branches: [lsa64-t1-fresh-rgb-20261202]
+    branches: [lsa64-t2-complete-rgb-20261202]
     paths:
       - 'tools/v62_tasks_extractor.py'
       - 'tools/extract_camera_panel.py'
@@ -18,7 +18,7 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        group: [train_rep3_a, train_rep3_b, dev_rep3, eval_rep1, eval_rep2]
+        group: [eval_rep4, eval_rep3, dev_rep4, dev_rep5, train_rep1_remaining, train_rep4_a, train_rep4_b, train_rep5_a, train_rep5_b]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,7 +43,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: t1-fresh-${{ matrix.group }}
+          name: t2-complete-${{ matrix.group }}
           path: out/
           retention-days: 1
           if-no-files-found: error
