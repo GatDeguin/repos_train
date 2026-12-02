@@ -1,0 +1,52 @@
+name: T41 third-seed temporal replication
+on:
+  push:
+    branches: [lsat-t41-third-seed-replication]
+    paths: ['tools/t41_*.py', 'tools/test_t41_*.py', '.github/workflows/t41-replication.yml', 'research/T41_PROTOCOL.md']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: t41-third-seed-replication
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v7
+        with:
+          name: t34-continuous-audit
+          run-id: 46975608010
+          github-token: ${{ github.token }}
+          path: t34_frozen
+      - name: Install pinned CPU research runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Verify temporal features, masking, gradients and T34 parity
+        run: |
+          mkdir -p audit_t41
+          python - <<'PY'
+          import json, pathlib, unittest
+          suite = unittest.defaultTestLoader.discover('tools', pattern='test_t41_temporal_*.py')
+          result = unittest.TextTestRunner(verbosity=2).run(suite)
+          record = {'tests': result.testsRun, 'failures': len(result.failures), 'errors': len(result.errors), 'skipped': len(result.skipped), 'scope': 'synthetic engineering tests, not linguistic evidence'}
+          pathlib.Path('audit_t41/engineering_tests.json').write_text(json.dumps(record, indent=2))
+          if not result.wasSuccessful() or result.skipped or result.testsRun < 20:
+              raise SystemExit(1)
+          PY
+      - name: Train matched views and controls; freeze before DEV
+        run: T41_SEEDS=411204 python tools/t41_temporal_resolution.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t41-third-seed-audit
+          path: audit_t41/
+          retention-days: 14
+          if-no-files-found: error
+

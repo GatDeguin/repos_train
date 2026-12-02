@@ -32,7 +32,8 @@ from t41_temporal_views import features, sample_indices, sampling_receipt
 OUT = Path("audit_t41")
 CACHE = Path("_t41_private_cache")
 PARENT = Path("t34_frozen")
-SEEDS = (411202, 411203)
+SEEDS = tuple(int(s) for s in os.environ.get("T41_SEEDS", "411202,411203").split(","))
+assert SEEDS and len(set(SEEDS)) == len(SEEDS)
 VIEWS = ("fixed48", "physical16")
 ARMS = ("visual", "nuisance")
 EPOCHS = 6
@@ -413,7 +414,7 @@ def main():
         "normalization": "Historical framewise shoulder normalization; GroupNorm excludes time padding; all pooling/layers mask padding.",
         "pairs": "Own masks only, both training and evaluation. Each clip encoder gets no question, choices or partner input.",
         "budget": "Identical real batches, schedules, examples and updates within each seed; variable view uses more compute, measured explicitly.",
-        "initialization": "All 8 fits start from the same frozen T34 continuous weights; all parameters train. Buffer prior recomputed from common FIT.",
+        "initialization": "All fits start from the same frozen T34 continuous weights; all parameters train. Buffer prior recomputed from common FIT.",
         "selection": "Minimum balanced BCE on CAL over 6 epochs; tie chooses earlier epoch. No posterior grid tuning.",
         "content_vocabulary": "FIT document frequency >=6 and <=12%, support in >=3 FIT recordings; fixed for every arm.",
         "coverage": "Frozen historical admission, hash identity; >=98% common FIT, all frozen CAL/DEV required; no replacement.",
