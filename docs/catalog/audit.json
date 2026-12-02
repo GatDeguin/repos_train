@@ -1,0 +1,21 @@
+{
+  "lsa64": {
+    "count": 3200,
+    "splits": {
+      "train": 1920,
+      "dev": 640,
+      "test": 640
+    },
+    "declared_pose_bytes": 477105400
+  },
+  "lsat": {
+    "count": 8459,
+    "splits": {
+      "dev": 898,
+      "train": 6747,
+      "test": 814
+    },
+    "annotations_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+    "nonempty_text": 8459
+  }
+}
