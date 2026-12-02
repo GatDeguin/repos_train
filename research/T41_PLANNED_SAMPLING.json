@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "experiment": "T41 planned temporal sampling",
+  "scope": "derivado sólo de recibos de frames/fps; no adquisición ni inferencia nuevas",
+  "source": {
+    "artifact": "t34-continuous-audit.zip",
+    "artifact_sha256": "2ffb2f75741a4dafbb422e5874e01648c730d82df4f4d864a54b9d67924367e0",
+    "run_url": "https://github.com/GatDeguin/repos_train/actions/runs/46975608010",
+    "commit": "6c9b01625f88b1570913d034e8d1a4c24ba03818",
+    "member_sha256": {
+      "frozen.json": "c074f6a8f1401f8b51f3f49e1059f4301b34087e74bd56e739ae7edda1c63df9",
+      "fit_acquisition.json": "c55399e0e595e7e699081f7ce67b906672c2c7ffe68132a731c16090602e811d",
+      "cal_acquisition.json": "eef85fbea1b22eb0f34f319302b6814c9f69c60742ea9dbf459fb08993bbf847",
+      "dev_acquisition.json": "7fa7bd5ee250a93ccf498528691ec01666e0961e3054671d719ca48508be3951"
+    }
+  },
+  "reproduction": {
+    "function": "t41_temporal_views.sampling_receipt",
+    "module": "tools/t41_temporal_views.py",
+    "module_sha256": "6e87bc98f088106e46e89af42fe89a2de5be3c8626e1de896e2cdeeda51ba439",
+    "cohort_rule": "FIT: admitted records; CAL/DEV: files of admitted pairs. No new admission, substitution or source retrieval.",
+    "fixed48": "Rounded linspace of 48 indices over the complete native clip; repeated native indices retained.",
+    "physical16": "Nearest existing native frames at 16 Hz, final native frame included, duplicate indices removed, no interpolation or truncation."
+  },
+  "groups": {
+    "FIT": {
+      "clips": 4150,
+      "pairs": null,
+      "native_frames": 1020760,
+      "views": {
+        "fixed48": {
+          "sampled_steps": 199200,
+          "unique_source_frames": 199157,
+          "duplicate_samples": 43,
+          "clips_with_duplicate_samples": 13,
+          "unique_source_fraction": 0.19510658724871666,
+          "sampled_steps_median": 48.0,
+          "sampled_steps_min": 48,
+          "sampled_steps_max": 48,
+          "all_first_and_last_frames_retained": true
+        },
+        "physical16": {
+          "sampled_steps": 548851,
+          "unique_source_frames": 548851,
+          "duplicate_samples": 0,
+          "clips_with_duplicate_samples": 0,
+          "unique_source_fraction": 0.5376885849759003,
+          "sampled_steps_median": 115.0,
+          "sampled_steps_min": 21,
+          "sampled_steps_max": 320,
+          "all_first_and_last_frames_retained": true
+        }
+      }
+    },
+    "CAL": {
+      "clips": 144,
+      "pairs": 72,
+      "native_frames": 37936,
+      "views": {
+        "fixed48": {
+          "sampled_steps": 6912,
+          "unique_source_frames": 6912,
+          "duplicate_samples": 0,
+          "clips_with_duplicate_samples": 0,
+          "unique_source_fraction": 0.182201602699283,
+          "sampled_steps_median": 48.0,
+          "sampled_steps_min": 48,
+          "sampled_steps_max": 48,
+          "all_first_and_last_frames_retained": true
+        },
+        "physical16": {
+          "sampled_steps": 20357,
+          "unique_source_frames": 20357,
+          "duplicate_samples": 0,
+          "clips_with_duplicate_samples": 0,
+          "unique_source_fraction": 0.5366142977646563,
+          "sampled_steps_median": 127.0,
+          "sampled_steps_min": 49,
+          "sampled_steps_max": 312,
+          "all_first_and_last_frames_retained": true
+        }
+      }
+    },
+    "DEV": {
+      "clips": 238,
+      "pairs": 119,
+      "native_frames": 62452,
+      "views": {
+        "fixed48": {
+          "sampled_steps": 11424,
+          "unique_source_frames": 11424,
+          "duplicate_samples": 0,
+          "clips_with_duplicate_samples": 0,
+          "unique_source_fraction": 0.18292448600525205,
+          "sampled_steps_median": 48.0,
+          "sampled_steps_min": 48,
+          "sampled_steps_max": 48,
+          "all_first_and_last_frames_retained": true
+        },
+        "physical16": {
+          "sampled_steps": 33503,
+          "unique_source_frames": 33503,
+          "duplicate_samples": 0,
+          "clips_with_duplicate_samples": 0,
+          "unique_source_fraction": 0.5364600012809838,
+          "sampled_steps_median": 117.5,
+          "sampled_steps_min": 31,
+          "sampled_steps_max": 315,
+          "all_first_and_last_frames_retained": true
+        }
+      }
+    }
+  }
+}
