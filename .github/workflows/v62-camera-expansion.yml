@@ -1,0 +1,49 @@
+name: V6.2 camera-domain expansion
+on:
+  push:
+    branches: [lsa64-v62-camera-expansion]
+    paths:
+      - 'tools/v62_tasks_extractor.py'
+      - 'tools/extract_camera_panel.py'
+      - 'requests/v62_camera_panel.json'
+      - '.github/workflows/v62-camera-expansion.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        group: [train_a, train_b, dev, eval]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install verified runtime and get public model assets
+        run: |
+          pip -q install numpy==2.3.5 mediapipe==0.10.32 opencv-contrib-python==4.13.0.92 gdown==5.2.0
+          mkdir -p /tmp/lsa-models
+          for model in hand_landmarker pose_landmarker_full; do
+            curl -fL --retry 3 --max-time 120 "https://raw.githubusercontent.com/GatDeguin/SLT_v2/7be832659f0e9fe8241eb49c83bda5d8c32091e9/models/$model.task" -o "/tmp/lsa-models/$model.task"
+          done
+          echo 'db33a8590f7725ac804d82b168cb085dcddf6cc99295102f207a61116662e004  tools/v62_tasks_extractor.py' | sha256sum -c
+          echo 'fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1  /tmp/lsa-models/hand_landmarker.task' | sha256sum -c
+          echo '4eaa5eb7a98365221087693fcc286334cf0858e2eb6e15b506aa4a7ecdcec4ad  /tmp/lsa-models/pose_landmarker_full.task' | sha256sum -c
+      - name: Retrieve official LSA64 original archive for research
+        run: timeout 240s gdown 1C7k_m2m4n5VzI4lljMoezc-uowDEgIUh -O /tmp/lsa64_raw.zip
+      - name: Extract frozen group, with source hashes and complete denominator
+        run: |
+          python tools/extract_camera_panel.py --group "${{ matrix.group }}" --archive /tmp/lsa64_raw.zip --models /tmp/lsa-models --out out --workers 2
+      - name: Research coordinate artifact only (no raw video)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: camera-v62-${{ matrix.group }}
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
