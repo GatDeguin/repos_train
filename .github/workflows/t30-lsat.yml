@@ -2,7 +2,7 @@ name: T30 direct LSA-T semantic research
 on:
   push:
     branches: [lsat-t30-direct-semantic-research-20261202]
-    paths: ['tools/t30_lsat_semantic.py','.github/workflows/t30-lsat.yml']
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
