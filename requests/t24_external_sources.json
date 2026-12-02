@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "purpose": "Discover public external LSA narratives, separate from CN Sordos; verify current resource licensing and direct-media accessibility before admission; no commercial use",
+  "sources": [
+    {
+      "key": "educar-155188",
+      "url": "https://www.educ.ar/recursos/155188/cuando-se-van-al-jardin-de-silvia-schujer-videolibro-en-leng",
+      "group": "Cuentos que cuidan",
+      "kind": "narracion_lsa_con_voz_es"
+    },
+    {
+      "key": "educar-155191",
+      "url": "https://www.educ.ar/recursos/155191/bernasconi-videolibro-lsa",
+      "group": "Cuentos que cuidan",
+      "kind": "narracion_lsa_con_voz_es"
+    },
+    {
+      "key": "educar-50528",
+      "url": "https://www.educ.ar/recursos/50528/un-clima-de-locos",
+      "group": "Enseñas para aprender",
+      "kind": "programa_lsa_con_voz_es"
+    },
+    {
+      "key": "educar-50529",
+      "url": "https://www.educ.ar/recursos/50529/comidas-del-dia",
+      "group": "Enseñas para aprender",
+      "kind": "programa_lsa_con_voz_es"
+    },
+    {
+      "key": "educar-50533",
+      "url": "https://www.educ.ar/recursos/50533/familia-idiomas-y-paises",
+      "group": "Enseñas para aprender",
+      "kind": "programa_lsa_con_voz_es"
+    },
+    {
+      "key": "educar-50537",
+      "url": "https://www.educ.ar/recursos/50537/un-dia-en-la-escuela",
+      "group": "Enseñas para aprender",
+      "kind": "programa_lsa_con_voz_es"
+    },
+    {
+      "key": "educar-154746",
+      "url": "https://www.educ.ar/recursos/154746/ricitos-de-oro-en-lsa",
+      "group": "Seguimos Educando",
+      "kind": "actividad_lsa"
+    },
+    {
+      "key": "educar-153136",
+      "url": "https://www.educ.ar/recursos/153136/el-mundo-del-trabajo-en-lsa",
+      "group": "Seguimos Educando",
+      "kind": "actividad_lsa"
+    }
+  ]
+}

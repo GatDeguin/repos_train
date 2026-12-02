@@ -1,0 +1,24 @@
+name: T24 external LSA source feasibility
+on:
+  push:
+    branches: [t24-external-lsa-source-probe-20261202]
+    paths: ['tools/t24_external_probe.py','requests/t24_external_sources.json','.github/workflows/t24-external-source.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - name: Probe explicitly listed institutional LSA sources
+        run: python tools/t24_external_probe.py
+      - uses: actions/upload-artifact@v6
+        with:
+          name: t24-external-source-audit
+          path: audit/external_source_probe.json
+          retention-days: 3
+          if-no-files-found: error
