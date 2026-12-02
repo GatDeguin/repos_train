@@ -219,7 +219,7 @@ def main():
     for mode in ("units","bag","nuisance"):
         w=PRE/(mode+".safetensors");assert sha(w)==f["weights"][mode];n=b.UnitNet(len(VOCAB),mode);n.load_state_dict(load_file(str(w)),strict=True);warm[mode]=n.eval()
     raw=data.get(data.SOURCE["lsat"]["annotations"],24*1024*1024);assert hashlib.sha256(raw).hexdigest()==old.ANNOT_SHA
-    rows=data.read_t(raw);by={r["id"]:q for r in rows if r["split"] in ("train","dev") and (q:=old.eligible(r)) is not None}
+    rows=data.read_t(raw);by={r["id"]:entry for r in rows if r["split"] in ("train","dev") and (entry:=old.eligible(r)) is not None}
     fit_recs={r["id"]:r for r in read(PRE/"fit_acquisition.json") if r["status"]=="admitted"};assert len(fit_recs)==f["fit_admitted"]
     train=[by[i] for i in sorted(fit_recs)];assert all(r["split"]=="train" and r["video_ref"] not in p["calibration_episodes"] for r in train)
     cp=a.plans_from(p["cal_plans"],by);dp=a.plans_from(p["dev_plans"],by);rp=a.plans_from(q["recurrence_plans"],by)
