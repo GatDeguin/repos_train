@@ -59,6 +59,7 @@ def task(row,cache):
     result={"id":row["id"],"episode":row["video_ref"],"split":row["split"]}
     try:
         raw=data.get(row["pose_url"])
+        data.check_data(row,"pose",raw)
         d=decode(raw);s=summary(d)
         result.update(s,source_sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw),annotation_frames=int(row["n_frames"]),annotation_fps=float(row["fps"]))
         result["frame_count_matches"]=s["frames"]==result["annotation_frames"]
@@ -71,7 +72,11 @@ def task(row,cache):
 def main():
     p=argparse.ArgumentParser();p.add_argument("--split",choices=data.SPLITS,default="train");p.add_argument("--limit",type=int,default=32);p.add_argument("--seed",type=int,default=20261202);p.add_argument("--out",type=pathlib.Path,default=pathlib.Path("audit"));p.add_argument("--cache",type=pathlib.Path,help="optional LOCAL-only decoded tensors");a=p.parse_args()
     if not 1<=a.limit<=128:p.error("pilot limit 1–128")
-    rows=data.read_t()
+    raw_annotations=data.get(data.SOURCE["lsat"]["annotations"],24*1024*1024)
+    annotation_sha256=hashlib.sha256(raw_annotations).hexdigest()
+    expected=json.loads((data.CAT/"audit.json").read_text())["lsat"]["annotations_sha256"]
+    if annotation_sha256!=expected:raise ValueError("annotation digest differs from versioned catalog")
+    rows=data.read_t(raw_annotations)
     ep={sp:{r["video_ref"] for r in rows if r["split"]==sp} for sp in data.SPLITS}
     overlap={sp+"_"+sq:sorted(ep[sp]&ep[sq]) for i,sp in enumerate(data.SPLITS) for sq in data.SPLITS[i+1:]}
     if any(overlap.values()) or any("" in v for v in ep.values()):raise ValueError("source episode separation not verified")
