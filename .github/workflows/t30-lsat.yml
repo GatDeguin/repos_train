@@ -1,0 +1,29 @@
+name: T30 direct LSA-T semantic research
+on:
+  push:
+    branches: [lsat-t30-direct-semantic-research-20261202]
+    paths: ['tools/t30_lsat_semantic.py','.github/workflows/t30-lsat.yml']
+permissions:
+  contents: read
+jobs:
+  direct:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 17
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install CPU-only research dependencies
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Train directly from pinned LSA-T; freeze before DEV
+        run: python tools/t30_lsat_semantic.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t30-lsat-research-audit
+          path: audit_t30/
+          retention-days: 3
+          if-no-files-found: error
