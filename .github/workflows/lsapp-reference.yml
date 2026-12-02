@@ -1,0 +1,28 @@
+name: LSApp frozen research reference
+on:
+  push:
+    branches: [lsat-lsapp-frozen-audit-20261202]
+    paths: ['tools/fetch_lsapp_reference.py','.github/workflows/lsapp-reference.yml']
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install CPU tensor tools
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install safetensors==0.7.0
+      - name: Verify original public checkpoints and convert without executing pickled objects
+        run: python tools/fetch_lsapp_reference.py
+      - uses: actions/upload-artifact@v6
+        with:
+          name: lsapp-frozen-reference
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
