@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "lsa64": {
+    "expected": 3200,
+    "revision": "3d96957e4931dede612558a0712c47e7f507357a",
+    "pose_base": "https://raw.githubusercontent.com/Iann7/LSA64DNN/3d96957e4931dede612558a0712c47e7f507357a/data/poses/real/",
+    "official": "https://facundoq.github.io/datasets/lsa64/",
+    "raw_archive": "https://drive.google.com/file/d/1C7k_m2m4n5VzI4lljMoezc-uowDEgIUh/view",
+    "archive_id": "1C7k_m2m4n5VzI4lljMoezc-uowDEgIUh",
+    "source_metadata": "https://raw.githubusercontent.com/Iann7/LSA64DNN/3d96957e4931dede612558a0712c47e7f507357a/data/metadata/real_labels.csv",
+    "split": {
+      "train": 1920,
+      "dev": 640,
+      "test": 640
+    },
+    "license_note": "Uso de investigación no comercial. La página de Quiroga declara CC BY-NC-SA 4.0; MIDUSI conserva una declaración CC BY-NC-ND 4.0. No se redistribuyen los archivos originales ni derivados en este repositorio. Las etiquetas ES son una traducción orientativa de los identificadores oficiales EN; preservar ID. OpenHands ES presenta discrepancias 27/28.",
+    "layout": "75 puntos, xyz; NPY float64 T×225; fuente de terceros, no equivale al extractor V6."
+  },
+  "lsat": {
+    "expected": 8459,
+    "revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+    "base": "https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/",
+    "annotations": "https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/annotations.csv",
+    "card": "https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/card.json",
+    "official": "https://midusi.github.io/LSA-T/",
+    "official_meta": "https://app.seni.ar/api/download/meta.csv",
+    "official_h5": "https://app.seni.ar/api/download/keypoints.h5",
+    "official_video_archive": "https://app.seni.ar/datasets/clips.7z",
+    "split": {
+      "train": 6747,
+      "dev": 898,
+      "test": 814
+    },
+    "license_note": "La tarjeta GloSL declara autorización de CN Sordos para su publicación; los datos no tienen licencia explícita general. Acceso a la fuente, no espejo público. MIT corresponde al código, no a los datos.",
+    "layout": "GloSL .pose, MediaPipe Holistic 543 puntos, 3D con confianza; diferente del H5 original y H553."
+  }
+}

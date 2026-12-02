@@ -1,1 +1,31 @@
-# repos_train
+# repos_train · LSA Training Data Hub
+
+Catálogo versionado y acceso bajo demanda para investigación de Lengua de Señas Argentina. **No contiene un espejo de los videos ni del HDF5**. Los binarios permanecen en sus fuentes públicas; el repositorio conserva índices, particiones, herramientas de acceso y controles de integridad.
+
+- LSA64: 3.200 poses NPY indexadas por SHA de blob Git; clases 01–64, sujetos 01–10 y cinco repeticiones. Train 1–6, dev 7–8, test 9–10 (banco histórico de desarrollo; no implica independencia frente a pesos de terceros). Videos Full HD originales: archivo oficial (1,9 GB). Para RGB, descargar el ZIP una vez a un caché local y extraer por ID.
+- LSA-T: 8.459 muestras de la versión actual; GloSL `2d50746aac2d6640a5d955e26264424b93401a28`, partición por episodios 6747/898/814. Archivos .pose y MP4 individuales, texto de referencia desde el CSV original. No confundir .pose 543 con H553 ni con H5 oficial.
+- Fuente y licencias: [LSA64](https://facundoq.github.io/datasets/lsa64/), [LSA-T](https://midusi.github.io/LSA-T/), [GloSL](https://huggingface.co/datasets/pedroodb/glosl-lsat). Consultar `docs/catalog/sources.json`. Las licencias de LSA64 publicadas por Quiroga y MIDUSI difieren respecto de derivados; evitar republicarlos. Los datos LSA-T no están cubiertos por la licencia MIT del código. La autorización a GloSL no se presume transferible. No usar con fines comerciales sin autorización.
+
+## Uso
+
+Interfaz Pages: https://gatdeguin.github.io/repos_train/ (requiere habilitar Pages en Settings → Pages → Source: GitHub Actions, si aún no está habilitado).
+
+```bash
+python tools/train_data.py list --dataset lsa64 --split train --limit 12
+python tools/train_data.py fetch --dataset lsat --split train --kind pose --query agua --limit 20 --out cache
+python tools/train_data.py fetch --dataset lsa64 --split train --kind pose --limit 64 --seed 42 --out cache
+python tools/train_data.py fetch --dataset lsa64 --split train --kind video --limit 12 --lsa64-zip /ruta/lsa64_raw.zip --out cache
+```
+
+El cliente usa solo Python estándar y funciona en Python 3.14. Para leer NPY instalar NumPy; para .pose, pose-format (validar versión por plataforma). Los datos originales de LSA64 se descargan desde su fuente oficial, no se convierten automáticamente. Para el corpus completo usar `--all` explícito, con `--split train` (o dev/test para evaluación). La recuperación de cada muestra registra SHA-256 local; los NPY también se comparan con SHA-1 de blob Git del catálogo. La revisión de Hugging Face se fija en la URL; SHA-256 local no es una suma independiente publicada. No se eligen automáticamente los datos de evaluación para entrenamiento.
+
+### Acceso de agentes
+- `docs/catalog/lsa64.json`: catálogo completo, esquema compacto.
+- `docs/catalog/lsat.json`: índice reducido generado por CI, sin transcripciones ni medios duplicados.
+- `docs/catalog/sources.json`: contratos y URLs versionados.
+- `requests/batch.json`: solicitud de lote. El workflow *Fetch research batch* se ejecuta al cambiar este archivo (o manualmente); solo fuentes permitidas, máximo 128 poses, artefacto temporal de 1 día. Las descargas de video son directas/locales para evitar un espejo público.
+- El workflow *Audit & deploy catalog* valida los índices, intenta recuperar una pose real de cada fuente y publica Pages si se ha habilitado.
+
+## Citas
+
+Ronchetti et al., LSA64: An Argentinian Sign Language Dataset, CACIC 2016. Dal Bianco et al., LSA-T: The First Continuous Argentinian Sign Language Dataset for Sign Language Translation, IBERAMIA 2022, DOI 10.1007/978-3-031-22419-5_25. GloSL: documentación de la versión fijada. Los identificadores, formatos y particiones son contratos, no una afirmación de calidad semántica. No se realizó entrenamiento ni se modificó V6.2.
