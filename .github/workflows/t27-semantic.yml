@@ -1,0 +1,29 @@
+name: T27 visual semantic alignment
+on:
+  push:
+    branches: [t27-visual-semantic-alignment-20261202]
+    paths: ['tools/t27_semantic_alignment.py','.github/workflows/t27-semantic.yml']
+permissions:
+  contents: read
+jobs:
+  train:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install CPU runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging transformers==4.56.2
+      - name: Train and freeze source model before test
+        run: python tools/t27_semantic_alignment.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t27-semantic-audit
+          path: audit/
+          retention-days: 3
+          if-no-files-found: error
