@@ -1,0 +1,30 @@
+name: T31 full eligible LSA-T visual units
+on:
+  push:
+    branches: [lsat-t31-latent-units-full-train-20261202]
+    paths: ['tools/t31_units.py','.github/workflows/t31-units.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install CPU research runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Fit all eligible TRAIN and freeze before DEV
+        run: python tools/t31_units.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t31-unit-research-audit
+          path: audit_t31/
+          retention-days: 3
+          if-no-files-found: error
