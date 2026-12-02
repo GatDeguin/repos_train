@@ -1,0 +1,76 @@
+name: Audit & deploy catalog
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/index.html'
+      - 'docs/app.js'
+      - 'docs/styles.css'
+      - 'docs/catalog/lsa64.json'
+      - 'docs/catalog/sources.json'
+      - 'tools/**'
+      - '.github/workflows/catalog.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lsa-catalog
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Validate catalog and run unit tests
+        run: |
+          python -m unittest discover -s tools -p 'test_*.py' -v
+          node --check docs/app.js
+          python tools/train_data.py build-catalog
+      - name: Check real source downloads
+        run: |
+          python tools/train_data.py fetch --dataset lsa64 --split train --kind pose --limit 2 --seed 42 --out /tmp/lsa64-check
+          python tools/train_data.py fetch --dataset lsat --split train --kind pose --limit 2 --seed 42 --out /tmp/lsat-check
+      - name: Persist metadata-only catalog on main
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/catalog/lsat.json docs/catalog/audit.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update verified metadata-only LSA-T catalog'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-verified
+          path: docs/
+          retention-days: 3
+  deploy:
+    needs: audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog-verified
+          path: site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,31 @@
+name: Fetch research batch
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'requests/batch.json'
+      - '.github/workflows/batch.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: research-batch
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Fetch approved source poses
+        run: python tools/train_data.py batch --request requests/batch.json --out batch
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-batch
+          path: batch/
+          retention-days: 1
+          if-no-files-found: error
