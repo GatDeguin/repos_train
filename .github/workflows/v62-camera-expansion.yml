@@ -1,7 +1,7 @@
-name: V6.2 camera-domain expansion
+name: T1 fresh RGB and development expansion
 on:
   push:
-    branches: [lsa64-v62-camera-expansion]
+    branches: [lsa64-t1-fresh-rgb-20261202]
     paths:
       - 'tools/v62_tasks_extractor.py'
       - 'tools/extract_camera_panel.py'
@@ -18,7 +18,7 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        group: [train_a, train_b, dev, eval]
+        group: [train_rep3_a, train_rep3_b, dev_rep3, eval_rep1, eval_rep2]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,7 +43,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: camera-v62-${{ matrix.group }}
+          name: t1-fresh-${{ matrix.group }}
           path: out/
           retention-days: 1
           if-no-files-found: error
