@@ -1,0 +1,67 @@
+name: Node 24 compatibility smoke
+on:
+  push:
+    branches: [lsa64-t2-complete-rgb-20261202]
+    paths:
+      - '.github/workflows/node24-smoke.yml'
+      - '.github/workflows/v62-camera-expansion.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, node24
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0, node24
+        with:
+          python-version: '3.13'
+      - name: Verify application contracts, not the full extraction
+        run: |
+          python -m unittest discover -s tools -p 'test_*.py' -v
+          python -m py_compile tools/v62_tasks_extractor.py tools/extract_camera_panel.py
+          python -m pip install -q numpy==2.3.5 mediapipe==0.10.32 opencv-contrib-python==4.13.0.92
+          mkdir -p /tmp/lsa-models smoke
+          for model in hand_landmarker pose_landmarker_full; do
+            curl -fL --retry 3 --max-time 120 "https://raw.githubusercontent.com/GatDeguin/SLT_v2/7be832659f0e9fe8241eb49c83bda5d8c32091e9/models/$model.task" -o "/tmp/lsa-models/$model.task"
+          done
+          echo 'db33a8590f7725ac804d82b168cb085dcddf6cc99295102f207a61116662e004  tools/v62_tasks_extractor.py' | sha256sum -c
+          echo 'fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1  /tmp/lsa-models/hand_landmarker.task' | sha256sum -c
+          echo '4eaa5eb7a98365221087693fcc286334cf0858e2eb6e15b506aa4a7ecdcec4ad  /tmp/lsa-models/pose_landmarker_full.task' | sha256sum -c
+          PYTHONPATH=tools python - <<'PY'
+          import json, pathlib, sys, numpy as np, mediapipe as mp
+          from v62_tasks_extractor import Extractor
+          assert sys.version_info[:2] == (3,13)
+          with Extractor('/tmp/lsa-models') as e:
+              for t in (0, 67):
+                  x,m,n,st=e.process(np.zeros((480,640,3),dtype=np.uint8),t)
+                  assert x.shape == (75,2) and m.shape == (75,)
+                  assert not m.any() and not x.any()
+          report={"python":sys.version.split()[0],"mediapipe":mp.__version__,"blank_frames":2,"result":"passed","fixture":"synthetic; not linguistic evidence"}
+          pathlib.Path('smoke/report.json').write_text(json.dumps(report,sort_keys=True)+'\n',encoding='utf-8')
+          print(report)
+          PY
+          (cd smoke && sha256sum report.json > SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2, node24
+        with:
+          name: node24-smoke
+          path: smoke/
+          retention-days: 1
+          if-no-files-found: error
+  roundtrip:
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2, node24
+        with:
+          name: node24-smoke
+          path: result
+      - name: Verify artifact integrity after download
+        run: |
+          cd result
+          sha256sum -c SHA256SUMS
+          python3 -c "import json; assert json.load(open('report.json',encoding='utf-8'))['result']=='passed'"
