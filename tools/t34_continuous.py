@@ -141,7 +141,7 @@ def posterior(net,ev,cal):return cal["prior_weight"]*net.prior+cal["evidence_wei
 def fit(mode,tr,pp,cal,prior,pw,warm):
     x,m,d,y,z=tr;px,pm,pd,py,pz,ps=pp;torch.manual_seed(S);net=Atlas(len(prior),mode,prior)
     # Warm start exact T31 input and two temporal layers from the same FIT, then train all parameters.
-    net.input.load_state_dict(warm.input.state_dict());net.conv.load_state_dict(warm.conv.state_dict());net.norm.load_state_dict(warm.norms.state_dict())
+    net.input.load_state_dict(warm.input.state_dict());net.conv.load_state_dict(warm.conv.state_dict());net.norm.load_state_dict(warm.norm.state_dict())
     opt=torch.optim.AdamW(net.parameters(),lr=.001,weight_decay=.004)
     valid=torch.where(y.any(-1))[0];pid=torch.where(ps)[0];assert len(pid)>=100
     hist=[];best=None
@@ -226,6 +226,14 @@ def main():
     warm={}
     for mode in ("units","bag","nuisance"):
         w=PRE/(mode+".safetensors");assert sha(w)==f["weights"][mode];n=b.UnitNet(len(VOCAB),mode);n.load_state_dict(load_file(str(w)),strict=True);warm[mode]=n.eval()
+    # Verify the warm-start and forward/backward tensor contract before any bulk acquisition.
+    for mode in MODES:
+        src=warm["units" if mode=="continuous" else mode];probe=Atlas(len(VOCAB),mode,torch.zeros(len(VOCAB)))
+        probe.input.load_state_dict(src.input.state_dict());probe.conv.load_state_dict(src.conv.state_dict());probe.norm.load_state_dict(src.norm.state_dict())
+        xx=torch.zeros(2,T,K,2);mm=torch.ones(2,T,K,dtype=torch.bool);dd=torch.ones(2)
+        ev,local=probe(xx,mm,dd);assert ev.shape==(2,len(VOCAB)) and local.shape==(2,T,len(VOCAB)) and torch.isfinite(ev).all()
+        ev.square().mean().backward();assert probe.factor.weight.grad is not None
+    print("T34_SMOKE passed all three warm starts and gradient contracts",flush=True)
     raw=data.get(data.SOURCE["lsat"]["annotations"],24*1024*1024);assert hashlib.sha256(raw).hexdigest()==old.ANNOT_SHA
     rows=data.read_t(raw);by={r["id"]:entry for r in rows if r["split"] in ("train","dev") and (entry:=old.eligible(r)) is not None}
     fit_recs={r["id"]:r for r in read(PRE/"fit_acquisition.json") if r["status"]=="admitted"};assert len(fit_recs)==f["fit_admitted"]
