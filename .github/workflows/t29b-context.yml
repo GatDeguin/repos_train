@@ -1,0 +1,29 @@
+name: T29B contextual quantity evaluator
+on:
+  push:
+    branches: [t29b-quantity-context-calibration]
+    paths: ['tools/t29b_context_gate.py','.github/workflows/t29b-context.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install frozen text and classifier runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 transformers==4.56.2 safetensors==0.7.0 packaging sentencepiece num2words==0.5.14 scikit-learn==1.7.2
+      - name: Fit context verifier and evaluate fresh quantity cases
+        run: python tools/t29b_context_gate.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t29b-context-audit
+          path: audit/
+          retention-days: 3
+          if-no-files-found: error
