@@ -1,0 +1,30 @@
+name: LSA-T pose bridge pilot
+on:
+  push:
+    branches: [lsat-pose-bridge-pilot-20261202]
+    paths:
+      - 'tools/lsat_pose_bridge.py'
+      - '.github/workflows/lsat-pose-bridge.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install pinned decoder
+        run: pip -q install numpy==2.3.5 pose-format==0.15.0
+      - name: Decode 32 real train clips, verify layout and episode separation
+        run: python tools/lsat_pose_bridge.py --split train --limit 32 --seed 20261202 --out audit
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: lsat-pose-bridge-audit
+          path: audit/
+          retention-days: 3
+          if-no-files-found: error
