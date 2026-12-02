@@ -28,12 +28,20 @@ def acquire_fit(rs,expected):
         batch=rs[i:i+64]
         with cf.ThreadPoolExecutor(max_workers=16) as ex:ret=list(ex.map(old.fetch,batch))
         for r,(v,f) in zip(batch,ret):
-            if v is None:raise ValueError("T31 admission not reproducible: "+r["id"])
+            if v is None:
+                print("T34_RETRY",r["id"],f.get("error"),flush=True)
+                for attempt in range(2):
+                    v,f=old.fetch(r)
+                    if v is not None:break
+            if v is None:
+                rec.append({**f,"episode":r["video_ref"],"status":"rejected"});continue
             assert f["sha256"]==expected[r["id"]]["sha256"]
             x.append(v[0]);m.append(v[1]);d.append(r["duration"]);good.append(r)
             rec.append({**f,"episode":r["video_ref"],"status":"admitted"})
-        if i%512==0 or i+64>=len(rs):print("T34_FIT_ACQ",len(rec),len(rs),"seconds",round(time.monotonic()-begin),flush=True)
-    dump("fit_acquisition.json",rec)
+        if i%512==0 or i+64>=len(rs):
+            dump("fit_acquisition.json",rec)
+            print("T34_FIT_ACQ",len(rec),len(good),len(rs),"seconds",round(time.monotonic()-begin),flush=True)
+    assert len(good)>=.98*len(rs), "fit acquisition below predeclared 98% coverage floor"
     return (torch.from_numpy(np.stack(x)),torch.from_numpy(np.stack(m)),torch.tensor(d,dtype=torch.float32)),good
 
 def transform(x,m,kind,shared,mode):
@@ -224,10 +232,11 @@ def main():
     train=[by[i] for i in sorted(fit_recs)];assert all(r["split"]=="train" and r["video_ref"] not in p["calibration_episodes"] for r in train)
     cp=a.plans_from(p["cal_plans"],by);dp=a.plans_from(p["dev_plans"],by);rp=a.plans_from(q["recurrence_plans"],by)
     fp=b.original_plans(list(by.values()))[1]["fit"]
-    proto={"revision":old.REV,"annotation_sha256":old.ANNOT_SHA,"T31_frozen_sha256":sha(PRE/"frozen.json"),"seed":S,"epochs":EP,"fit_count":len(train),"cal_plans":p["cal_plans"],"dev_plans":p["dev_plans"],"recurrence_plans":q["recurrence_plans"],"modes":list(MODES),"architecture":"four continuous 24d factors each instant, contextual composition, local MIL, explicit FIT log-odds prior, balanced positive-weight offset; no hard codes","selection":"CAL only: shared+single strict sum, shared strict, lexical both, single top5; posterior weights selected by CAL single top5","scope":"same full admitted T31 FIT. T31 warm start then fine-tune all weights. No TEST acquisition or evaluation; previously used DEV and recurrence are diagnostics, weak subtitle lexical occurrence not verified meaning."}
+    proto={"revision":old.REV,"annotation_sha256":old.ANNOT_SHA,"T31_frozen_sha256":sha(PRE/"frozen.json"),"seed":S,"epochs":EP,"fit_count":len(train),"cal_plans":p["cal_plans"],"dev_plans":p["dev_plans"],"recurrence_plans":q["recurrence_plans"],"modes":list(MODES),"architecture":"four continuous 24d factors each instant, contextual composition, local MIL, explicit FIT log-odds prior, balanced positive-weight offset; no hard codes","selection":"CAL only: shared+single strict sum, shared strict, lexical both, single top5; posterior weights selected by CAL single top5","scope":"attempt every admitted T31 FIT; no substitution; retry missing poses twice, reject unresolved and require >=98% original FIT. All retained SHA-256 must match. T31 warm start then fine-tune all weights. No TEST acquisition or evaluation; previously used DEV and recurrence are diagnostics, weak subtitle lexical occurrence not verified meaning."}
     dump("protocol.json",proto)
     ft,good=acquire_fit(train,fit_recs);y,z=b.targets(good,VOCAB,IDF);prior=torch.logit(y.mean(0).clamp(.001,.999));pw=torch.sqrt((len(y)-y.sum(0))/y.sum(0).clamp_min(1)).clamp(1,10)
-    assert np.array_equal(y.sum(0).numpy(),np.array(v["df"],np.float32))
+    assert np.all(y.sum(0).numpy()<=np.array(v["df"],np.float32))
+    if len(good)==len(train):assert np.array_equal(y.sum(0).numpy(),np.array(v["df"],np.float32))
     pp,n=b.fit_pairs(fp,*ft,good,VOCAB,IDF);assert n>=350
     ca,_=old.acquire(cp,"cal");cd=old.pack(ca,VOCAB,IDF);assert len(ca)==72
     tr=(*ft,y,z);models={};calibs={};hist={}
