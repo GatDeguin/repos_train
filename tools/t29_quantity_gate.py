@@ -90,7 +90,7 @@ def make_lexicon():
     out={}
     for n in range(2,10000):
         s=norm(num2words(n,lang="es"))
-        for v in (s,s.replace("cientos","cientas"),s.replace("cientos","cientas").replace("uno","una"),s.replace("uno","un"),s.replace("uno","una")):
+        for v in (s,s.replace("cientos","cientas").replace("quinientos","quinientas"),s.replace("cientos","cientas").replace("quinientos","quinientas").replace("uno","una"),s.replace("uno","un"),s.replace("uno","una")):
             t=tuple(WORDS.findall(v))
             if t in out and out[t]!=n:raise ValueError("ambiguous generated numeral")
             out[t]=n

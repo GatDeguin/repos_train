@@ -149,6 +149,10 @@ def main():
     digest=hashlib.sha256(json.dumps({"train":tr,"calibration":ca,"fresh":fresh,"challenge":hard},sort_keys=True,ensure_ascii=False).encode()).hexdigest()
     proto={"fixture_sha256":digest,"train_rows":len(tr),"calibration_rows":len(ca),"evaluation":48,"challenge":24,"scope":"Synthetic Spanish text only. Prior synthetic fixtures reused as fit/calibration. No LSA-T data, no visual or semantic recognition claim.","nli":a.NLI,"nli_revision":a.NLI_REV,"numeric_baseline_threshold":.29,"T28_threshold":.995}
     (OUT/"protocol.json").write_text(json.dumps(proto,indent=2),encoding="utf-8")
+    # Structural validation only, no target inference or model selection from fresh data.
+    for group in (tr,ca,fresh,hard):
+        for row in group:
+            assert b.gate_pair(row["a"],row["b"]) is not None, row["id"]
     reader=Reader();ft=featurize(reader,plans(tr));fc=featurize(reader,plans(ca))
     X,y=fitdata(ft);assert set(y)=={0,1}
     scaler=StandardScaler().fit(X);model=LogisticRegression(C=1.,max_iter=500,random_state=29).fit(scaler.transform(X),y)
