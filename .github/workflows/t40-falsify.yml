@@ -1,0 +1,54 @@
+name: T40 frozen specificity falsification
+on:
+  push:
+    branches: [lsat-t40-frozen-specificity-falsification]
+    paths: ['tools/t40_falsify.py','.github/workflows/t40-falsify.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v7
+        with:
+          name: t39-selective-audit
+          run-id: 46985550727
+          github-token: ${{ github.token }}
+          path: t39_frozen
+      - uses: actions/download-artifact@v7
+        with:
+          name: t34-continuous-audit
+          run-id: 46975608010
+          github-token: ${{ github.token }}
+          path: t34_frozen
+      - uses: actions/download-artifact@v7
+        with:
+          name: t31-unit-research-audit
+          run-id: 46966219269
+          github-token: ${{ github.token }}
+          path: t31_frozen
+      - uses: actions/download-artifact@v7
+        with:
+          name: t33-joint-audit
+          run-id: 46971349328
+          github-token: ${{ github.token }}
+          path: t33_frozen
+      - name: Install CPU research runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Falsify frozen T39 improvement on unused DEV intervals
+        run: python tools/t40_falsify.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t40-specificity-audit
+          path: audit_t40/
+          retention-days: 3
+          if-no-files-found: error
