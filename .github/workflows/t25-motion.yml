@@ -1,0 +1,29 @@
+name: T25 natural motion representation
+on:
+  push:
+    branches: [t25-natural-motion-transfer]
+    paths: ['tools/t25_motion.py','.github/workflows/t25-motion.yml']
+permissions:
+  contents: read
+jobs:
+  pretrain:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install CPU research runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Train visual prediction and mask-only control on natural signing
+        run: python tools/t25_motion.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t25-motion-audit
+          path: audit/
+          retention-days: 3
+          if-no-files-found: error
