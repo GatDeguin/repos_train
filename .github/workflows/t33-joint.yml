@@ -1,0 +1,42 @@
+name: T33 joint discrete visual recurrence
+on:
+  push:
+    branches: [lsat-t33-joint-discrete-recurrence-20261202]
+    paths: ['tools/t33_joint_codes.py','.github/workflows/t33-joint.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v7
+        with:
+          name: t31-unit-research-audit
+          run-id: 46966219269
+          github-token: ${{ github.token }}
+          path: t31_frozen
+      - uses: actions/download-artifact@v7
+        with:
+          name: t32-bottleneck-audit
+          run-id: 46969475795
+          github-token: ${{ github.token }}
+          path: t32_frozen
+      - name: Install CPU research dependencies
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Learn jointly quantized units and occurrence evidence
+        run: python tools/t33_joint_codes.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t33-joint-audit
+          path: audit_t33/
+          retention-days: 3
+          if-no-files-found: error
