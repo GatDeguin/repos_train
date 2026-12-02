@@ -1,12 +1,5 @@
 name: T2 frozen RGB and complete extraction
 on:
-  push:
-    branches: [lsa64-t2-complete-rgb-20261202]
-    paths:
-      - 'tools/v62_tasks_extractor.py'
-      - 'tools/extract_camera_panel.py'
-      - 'requests/v62_camera_panel.json'
-      - '.github/workflows/v62-camera-expansion.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,8 +13,8 @@ jobs:
       matrix:
         group: [eval_rep4, eval_rep3, dev_rep4, dev_rep5, train_rep1_remaining, train_rep4_a, train_rep4_b, train_rep5_a, train_rep5_b]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
       - name: Install verified runtime and get public model assets
@@ -41,7 +34,7 @@ jobs:
           python tools/extract_camera_panel.py --group "${{ matrix.group }}" --archive /tmp/lsa64_raw.zip --models /tmp/lsa-models --out out --workers 2
       - name: Research coordinate artifact only (no raw video)
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: t2-complete-${{ matrix.group }}
           path: out/

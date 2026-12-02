@@ -1,0 +1,50 @@
+name: Node24 runtime smoke
+on:
+  push:
+    branches: [lsa64-node24-runtime-audit]
+    paths:
+      - '.github/workflows/node24-smoke.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - name: Run pinned source loader checks
+        run: |
+          python -m unittest discover -s tools -p 'test_*.py' -v
+          python tools/train_data.py fetch --dataset lsa64 --split train --kind pose --ids 022_001_001 --limit 1 --out /tmp/node24-audit
+          mkdir -p audit
+          cp /tmp/node24-audit/manifest.jsonl audit/
+          python -c "import json,pathlib,sys; p=pathlib.Path('audit'); (p/'runtime.json').write_text(json.dumps({'python':sys.version,'status':'ok'}),encoding='utf-8')"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: node24-audit
+          path: audit/
+          retention-days: 1
+  restore:
+    needs: source
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: node24-audit
+          path: audit
+      - name: Verify restored audit
+        run: |
+          python3 - <<'PY'
+          import json,pathlib
+          p=pathlib.Path('audit')
+          assert json.loads((p/'runtime.json').read_text())['status']=='ok'
+          rows=[json.loads(x) for x in (p/'manifest.jsonl').read_text().splitlines()]
+          assert len(rows)==1 and rows[0]['id']=='022_001_001'
+          assert rows[0]['split']=='train' and len(rows[0]['files']['pose']['sha256'])==64
+          print('Restored verified pose manifest: OK')
+          PY
