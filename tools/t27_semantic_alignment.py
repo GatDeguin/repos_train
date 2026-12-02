@@ -56,6 +56,37 @@ def eligible(r):
         interval=(start,end) if np.isfinite([start,end]).all() and end>start else None
         return dict(r,duration=d,tokens=tokens,interval=interval)
     except (ValueError,TypeError,ZeroDivisionError,KeyError):return None
+def join_original_clocks(rows):
+    """Original (not manually re-aligned) public timestamps for the original RGB clips.
+    Reject unknown/ambiguous joins. No inference from sentence order or clip-local clock."""
+    merged=[];details={}
+    for sp,fn in (("train","train"),("dev","val"),("test","test")):
+        raw=pathlib.Path("/tmp/how2sign_"+fn+".csv").read_bytes()
+        table=list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig")),delimiter="\t"))
+        assert table and {"VIDEO_ID","SENTENCE_ID","START","END","SENTENCE"}<=set(table[0]),list(table[0]) if table else None
+        idx=collections.defaultdict(list)
+        for a in table:idx[a["SENTENCE_ID"]].append(a)
+        stats=collections.Counter()
+        for r in rows:
+            if r["split"]!=sp:continue
+            stats["glosl_rows"]+=1
+            z=idx.get(r["id"],[])
+            if len(z)!=1:stats["missing_or_ambiguous"]+=1;continue
+            a=z[0]
+            if a["VIDEO_ID"]!=r["video_ref"]:stats["recording_mismatch"]+=1;continue
+            if text_key(a["SENTENCE"])!=text_key(r["text"]):stats["text_mismatch"]+=1;continue
+            try:
+                t0,t1=float(a["START"]),float(a["END"])
+                dur=int(r["n_frames"])/float(r["fps"])
+                if not np.isfinite([t0,t1,dur]).all() or t1<=t0 or dur<=0:raise ValueError()
+                if abs(t1-t0-dur)>max(.5,.12*dur):stats["clock_duration_mismatch"]+=1;continue
+            except (ValueError,ZeroDivisionError,TypeError):stats["bad_clock"]+=1;continue
+            merged.append(dict(r,start=str(t0),end=str(t1)));stats["joined"]+=1
+        details[sp]={"sha256":sha(raw),"source_rows":len(table),"counts":dict(stats)}
+    print("Original clock join",json.dumps(details),flush=True)
+    (P/"clock_join.json").write_text(json.dumps(details,indent=2),encoding="utf-8")
+    return merged,details
+
 def pair_select(rows,split,count,excluded_text):
     grouped=collections.defaultdict(list)
     for r in rows:
@@ -182,8 +213,8 @@ class Visual(nn.Module):
         feat=torch.cat([x.flatten(3),local.flatten(3),delta.flatten(3),m.float(),lm.float(),dm.float(),dur],-1)
         z=F.gelu(self.proj(feat.reshape(-1,T,9*K+1))).transpose(1,2)
         if mode=="bag":
-            # Order-insensitive comparator: shared point encoder, same learned temporal layers applied to repeated individual frame vectors.
-            # No information can cross time positions before pooling in this mode.
+            # Bag of per-frame poses and local finite differences: no contextual temporal convolution.
+            # First differences retain adjacent motion; this is not a fully order-free input.
             w1=self.tcn[0].weight.sum(-1,keepdim=True);w2=self.tcn[2].weight.sum(-1,keepdim=True)
             h=F.gelu(F.conv1d(z,w1,self.tcn[0].bias));h=F.gelu(F.conv1d(h,w2,self.tcn[2].bias))+z
         else:h=self.tcn(z)+z
@@ -255,13 +286,14 @@ def main():
     rows=list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))))
     eps={sp:{r["video_ref"] for r in rows if r["split"]==sp} for sp in SPLITS}
     assert all(not (eps[a]&eps[b]) for i,a in enumerate(eps) for b in list(eps)[i+1:])
+    rows,clock_join=join_original_clocks(rows)
     pairs={};texts=set()
     for sp,n in SPLITS.items():
         pairs[sp]=pair_select(rows,sp,n,texts)
         texts.update(text_hash(r["text"]) for p in pairs[sp] for r in p["members"])
         print("Planned",sp,len(pairs[sp]),"recordings",len({p["recording"] for p in pairs[sp]}),flush=True)
     protocol={"schema":1,"source_revision":REV,"annotation_sha256":ANNOTATION_SHA,"seed":SEED,"frames":T,"points":IX,
-              "limits":SPLITS,"actual_planned":{k:len(v) for k,v in pairs.items()},"episode_counts":{k:len(v) for k,v in eps.items()},
+              "original_clock_join":clock_join,"limits":SPLITS,"actual_planned":{k:len(v) for k,v in pairs.items()},"episode_counts":{k:len(v) for k,v in eps.items()},
               "pairs":{k:[plan_record(p) for p in v] for k,v in pairs.items()},
               "scope":"Natural ASL paired caption retrieval, text weak supervision; no LSA-T opened; no translation or factual comprehension claim",
               "selection":"source dev strict four margins, assignment, row correct, mean margin. Test geometry loaded only after weights frozen. Text encoder pinned by current SHA before training."}

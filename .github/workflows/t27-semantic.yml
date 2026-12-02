@@ -17,7 +17,12 @@ jobs:
       - name: Install CPU runtime
         run: |
           pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
-          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging transformers==4.56.2
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging transformers==4.56.2 gdown==5.2.0
+      - name: Retrieve original public source clocks
+        run: |
+          gdown 1lq7ksWeD3FzaIwowRbe_BvCmSmOG12-f -O /tmp/how2sign_train.csv
+          gdown 1aBQUClTlZB504JtDISJ0DJlbuYUZCGu3 -O /tmp/how2sign_val.csv
+          gdown 1ScxYnEjILZMn22qKjQj8Wyr_F0nha7kG -O /tmp/how2sign_test.csv
       - name: Train and freeze source model before test
         run: python tools/t27_semantic_alignment.py
       - uses: actions/upload-artifact@v6
