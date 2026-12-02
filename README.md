@@ -23,6 +23,7 @@ El cliente usa solo Python estándar y funciona en Python 3.14. Para leer NPY in
 - `docs/catalog/lsa64.json`: catálogo completo, esquema compacto.
 - `docs/catalog/lsat.json`: índice reducido generado por CI, sin transcripciones ni medios duplicados.
 - `docs/catalog/sources.json`: contratos y URLs versionados.
+- `docs/catalog/shard-index.json`: índice compacto con hashes, rangos de IDs y rutas de bloques de hasta 128 registros. Cada bloque se puede leer directamente con GitHub o HTTP sin recuperar el catálogo completo.
 - `requests/batch.json`: solicitud de lote. El workflow *Fetch research batch* se ejecuta al cambiar este archivo (o manualmente); solo fuentes permitidas, máximo 128 poses, artefacto temporal de 1 día. Las descargas de video son directas/locales para evitar un espejo público.
 - El workflow *Audit & deploy catalog* valida los índices, intenta recuperar una pose real de cada fuente y publica Pages si se ha habilitado.
 

@@ -106,6 +106,26 @@ def build_catalog():
     result=dict(schema=1,revision=SOURCE["lsat"]["revision"],source_annotation_sha256=digest(data),
         rows=[{k:r[k] for k in fields} for r in rt])
     path=CAT/"lsat.json"; path.write_text(json.dumps(result,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
+    # Compact deterministic shards for connector/agent access; do not duplicate subtitles.
+    shardroot=CAT/"shards"
+    if shardroot.exists():shutil.rmtree(shardroot)
+    shardroot.mkdir()
+    shard_index={"schema":1,"revision":SOURCE["lsat"]["revision"],"chunk_size":128,"datasets":{}}
+    for dataset, records, cols in (
+        ("lsa64",rows64,("id","split","class_id","signer","repetition","text","n_frames","pose_bytes","pose_git_sha1","pose_url")),
+        ("lsat",rt,fields)):
+        entries=[]
+        for sp in SPLITS:
+            selected=sorted((r for r in records if r["split"]==sp),key=lambda x:x["id"])
+            for offset in range(0,len(selected),128):
+                chunk=[{k:r[k] for k in cols} for r in selected[offset:offset+128]]
+                fn=f"{dataset}-{sp}-{offset//128:03d}.json"
+                data_bytes=json.dumps({"dataset":dataset,"split":sp,"revision":SOURCE[dataset]["revision"],"rows":chunk},ensure_ascii=False,separators=(",",":")).encode("utf-8")
+                (shardroot/fn).write_bytes(data_bytes)
+                entries.append({"split":sp,"count":len(chunk),"first_id":chunk[0]["id"],"last_id":chunk[-1]["id"],"path":"shards/"+fn,"sha256":digest(data_bytes)})
+        if sum(e["count"] for e in entries)!=len(records):raise ValueError("shard coverage")
+        shard_index["datasets"][dataset]=entries
+    (CAT/"shard-index.json").write_text(json.dumps(shard_index,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
     summary=dict(lsa64={"count":len(rows64),"splits":validate(rows64,"lsa64"),"declared_pose_bytes":sum(r["pose_bytes"] for r in rows64)},
         lsat={"count":len(rt),"splits":validate(rt,"lsat"),"annotations_sha256":digest(data),"nonempty_text":sum(bool(r["text"].strip()) for r in rt)})
     (CAT/"audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding="utf-8")

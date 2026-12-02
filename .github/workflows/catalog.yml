@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/catalog/lsat.json docs/catalog/audit.json
+          git add docs/catalog/lsat.json docs/catalog/audit.json docs/catalog/shards docs/catalog/shard-index.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update verified metadata-only LSA-T catalog'
             git push origin HEAD:main
@@ -51,8 +51,27 @@ jobs:
           name: catalog-verified
           path: docs/
           retention-days: 3
-  deploy:
+  browser:
     needs: audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog-verified
+          path: site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Browser smoke test
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.51.1
+          npx playwright install chromium
+          python3 -m http.server 8080 --bind 127.0.0.1 --directory site >/tmp/site.log 2>&1 &
+          node tools/browser_smoke.cjs
+  deploy:
+    needs: [audit, browser]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
