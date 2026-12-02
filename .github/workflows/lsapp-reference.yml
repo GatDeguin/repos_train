@@ -17,7 +17,7 @@ jobs:
       - name: Install CPU tensor tools
         run: |
           pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
-          pip -q install safetensors==0.7.0
+          pip -q install safetensors==0.7.0 packaging numpy
       - name: Verify original public checkpoints and convert without executing pickled objects
         run: python tools/fetch_lsapp_reference.py
       - uses: actions/upload-artifact@v6
