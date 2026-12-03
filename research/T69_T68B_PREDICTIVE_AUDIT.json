@@ -1,0 +1,4915 @@
+{
+  "source_run": 47145529905,
+  "source_job": 144392392881,
+  "source_commit": "b1372dca6130d43fbd900f44255519c9d3e4d1f2",
+  "checks": 1872,
+  "plan": {
+    "cal_unused": true,
+    "clearance_seconds": 1,
+    "epochs": 4,
+    "fit_clips": 278,
+    "historical_train_only": true,
+    "holdout_clips": 192,
+    "not_global_blind": true,
+    "old_replayed_plan_sha256": {
+      "T63": "c643f393c7680c2a2a4859b17db0a53bf772aedfd5f0aadd860f3fb7a3463a64",
+      "T64": "c3f07eb1461281250e1e6b8269a4c46ab68815b3394cbbe715f485c83733c8e1",
+      "T67": "f63e45f1948708d2f66df64ef48cef87daf1c7842ebc6112ea33fcc22111f065"
+    },
+    "plan_sha256": "bb28589dd7ebb7342b0ada37e73dd3fcd93db00da056aa23ba49d00b55aba849",
+    "recordings": {
+      "fit": [
+        "4c4e2ae714c8ee63",
+        "ee95e46f7dc8bcb8",
+        "fa47af0f446ad8ce"
+      ],
+      "holdout": [
+        "95ad71bf6a3f980b",
+        "ce67537e3a6759ae",
+        "f5a1b41199f3dc14"
+      ]
+    },
+    "same_quarantine": true,
+    "scope": "geometry-only; no caption heads, no language claims; fixed epochs before holdout acquisition",
+    "seed": [
+      681203,
+      681204
+    ]
+  },
+  "pair_feasibility": {
+    "eligible_rows_by_split": {
+      "cal": 359,
+      "fit": 278,
+      "holdout": 197
+    },
+    "planned": {
+      "cal": 24,
+      "fit": 66,
+      "holdout": 24
+    },
+    "quarantined_rows": 334,
+    "recordings_by_split": {
+      "cal": 3,
+      "fit": 3,
+      "holdout": 3
+    },
+    "remaining_after_quarantine": 852,
+    "required": {
+      "cal": 16,
+      "fit": 80,
+      "holdout": 16
+    }
+  },
+  "receipts": [
+    {
+      "clips": 278,
+      "manual_observations": 1832775,
+      "native_frames": 69818,
+      "receipt_sha256": "73e6a82af7cc6ef98feabb72723ce1f46c81bbdc69724aa51852c5ca76c56fef",
+      "stage": "T68B_fit",
+      "transport": {
+        "cooldowns": 0,
+        "http_statuses": {},
+        "max_attempts": 5,
+        "per_download_retry_window_seconds": 300,
+        "request_attempts": 279,
+        "requests_per_second": 2,
+        "retries": 0,
+        "socket_timeout_seconds": 45,
+        "successful_downloads": 279,
+        "wait_seconds": 490.8110514189995
+      }
+    },
+    {
+      "clips": 192,
+      "manual_observations": 1822275,
+      "native_frames": 46593,
+      "receipt_sha256": "f63b2986fd023f304ee09a4fa1eaa02c3065e0cd83944cd4892c3afb1ee15815",
+      "stage": "T68B_holdout",
+      "transport": {
+        "cooldowns": 0,
+        "http_statuses": {},
+        "max_attempts": 5,
+        "per_download_retry_window_seconds": 300,
+        "request_attempts": 471,
+        "requests_per_second": 2,
+        "retries": 0,
+        "socket_timeout_seconds": 45,
+        "successful_downloads": 471,
+        "wait_seconds": 839.9811383699961
+      }
+    }
+  ],
+  "fit_bank": {
+    "clips": 278,
+    "recordings": 3,
+    "sampled_frames": 37259,
+    "short_clips": 0,
+    "targets_by_horizon": [
+      160734,
+      155148,
+      146454,
+      130242
+    ],
+    "windows": 2151
+  },
+  "holdout_bank": {
+    "admitted_pairs": 92,
+    "clips": 192,
+    "pair_contract": "one anchor per clip, distinct clips within same recording; >=20 shared coordinates and nonidentical future targets; no selection by model scores",
+    "paired_windows": 94,
+    "recordings": 3,
+    "sampled_frames": 24873,
+    "short_clips": 0,
+    "targets_by_horizon": [
+      159264,
+      154980,
+      147588,
+      135996
+    ],
+    "windows": 2065
+  },
+  "frozen": [
+    {
+      "arm": "ordered",
+      "initial_sha256": "9cdb5d792c4de0c8fd5e05f805094d301830d47ab3fc9493035cac660020e458",
+      "seed": 681203,
+      "weights_sha256": "9ba78a186ed94336a2b8581a11aedebbb68f35aae059a6db9ade28fa802abcca"
+    },
+    {
+      "arm": "shuffled_context",
+      "initial_sha256": "9cdb5d792c4de0c8fd5e05f805094d301830d47ab3fc9493035cac660020e458",
+      "seed": 681203,
+      "weights_sha256": "23ee869db7a3c4aeeee9a0bfab3b152e6a2188eeddc0903cdba85aac525e8d3b"
+    },
+    {
+      "arm": "nuisance",
+      "initial_sha256": "9cdb5d792c4de0c8fd5e05f805094d301830d47ab3fc9493035cac660020e458",
+      "seed": 681203,
+      "weights_sha256": "007536c7ee0892f19a8c4138eb978ccb6da634a6b15a1d609333b6ea726d7b4b"
+    },
+    {
+      "arm": "ordered",
+      "initial_sha256": "0944228cf227062af7834ac0a23b45909133ae68318b9ec402f46a8986d43f6a",
+      "seed": 681204,
+      "weights_sha256": "3fa271279fdc7e43fce48abd700d57d0dc4b7762bdcca8a8e070ed5846009eaf"
+    },
+    {
+      "arm": "shuffled_context",
+      "initial_sha256": "0944228cf227062af7834ac0a23b45909133ae68318b9ec402f46a8986d43f6a",
+      "seed": 681204,
+      "weights_sha256": "d8ea5a1b2b6e5a97a730a8a75f70ea76f8d48d9651e3a74f8d9f7e339c59a889"
+    },
+    {
+      "arm": "nuisance",
+      "initial_sha256": "0944228cf227062af7834ac0a23b45909133ae68318b9ec402f46a8986d43f6a",
+      "seed": 681204,
+      "weights_sha256": "e3ab6ff6a8985cc71f73443886e3081eb192333d257b956217bbac9ffe0b4220"
+    }
+  ],
+  "weighted_baselines": {
+    "persistence": 0.14896975863998743,
+    "constant_velocity": 0.2665528737887344
+  },
+  "weighted": [
+    {
+      "seed": 681203,
+      "weighted_mae": 0.14248402693267279,
+      "relative_reduction_vs_persistence": 0.04353723713138713,
+      "relative_reduction_vs_constant_velocity": 0.465456796967031,
+      "by_horizon_reduction_vs_persistence": [
+        0.0639032738958557,
+        0.03894706274498283,
+        0.0324303802357786,
+        0.0476665889511424
+      ],
+      "recordings": [
+        {
+          "recording": "95ad71bf6a3f980b",
+          "mae": 0.11898430138257785,
+          "relative_reduction": 0.009482371953318358,
+          "horizons": [
+            0.0382972749430609,
+            0.008690973001939883,
+            -0.011167963236702771,
+            0.014275641324623667
+          ]
+        },
+        {
+          "recording": "ce67537e3a6759ae",
+          "mae": 0.14649160985509538,
+          "relative_reduction": 0.04509861648994973,
+          "horizons": [
+            0.07030066984844752,
+            0.038699303706849486,
+            0.034002169399820814,
+            0.048828873510389226
+          ]
+        },
+        {
+          "recording": "f5a1b41199f3dc14",
+          "mae": 0.14928177991138397,
+          "relative_reduction": 0.05483282849311577,
+          "horizons": [
+            0.06756342659709258,
+            0.05123470011335707,
+            0.04665354837618951,
+            0.05897097506415794
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 681204,
+      "weighted_mae": 0.14204932795081715,
+      "relative_reduction_vs_persistence": 0.04645527221330048,
+      "relative_reduction_vs_constant_velocity": 0.46708761405662724,
+      "by_horizon_reduction_vs_persistence": [
+        0.07545260414554678,
+        0.04559434803566109,
+        0.04022902075223833,
+        0.04172182901610255
+      ],
+      "recordings": [
+        {
+          "recording": "95ad71bf6a3f980b",
+          "mae": 0.11844168754578073,
+          "relative_reduction": 0.013999510469276277,
+          "horizons": [
+            0.04395014065817682,
+            0.012227821277780104,
+            -0.0005038858675006086,
+            0.014100455030417458
+          ]
+        },
+        {
+          "recording": "ce67537e3a6759ae",
+          "mae": 0.14588010036321403,
+          "relative_reduction": 0.04908472368342409,
+          "horizons": [
+            0.08692344017570364,
+            0.04805925248605625,
+            0.04170899130314076,
+            0.04346518994508686
+          ]
+        },
+        {
+          "recording": "f5a1b41199f3dc14",
+          "mae": 0.14913428342174725,
+          "relative_reduction": 0.055766692223839565,
+          "horizons": [
+            0.07585266162952897,
+            0.055930382739797224,
+            0.0535030025042359,
+            0.049976526130472876
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 681203,
+      "against": "constant_velocity",
+      "weighted_mae_difference": 0.1240688468560616,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 7,
+          "losses": 5,
+          "net": 2
+        },
+        {
+          "t": 0.001,
+          "gains": 5,
+          "losses": 4,
+          "net": 1
+        },
+        {
+          "t": 0.01,
+          "gains": 3,
+          "losses": 3,
+          "net": 0
+        }
+      ],
+      "assignment_gain": 21,
+      "assignment_loss": 18
+    },
+    {
+      "seed": 681203,
+      "against": "persistence",
+      "weighted_mae_difference": 0.006485731707314646,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 8,
+          "losses": 0,
+          "net": 8
+        },
+        {
+          "t": 0.001,
+          "gains": 6,
+          "losses": 0,
+          "net": 6
+        },
+        {
+          "t": 0.01,
+          "gains": 4,
+          "losses": 0,
+          "net": 4
+        }
+      ],
+      "assignment_gain": 69,
+      "assignment_loss": 0
+    },
+    {
+      "seed": 681203,
+      "against": "681203:shuffled_context:original",
+      "weighted_mae_difference": 0.003946774816542903,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 7,
+          "losses": 0,
+          "net": 7
+        },
+        {
+          "t": 0.001,
+          "gains": 5,
+          "losses": 0,
+          "net": 5
+        },
+        {
+          "t": 0.01,
+          "gains": 4,
+          "losses": 0,
+          "net": 4
+        }
+      ],
+      "assignment_gain": 18,
+      "assignment_loss": 6
+    },
+    {
+      "seed": 681203,
+      "against": "681203:nuisance:original",
+      "weighted_mae_difference": 0.006616163357211491,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 8,
+          "losses": 0,
+          "net": 8
+        },
+        {
+          "t": 0.001,
+          "gains": 6,
+          "losses": 0,
+          "net": 6
+        },
+        {
+          "t": 0.01,
+          "gains": 4,
+          "losses": 0,
+          "net": 4
+        }
+      ],
+      "assignment_gain": 42,
+      "assignment_loss": 5
+    },
+    {
+      "seed": 681203,
+      "against": "681203:ordered:static",
+      "weighted_mae_difference": 0.0032527137884634794,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 8,
+          "losses": 2,
+          "net": 6
+        },
+        {
+          "t": 0.001,
+          "gains": 6,
+          "losses": 2,
+          "net": 4
+        },
+        {
+          "t": 0.01,
+          "gains": 4,
+          "losses": 0,
+          "net": 4
+        }
+      ],
+      "assignment_gain": 19,
+      "assignment_loss": 4
+    },
+    {
+      "seed": 681203,
+      "against": "681203:ordered:shuffle",
+      "weighted_mae_difference": 0.021395334358000506,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 6,
+          "losses": 2,
+          "net": 4
+        },
+        {
+          "t": 0.001,
+          "gains": 4,
+          "losses": 2,
+          "net": 2
+        },
+        {
+          "t": 0.01,
+          "gains": 3,
+          "losses": 1,
+          "net": 2
+        }
+      ],
+      "assignment_gain": 18,
+      "assignment_loss": 9
+    },
+    {
+      "seed": 681203,
+      "against": "681203:ordered:reverse",
+      "weighted_mae_difference": 0.034087675153485514,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 7,
+          "losses": 1,
+          "net": 6
+        },
+        {
+          "t": 0.001,
+          "gains": 5,
+          "losses": 1,
+          "net": 4
+        },
+        {
+          "t": 0.01,
+          "gains": 4,
+          "losses": 0,
+          "net": 4
+        }
+      ],
+      "assignment_gain": 25,
+      "assignment_loss": 7
+    },
+    {
+      "seed": 681203,
+      "against": "681203:ordered:zero",
+      "weighted_mae_difference": 0.006485731707314646,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 8,
+          "losses": 0,
+          "net": 8
+        },
+        {
+          "t": 0.001,
+          "gains": 6,
+          "losses": 0,
+          "net": 6
+        },
+        {
+          "t": 0.01,
+          "gains": 4,
+          "losses": 0,
+          "net": 4
+        }
+      ],
+      "assignment_gain": 69,
+      "assignment_loss": 0
+    },
+    {
+      "seed": 681204,
+      "against": "constant_velocity",
+      "weighted_mae_difference": 0.12450354583791723,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 7,
+          "losses": 4,
+          "net": 3
+        },
+        {
+          "t": 0.001,
+          "gains": 7,
+          "losses": 3,
+          "net": 4
+        },
+        {
+          "t": 0.01,
+          "gains": 4,
+          "losses": 3,
+          "net": 1
+        }
+      ],
+      "assignment_gain": 22,
+      "assignment_loss": 18
+    },
+    {
+      "seed": 681204,
+      "against": "persistence",
+      "weighted_mae_difference": 0.006920430689170282,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.01,
+          "gains": 5,
+          "losses": 0,
+          "net": 5
+        }
+      ],
+      "assignment_gain": 70,
+      "assignment_loss": 0
+    },
+    {
+      "seed": 681204,
+      "against": "681204:shuffled_context:original",
+      "weighted_mae_difference": 0.004988436116395656,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.01,
+          "gains": 5,
+          "losses": 0,
+          "net": 5
+        }
+      ],
+      "assignment_gain": 24,
+      "assignment_loss": 7
+    },
+    {
+      "seed": 681204,
+      "against": "681204:nuisance:original",
+      "weighted_mae_difference": 0.007060204817332438,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.01,
+          "gains": 5,
+          "losses": 0,
+          "net": 5
+        }
+      ],
+      "assignment_gain": 43,
+      "assignment_loss": 9
+    },
+    {
+      "seed": 681204,
+      "against": "681204:ordered:static",
+      "weighted_mae_difference": 0.0034628256008659153,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.01,
+          "gains": 5,
+          "losses": 0,
+          "net": 5
+        }
+      ],
+      "assignment_gain": 20,
+      "assignment_loss": 6
+    },
+    {
+      "seed": 681204,
+      "against": "681204:ordered:shuffle",
+      "weighted_mae_difference": 0.029061788003228117,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 6,
+          "losses": 0,
+          "net": 6
+        },
+        {
+          "t": 0.001,
+          "gains": 6,
+          "losses": 0,
+          "net": 6
+        },
+        {
+          "t": 0.01,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        }
+      ],
+      "assignment_gain": 21,
+      "assignment_loss": 12
+    },
+    {
+      "seed": 681204,
+      "against": "681204:ordered:reverse",
+      "weighted_mae_difference": 0.043904713252655964,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 9,
+          "losses": 2,
+          "net": 7
+        },
+        {
+          "t": 0.001,
+          "gains": 9,
+          "losses": 2,
+          "net": 7
+        },
+        {
+          "t": 0.01,
+          "gains": 5,
+          "losses": 2,
+          "net": 3
+        }
+      ],
+      "assignment_gain": 29,
+      "assignment_loss": 8
+    },
+    {
+      "seed": 681204,
+      "against": "681204:ordered:zero",
+      "weighted_mae_difference": 0.006920430689170282,
+      "thresholds": [
+        {
+          "t": 0.000001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.001,
+          "gains": 9,
+          "losses": 0,
+          "net": 9
+        },
+        {
+          "t": 0.01,
+          "gains": 5,
+          "losses": 0,
+          "net": 5
+        }
+      ],
+      "assignment_gain": 70,
+      "assignment_loss": 0
+    }
+  ],
+  "exclusive": [
+    {
+      "t": 0.000001,
+      "per": [
+        {
+          "seed": 681203,
+          "strict": [
+            21,
+            24,
+            26,
+            33,
+            43,
+            46,
+            76,
+            93
+          ],
+          "exclusive": [
+            21,
+            24,
+            26,
+            43,
+            46
+          ]
+        },
+        {
+          "seed": 681204,
+          "strict": [
+            5,
+            26,
+            33,
+            46,
+            52,
+            75,
+            76,
+            77,
+            93
+          ],
+          "exclusive": [
+            33,
+            46,
+            75,
+            77
+          ]
+        }
+      ],
+      "both_strict": 5,
+      "both_exclusive": 1
+    },
+    {
+      "t": 0.001,
+      "per": [
+        {
+          "seed": 681203,
+          "strict": [
+            24,
+            33,
+            43,
+            46,
+            76,
+            93
+          ],
+          "exclusive": [
+            24,
+            43,
+            46
+          ]
+        },
+        {
+          "seed": 681204,
+          "strict": [
+            5,
+            26,
+            33,
+            46,
+            52,
+            75,
+            76,
+            77,
+            93
+          ],
+          "exclusive": [
+            33,
+            46,
+            75,
+            77
+          ]
+        }
+      ],
+      "both_strict": 4,
+      "both_exclusive": 1
+    },
+    {
+      "t": 0.01,
+      "per": [
+        {
+          "seed": 681203,
+          "strict": [
+            24,
+            33,
+            76,
+            93
+          ],
+          "exclusive": [
+            24,
+            93
+          ]
+        },
+        {
+          "seed": 681204,
+          "strict": [
+            26,
+            33,
+            52,
+            76,
+            93
+          ],
+          "exclusive": [
+            33
+          ]
+        }
+      ],
+      "both_strict": 3,
+      "both_exclusive": 0
+    }
+  ],
+  "results": [
+    {
+      "arm": "persistence",
+      "forecast": {
+        "absolute_error_sum": [
+          11476.243232065142,
+          18773.260190012807,
+          25622.859499955797,
+          33185.92994619266
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07205798694033266,
+          0.12113343779850824,
+          0.17361072377128084,
+          0.24402136787988365
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1911.7373194599058,
+            2895.7184033711674,
+            3626.2256805915385,
+            4608.1113272946095
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06511810475713284,
+            0.10183999449149495,
+            0.13469377017277834,
+            0.193163620359432
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5094.319491404371,
+            8574.468361980515,
+            12233.005500332234,
+            16681.502453110763
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.0704374687711461,
+            0.12080118853170632,
+            0.17770716029420136,
+            0.25492851722462806
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4470.186421200866,
+            7303.073424661125,
+            9763.628319032025,
+            11896.316165787284
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07763166304054854,
+            0.13143061268871475,
+            0.18838520334629977,
+            0.254717286865949
+          ]
+        }
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 0,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 0,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 16,
+            "wrong": 0
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 0,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 42,
+            "wrong": 0
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 0,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 34,
+            "wrong": 0
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 92,
+        "wrong": 0
+      }
+    },
+    {
+      "arm": "constant_velocity",
+      "forecast": {
+        "absolute_error_sum": [
+          11777.602294393422,
+          24296.15821497515,
+          44176.89285692759,
+          79102.11806507537
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07395018519184136,
+          0.15676963617870143,
+          0.29932577754917467,
+          0.5816503284293315
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            2074.6824856276,
+            3974.977630742127,
+            6945.626619186136,
+            12093.531567841535
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.07066838632153416,
+            0.13979663890912736,
+            0.257990736913533,
+            0.5069387813481528
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5200.579245099558,
+            11024.090834196715,
+            20467.116011163744,
+            38228.562463763286
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07190668720064651,
+            0.15531263502672182,
+            0.2973229322636297,
+            0.5842130091045187
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4502.340563666265,
+            9297.089750036306,
+            16764.15022657771,
+            28780.024033470545
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07819006918249218,
+            0.16731616006256175,
+            0.32345740191745215,
+            0.6162218232586191
+          ]
+        }
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 66,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 14,
+            "pairs": 17,
+            "strict": 2,
+            "ties": 0,
+            "wrong": 2
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 26,
+            "pairs": 43,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 16
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 26,
+            "pairs": 34,
+            "strict": 3,
+            "ties": 0,
+            "wrong": 8
+          }
+        },
+        "pairs": 94,
+        "strict": 6,
+        "ties": 0,
+        "wrong": 26
+      }
+    },
+    {
+      "arm": "ordered",
+      "condition": "original",
+      "forecast": {
+        "absolute_error_sum": [
+          10742.873717511022,
+          18042.09684746449,
+          24791.9004236443,
+          31604.069864486086
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.06745324566450059,
+          0.11641564619605427,
+          0.16798046198636948,
+          0.23238970164185774
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1838.5229897176396,
+            2870.551792906248,
+            3666.7232356803725,
+            4542.327582802216
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06262425879547788,
+            0.10095490584885165,
+            0.13619802524628083,
+            0.19040608579821497
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            4736.185418736641,
+            8242.642406715458,
+            11817.056775040997,
+            15866.963479864567
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.06548566753410542,
+            0.11612626664856944,
+            0.17166473132631682,
+            0.2424806449028756
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4168.1653090567415,
+            6928.902647842784,
+            9308.12041292293,
+            11194.778801819302
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07238660187309821,
+            0.12469680466189367,
+            0.17959636514862487,
+            0.23969636009376719
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 0,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 69,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 12,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 4
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 29,
+            "pairs": 43,
+            "strict": 6,
+            "ties": 0,
+            "wrong": 13
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 28,
+            "pairs": 34,
+            "strict": 2,
+            "ties": 0,
+            "wrong": 6
+          }
+        },
+        "pairs": 94,
+        "strict": 8,
+        "ties": 0,
+        "wrong": 23
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "ordered",
+      "condition": "static",
+      "forecast": {
+        "absolute_error_sum": [
+          11550.999181647438,
+          18703.547666946513,
+          25112.1653932369,
+          31758.791990004596
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07252737079093478,
+          0.12068362154437033,
+          0.17015045527574668,
+          0.2335273977911453
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1932.6926032862903,
+            2941.148800343799,
+            3664.859047512975,
+            4566.882346600178
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06583188920520097,
+            0.10343774355854958,
+            0.13612878120173,
+            0.19143537670188537
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5126.208073774158,
+            8544.457116428704,
+            11987.635136615267,
+            15941.70243153919
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07087838164059175,
+            0.12037837583021561,
+            0.1741426993319862,
+            0.24362281361237223
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4492.098504586989,
+            7217.94175017401,
+            9459.67120910866,
+            11250.207211865229
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.0780122000727135,
+            0.12989853057938325,
+            0.18252047559444043,
+            0.2408831622958468
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2300978,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 54,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 9,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 23,
+            "pairs": 43,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 19
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 22,
+            "pairs": 34,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 12
+          }
+        },
+        "pairs": 94,
+        "strict": 2,
+        "ties": 0,
+        "wrong": 38
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "ordered",
+      "condition": "shuffle",
+      "forecast": {
+        "absolute_error_sum": [
+          14946.575580766934,
+          21724.86497824783,
+          27453.945202111194,
+          33846.28504055468
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.09384779724713013,
+          0.14017850676376198,
+          0.1860174621385966,
+          0.2488770628588685
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            2448.8518067773257,
+            3382.68345292093,
+            3954.0471766449045,
+            4814.323005922721
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.0834134412009444,
+            0.1189661480242291,
+            0.14687048423760882,
+            0.20180763773988603
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            6787.714246663309,
+            10043.23870689416,
+            13187.108641043335,
+            17018.4418859118
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.09385147733343438,
+            0.14149392373759032,
+            0.1915672832017684,
+            0.2600776619278654
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            5710.0095273263,
+            8298.94281843274,
+            10312.789384422955,
+            12013.520148720156
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.09916309831763918,
+            0.14935289238802038,
+            0.19898104083551274,
+            0.2572267931808872
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 1996438,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 60,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 10,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 6
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 28,
+            "pairs": 43,
+            "strict": 2,
+            "ties": 0,
+            "wrong": 14
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 22,
+            "pairs": 34,
+            "strict": 2,
+            "ties": 0,
+            "wrong": 12
+          }
+        },
+        "pairs": 94,
+        "strict": 4,
+        "ties": 0,
+        "wrong": 32
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "ordered",
+      "condition": "reverse",
+      "forecast": {
+        "absolute_error_sum": [
+          17138.89008804009,
+          23867.253970027086,
+          29155.57951921175,
+          35397.78393748491
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.10761308323312294,
+          0.15400215492339067,
+          0.19754708729172935,
+          0.26028547852499273
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            2822.4832128311173,
+            3708.8930905411544,
+            4207.323770782939,
+            5064.6478351329715
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.0961401734733673,
+            0.1304386681628035,
+            0.15627827690301388,
+            0.21230079791804876
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            7786.686233330511,
+            11063.513864865294,
+            14016.581592552655,
+            17741.987246057368
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.10766393221241236,
+            0.1558680454334361,
+            0.203616920778533,
+            0.27113496005344717
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            6529.720641878463,
+            9094.847014620638,
+            10931.674155876157,
+            12591.148856294574
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.11339864266400025,
+            0.16367647508585534,
+            0.21092216863232532,
+            0.26959465690935625
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2083404,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 51,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 7,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 9
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 25,
+            "pairs": 43,
+            "strict": 2,
+            "ties": 0,
+            "wrong": 17
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 19,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 15
+          }
+        },
+        "pairs": 94,
+        "strict": 2,
+        "ties": 0,
+        "wrong": 41
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "ordered",
+      "condition": "zero",
+      "forecast": {
+        "absolute_error_sum": [
+          11476.243232065142,
+          18773.260190012807,
+          25622.859499955797,
+          33185.92994619266
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07205798694033266,
+          0.12113343779850824,
+          0.17361072377128084,
+          0.24402136787988365
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1911.7373194599058,
+            2895.7184033711674,
+            3626.2256805915385,
+            4608.1113272946095
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06511810475713284,
+            0.10183999449149495,
+            0.13469377017277834,
+            0.193163620359432
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5094.319491404371,
+            8574.468361980515,
+            12233.005500332234,
+            16681.502453110763
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.0704374687711461,
+            0.12080118853170632,
+            0.17770716029420136,
+            0.25492851722462806
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4470.186421200866,
+            7303.073424661125,
+            9763.628319032025,
+            11896.316165787284
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07763166304054854,
+            0.13143061268871475,
+            0.18838520334629977,
+            0.254717286865949
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2510739,
+        "current_pose_preserved": false,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 0,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 0,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 16,
+            "wrong": 0
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 0,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 42,
+            "wrong": 0
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 0,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 34,
+            "wrong": 0
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 92,
+        "wrong": 0
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "original",
+      "forecast": {
+        "absolute_error_sum": [
+          11499.745127111692,
+          18691.178663935658,
+          25225.414506475816,
+          32124.09505060695
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07220555258634526,
+          0.12060381122683997,
+          0.17091778807542493,
+          0.23621352871118967
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1924.5506646812792,
+            2920.5278091647197,
+            3623.9799665892133,
+            4490.51643877427
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06555455632813131,
+            0.10271252054458464,
+            0.13461035460178342,
+            0.18823425715854586
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5105.636895357453,
+            8553.309095534001,
+            12058.49716105219,
+            16168.214823607093
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.0705939507681745,
+            0.12050308672209074,
+            0.1751721020519508,
+            0.2470844003852175
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4469.5575670729595,
+            7217.341759236937,
+            9542.937378834413,
+            11465.363788225586
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07762074202134277,
+            0.12988773277250362,
+            0.184127062183268,
+            0.24548997491061977
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 0,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 57,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 10,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 6
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 25,
+            "pairs": 43,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 17
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 22,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 12
+          }
+        },
+        "pairs": 94,
+        "strict": 1,
+        "ties": 0,
+        "wrong": 35
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "static",
+      "forecast": {
+        "absolute_error_sum": [
+          11502.407043948875,
+          18706.97144022957,
+          25236.758559472044,
+          32152.909240509147
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07222226645035208,
+          0.12070571325480428,
+          0.17099465105206416,
+          0.23642540398621392
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1922.9248709020358,
+            2922.6018322315213,
+            3620.7390861897584,
+            4506.9172107561535
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.0654991781082511,
+            0.10278546220129145,
+            0.13448997422887446,
+            0.1889217476004424
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5112.5567256289,
+            8570.815300143022,
+            12072.999982153575,
+            16185.960408541057
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07068962897003622,
+            0.12074972245904511,
+            0.17538278250608058,
+            0.24735559032552507
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4466.92544741794,
+            7213.554307855025,
+            9543.01949112871,
+            11460.031621211936
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07757503121492723,
+            0.1298195714619556,
+            0.18412864650630376,
+            0.2453758055244077
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2300978,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 53,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 8,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 8
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 24,
+            "pairs": 43,
+            "strict": 1,
+            "ties": 1,
+            "wrong": 17
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 21,
+            "pairs": 34,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 13
+          }
+        },
+        "pairs": 94,
+        "strict": 2,
+        "ties": 1,
+        "wrong": 38
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "shuffle",
+      "forecast": {
+        "absolute_error_sum": [
+          11601.426453687825,
+          18775.760182868762,
+          25295.67331910308,
+          32147.13459494072
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07284399772508429,
+          0.12114956886610377,
+          0.17139383499405833,
+          0.23638294210815552
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1936.9899481636385,
+            2925.2112857176544,
+            3632.0782304918685,
+            4530.802842752513
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06597826650874168,
+            0.10287723449805354,
+            0.13491115929321257,
+            0.18992298971967275
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5153.826423296727,
+            8598.07414535564,
+            12091.805597559083,
+            16142.724056380037
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07126025141442296,
+            0.12113375803544153,
+            0.17565596905138273,
+            0.24669484773488656
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4510.61008222746,
+            7252.4747517954675,
+            9571.789491052128,
+            11473.607695808169
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07833368209210274,
+            0.13052000777085748,
+            0.18468375185328642,
+            0.24566648886194262
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 1996438,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 58,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 9,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 26,
+            "pairs": 43,
+            "strict": 2,
+            "ties": 0,
+            "wrong": 16
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 23,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 11
+          }
+        },
+        "pairs": 94,
+        "strict": 2,
+        "ties": 0,
+        "wrong": 34
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "reverse",
+      "forecast": {
+        "absolute_error_sum": [
+          11653.997886817742,
+          18836.609675147294,
+          25383.823848006286,
+          32258.103233483707
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07317408759555043,
+          0.12154219689732414,
+          0.17199110935852702,
+          0.237198911978909
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1952.9034969851564,
+            2941.9175868313105,
+            3657.374759277329,
+            4568.827592172223
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06652031803887037,
+            0.10346478113636176,
+            0.1358507822330187,
+            0.19151691784759486
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5172.403018522789,
+            8617.690279745817,
+            12126.029674088903,
+            16166.94824670523
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07151710384551171,
+            0.12141011946669227,
+            0.17615313742538863,
+            0.24706504442058239
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4528.6913713097965,
+            7277.001808570167,
+            9600.419414640055,
+            11522.327394606255
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07864769148882979,
+            0.13096141180884294,
+            0.18523615448483552,
+            0.24670964788040115
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2083404,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 55,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 8,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 8
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 24,
+            "pairs": 43,
+            "strict": 2,
+            "ties": 0,
+            "wrong": 18
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 23,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 11
+          }
+        },
+        "pairs": 94,
+        "strict": 2,
+        "ties": 0,
+        "wrong": 37
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "zero",
+      "forecast": {
+        "absolute_error_sum": [
+          11476.243232065142,
+          18773.260190012807,
+          25622.859499955797,
+          33185.92994619266
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07205798694033266,
+          0.12113343779850824,
+          0.17361072377128084,
+          0.24402136787988365
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1911.7373194599058,
+            2895.7184033711674,
+            3626.2256805915385,
+            4608.1113272946095
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06511810475713284,
+            0.10183999449149495,
+            0.13469377017277834,
+            0.193163620359432
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5094.319491404371,
+            8574.468361980515,
+            12233.005500332234,
+            16681.502453110763
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.0704374687711461,
+            0.12080118853170632,
+            0.17770716029420136,
+            0.25492851722462806
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4470.186421200866,
+            7303.073424661125,
+            9763.628319032025,
+            11896.316165787284
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07763166304054854,
+            0.13143061268871475,
+            0.18838520334629977,
+            0.254717286865949
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2510739,
+        "current_pose_preserved": false,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 0,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 0,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 16,
+            "wrong": 0
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 0,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 42,
+            "wrong": 0
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 0,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 34,
+            "wrong": 0
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 92,
+        "wrong": 0
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "nuisance",
+      "condition": "original",
+      "forecast": {
+        "absolute_error_sum": [
+          11512.371365572617,
+          18798.821585953934,
+          25638.95901995113,
+          33186.11658914326
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.0722848312586185,
+          0.12129837131213017,
+          0.17371980797863734,
+          0.2440227402948856
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1919.5087822720816,
+            2902.308954211978,
+            3630.987187350227,
+            4605.711306390644
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06538281838926635,
+            0.10207177865273889,
+            0.13487063321262266,
+            0.1930630158614455
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5113.346995204498,
+            8590.103750359596,
+            12244.973812004217,
+            16690.908056109154
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07070055576578312,
+            0.1210214673198027,
+            0.17788102228426475,
+            0.25507225466271094
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4479.515588096037,
+            7306.408881382362,
+            9762.998020596686,
+            11889.497226643463
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07779367837338122,
+            0.1314906396246331,
+            0.1883730419965402,
+            0.2545712835440961
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 0,
+        "current_pose_preserved": true,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 32,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 6,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 8
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 16,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 11
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 10,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 7,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 24,
+        "wrong": 36
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "nuisance",
+      "condition": "static",
+      "forecast": {
+        "absolute_error_sum": [
+          11512.371365572617,
+          18798.821585953934,
+          25638.95901995113,
+          33186.11658914326
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.0722848312586185,
+          0.12129837131213017,
+          0.17371980797863734,
+          0.2440227402948856
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1919.5087822720816,
+            2902.308954211978,
+            3630.987187350227,
+            4605.711306390644
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06538281838926635,
+            0.10207177865273889,
+            0.13487063321262266,
+            0.1930630158614455
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5113.346995204498,
+            8590.103750359596,
+            12244.973812004217,
+            16690.908056109154
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07070055576578312,
+            0.1210214673198027,
+            0.17788102228426475,
+            0.25507225466271094
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4479.515588096037,
+            7306.408881382362,
+            9762.998020596686,
+            11889.497226643463
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07779367837338122,
+            0.1314906396246331,
+            0.1883730419965402,
+            0.2545712835440961
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2300978,
+        "current_pose_preserved": true,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 32,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 6,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 8
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 16,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 11
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 10,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 7,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 24,
+        "wrong": 36
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "nuisance",
+      "condition": "shuffle",
+      "forecast": {
+        "absolute_error_sum": [
+          11512.371365572617,
+          18798.821585953934,
+          25638.95901995113,
+          33186.11658914326
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.0722848312586185,
+          0.12129837131213017,
+          0.17371980797863734,
+          0.2440227402948856
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1919.5087822720816,
+            2902.308954211978,
+            3630.987187350227,
+            4605.711306390644
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06538281838926635,
+            0.10207177865273889,
+            0.13487063321262266,
+            0.1930630158614455
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5113.346995204498,
+            8590.103750359596,
+            12244.973812004217,
+            16690.908056109154
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07070055576578312,
+            0.1210214673198027,
+            0.17788102228426475,
+            0.25507225466271094
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4479.515588096037,
+            7306.408881382362,
+            9762.998020596686,
+            11889.497226643463
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07779367837338122,
+            0.1314906396246331,
+            0.1883730419965402,
+            0.2545712835440961
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 1996438,
+        "current_pose_preserved": true,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 32,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 6,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 8
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 16,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 11
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 10,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 7,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 24,
+        "wrong": 36
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "nuisance",
+      "condition": "reverse",
+      "forecast": {
+        "absolute_error_sum": [
+          11512.371365572617,
+          18798.821585953934,
+          25638.95901995113,
+          33186.11658914326
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.0722848312586185,
+          0.12129837131213017,
+          0.17371980797863734,
+          0.2440227402948856
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1919.5087822720816,
+            2902.308954211978,
+            3630.987187350227,
+            4605.711306390644
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06538281838926635,
+            0.10207177865273889,
+            0.13487063321262266,
+            0.1930630158614455
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5113.346995204498,
+            8590.103750359596,
+            12244.973812004217,
+            16690.908056109154
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07070055576578312,
+            0.1210214673198027,
+            0.17788102228426475,
+            0.25507225466271094
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4479.515588096037,
+            7306.408881382362,
+            9762.998020596686,
+            11889.497226643463
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07779367837338122,
+            0.1314906396246331,
+            0.1883730419965402,
+            0.2545712835440961
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2083404,
+        "current_pose_preserved": true,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 32,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 6,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 8
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 16,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 11
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 10,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 7,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 24,
+        "wrong": 36
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "nuisance",
+      "condition": "zero",
+      "forecast": {
+        "absolute_error_sum": [
+          11512.371365572617,
+          18798.821585953934,
+          25638.95901995113,
+          33186.11658914326
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.0722848312586185,
+          0.12129837131213017,
+          0.17371980797863734,
+          0.2440227402948856
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1919.5087822720816,
+            2902.308954211978,
+            3630.987187350227,
+            4605.711306390644
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06538281838926635,
+            0.10207177865273889,
+            0.13487063321262266,
+            0.1930630158614455
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5113.346995204498,
+            8590.103750359596,
+            12244.973812004217,
+            16690.908056109154
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07070055576578312,
+            0.1210214673198027,
+            0.17788102228426475,
+            0.25507225466271094
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4479.515588096037,
+            7306.408881382362,
+            9762.998020596686,
+            11889.497226643463
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07779367837338122,
+            0.1314906396246331,
+            0.1883730419965402,
+            0.2545712835440961
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2510739,
+        "current_pose_preserved": false,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 32,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 6,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 8
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 16,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 11
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 10,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 7,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 24,
+        "wrong": 36
+      },
+      "seed": 681203
+    },
+    {
+      "arm": "ordered",
+      "condition": "original",
+      "forecast": {
+        "absolute_error_sum": [
+          10610.33079439812,
+          17917.305631145344,
+          24592.076953400385,
+          31801.35225123725
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.06662102417619876,
+          0.11561043767676696,
+          0.16662653436187486,
+          0.2338403500929237
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1827.716195368157,
+            2860.310076263966,
+            3628.052884464356,
+            4543.134860748934
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06225615489366296,
+            0.10059471323992283,
+            0.13476164046000877,
+            0.1904399254170412
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            4651.503715857361,
+            8162.385822038392,
+            11722.779180307603,
+            15956.437780416869
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.06431480166828939,
+            0.11499557371144536,
+            0.17029517389098467,
+            0.24384800080104024
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4131.1108831726015,
+            6894.609732842986,
+            9241.244888628426,
+            11301.779610071448
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.0717430947721962,
+            0.1240796482173089,
+            0.1783060293399017,
+            0.24198740172300975
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 0,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 70,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 12,
+            "pairs": 17,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 4
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 31,
+            "pairs": 43,
+            "strict": 4,
+            "ties": 0,
+            "wrong": 11
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 27,
+            "pairs": 34,
+            "strict": 4,
+            "ties": 0,
+            "wrong": 7
+          }
+        },
+        "pairs": 94,
+        "strict": 9,
+        "ties": 0,
+        "wrong": 22
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "ordered",
+      "condition": "static",
+      "forecast": {
+        "absolute_error_sum": [
+          11532.003529476362,
+          18686.343097128072,
+          25024.860302717243,
+          31748.032804173912
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07240809931608123,
+          0.12057260999566442,
+          0.16955890927932651,
+          0.23344828380374358
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1937.486461392331,
+            2943.9284922826337,
+            3623.9019507960475,
+            4526.057185041311
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.0659951788743215,
+            0.1035355029993189,
+            0.13460745675640917,
+            0.18972406040582288
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5109.998073367933,
+            8537.08646886209,
+            11960.02761775766,
+            15947.32259233811
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.0706542513324475,
+            0.12027453464161862,
+            0.1737416487660545,
+            0.2437087015150393
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4484.518994716098,
+            7205.328135983349,
+            9440.930734163536,
+            11274.65302679449
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.0778805702253499,
+            0.1296715282003986,
+            0.18215888581777293,
+            0.24140658245106394
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2300978,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 56,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 9,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 24,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 18
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 23,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 11
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 0,
+        "wrong": 36
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "ordered",
+      "condition": "shuffle",
+      "forecast": {
+        "absolute_error_sum": [
+          15817.538355494704,
+          22663.38019255863,
+          28421.412028635183,
+          35392.68565188645
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.09931647048607786,
+          0.1462342250132832,
+          0.19257264837680016,
+          0.2602479900282836
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            2584.336185007851,
+            3583.8213850061875,
+            4163.214120159566,
+            5092.665981621656
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.08802834610695044,
+            0.1260400008794467,
+            0.15463985291432902,
+            0.21347526750593795
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            7187.140992785833,
+            10464.724572103994,
+            13575.86694280777,
+            17753.111897035036
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.09937421869346044,
+            0.1474320170766976,
+            0.19721472068926713,
+            0.27130496816790506
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            6046.06117770102,
+            8614.834235448448,
+            10682.330965667847,
+            12546.90777322976
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.10499915212568198,
+            0.15503786911867776,
+            0.20611119405857542,
+            0.2686473915131415
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 1996438,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 61,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 12,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 4
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 24,
+            "pairs": 43,
+            "strict": 2,
+            "ties": 0,
+            "wrong": 18
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 25,
+            "pairs": 34,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 9
+          }
+        },
+        "pairs": 94,
+        "strict": 3,
+        "ties": 0,
+        "wrong": 31
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "ordered",
+      "condition": "reverse",
+      "forecast": {
+        "absolute_error_sum": [
+          18126.076954336124,
+          25071.646645312052,
+          30593.6999198416,
+          37377.10902510014
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.11381151392867267,
+          0.16177343299336722,
+          0.20729124264738055,
+          0.2748397675306637
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            2961.774264213527,
+            3951.416280229896,
+            4474.440419271414,
+            5407.80379044119
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.10088474229217001,
+            0.13896800591650474,
+            0.16620014929319565,
+            0.2266852695523638
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            8251.632597861695,
+            11600.967676661967,
+            14632.356576466409,
+            18661.578369723466
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.11409259164124903,
+            0.163439950361538,
+            0.2125621978626109,
+            0.2851882506529046
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            6912.670092260902,
+            9519.262688420189,
+            11486.902924103779,
+            13307.726864935481
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.1200491489052291,
+            0.17131452126156624,
+            0.22163507995878248,
+            0.28493762557672747
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2083404,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 49,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 8,
+            "pairs": 17,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 8
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 24,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 1,
+            "wrong": 17
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 17,
+            "pairs": 34,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 2,
+        "ties": 1,
+        "wrong": 42
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "ordered",
+      "condition": "zero",
+      "forecast": {
+        "absolute_error_sum": [
+          11476.243232065142,
+          18773.260190012807,
+          25622.859499955797,
+          33185.92994619266
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07205798694033266,
+          0.12113343779850824,
+          0.17361072377128084,
+          0.24402136787988365
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1911.7373194599058,
+            2895.7184033711674,
+            3626.2256805915385,
+            4608.1113272946095
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06511810475713284,
+            0.10183999449149495,
+            0.13469377017277834,
+            0.193163620359432
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5094.319491404371,
+            8574.468361980515,
+            12233.005500332234,
+            16681.502453110763
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.0704374687711461,
+            0.12080118853170632,
+            0.17770716029420136,
+            0.25492851722462806
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4470.186421200866,
+            7303.073424661125,
+            9763.628319032025,
+            11896.316165787284
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07763166304054854,
+            0.13143061268871475,
+            0.18838520334629977,
+            0.254717286865949
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2510739,
+        "current_pose_preserved": false,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 0,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 0,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 16,
+            "wrong": 0
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 0,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 42,
+            "wrong": 0
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 0,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 34,
+            "wrong": 0
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 92,
+        "wrong": 0
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "original",
+      "forecast": {
+        "absolute_error_sum": [
+          11457.129324395262,
+          18660.286230798447,
+          25297.338667950353,
+          32488.538193629633
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07193797295305444,
+          0.12040447948637532,
+          0.17140511876270667,
+          0.2388933365218803
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1919.6278656092181,
+            2900.3600651056586,
+            3614.3933368620055,
+            4553.361310768669
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06538687463755086,
+            0.10200323785276988,
+            0.1342542655397818,
+            0.19086859954597035
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5087.135413315535,
+            8533.944953036953,
+            12097.268090515761,
+            16340.301259341839
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07033813690221136,
+            0.12023027547248455,
+            0.17573532192271363,
+            0.2497142438312525
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4450.36604547051,
+            7225.981212655835,
+            9585.677240572586,
+            11594.875623519125
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07728745172919506,
+            0.13004321370362876,
+            0.18495171028348742,
+            0.2482630100959045
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 0,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 53,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 9,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 22,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 20
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 22,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 12
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 0,
+        "wrong": 39
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "static",
+      "forecast": {
+        "absolute_error_sum": [
+          11483.823325587495,
+          18679.199614299047,
+          25320.267219474044,
+          32524.970590357232
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07210558145963616,
+          0.12052651706219542,
+          0.1715604738832022,
+          0.23916122967114645
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1923.1389000916824,
+            2904.6319029595743,
+            3622.22788516368,
+            4562.395656645531
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.0655064684274025,
+            0.10215347481745707,
+            0.13454527468849567,
+            0.19124730284396088
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5099.912195130033,
+            8540.319867157017,
+            12102.25589902798,
+            16348.408526145766
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07051479723369881,
+            0.12032008829468889,
+            0.17580777911949766,
+            0.24983813995577
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4460.772230365779,
+            7234.247844182453,
+            9595.783435282385,
+            11614.166407565936
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07746817113621929,
+            0.13019198510208496,
+            0.18514670516482182,
+            0.2486760536049575
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2300978,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 51,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 9,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 20,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 22
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 22,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 12
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 0,
+        "wrong": 41
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "shuffle",
+      "forecast": {
+        "absolute_error_sum": [
+          11494.341139604434,
+          18688.140697228868,
+          25331.94535552067,
+          32455.06646464348
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07217162158180401,
+          0.12058420891230397,
+          0.17163960047917629,
+          0.23864721362866173
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1921.572828903547,
+            2903.4750016740727,
+            3621.089226222073,
+            4550.142809810583
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06545312449429617,
+            0.10211278756678879,
+            0.13450297995030358,
+            0.19073368585725112
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5105.556806894616,
+            8549.410256863528,
+            12118.88345658718,
+            16333.364416242948
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07059284341151784,
+            0.12044815802850843,
+            0.1760493253230364,
+            0.24960823424785972
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4467.211503806271,
+            7235.255438691267,
+            9591.972672711418,
+            11571.55923858995
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07757999902410946,
+            0.1302101183941847,
+            0.18507317806420115,
+            0.24776377266593763
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 1996438,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 57,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 11,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 5
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 26,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 16
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 20,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 14
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 0,
+        "wrong": 35
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "reverse",
+      "forecast": {
+        "absolute_error_sum": [
+          11511.857834628565,
+          18699.303147152707,
+          25340.740744642506,
+          32469.83666341033
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07228160685797522,
+          0.12065623401182544,
+          0.1716991946814274,
+          0.23875582122570024
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1924.1831188490178,
+            2909.530035068645,
+            3628.0547092060297,
+            4552.742382907483
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06554203688429108,
+            0.10232573802731394,
+            0.13476170823883923,
+            0.19084265521912655
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5115.605098625456,
+            8557.40439891223,
+            12127.859664504213,
+            16327.118671467702
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07073177781407909,
+            0.12056078330391982,
+            0.17617972144025412,
+            0.24951278610348587
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4472.069617154091,
+            7232.3687131718325,
+            9584.826370932264,
+            11589.975609035144
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07766436763492222,
+            0.13015816710167788,
+            0.18493529310280665,
+            0.24815809371863531
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2083404,
+        "current_pose_preserved": true,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 48,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 8,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 8
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 21,
+            "pairs": 43,
+            "strict": 1,
+            "ties": 0,
+            "wrong": 21
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 19,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 0,
+            "wrong": 15
+          }
+        },
+        "pairs": 94,
+        "strict": 1,
+        "ties": 0,
+        "wrong": 44
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "shuffled_context",
+      "condition": "zero",
+      "forecast": {
+        "absolute_error_sum": [
+          11476.243232065142,
+          18773.260190012807,
+          25622.859499955797,
+          33185.92994619266
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07205798694033266,
+          0.12113343779850824,
+          0.17361072377128084,
+          0.24402136787988365
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1911.7373194599058,
+            2895.7184033711674,
+            3626.2256805915385,
+            4608.1113272946095
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06511810475713284,
+            0.10183999449149495,
+            0.13469377017277834,
+            0.193163620359432
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5094.319491404371,
+            8574.468361980515,
+            12233.005500332234,
+            16681.502453110763
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.0704374687711461,
+            0.12080118853170632,
+            0.17770716029420136,
+            0.25492851722462806
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4470.186421200866,
+            7303.073424661125,
+            9763.628319032025,
+            11896.316165787284
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07763166304054854,
+            0.13143061268871475,
+            0.18838520334629977,
+            0.254717286865949
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2510739,
+        "current_pose_preserved": false,
+        "effective_zero_input": false,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 0,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 0,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 16,
+            "wrong": 0
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 0,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 42,
+            "wrong": 0
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 0,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 34,
+            "wrong": 0
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 92,
+        "wrong": 0
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "nuisance",
+      "condition": "original",
+      "forecast": {
+        "absolute_error_sum": [
+          11504.490967472677,
+          18804.072993037364,
+          25643.281123215012,
+          33190.008671992284
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07223535116204965,
+          0.12133225573001268,
+          0.17374909290196366,
+          0.2440513593928666
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1918.6795776862673,
+            2902.4609730165757,
+            3631.392916363955,
+            4606.933282025886
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06535457380224359,
+            0.10207712502695983,
+            0.13488570375023975,
+            0.19311423885085036
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5107.430971649665,
+            8593.110392797644,
+            12248.405341823978,
+            16691.117093037465
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07061875686701045,
+            0.12106382632851005,
+            0.17793087163810653,
+            0.2550754491875644
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4478.380418136745,
+            7308.501627223144,
+            9763.48286502708,
+            11891.958296928933
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07777396440097158,
+            0.13152830196924636,
+            0.18838239687094002,
+            0.25462397860844754
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 0,
+        "current_pose_preserved": true,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 36,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 7,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 18,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 9
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 11,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 6,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 23,
+        "wrong": 33
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "nuisance",
+      "condition": "static",
+      "forecast": {
+        "absolute_error_sum": [
+          11504.490967472677,
+          18804.072993037364,
+          25643.281123215012,
+          33190.008671992284
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07223535116204965,
+          0.12133225573001268,
+          0.17374909290196366,
+          0.2440513593928666
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1918.6795776862673,
+            2902.4609730165757,
+            3631.392916363955,
+            4606.933282025886
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06535457380224359,
+            0.10207712502695983,
+            0.13488570375023975,
+            0.19311423885085036
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5107.430971649665,
+            8593.110392797644,
+            12248.405341823978,
+            16691.117093037465
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07061875686701045,
+            0.12106382632851005,
+            0.17793087163810653,
+            0.2550754491875644
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4478.380418136745,
+            7308.501627223144,
+            9763.48286502708,
+            11891.958296928933
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07777396440097158,
+            0.13152830196924636,
+            0.18838239687094002,
+            0.25462397860844754
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2300978,
+        "current_pose_preserved": true,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 36,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 7,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 18,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 9
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 11,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 6,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 23,
+        "wrong": 33
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "nuisance",
+      "condition": "shuffle",
+      "forecast": {
+        "absolute_error_sum": [
+          11504.490967472677,
+          18804.072993037364,
+          25643.281123215012,
+          33190.008671992284
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07223535116204965,
+          0.12133225573001268,
+          0.17374909290196366,
+          0.2440513593928666
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1918.6795776862673,
+            2902.4609730165757,
+            3631.392916363955,
+            4606.933282025886
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06535457380224359,
+            0.10207712502695983,
+            0.13488570375023975,
+            0.19311423885085036
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5107.430971649665,
+            8593.110392797644,
+            12248.405341823978,
+            16691.117093037465
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07061875686701045,
+            0.12106382632851005,
+            0.17793087163810653,
+            0.2550754491875644
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4478.380418136745,
+            7308.501627223144,
+            9763.48286502708,
+            11891.958296928933
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07777396440097158,
+            0.13152830196924636,
+            0.18838239687094002,
+            0.25462397860844754
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 1996438,
+        "current_pose_preserved": true,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 36,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 7,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 18,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 9
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 11,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 6,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 23,
+        "wrong": 33
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "nuisance",
+      "condition": "reverse",
+      "forecast": {
+        "absolute_error_sum": [
+          11504.490967472677,
+          18804.072993037364,
+          25643.281123215012,
+          33190.008671992284
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07223535116204965,
+          0.12133225573001268,
+          0.17374909290196366,
+          0.2440513593928666
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1918.6795776862673,
+            2902.4609730165757,
+            3631.392916363955,
+            4606.933282025886
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06535457380224359,
+            0.10207712502695983,
+            0.13488570375023975,
+            0.19311423885085036
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5107.430971649665,
+            8593.110392797644,
+            12248.405341823978,
+            16691.117093037465
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07061875686701045,
+            0.12106382632851005,
+            0.17793087163810653,
+            0.2550754491875644
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4478.380418136745,
+            7308.501627223144,
+            9763.48286502708,
+            11891.958296928933
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07777396440097158,
+            0.13152830196924636,
+            0.18838239687094002,
+            0.25462397860844754
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2083404,
+        "current_pose_preserved": true,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 36,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 7,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 18,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 9
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 11,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 6,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 23,
+        "wrong": 33
+      },
+      "seed": 681204
+    },
+    {
+      "arm": "nuisance",
+      "condition": "zero",
+      "forecast": {
+        "absolute_error_sum": [
+          11504.490967472677,
+          18804.072993037364,
+          25643.281123215012,
+          33190.008671992284
+        ],
+        "denominator": [
+          159264,
+          154980,
+          147588,
+          135996
+        ],
+        "mae": [
+          0.07223535116204965,
+          0.12133225573001268,
+          0.17374909290196366,
+          0.2440513593928666
+        ]
+      },
+      "forecast_by_recording": {
+        "95ad71bf6a3f980b": {
+          "absolute_error_sum": [
+            1918.6795776862673,
+            2902.4609730165757,
+            3631.392916363955,
+            4606.933282025886
+          ],
+          "denominator": [
+            29358,
+            28434,
+            26922,
+            23856
+          ],
+          "mae": [
+            0.06535457380224359,
+            0.10207712502695983,
+            0.13488570375023975,
+            0.19311423885085036
+          ]
+        },
+        "ce67537e3a6759ae": {
+          "absolute_error_sum": [
+            5107.430971649665,
+            8593.110392797644,
+            12248.405341823978,
+            16691.117093037465
+          ],
+          "denominator": [
+            72324,
+            70980,
+            68838,
+            65436
+          ],
+          "mae": [
+            0.07061875686701045,
+            0.12106382632851005,
+            0.17793087163810653,
+            0.2550754491875644
+          ]
+        },
+        "f5a1b41199f3dc14": {
+          "absolute_error_sum": [
+            4478.380418136745,
+            7308.501627223144,
+            9763.48286502708,
+            11891.958296928933
+          ],
+          "denominator": [
+            57582,
+            55566,
+            51828,
+            46704
+          ],
+          "mae": [
+            0.07777396440097158,
+            0.13152830196924636,
+            0.18838239687094002,
+            0.25462397860844754
+          ]
+        }
+      },
+      "intervention": {
+        "changed_points": 2510739,
+        "current_pose_preserved": false,
+        "effective_zero_input": true,
+        "mask_clock_preserved": true,
+        "observed_points": 2510739
+      },
+      "reciprocal_prediction": {
+        "admitted": 92,
+        "assigned": 36,
+        "by_recording": {
+          "95ad71bf6a3f980b": {
+            "admitted": 16,
+            "assigned": 7,
+            "pairs": 17,
+            "strict": 0,
+            "ties": 2,
+            "wrong": 7
+          },
+          "ce67537e3a6759ae": {
+            "admitted": 42,
+            "assigned": 18,
+            "pairs": 43,
+            "strict": 0,
+            "ties": 15,
+            "wrong": 9
+          },
+          "f5a1b41199f3dc14": {
+            "admitted": 34,
+            "assigned": 11,
+            "pairs": 34,
+            "strict": 0,
+            "ties": 6,
+            "wrong": 17
+          }
+        },
+        "pairs": 94,
+        "strict": 0,
+        "ties": 23,
+        "wrong": 33
+      },
+      "seed": 681204
+    }
+  ],
+  "limitations": [
+    "Only three historical recording groups; windows and seeds are correlated, not independent trials.",
+    "Prediction targets and admission depend on future availability for evaluation. No claim of online certified visibility or physical hand identity.",
+    "Constant velocity and persistence are naive baselines, not FIT-calibrated autoregressive alternatives.",
+    "Geometry-only; no caption heads, no semantic or RGB comparison, no promotion."
+  ]
+}
