@@ -1,0 +1,5383 @@
+{
+  "stage": "T67 natural postrun audit",
+  "producer": "218c46ad9e1a6329231f37f5429fb3db09f3662f",
+  "run": 47141338984,
+  "job": 144377367983,
+  "checks": 10472,
+  "matrices": 2304,
+  "protocol": {
+    "alphas": [
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+    "arms": [
+      "base",
+      "even",
+      "directed",
+      "random_direction",
+      "odd_only",
+      "nuisance"
+    ],
+    "core_sha256": "a2fe10e56fcab95e46446c876dbe6be0f2565c2aa4cb21c76452f6c4683c95b7",
+    "excluded_prior_groups": 30,
+    "historical_train_only": true,
+    "lags_frames": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "not_global_blind": true,
+    "pairs": {
+      "cal": 24,
+      "fit": 180,
+      "holdout": 24
+    },
+    "plan_sha256": "f63e45f1948708d2f66df64ef48cef87daf1c7842ebc6112ea33fcc22111f065",
+    "recordings": {
+      "cal": [
+        "65f7b9eba79f5dad",
+        "77bb26d8103a5207",
+        "ce67537e3a6759ae",
+        "d241ad24b3fc6a73"
+      ],
+      "fit": [
+        "1c023a3152d87dcf",
+        "278a19b4505df21b",
+        "31261be6b5173e9a",
+        "43201f546d03b012",
+        "4c4e2ae714c8ee63",
+        "7523914a206517e3",
+        "7c8e5c5f99c90e8a",
+        "7fd07b10c74c7659",
+        "8c8d3a6155be79e4",
+        "95ad71bf6a3f980b",
+        "bb584d173c627512",
+        "e28ca763a7fe24c3",
+        "f2fad6758ec9485e"
+      ],
+      "holdout": [
+        "ee95e46f7dc8bcb8",
+        "f5a1b41199f3dc14",
+        "f9e7021b07d1853a",
+        "fa47af0f446ad8ce"
+      ]
+    },
+    "sampling": "16Hz past-index sampling then matched equal-length full-clip normalized positions, common mask; not physical cadence after matching; pair-dependent diagnostic not deployable",
+    "script_sha256": "204d9006e4e349e8bd145bbc94e878994dcbc87502efba479462d70c740b2107",
+    "seeds": [
+      671203,
+      671204
+    ],
+    "selection": "maximum CAL strict, then minimum CAL MSE, then smallest alpha",
+    "source_revision": "2d50746aac2d6640a5d955e26264424b93401a28"
+  },
+  "source_receipts": [
+    {
+      "clips": 360,
+      "manual_observations": 3085614,
+      "native_frames": 89720,
+      "receipt_sha256": "4b978b0b9d6de124ee353547acf41e96e866ad5cb924c710ee7aa5b0dbb311a7",
+      "stage": "fit",
+      "transport": {
+        "cooldowns": 0,
+        "http_statuses": {},
+        "max_attempts": 5,
+        "per_download_retry_window_seconds": 300,
+        "request_attempts": 361,
+        "requests_per_second": 4,
+        "retries": 0,
+        "socket_timeout_seconds": 45,
+        "successful_downloads": 361,
+        "wait_seconds": 314.973996523001
+      }
+    },
+    {
+      "clips": 48,
+      "manual_observations": 460824,
+      "native_frames": 12673,
+      "receipt_sha256": "e1ed6ee867558dea661d024efc47bc14aec5ef686b250c1c5c71edd59e300b6c",
+      "stage": "cal",
+      "transport": {
+        "cooldowns": 0,
+        "http_statuses": {},
+        "max_attempts": 5,
+        "per_download_retry_window_seconds": 300,
+        "request_attempts": 409,
+        "requests_per_second": 4,
+        "retries": 0,
+        "socket_timeout_seconds": 45,
+        "successful_downloads": 409,
+        "wait_seconds": 357.29273276800075
+      }
+    },
+    {
+      "clips": 48,
+      "manual_observations": 469875,
+      "native_frames": 13268,
+      "receipt_sha256": "70760a5d7d66e7a662c94a15b06fd8e967b94f7b114f8860095eca99e6a61ea8",
+      "stage": "holdout",
+      "transport": {
+        "cooldowns": 0,
+        "http_statuses": {},
+        "max_attempts": 5,
+        "per_download_retry_window_seconds": 300,
+        "request_attempts": 457,
+        "requests_per_second": 4,
+        "retries": 0,
+        "socket_timeout_seconds": 45,
+        "successful_downloads": 457,
+        "wait_seconds": 399.0439093950008
+      }
+    }
+  ],
+  "support": [
+    {
+      "cal": {
+        "admitted_after": 46,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 6750,
+        "native_sampled_frames": 6791,
+        "observed_points_after": 621136,
+        "observed_points_before": 658710
+      },
+      "fit": {
+        "admitted_after": 304,
+        "admitted_before": 330,
+        "changed_points": 0,
+        "matched_frames": 47424,
+        "native_sampled_frames": 48069,
+        "observed_points_after": 4325480,
+        "observed_points_before": 4620375
+      },
+      "seed": 671203
+    },
+    {
+      "cal": {
+        "admitted_after": 46,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 6750,
+        "native_sampled_frames": 6791,
+        "observed_points_after": 621136,
+        "observed_points_before": 658710
+      },
+      "fit": {
+        "admitted_after": 304,
+        "admitted_before": 330,
+        "changed_points": 0,
+        "matched_frames": 47424,
+        "native_sampled_frames": 48069,
+        "observed_points_after": 4325480,
+        "observed_points_before": 4620375
+      },
+      "seed": 671204
+    }
+  ],
+  "selection": [
+    {
+      "alpha": 0.01,
+      "arm": "base",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "ef6fddc7a314efc88040da10ac107a97251b11a1580524f2386939ffa95950d7",
+      "random_sign_sha256": "b7e9250d72576a662ce7679ff3a9af2c4f0d51d2f557854e5cc9a2ad05fa3de0",
+      "seed": 671203
+    },
+    {
+      "alpha": 1,
+      "arm": "even",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "952f99aa56a85a95d3d11dc8a76ed593c09b17c2fc3f56bbced62ba0108c99af",
+      "random_sign_sha256": "b7e9250d72576a662ce7679ff3a9af2c4f0d51d2f557854e5cc9a2ad05fa3de0",
+      "seed": 671203
+    },
+    {
+      "alpha": 0.01,
+      "arm": "directed",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "84caa7d62ac539d2c2d2ded8aa4087f26034ab5e50718c4c204d993b4faef5e3",
+      "random_sign_sha256": "b7e9250d72576a662ce7679ff3a9af2c4f0d51d2f557854e5cc9a2ad05fa3de0",
+      "seed": 671203
+    },
+    {
+      "alpha": 0.01,
+      "arm": "random_direction",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "6f88f731230f63d86fee9d0d689bda01876bd7f69def03cb8e8c331c1fa83ee2",
+      "random_sign_sha256": "b7e9250d72576a662ce7679ff3a9af2c4f0d51d2f557854e5cc9a2ad05fa3de0",
+      "seed": 671203
+    },
+    {
+      "alpha": 10,
+      "arm": "odd_only",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "1fc9a2c2b4bcf5e19c931d782a6669468ffae8e3c5e62cb4e78a3fed57b44b08",
+      "random_sign_sha256": "b7e9250d72576a662ce7679ff3a9af2c4f0d51d2f557854e5cc9a2ad05fa3de0",
+      "seed": 671203
+    },
+    {
+      "alpha": 10,
+      "arm": "nuisance",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "d9b000ab1c40b9587b6cf498d5af41eacef5711eac86aa421274b6539159d61c",
+      "random_sign_sha256": "b7e9250d72576a662ce7679ff3a9af2c4f0d51d2f557854e5cc9a2ad05fa3de0",
+      "seed": 671203
+    },
+    {
+      "alpha": 0.01,
+      "arm": "base",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "ef6fddc7a314efc88040da10ac107a97251b11a1580524f2386939ffa95950d7",
+      "random_sign_sha256": "20ab304f3fefccd323f7b993330d1685c5b773c949a72829282e28e82de6d982",
+      "seed": 671204
+    },
+    {
+      "alpha": 0.01,
+      "arm": "even",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "0d214bc3a8203f1630ebd25846293381cfbab364ac0ea94c0c3287fc5cb6b5e7",
+      "random_sign_sha256": "20ab304f3fefccd323f7b993330d1685c5b773c949a72829282e28e82de6d982",
+      "seed": 671204
+    },
+    {
+      "alpha": 10,
+      "arm": "directed",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "38512060609399fe0d60e3fd2e6b8340e941fd23d40cdf2c2bc726b2e645e521",
+      "random_sign_sha256": "20ab304f3fefccd323f7b993330d1685c5b773c949a72829282e28e82de6d982",
+      "seed": 671204
+    },
+    {
+      "alpha": 1,
+      "arm": "random_direction",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "bf6947da0c0a25c7851225c0bd2728fec43dc4d644e41dc075c413fc0351f609",
+      "random_sign_sha256": "20ab304f3fefccd323f7b993330d1685c5b773c949a72829282e28e82de6d982",
+      "seed": 671204
+    },
+    {
+      "alpha": 0.1,
+      "arm": "odd_only",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "d270fe4cb2dfaee6af8c0f86ebc38d9cbe24ec321349f86553420e23ecc3a2df",
+      "random_sign_sha256": "20ab304f3fefccd323f7b993330d1685c5b773c949a72829282e28e82de6d982",
+      "seed": 671204
+    },
+    {
+      "alpha": 10,
+      "arm": "nuisance",
+      "fit_admitted_pairs": 150,
+      "model_sha256": "212d7736b858e9e334c2e96e81bc8ad5709494c68c041295c7111a26ec0ea973",
+      "random_sign_sha256": "20ab304f3fefccd323f7b993330d1685c5b773c949a72829282e28e82de6d982",
+      "seed": 671204
+    }
+  ],
+  "metrics": {
+    "base/671203/original": {
+      "strict": 9,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 2,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671203/original": {
+      "strict": 8,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 6,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 3,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671203/original": {
+      "strict": 4,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 2,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671203/original": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671203/original": {
+      "strict": 4,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 9,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671203/original": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671203/global_reverse": {
+      "strict": 4,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671203/global_reverse": {
+      "strict": 5,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671203/global_reverse": {
+      "strict": 2,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 12,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671203/global_reverse": {
+      "strict": 2,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 12,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671203/global_reverse": {
+      "strict": 3,
+      "assigned": 9,
+      "ties": 0,
+      "wrong": 13,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671203/global_reverse": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671203/reverse": {
+      "strict": 1,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671203/reverse": {
+      "strict": 7,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671203/reverse": {
+      "strict": 1,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671203/reverse": {
+      "strict": 2,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671203/reverse": {
+      "strict": 4,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 12,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671203/reverse": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671203/shuffle": {
+      "strict": 1,
+      "assigned": 9,
+      "ties": 0,
+      "wrong": 13,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646471,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671203/shuffle": {
+      "strict": 5,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646471,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671203/shuffle": {
+      "strict": 2,
+      "assigned": 9,
+      "ties": 0,
+      "wrong": 13,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646471,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671203/shuffle": {
+      "strict": 5,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 9,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646471,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671203/shuffle": {
+      "strict": 2,
+      "assigned": 8,
+      "ties": 0,
+      "wrong": 14,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646471,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671203/shuffle": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646471,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671203/track_shuffle": {
+      "strict": 1,
+      "assigned": 8,
+      "ties": 0,
+      "wrong": 14,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655641,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671203/track_shuffle": {
+      "strict": 3,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 9,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 6,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655641,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671203/track_shuffle": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655641,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671203/track_shuffle": {
+      "strict": 4,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655641,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671203/track_shuffle": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 6,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655641,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671203/track_shuffle": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655641,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671203/static": {
+      "strict": 4,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671203/static": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671203/static": {
+      "strict": 3,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671203/static": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671203/static": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671203/static": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671203/independent_original": {
+      "strict": 8,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 13,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 1,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671203/independent_original": {
+      "strict": 7,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 12,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 3,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671203/independent_original": {
+      "strict": 2,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 13,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671203/independent_original": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671203/independent_original": {
+      "strict": 6,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 9,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671203/independent_original": {
+      "strict": 2,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 13,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671204/original": {
+      "strict": 9,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 2,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671204/original": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671204/original": {
+      "strict": 6,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 6,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671204/original": {
+      "strict": 7,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671204/original": {
+      "strict": 2,
+      "assigned": 8,
+      "ties": 0,
+      "wrong": 14,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671204/original": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671204/global_reverse": {
+      "strict": 4,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671204/global_reverse": {
+      "strict": 1,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 12,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671204/global_reverse": {
+      "strict": 4,
+      "assigned": 7,
+      "ties": 0,
+      "wrong": 15,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671204/global_reverse": {
+      "strict": 2,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 12,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671204/global_reverse": {
+      "strict": 5,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671204/global_reverse": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 659022,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671204/reverse": {
+      "strict": 1,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671204/reverse": {
+      "strict": 3,
+      "assigned": 9,
+      "ties": 0,
+      "wrong": 13,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671204/reverse": {
+      "strict": 3,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671204/reverse": {
+      "strict": 5,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671204/reverse": {
+      "strict": 6,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671204/reverse": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 652712,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671204/shuffle": {
+      "strict": 1,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646614,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671204/shuffle": {
+      "strict": 2,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646614,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671204/shuffle": {
+      "strict": 3,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 4,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 6,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646614,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671204/shuffle": {
+      "strict": 2,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 9,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646614,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671204/shuffle": {
+      "strict": 4,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 3,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646614,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671204/shuffle": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 646614,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671204/track_shuffle": {
+      "strict": 1,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655757,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671204/track_shuffle": {
+      "strict": 1,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 9,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655757,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671204/track_shuffle": {
+      "strict": 1,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 9,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655757,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671204/track_shuffle": {
+      "strict": 2,
+      "assigned": 8,
+      "ties": 0,
+      "wrong": 14,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655757,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671204/track_shuffle": {
+      "strict": 2,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 9,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655757,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671204/track_shuffle": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 655757,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671204/static": {
+      "strict": 4,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671204/static": {
+      "strict": 4,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 10,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671204/static": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671204/static": {
+      "strict": 4,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 8,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671204/static": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671204/static": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 22,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660392,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 22,
+      "wrong": 0,
+      "admitted": 22,
+      "safe": 0,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        }
+      },
+      "intervention": {
+        "admitted_after": 44,
+        "admitted_before": 47,
+        "changed_points": 660434,
+        "matched_frames": 7064,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 660434,
+        "observed_points_before": 689266
+      }
+    },
+    "base/671204/independent_original": {
+      "strict": 8,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 13,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 1,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 3,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "even/671204/independent_original": {
+      "strict": 2,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 12,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "directed/671204/independent_original": {
+      "strict": 4,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "random_direction/671204/independent_original": {
+      "strict": 4,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 11,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 2,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "odd_only/671204/independent_original": {
+      "strict": 4,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 13,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 1,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    },
+    "nuisance/671204/independent_original": {
+      "strict": 2,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 12,
+      "admitted": 23,
+      "safe": 23,
+      "by_recording": {
+        "f9e7021b07d1853a": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "ee95e46f7dc8bcb8": {
+          "pairs": 6,
+          "admitted": 5,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 6,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        }
+      },
+      "intervention": {
+        "admitted_after": 47,
+        "admitted_before": 47,
+        "changed_points": 0,
+        "matched_frames": 7108,
+        "native_sampled_frames": 7108,
+        "observed_points_after": 689266,
+        "observed_points_before": 689266
+      }
+    }
+  },
+  "comparisons": {
+    "base/671203": {
+      "original_strict": 9,
+      "original_assigned": 12,
+      "exclusive": 4,
+      "exclusive_indices": [
+        1,
+        6,
+        12,
+        23
+      ],
+      "controls": {
+        "global_reverse": {
+          "strict": 4,
+          "assigned": 14,
+          "strict_original_only": 7,
+          "strict_control_only": 2
+        },
+        "reverse": {
+          "strict": 1,
+          "assigned": 12,
+          "strict_original_only": 8,
+          "strict_control_only": 0
+        },
+        "shuffle": {
+          "strict": 1,
+          "assigned": 9,
+          "strict_original_only": 8,
+          "strict_control_only": 0
+        },
+        "track_shuffle": {
+          "strict": 1,
+          "assigned": 8,
+          "strict_original_only": 9,
+          "strict_control_only": 1
+        },
+        "static": {
+          "strict": 4,
+          "assigned": 12,
+          "strict_original_only": 7,
+          "strict_control_only": 2
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 9,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "even/671203": {
+      "original_strict": 8,
+      "original_assigned": 16,
+      "exclusive": 1,
+      "exclusive_indices": [
+        11
+      ],
+      "controls": {
+        "global_reverse": {
+          "strict": 5,
+          "assigned": 11,
+          "strict_original_only": 6,
+          "strict_control_only": 3
+        },
+        "reverse": {
+          "strict": 7,
+          "assigned": 14,
+          "strict_original_only": 5,
+          "strict_control_only": 4
+        },
+        "shuffle": {
+          "strict": 5,
+          "assigned": 14,
+          "strict_original_only": 6,
+          "strict_control_only": 3
+        },
+        "track_shuffle": {
+          "strict": 3,
+          "assigned": 13,
+          "strict_original_only": 6,
+          "strict_control_only": 1
+        },
+        "static": {
+          "strict": 2,
+          "assigned": 14,
+          "strict_original_only": 7,
+          "strict_control_only": 1
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 8,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "directed/671203": {
+      "original_strict": 4,
+      "original_assigned": 12,
+      "exclusive": 3,
+      "exclusive_indices": [
+        2,
+        6,
+        12
+      ],
+      "controls": {
+        "global_reverse": {
+          "strict": 2,
+          "assigned": 10,
+          "strict_original_only": 4,
+          "strict_control_only": 2
+        },
+        "reverse": {
+          "strict": 1,
+          "assigned": 12,
+          "strict_original_only": 3,
+          "strict_control_only": 0
+        },
+        "shuffle": {
+          "strict": 2,
+          "assigned": 9,
+          "strict_original_only": 4,
+          "strict_control_only": 2
+        },
+        "track_shuffle": {
+          "strict": 3,
+          "assigned": 14,
+          "strict_original_only": 3,
+          "strict_control_only": 2
+        },
+        "static": {
+          "strict": 3,
+          "assigned": 11,
+          "strict_original_only": 4,
+          "strict_control_only": 3
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 4,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "random_direction/671203": {
+      "original_strict": 2,
+      "original_assigned": 14,
+      "exclusive": 1,
+      "exclusive_indices": [
+        2
+      ],
+      "controls": {
+        "global_reverse": {
+          "strict": 2,
+          "assigned": 10,
+          "strict_original_only": 2,
+          "strict_control_only": 2
+        },
+        "reverse": {
+          "strict": 2,
+          "assigned": 11,
+          "strict_original_only": 2,
+          "strict_control_only": 2
+        },
+        "shuffle": {
+          "strict": 5,
+          "assigned": 13,
+          "strict_original_only": 2,
+          "strict_control_only": 5
+        },
+        "track_shuffle": {
+          "strict": 4,
+          "assigned": 14,
+          "strict_original_only": 1,
+          "strict_control_only": 3
+        },
+        "static": {
+          "strict": 3,
+          "assigned": 14,
+          "strict_original_only": 2,
+          "strict_control_only": 3
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 2,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "odd_only/671203": {
+      "original_strict": 4,
+      "original_assigned": 13,
+      "exclusive": 2,
+      "exclusive_indices": [
+        0,
+        18
+      ],
+      "controls": {
+        "global_reverse": {
+          "strict": 3,
+          "assigned": 9,
+          "strict_original_only": 4,
+          "strict_control_only": 3
+        },
+        "reverse": {
+          "strict": 4,
+          "assigned": 10,
+          "strict_original_only": 4,
+          "strict_control_only": 4
+        },
+        "shuffle": {
+          "strict": 2,
+          "assigned": 8,
+          "strict_original_only": 3,
+          "strict_control_only": 1
+        },
+        "track_shuffle": {
+          "strict": 3,
+          "assigned": 14,
+          "strict_original_only": 3,
+          "strict_control_only": 2
+        },
+        "static": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 4,
+          "strict_control_only": 0
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 4,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "nuisance/671203": {
+      "original_strict": 0,
+      "original_assigned": 0,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "global_reverse": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "reverse": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "shuffle": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "track_shuffle": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "static": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "base/671204": {
+      "original_strict": 9,
+      "original_assigned": 12,
+      "exclusive": 3,
+      "exclusive_indices": [
+        6,
+        12,
+        23
+      ],
+      "controls": {
+        "global_reverse": {
+          "strict": 4,
+          "assigned": 14,
+          "strict_original_only": 7,
+          "strict_control_only": 2
+        },
+        "reverse": {
+          "strict": 1,
+          "assigned": 12,
+          "strict_original_only": 8,
+          "strict_control_only": 0
+        },
+        "shuffle": {
+          "strict": 1,
+          "assigned": 11,
+          "strict_original_only": 8,
+          "strict_control_only": 0
+        },
+        "track_shuffle": {
+          "strict": 1,
+          "assigned": 11,
+          "strict_original_only": 8,
+          "strict_control_only": 0
+        },
+        "static": {
+          "strict": 4,
+          "assigned": 12,
+          "strict_original_only": 7,
+          "strict_control_only": 2
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 9,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "even/671204": {
+      "original_strict": 3,
+      "original_assigned": 14,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "global_reverse": {
+          "strict": 1,
+          "assigned": 10,
+          "strict_original_only": 3,
+          "strict_control_only": 1
+        },
+        "reverse": {
+          "strict": 3,
+          "assigned": 9,
+          "strict_original_only": 2,
+          "strict_control_only": 2
+        },
+        "shuffle": {
+          "strict": 2,
+          "assigned": 12,
+          "strict_original_only": 2,
+          "strict_control_only": 1
+        },
+        "track_shuffle": {
+          "strict": 1,
+          "assigned": 13,
+          "strict_original_only": 3,
+          "strict_control_only": 1
+        },
+        "static": {
+          "strict": 4,
+          "assigned": 12,
+          "strict_original_only": 2,
+          "strict_control_only": 3
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 3,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "directed/671204": {
+      "original_strict": 6,
+      "original_assigned": 16,
+      "exclusive": 4,
+      "exclusive_indices": [
+        1,
+        2,
+        12,
+        18
+      ],
+      "controls": {
+        "global_reverse": {
+          "strict": 4,
+          "assigned": 7,
+          "strict_original_only": 6,
+          "strict_control_only": 4
+        },
+        "reverse": {
+          "strict": 3,
+          "assigned": 11,
+          "strict_original_only": 6,
+          "strict_control_only": 3
+        },
+        "shuffle": {
+          "strict": 3,
+          "assigned": 18,
+          "strict_original_only": 5,
+          "strict_control_only": 2
+        },
+        "track_shuffle": {
+          "strict": 1,
+          "assigned": 13,
+          "strict_original_only": 6,
+          "strict_control_only": 1
+        },
+        "static": {
+          "strict": 2,
+          "assigned": 14,
+          "strict_original_only": 5,
+          "strict_control_only": 1
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 6,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "random_direction/671204": {
+      "original_strict": 7,
+      "original_assigned": 14,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "global_reverse": {
+          "strict": 2,
+          "assigned": 10,
+          "strict_original_only": 6,
+          "strict_control_only": 1
+        },
+        "reverse": {
+          "strict": 5,
+          "assigned": 12,
+          "strict_original_only": 5,
+          "strict_control_only": 3
+        },
+        "shuffle": {
+          "strict": 2,
+          "assigned": 13,
+          "strict_original_only": 5,
+          "strict_control_only": 0
+        },
+        "track_shuffle": {
+          "strict": 2,
+          "assigned": 8,
+          "strict_original_only": 5,
+          "strict_control_only": 0
+        },
+        "static": {
+          "strict": 4,
+          "assigned": 14,
+          "strict_original_only": 3,
+          "strict_control_only": 0
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 7,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "odd_only/671204": {
+      "original_strict": 2,
+      "original_assigned": 8,
+      "exclusive": 2,
+      "exclusive_indices": [
+        8,
+        15
+      ],
+      "controls": {
+        "global_reverse": {
+          "strict": 5,
+          "assigned": 14,
+          "strict_original_only": 2,
+          "strict_control_only": 5
+        },
+        "reverse": {
+          "strict": 6,
+          "assigned": 11,
+          "strict_original_only": 2,
+          "strict_control_only": 6
+        },
+        "shuffle": {
+          "strict": 4,
+          "assigned": 11,
+          "strict_original_only": 2,
+          "strict_control_only": 4
+        },
+        "track_shuffle": {
+          "strict": 2,
+          "assigned": 13,
+          "strict_original_only": 2,
+          "strict_control_only": 2
+        },
+        "static": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 2,
+          "strict_control_only": 0
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 2,
+          "strict_control_only": 0
+        }
+      }
+    },
+    "nuisance/671204": {
+      "original_strict": 0,
+      "original_assigned": 0,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "global_reverse": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "reverse": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "shuffle": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "track_shuffle": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "static": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        },
+        "zero": {
+          "strict": 0,
+          "assigned": 0,
+          "strict_original_only": 0,
+          "strict_control_only": 0
+        }
+      }
+    }
+  },
+  "shared": {
+    "base": {
+      "exclusive_both": 3,
+      "strict_both": 9
+    },
+    "even": {
+      "exclusive_both": 0,
+      "strict_both": 3
+    },
+    "directed": {
+      "exclusive_both": 2,
+      "strict_both": 2
+    },
+    "random_direction": {
+      "exclusive_both": 0,
+      "strict_both": 2
+    },
+    "odd_only": {
+      "exclusive_both": 0,
+      "strict_both": 1
+    },
+    "nuisance": {
+      "exclusive_both": 0,
+      "strict_both": 0
+    }
+  },
+  "odd_global_reversal_score_max_error": {
+    "671203": 3.5042554283673533e-9,
+    "671204": 6.193771920348645e-8
+  },
+  "base_identical_across_seeds": true,
+  "decision": "No promotion. Signed augmentation does not outperform base on historical matched LSA-T. Pair-dependent support is a diagnostic and can remove evidence. No free translation, independent signer or global blind claim."
+}
