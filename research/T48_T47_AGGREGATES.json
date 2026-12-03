@@ -1,0 +1,204 @@
+{
+  "t48": {
+    "run": 47024743597,
+    "job": 143974780153,
+    "protocol": {
+      "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+      "cal": 144,
+      "caps": [
+        0,
+        0.5,
+        1,
+        2,
+        4,
+        8
+      ],
+      "dev_used": false,
+      "fit": 1023,
+      "no_poses": true,
+      "parent_lm_sha256": "680f517f57c48cb70fdfa7a6e224da371051ee1b5dbb1ab072bf0b9a182ace4a",
+      "scope": "necessary condition for exact greedy token sequence with arbitrary bounded independent residual; not an attainable model performance or a semantic metric",
+      "source_revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+      "test_used": false,
+      "training": false
+    },
+    "results": [
+      {
+        "caps": {
+          "0.0": {
+            "impossible_eos": 7,
+            "impossible_first": 969,
+            "impossible_sequences": 1023,
+            "impossible_tokens": 25374,
+            "oracle_token_nll_infimum": 4.865541521945871
+          },
+          "0.5": {
+            "impossible_eos": 7,
+            "impossible_first": 969,
+            "impossible_sequences": 1023,
+            "impossible_tokens": 21479,
+            "oracle_token_nll_infimum": 3.939410689089222
+          },
+          "1.0": {
+            "impossible_eos": 5,
+            "impossible_first": 586,
+            "impossible_sequences": 1019,
+            "impossible_tokens": 15651,
+            "oracle_token_nll_infimum": 3.0552635349419335
+          },
+          "2.0": {
+            "impossible_eos": 0,
+            "impossible_first": 165,
+            "impossible_sequences": 938,
+            "impossible_tokens": 4813,
+            "oracle_token_nll_infimum": 1.5313024487521525
+          },
+          "4.0": {
+            "impossible_eos": 0,
+            "impossible_first": 0,
+            "impossible_sequences": 55,
+            "impossible_tokens": 62,
+            "oracle_token_nll_infimum": 0.12552986067783176
+          },
+          "8.0": {
+            "impossible_eos": 0,
+            "impossible_first": 0,
+            "impossible_sequences": 0,
+            "impossible_tokens": 0,
+            "oracle_token_nll_infimum": 0.00005378494385221158
+          }
+        },
+        "clips": 1023,
+        "gap_quantiles": [
+          -7.1416449546813965,
+          0.8785795569419861,
+          2.1505311727523804,
+          3.426442041993141,
+          4.558718110620975,
+          6.515579053163506,
+          10.347260266542435
+        ],
+        "prior_exact_ties": 0,
+        "prior_token_nll": 4.865541521945871,
+        "reference_words": 14438,
+        "split": "fit",
+        "target_tokens_including_eos": 29452
+      },
+      {
+        "caps": {
+          "0.0": {
+            "impossible_eos": 1,
+            "impossible_first": 138,
+            "impossible_sequences": 144,
+            "impossible_tokens": 3944,
+            "oracle_token_nll_infimum": 5.211511083120632
+          },
+          "0.5": {
+            "impossible_eos": 1,
+            "impossible_first": 138,
+            "impossible_sequences": 144,
+            "impossible_tokens": 3470,
+            "oracle_token_nll_infimum": 4.276698749836498
+          },
+          "1.0": {
+            "impossible_eos": 1,
+            "impossible_first": 79,
+            "impossible_sequences": 144,
+            "impossible_tokens": 2670,
+            "oracle_token_nll_infimum": 3.3765436043386243
+          },
+          "2.0": {
+            "impossible_eos": 0,
+            "impossible_first": 28,
+            "impossible_sequences": 139,
+            "impossible_tokens": 980,
+            "oracle_token_nll_infimum": 1.7873407516721436
+          },
+          "4.0": {
+            "impossible_eos": 0,
+            "impossible_first": 0,
+            "impossible_sequences": 15,
+            "impossible_tokens": 17,
+            "oracle_token_nll_infimum": 0.1799452465653099
+          },
+          "8.0": {
+            "impossible_eos": 0,
+            "impossible_first": 0,
+            "impossible_sequences": 0,
+            "impossible_tokens": 0,
+            "oracle_token_nll_infimum": 0.00008798217561797651
+          }
+        },
+        "clips": 144,
+        "gap_quantiles": [
+          -6.721195936203003,
+          1.2063899040222168,
+          2.5041868686676025,
+          3.818306267261505,
+          5.018636578321457,
+          7.138882064819337,
+          11.472746729850769
+        ],
+        "prior_exact_ties": 0,
+        "prior_token_nll": 5.211511083120632,
+        "reference_words": 2049,
+        "split": "cal",
+        "target_tokens_including_eos": 4437
+      }
+    ],
+    "complete": {
+      "cal": 144,
+      "dev_used": false,
+      "fit": 1023,
+      "test_used": false,
+      "training": false,
+      "weights_changed": false
+    }
+  },
+  "t47": {
+    "run": 47023978525,
+    "job": 143972272904,
+    "summary": {
+      "admitted": 256,
+      "children_max_rss_kib": 1112664,
+      "classification": false,
+      "cpu_system_seconds": 8.589843,
+      "cpu_user_seconds": 556.74306,
+      "error_types": {},
+      "extract_seconds_median": 1.663926511999989,
+      "extract_seconds_p95": 2.271024505749992,
+      "historical_dev_admitted": 128,
+      "historical_exposure": true,
+      "historical_fit_admitted": 128,
+      "main_max_rss_kib": 149152,
+      "no_hand_clips": 9,
+      "physical_camera": false,
+      "rejected": 0,
+      "requested": 256,
+      "same_historical_frame_count": 256,
+      "same_historical_hand_frame_count": 244,
+      "sampled_frames": 7961,
+      "sampled_frames_per_sum_extract_second": 18.168620186108807,
+      "sum_extract_seconds": 438.1730653429998,
+      "test_requested": 0,
+      "translation": false,
+      "wall_seconds": 227.52656437599998
+    },
+    "envelope": {
+      "ciphertext_sha256": "de25c770d24fc62655f9f73313471ec705f01ab2ea6c44bad3c9bcdc636f9a0a",
+      "plaintext_sha256": "95e5bbdc9f27e46d4cf8463ddca477197673c0080b0cdc73b1017e0b232511fb",
+      "plaintext_bytes": 2516956,
+      "ciphertext_bytes": 2516972
+    },
+    "archiveAudit": {
+      "count": 820,
+      "expected": 820,
+      "contiguous": true,
+      "base64_chars": 3355964,
+      "expected_chars": 3355964,
+      "completion_matches": true,
+      "local_public_fingerprint_matches": true,
+      "local_decryption_verified": false
+    }
+  }
+}
