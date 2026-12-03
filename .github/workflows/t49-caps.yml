@@ -1,0 +1,46 @@
+name: T49R slope-matched residual caps
+on:
+  push:
+    branches: [lsat-t49r-cap8-20261203]
+    paths: ['tools/t49_residual_caps.py', 'tools/t49_cap_rules.py', 'tests/test_t49_cap_rules.py', '.github/workflows/t49-caps.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: t49r-cap8-20261203
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Check scalar production contracts
+        run: python -m unittest discover -s tests -p test_t49_cap_rules.py -v
+      - uses: actions/download-artifact@v7
+        with:
+          name: t42-reference-audit
+          run-id: 47009060797
+          github-token: ${{ github.token }}
+          path: t42_frozen
+      - name: Install pinned CPU runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging sentencepiece==0.2.1 sacrebleu==2.5.1
+      - name: Check actual residual invariants before acquisition
+        run: python tools/t49_residual_caps.py --smoke
+      - name: Train paired caps and evaluate frozen controls
+        run: python tools/t49_residual_caps.py
+      - name: Preserve metrics and recoverable residual weights
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: t49r-cap8-20261203
+          path: |
+            audit_t49r/*.json
+            audit_t49r/*.safetensors
+          if-no-files-found: warn
+          retention-days: 30
