@@ -1,0 +1,29 @@
+name: T69 metadata-only recurrent contrast census
+on:
+  push:
+    branches: [lsat-t69-local-cue-audit]
+    paths:
+      - .github/workflows/t69-contrast-census.yml
+      - tools/t69_contrast_census.py
+permissions:
+  contents: read
+concurrency:
+  group: t69-contrast-census
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Verify metadata contract and synthetic fixtures
+        run: |
+          python -m py_compile tools/t69_contrast_census.py
+          python tools/t69_contrast_census.py --smoke
+      - name: Replay historical plans and count recurrent caption contrasts in TRAIN
+        run: python tools/t69_contrast_census.py
