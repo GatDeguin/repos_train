@@ -1,0 +1,128 @@
+{
+  "cases": [
+    {
+      "actual_emitted_log_bytes": 1477,
+      "envelope_chunks": 1,
+      "estimated_log_bytes": 1555,
+      "parent_budget_reset_at_pack": true,
+      "parse_and_shard_roundtrips": true,
+      "shard_sizes": [
+        {
+          "base64_chars": 268,
+          "chunks": 1,
+          "opaque_piece_bytes": 201
+        },
+        {
+          "base64_chars": 268,
+          "chunks": 1,
+          "opaque_piece_bytes": 201
+        },
+        {
+          "base64_chars": 268,
+          "chunks": 1,
+          "opaque_piece_bytes": 201
+        },
+        {
+          "base64_chars": 268,
+          "chunks": 1,
+          "opaque_piece_bytes": 201
+        },
+        {
+          "base64_chars": 268,
+          "chunks": 1,
+          "opaque_piece_bytes": 201
+        },
+        {
+          "base64_chars": 268,
+          "chunks": 1,
+          "opaque_piece_bytes": 201
+        },
+        {
+          "base64_chars": 268,
+          "chunks": 1,
+          "opaque_piece_bytes": 201
+        },
+        {
+          "base64_chars": 268,
+          "chunks": 1,
+          "opaque_piece_bytes": 199
+        }
+      ],
+      "synthetic_plaintext_bytes": 101,
+      "timestamp_fixture_prefix_bytes_per_line": 43,
+      "timestamp_fixture_source_bytes": 1606
+    },
+    {
+      "actual_emitted_log_bytes": 23578523,
+      "envelope_chunks": 5697,
+      "estimated_log_bytes": 23578594,
+      "parent_budget_reset_at_pack": true,
+      "parse_and_shard_roundtrips": true,
+      "shard_sizes": [
+        {
+          "base64_chars": 3970600,
+          "chunks": 970,
+          "opaque_piece_bytes": 2977948
+        },
+        {
+          "base64_chars": 3970600,
+          "chunks": 970,
+          "opaque_piece_bytes": 2977948
+        },
+        {
+          "base64_chars": 3970600,
+          "chunks": 970,
+          "opaque_piece_bytes": 2977948
+        },
+        {
+          "base64_chars": 3970600,
+          "chunks": 970,
+          "opaque_piece_bytes": 2977948
+        },
+        {
+          "base64_chars": 3970600,
+          "chunks": 970,
+          "opaque_piece_bytes": 2977948
+        },
+        {
+          "base64_chars": 3970600,
+          "chunks": 970,
+          "opaque_piece_bytes": 2977948
+        },
+        {
+          "base64_chars": 3970600,
+          "chunks": 970,
+          "opaque_piece_bytes": 2977948
+        },
+        {
+          "base64_chars": 3970592,
+          "chunks": 970,
+          "opaque_piece_bytes": 2977944
+        }
+      ],
+      "synthetic_plaintext_bytes": 17500000,
+      "timestamp_fixture_prefix_bytes_per_line": 43,
+      "timestamp_fixture_source_bytes": 23823580
+    }
+  ],
+  "corpus_or_model_data_read": false,
+  "declared_envelope_bytes": 24000000,
+  "declared_relay_source_bytes": 32000000,
+  "eighteen_million_plaintext_bytes_rejected": true,
+  "limits": [
+    "No actual finished T52 archive exists in this test.",
+    "Final archive must still satisfy pack() before emission; no truncation is allowed.",
+    "The relay bounds the entire producer log including training output and timestamps.",
+    "No connector transfer size limit is inferred from this local test.",
+    "No decryption test: the owner's private key is never read."
+  ],
+  "private_key_read": false,
+  "recipient_public_sha256": "a7b46f6b1fca5adbac86f45674b8db5732e862aa325b6f3573c8c9c1bb538f81",
+  "scope": "synthetic software transfer and capacity contracts",
+  "source_hashes": {
+    "parent": "b28f5b8d4b327a8dd2d8a5606011ecc0d2d9d57f462bec561a93dfd4a0addb3c",
+    "relay": "18059a90c57e4dd7f1a9cb7f36d33ce167c3bd4a25b19e959c15675b74fc7be7",
+    "wrapper": "be95a33df2cffe0c3075d3fb25d25aebf87d41de46d661a2403eeb322c8bb929"
+  },
+  "status": "PASS"
+}

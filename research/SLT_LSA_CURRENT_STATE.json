@@ -1,0 +1,391 @@
+{
+  "as_of_completed_stages": [
+    "T52",
+    "T52D"
+  ],
+  "stable_version": "V6.2 Windows UTF-8 / Python 3.14, user-confirmed; not modified",
+  "robust_semantic_improvement_achieved": false,
+  "models_promoted": [],
+  "last_model_experiment": {
+    "stage": "T52",
+    "producer_commit": "0362510b6bc07471b1bec4161e3aef3bb889c45d",
+    "run_id": 47039823279,
+    "run_url": "https://github.com/GatDeguin/repos_train/actions/runs/47039823279",
+    "audit_sha256": "7552bc1fb7df95bd1709c88a1d9b0df13a27c8d1845dc10baa9fb9e56257edf9",
+    "private_artifact": {
+      "artifact_name": "SLT_LSA_T52_CAL_pesos_evidencia_privada.zip",
+      "artifact_bytes": 14158067,
+      "artifact_sha256": "3907e9afd35005ff5a99e70a64bfa594e73a25f6a73671186d7383121b442590",
+      "payload_manifest_sha256": "ce3188914ab1ae10781877024bd16b48f3c55f3bc1dbf02b761e7ed3a51fbad7",
+      "payload_files_verified": 32
+    },
+    "public_report_path": "research/T52_RESULTS_AND_STATE.md",
+    "public_state_path": "research/T52_STATE.json",
+    "public_state_sha256": "175f13035d37abf8aed986374cb384069e35101deae0e0df6ef666ea8c3211bb",
+    "models": 12,
+    "FIT_clips": 4150,
+    "FIT_recordings": 43,
+    "CAL_clips": 144,
+    "CAL_recordings": 6,
+    "decision": "No promotion: mixed word-error changes, no source-ranking hit improvement, temporal controls and lexical critical diagnostics still fail"
+  },
+  "last_data_execution": {
+    "stage": "T52D",
+    "producer_commit": "ac2b5bd6bcd74d4e75cb393306bd99bd978fb938",
+    "run_id": 47043853126,
+    "producer_job": 144038613933,
+    "run_url": "https://github.com/GatDeguin/repos_train/actions/runs/47043853126",
+    "audit_sha256": "5b0e2b83fb7523fd38fa2449156254dfd28054f31505afe72a6d7c8b1a1ddfce",
+    "receipt_sha256": "73101b4f82695a93fab9eadd1c184bd84db8f8d49841a8d07b9ee4ba4d0f4e42",
+    "output_manifest_sha256": "a04d45cf5bbcc2f9174a999be9c393c463b989e51579afa94ebd44fbd165bee1",
+    "summary": {
+      "DEV_or_TEST_pose_or_text_requested": false,
+      "T51_FIT_CAL_clip_overlap": 0,
+      "all_per_source_transient_files_removed": true,
+      "by_recording": {
+        "como-hacer-una-huerta-urbana-en-casa-episodio-8-en-lengua-de-senas-argentina-lsa": {
+          "decoded_validated": 16,
+          "planned": 16,
+          "source_bytes_received": 16
+        },
+        "como-reducir-el-consumo-de-productos-plasticos-episodio-5-en-lengua-de-senas-argentina-lsa": {
+          "decoded_validated": 4,
+          "planned": 4,
+          "source_bytes_received": 4
+        },
+        "guia-basica-de-consumo-responsable-episodio-2-en-lengua-de-senas-argentina-lsa": {
+          "decoded_validated": 3,
+          "planned": 3,
+          "source_bytes_received": 3
+        },
+        "la-importancia-del-reciclado-episodio-1-en-lengua-de-senas-argentina-lsa": {
+          "decoded_validated": 2,
+          "planned": 2,
+          "source_bytes_received": 2
+        },
+        "la-tierra-nuestro-planeta-acciones-para-cuidarlo-episodio-4-en-lengua-de-senas-argentina-lsa": {
+          "decoded_validated": 12,
+          "planned": 12,
+          "source_bytes_received": 12
+        },
+        "leyfederalsa-resumen-de-la-mesa-de-trabajo-region-patagonia": {
+          "decoded_validated": 3,
+          "planned": 3,
+          "source_bytes_received": 3
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-programa-especial-20062021": {
+          "decoded_validated": 6,
+          "planned": 6,
+          "source_bytes_received": 6
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-03102021": {
+          "decoded_validated": 16,
+          "planned": 16,
+          "source_bytes_received": 16
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-07062021": {
+          "decoded_validated": 27,
+          "planned": 27,
+          "source_bytes_received": 27
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-10102021": {
+          "decoded_validated": 15,
+          "planned": 15,
+          "source_bytes_received": 15
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-13062021": {
+          "decoded_validated": 13,
+          "planned": 13,
+          "source_bytes_received": 13
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-17102021": {
+          "decoded_validated": 9,
+          "planned": 9,
+          "source_bytes_received": 9
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-21112021": {
+          "decoded_validated": 13,
+          "planned": 13,
+          "source_bytes_received": 13
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-22082021": {
+          "decoded_validated": 9,
+          "planned": 9,
+          "source_bytes_received": 9
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-26092021": {
+          "decoded_validated": 17,
+          "planned": 17,
+          "source_bytes_received": 17
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-27062021": {
+          "decoded_validated": 15,
+          "planned": 15,
+          "source_bytes_received": 15
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-29082021": {
+          "decoded_validated": 9,
+          "planned": 9,
+          "source_bytes_received": 9
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-30052021": {
+          "decoded_validated": 17,
+          "planned": 17,
+          "source_bytes_received": 17
+        },
+        "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-31102021": {
+          "decoded_validated": 11,
+          "planned": 11,
+          "source_bytes_received": 11
+        },
+        "mascotas-en-la-ciudad-episodio-9-en-lengua-de-senas-argentina-lsa": {
+          "decoded_validated": 7,
+          "planned": 7,
+          "source_bytes_received": 7
+        },
+        "noticias-en-lengua-de-senas-argentina-lsa-resumen-semanal-19122021": {
+          "decoded_validated": 12,
+          "planned": 12,
+          "source_bytes_received": 12
+        },
+        "noticias-en-lengua-de-senas-argentina-lsa-resumen-semanal-5122021": {
+          "decoded_validated": 22,
+          "planned": 22,
+          "source_bytes_received": 22
+        },
+        "noticias-en-lengua-de-senas-argentina-lsa-resumen-semanal-7112021": {
+          "decoded_validated": 20,
+          "planned": 20,
+          "source_bytes_received": 20
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-02052021": {
+          "decoded_validated": 16,
+          "planned": 16,
+          "source_bytes_received": 16
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-03012021": {
+          "decoded_validated": 9,
+          "planned": 9,
+          "source_bytes_received": 9
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-07032021": {
+          "decoded_validated": 40,
+          "planned": 40,
+          "source_bytes_received": 40
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021": {
+          "decoded_validated": 23,
+          "planned": 23,
+          "source_bytes_received": 23
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021": {
+          "decoded_validated": 9,
+          "planned": 9,
+          "source_bytes_received": 9
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020": {
+          "decoded_validated": 5,
+          "planned": 5,
+          "source_bytes_received": 5
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-14022021": {
+          "decoded_validated": 24,
+          "planned": 24,
+          "source_bytes_received": 24
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-14032021": {
+          "decoded_validated": 14,
+          "planned": 14,
+          "source_bytes_received": 14
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-16052021": {
+          "decoded_validated": 24,
+          "planned": 24,
+          "source_bytes_received": 24
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-17012021": {
+          "decoded_validated": 16,
+          "planned": 16,
+          "source_bytes_received": 16
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-20122020": {
+          "decoded_validated": 8,
+          "planned": 8,
+          "source_bytes_received": 8
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-21022021": {
+          "decoded_validated": 21,
+          "planned": 21,
+          "source_bytes_received": 21
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-21032021": {
+          "decoded_validated": 19,
+          "planned": 19,
+          "source_bytes_received": 19
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-24012021": {
+          "decoded_validated": 27,
+          "planned": 27,
+          "source_bytes_received": 27
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-25042021": {
+          "decoded_validated": 18,
+          "planned": 18,
+          "source_bytes_received": 18
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-27122020": {
+          "decoded_validated": 25,
+          "planned": 25,
+          "source_bytes_received": 25
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-28022021": {
+          "decoded_validated": 6,
+          "planned": 6,
+          "source_bytes_received": 6
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-28032021": {
+          "decoded_validated": 14,
+          "planned": 14,
+          "source_bytes_received": 14
+        },
+        "noticias-en-lengua-de-senas-argentina-resumen-semanal-7022021": {
+          "decoded_validated": 14,
+          "planned": 14,
+          "source_bytes_received": 14
+        },
+        "ultimo-momento-temporal-filomena-tormenta-de-nieve-en-espana-corresponsal-sordo-desde-madrid": {
+          "decoded_validated": 2,
+          "planned": 2,
+          "source_bytes_received": 2
+        }
+      },
+      "caption_requested": false,
+      "complete_frozen_612_source_coverage": true,
+      "corpus_cache_completed": false,
+      "cpu_seconds": 38.397173,
+      "decoded": 612,
+      "decoded_and_annotation_validated": 612,
+      "frames_decoded": 423585,
+      "global_annotations_CSV_requested": false,
+      "meaning": "Source coverage receipts only. This does not improve a model, admit new training examples, or persist the missing corpus. Historically exposed recordings, not a blind reserve.",
+      "memory_guard": {
+        "address_space_limit_bytes": 2147483648,
+        "limit_type": "Linux RLIMIT_AS",
+        "previous_hard_limit": -1,
+        "previous_soft_limit": -1,
+        "threads_environment": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        }
+      },
+      "model_inference_performed": false,
+      "model_training_performed": false,
+      "new_signers_claimed": false,
+      "no_hand_observed_among_decoded": 11,
+      "not_fully_validated": 0,
+      "peak_rss_bytes": 180858880,
+      "planned": 612,
+      "private_source_directory_removed": true,
+      "quality_filter_applied": false,
+      "receipts": 612,
+      "source_bytes_received": 612,
+      "source_bytes_total": 3688804836,
+      "source_cache_scope": "Temporary runner directory, removed before final summary. No source/array artifact or cache upload.",
+      "source_data_persisted": false,
+      "statuses": {
+        "decoded_validated": 612
+      },
+      "transport": {
+        "body_budget_bytes": 8000000000,
+        "body_bytes_charged": 3688804836,
+        "body_bytes_returned": 3688804836,
+        "cooldowns": 0,
+        "failed_read_reservations_bytes": 0,
+        "http_statuses": {},
+        "max_attempts": 4,
+        "per_download_retry_window_seconds": 180.0,
+        "read_chunk_bytes": 1048576,
+        "remaining_body_budget_bytes": 4311195164,
+        "request_attempts": 612,
+        "requests_per_second": 2.0,
+        "retries": 0,
+        "scope": "final source-response body reads through this wrapper, with conservative failed-read reservations; excludes headers/TLS and redirect/error bodies handled internally by urllib; not a total network-traffic bound",
+        "socket_timeout_seconds": 45.0,
+        "successful_downloads": 612,
+        "wait_seconds": 91.36496092999927
+      },
+      "wall_seconds": 344.2207
+    },
+    "coverage_update": {
+      "FIT_catalog_excluding_CAL_recordings": 5949,
+      "TRAIN_recordings_with_known_source_exposure_unchanged": 51,
+      "exposure_history_complete": false,
+      "fixed_pending_manifest_sha256": "498fa20d562e224e24e9449dfc0e029d13914428e1e7e6b74e202e113cd957fb",
+      "known_historical_training_admitted_clips_unchanged": 4209,
+      "model_training_performed": false,
+      "new_blind_recording_or_signer_claim": false,
+      "new_fully_decoded_validated_sources": 612,
+      "new_receipts_sha256": "73101b4f82695a93fab9eadd1c184bd84db8f8d49841a8d07b9ee4ba4d0f4e42",
+      "new_received_without_complete_validation": 0,
+      "new_source_response_receipts": 612,
+      "new_training_admissions": 0,
+      "official_DEV_TEST_sources_requested": false,
+      "official_TEST_policy": "814 clips / 5 recordings excluded; no assertion of complete historical blindness",
+      "prior_data_state_sha256": "93bf4fde8e2089c29b8691b4b32638eca2497354895188978d5d7b260bcea8f5",
+      "prior_fit_without_known_source_receipt": 612,
+      "prior_train_known_source_receipts": 5531,
+      "remaining_unknown_TRAIN_in_CAL_recordings": 604,
+      "scope": "Known source-response receipt ledger; not all historical arrays revalidated, persisted cache, or training admission",
+      "semantic_improvement_measured": false,
+      "signer_identities_known": false,
+      "source_arrays_persisted_by_T52D": false,
+      "train_catalog_total": 6747,
+      "updated_fit_known_source_receipts": 5949,
+      "updated_fit_without_known_source_receipt": 0,
+      "updated_train_known_source_receipts": 6143,
+      "updated_train_without_known_source_receipt": 604
+    },
+    "source_arrays_persisted": false,
+    "training_admissions": 0
+  },
+  "preserved_artifacts": {
+    "verified_utc": "2026-12-03",
+    "zip_byte_hashes_only": true,
+    "test_arrays_opened": false,
+    "artifacts": [
+      {
+        "path": "extraction_recovery/materialized/LSA64_V6_2_Windows_UTF8.zip",
+        "sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+        "bytes": 39231277,
+        "expected_hash_matches": true
+      },
+      {
+        "path": "extraction_recovery/materialized/LSA64_V6_2_experimento_RGB_128.zip",
+        "sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+        "bytes": 14147718,
+        "expected_hash_matches": true
+      },
+      {
+        "path": "t47/cache/LSA64_V62_RGB_3200_privado.zip",
+        "sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+        "bytes": 32684750,
+        "expected_hash_matches": true
+      }
+    ]
+  },
+  "prior_model_closure_commit": "f6ac4f77c818da69fb68bcd699393ca5be1e84cb",
+  "prior_model_report": "https://github.com/GatDeguin/repos_train/blob/f6ac4f77c818da69fb68bcd699393ca5be1e84cb/research/T51_RESULTS_AND_STATE.md",
+  "next_hypothesis": "Isolate optimization budget: 48 epochs with the matched CE/contrast design and original 4150 FIT; measure frozen-checkpoint FIT and CAL generation/source controls, not only online training loss. No training extension has been executed yet.",
+  "next_hypothesis_review_path": "t52/next_step_review/REVISION_PROXIMA_HIPOTESIS.md",
+  "limits": [
+    "Historical CAL selected checkpoints; no new blind-bank or certified new-signer claim",
+    "No TEST fitting, selection, geometry acquisition or metrics in these runs; T52 parsed the global annotation CSV before filtering",
+    "Full-clip offline generation, no physical camera or end-to-end streaming latency measured",
+    "No certified factual/video audit or BERTScore; lexical marker counts are limited diagnostics",
+    "Receipt coverage is not a reusable LSA-T cache or automatic training admission",
+    "LSA64 recognition denominators remain separate from LSA-T translation"
+  ],
+  "main_or_production_dependencies_modified": false,
+  "external_execution_pending_at_this_checkpoint": false
+}

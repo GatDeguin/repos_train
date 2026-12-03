@@ -1,0 +1,324 @@
+{
+  "review": "Condicional a un eventual fracaso de fidelidad T52; sin abrir T52.",
+  "scope": {
+    "new_experiment": false,
+    "new_inference": false,
+    "T52_results_or_code_read": false,
+    "DEV_TEST_opened": false,
+    "source_files_modified": false
+  },
+  "sources": {
+    "t51/repo_files/tools/t50_fit_probe.py": {
+      "sha256": "6a8a193ad7ad1cbc7ab976c0c7679f5892c7c779b3aad426ce0c27db61dc3f35",
+      "bytes": 24294,
+      "role": "Arquitectura compartida, atención, controles y prueba FIT T50."
+    },
+    "t51/repo_files/tools/t51_features.py": {
+      "sha256": "2787be1a790ad6708b0a2b9f7959120fd201af330feaa093b36940fe273790d7",
+      "bytes": 4322,
+      "role": "Representación de 873 canales y muestreo fixed48."
+    },
+    "t51/repo_files/tools/t51_direct_translation.py": {
+      "sha256": "9b0f510937d48eeafdca15301741bca24e38c6906359a52df5b78892b35d143f",
+      "bytes": 28853,
+      "role": "Presupuesto, optimización, selección y evaluación T51."
+    },
+    "t51/recovery/artifact/protocol.json": {
+      "sha256": "ee782eca707682b7a384af2fbb7750160d4eb4cbecb67409e26f98956e64c494",
+      "bytes": 4926,
+      "role": "Contrato y digests del productor T51."
+    },
+    "t51/recovery/artifact/SHA256SUMS.json": {
+      "sha256": "c5a346d62cbc840d51f2c628698b8d28e28b485f0053648d9af89973f7986dfe",
+      "bytes": 1937,
+      "role": "Manifest interno T51."
+    },
+    "t51/recovery/artifact/checkpoint.json": {
+      "sha256": "f985e592fa4267ab91d93d3606caec320aebd500023327c098ffdcf4f8a93fa3",
+      "bytes": 17116,
+      "role": "Historia NLL, épocas seleccionadas y tiempos por modelo."
+    },
+    "t51/recovery/artifact/frozen.json": {
+      "sha256": "d175a6b024ba1fa47272fc29e7cb00deeb3b31a2a2e45a4e4143ac04151483ba",
+      "bytes": 18511,
+      "role": "Estado congelado que origina el análisis histórico de curvas."
+    },
+    "t51/recovery/artifact/selection.json": {
+      "sha256": "0f343b60014e4530c1cd0a82c30ef47f4954e6b11ef8c7821a9f3f7d2f6ba66d",
+      "bytes": 330248,
+      "role": "Denominadores FIT/CAL y selección de cohortes."
+    },
+    "t51/recovery/artifact/sampling.json": {
+      "sha256": "e56e4e871d195f1c5ebd7eb8608d4164c5a352847f443934634ecd7d6a0106e3",
+      "bytes": 891987,
+      "role": "Forma del recibo de muestreo, sin volver a adquirir geometría."
+    },
+    "t51/recovery/artifact/results.json": {
+      "sha256": "4c06947ec014c1e987bd0687481a61f1363f57a71603ba6d3900f20ea620b38c",
+      "bytes": 5193619,
+      "role": "Métricas y controles CAL guardados."
+    },
+    "t51/research/T51_RESULTS_AND_STATE.md": {
+      "sha256": "aabb42c72baeb1290542d88ed8ff76a6b9bb71961f3bc48308e75b928a1eeec1",
+      "bytes": 12554,
+      "role": "Cierre T51, diagnóstico de muestreo y antecedente T41 resumido."
+    },
+    "t51/research/T51_STATE.json": {
+      "sha256": "c24d11dbc9095b9ce4f57266e48369ce6d562133f126dc42206efc62a0fa79ad",
+      "bytes": 78124,
+      "role": "Estado agregado T51."
+    },
+    "t50/research/T50_RESULTS_AND_STATE.md": {
+      "sha256": "d21a71ca4bcc9d9335fda42d1916f2a043409233bd93515e2887a64d5b978284",
+      "bytes": 10235,
+      "role": "Resultados FIT T50 y límites de la prueba."
+    },
+    "t50/research/T50_STATE.json": {
+      "sha256": "1faa497448f1d5d1b473a6c84adede5ff4d3a81b7e382be12636f5b064f460c8",
+      "bytes": 5259,
+      "role": "Estado agregado T50."
+    },
+    "t52/recovery/t51_training_trajectory.json": {
+      "sha256": "e5d2c557f217e5adecc8bf40240d802215f164cfb92214ef4399e224944e120c",
+      "bytes": 4062,
+      "role": "Único archivo autorizado bajo t52: análisis de la trayectoria histórica T51, no resultados T52."
+    }
+  },
+  "identity_checks": {
+    "artifact_manifest_matches_checkpoint.json": true,
+    "artifact_manifest_matches_frozen.json": true,
+    "artifact_manifest_matches_protocol.json": true,
+    "artifact_manifest_matches_selection.json": true,
+    "artifact_manifest_matches_sampling.json": true,
+    "artifact_manifest_matches_results.json": true,
+    "producer_source_matches_t51_direct_translation.py": true,
+    "producer_source_matches_t51_features.py": true,
+    "base_architecture_matches_protocol": true,
+    "trajectory_source_matches_frozen": true,
+    "trajectory_matches_511203_relation": true,
+    "trajectory_matches_511203_raw": true,
+    "trajectory_matches_511203_nuisance": true,
+    "trajectory_matches_511204_relation": true,
+    "trajectory_matches_511204_raw": true,
+    "trajectory_matches_511204_nuisance": true
+  },
+  "t51_curves_recomputed": {
+    "511203_relation": {
+      "epochs": 12,
+      "selected_epoch": 12,
+      "updates": 1560,
+      "cal_nll_epoch9": 4.098986914724857,
+      "cal_nll_epoch11": 4.053148813801531,
+      "cal_nll_epoch12": 4.044521097310168,
+      "cal_nll_delta_9_to_12": -0.05446581741468837,
+      "cal_nll_delta_11_to_12": -0.008627716491362847,
+      "n_improving_epoch_transitions": 11,
+      "fit_online_nll_first": 5.690885051727783,
+      "fit_online_nll_last": 3.7409770505682722,
+      "train_seconds": 33.137773672000094,
+      "parameters": 216144
+    },
+    "511203_raw": {
+      "epochs": 12,
+      "selected_epoch": 12,
+      "updates": 1560,
+      "cal_nll_epoch9": 4.103132984505815,
+      "cal_nll_epoch11": 4.064818507991336,
+      "cal_nll_epoch12": 4.0570250507531,
+      "cal_nll_delta_9_to_12": -0.04610793375271527,
+      "cal_nll_delta_11_to_12": -0.007793457238236101,
+      "n_improving_epoch_transitions": 11,
+      "fit_online_nll_first": 5.692200917425143,
+      "fit_online_nll_last": 3.7448699401055423,
+      "train_seconds": 31.772374201000048,
+      "parameters": 216144
+    },
+    "511203_nuisance": {
+      "epochs": 12,
+      "selected_epoch": 12,
+      "updates": 1560,
+      "cal_nll_epoch9": 4.110821189088001,
+      "cal_nll_epoch11": 4.0756223257338915,
+      "cal_nll_epoch12": 4.064314909737309,
+      "cal_nll_delta_9_to_12": -0.04650627935069185,
+      "cal_nll_delta_11_to_12": -0.01130741599658247,
+      "n_improving_epoch_transitions": 11,
+      "fit_online_nll_first": 5.695200391913149,
+      "fit_online_nll_last": 3.79361612162264,
+      "train_seconds": 29.628733105000038,
+      "parameters": 216144
+    },
+    "511204_relation": {
+      "epochs": 12,
+      "selected_epoch": 11,
+      "updates": 1560,
+      "cal_nll_epoch9": 4.145718369558738,
+      "cal_nll_epoch11": 4.078010691682784,
+      "cal_nll_epoch12": 4.0818676012660955,
+      "cal_nll_delta_9_to_12": -0.06385076829264236,
+      "cal_nll_delta_11_to_12": 0.0038569095833116407,
+      "n_improving_epoch_transitions": 10,
+      "fit_online_nll_first": 5.696067632481371,
+      "fit_online_nll_last": 3.7407423248064955,
+      "train_seconds": 34.79684651699995,
+      "parameters": 216144
+    },
+    "511204_raw": {
+      "epochs": 12,
+      "selected_epoch": 12,
+      "updates": 1560,
+      "cal_nll_epoch9": 4.136170934246172,
+      "cal_nll_epoch11": 4.086741565091471,
+      "cal_nll_epoch12": 4.0827905025053655,
+      "cal_nll_delta_9_to_12": -0.05338043174080642,
+      "cal_nll_delta_11_to_12": -0.003951062586105891,
+      "n_improving_epoch_transitions": 11,
+      "fit_online_nll_first": 5.698680148127169,
+      "fit_online_nll_last": 3.727242068926381,
+      "train_seconds": 34.27469760700001,
+      "parameters": 216144
+    },
+    "511204_nuisance": {
+      "epochs": 12,
+      "selected_epoch": 11,
+      "updates": 1560,
+      "cal_nll_epoch9": 4.1542051799623785,
+      "cal_nll_epoch11": 4.091334622307519,
+      "cal_nll_epoch12": 4.096961163322316,
+      "cal_nll_delta_9_to_12": -0.05724401664006251,
+      "cal_nll_delta_11_to_12": 0.005626541014796871,
+      "n_improving_epoch_transitions": 10,
+      "fit_online_nll_first": 5.703306252469075,
+      "fit_online_nll_last": 3.775182370694938,
+      "train_seconds": 34.19655892700007,
+      "parameters": 216144
+    }
+  },
+  "t51_cal_metrics_cited": {
+    "511204_raw": {
+      "original": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 2002,
+        "wer": 0.977061981454368,
+        "exact": 0,
+        "eos": 144
+      },
+      "static": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 1999,
+        "wer": 0.9755978526110298,
+        "exact": 0,
+        "eos": 144
+      },
+      "shuffle": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 2136,
+        "wer": 1.0424597364568082,
+        "exact": 0,
+        "eos": 142
+      },
+      "wrong_source": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 1992,
+        "wer": 0.972181551976574,
+        "exact": 0,
+        "eos": 144
+      }
+    },
+    "511203_relation": {
+      "original": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 3636,
+        "wer": 1.774524158125915,
+        "exact": 1,
+        "eos": 118
+      },
+      "static": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 4325,
+        "wer": 2.1107857491459248,
+        "exact": 1,
+        "eos": 74
+      },
+      "shuffle": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 2864,
+        "wer": 1.3977550024402148,
+        "exact": 0,
+        "eos": 125
+      },
+      "wrong_source": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 3470,
+        "wer": 1.693509028794534,
+        "exact": 1,
+        "eos": 118
+      }
+    },
+    "511204_relation": {
+      "original": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 2519,
+        "wer": 1.2293801854563202,
+        "exact": 0,
+        "eos": 138
+      },
+      "static": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 2928,
+        "wer": 1.4289897510980967,
+        "exact": 0,
+        "eos": 133
+      },
+      "shuffle": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 2263,
+        "wer": 1.1044411908247926,
+        "exact": 0,
+        "eos": 138
+      },
+      "wrong_source": {
+        "clips": 144,
+        "ref_words": 2049,
+        "word_edits": 2272,
+        "wer": 1.1088335773548073,
+        "exact": 0,
+        "eos": 141
+      }
+    }
+  },
+  "sampling_counts_reported_by_t51_closure": {
+    "fit_clips_below_5_unique_hz": 1446,
+    "fit_clips": 4150,
+    "cal_clips_below_5_unique_hz": 49,
+    "cal_clips": 144,
+    "new_geometry_recalculation": false
+  },
+  "proposed_budget_not_executed": {
+    "epochs": 48,
+    "batches_per_epoch": 130,
+    "updates_per_model": 6240,
+    "diagnostic_snapshots": [
+      12,
+      24,
+      48
+    ]
+  },
+  "limits": [
+    "Online FIT NLL is not frozen-checkpoint FIT loss.",
+    "Teacher forcing is not free-generation fidelity.",
+    "The reviewed T41 antecedent is a historical summary, not a new DEV evaluation.",
+    "48 epochs is a fixed diagnostic budget, not a certified convergence threshold."
+  ]
+}

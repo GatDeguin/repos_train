@@ -1,0 +1,569 @@
+{
+  "status": "PASS",
+  "producer_commit": "0362510b6bc07471b1bec4161e3aef3bb889c45d",
+  "producer_run": 47039823279,
+  "producer_job": 144025057087,
+  "producer_conclusion": "success",
+  "workflow_conclusion": "success",
+  "prepared_auditor_git_commit": "cb218c421bebf8a8b68842c3ea95ddb4c646e857",
+  "prepared_manifest_sha256": "5ba3e826e7ea9fd832a8ac31db5061cb0462972eb4c8cc8eaa212c6f62eda35b",
+  "prepared_files_unchanged": 9,
+  "producer_in_progress_in_saved_API_at_auditor_publication": true,
+  "completed_audit_sha256": "7552bc1fb7df95bd1709c88a1d9b0df13a27c8d1845dc10baa9fb9e56257edf9",
+  "ZIP": {
+    "bytes": 14158067,
+    "sha256": "3907e9afd35005ff5a99e70a64bfa594e73a25f6a73671186d7383121b442590"
+  },
+  "producer_log": {
+    "bytes": 19362967,
+    "sha256": "f921e25476dd80ac362e07e7f90a73e04d2d8976dd8188a95672cecd27b360a7"
+  },
+  "payloads": 32,
+  "payload_manifest_sha256": "ce3188914ab1ae10781877024bd16b48f3c55f3bc1dbf02b761e7ed3a51fbad7",
+  "relay_jobs": [
+    {
+      "id": 144036429004,
+      "name": "T52 log relay 0",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 144036429016,
+      "name": "T52 log relay 1",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 144036429020,
+      "name": "T52 log relay 7",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 144036429042,
+      "name": "T52 log relay 5",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 144036429061,
+      "name": "T52 log relay 6",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 144036429083,
+      "name": "T52 log relay 3",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 144036429173,
+      "name": "T52 log relay 4",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 144036429194,
+      "name": "T52 log relay 2",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "relay_is_training": false,
+  "Actions_artifacts": 0,
+  "smoke_receipts": [
+    {
+      "baseline_actual_T51_optimizer_and_checkpoint_fixture_equal": true,
+      "nuisance_features_byte_equal": true,
+      "nuisance_nll_equal": true,
+      "nuisance_contrast_gradient_max_abs": 5.4744305089116096e-08,
+      "visual_contrast_gradient_max_abs": 0.06896782666444778,
+      "contrast_padding_invariant": true,
+      "complete_EOS_preserved": true,
+      "future_target_isolation": true,
+      "scope": "real PyTorch synthetic software contracts, no LSA training/evaluation or camera"
+    },
+    {
+      "baseline_actual_T51_optimizer_and_checkpoint_fixture_equal": true,
+      "nuisance_features_byte_equal": true,
+      "nuisance_nll_equal": true,
+      "nuisance_contrast_gradient_max_abs": 5.4744305089116096e-08,
+      "visual_contrast_gradient_max_abs": 0.06896782666444778,
+      "contrast_padding_invariant": true,
+      "complete_EOS_preserved": true,
+      "future_target_isolation": true,
+      "scope": "real PyTorch synthetic software contracts, no LSA training/evaluation or camera"
+    }
+  ],
+  "producer_events": [
+    {
+      "line": 264,
+      "tag": "T52_SMOKE"
+    },
+    {
+      "line": 278,
+      "tag": "T52_SMOKE"
+    },
+    {
+      "line": 436,
+      "tag": "T52_FROZEN"
+    },
+    {
+      "line": 437,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 438,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 439,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 440,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 441,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 442,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 443,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 444,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 445,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 446,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 447,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 448,
+      "tag": "T52_CAL_PAIRED"
+    },
+    {
+      "line": 449,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 450,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 451,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 452,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 453,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 454,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 455,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 456,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 457,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 458,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 459,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 460,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 461,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 462,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 463,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 464,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 465,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 466,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 467,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 468,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 469,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 470,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 471,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 472,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 473,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 474,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 475,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 476,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 477,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 478,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 479,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 480,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 481,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 482,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 483,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 484,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 485,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 486,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 487,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 488,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 489,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 490,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 491,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 492,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 493,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 494,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 495,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 496,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 497,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 498,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 499,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 500,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 501,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 502,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 503,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 504,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 505,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 506,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 507,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 508,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 509,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 510,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 511,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 512,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 513,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 514,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 515,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 516,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 517,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 518,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 519,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 520,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 521,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 522,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 523,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 524,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 525,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 526,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 527,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 528,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 529,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 530,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 531,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 532,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 533,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 534,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 535,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 536,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 537,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 538,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 539,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 540,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 541,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 542,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 543,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 544,
+      "tag": "T52_CAL"
+    },
+    {
+      "line": 545,
+      "tag": "T52_BASELINE"
+    },
+    {
+      "line": 546,
+      "tag": "T52_BASELINE"
+    },
+    {
+      "line": 5158,
+      "tag": "T52_TRANSFER"
+    },
+    {
+      "line": 5159,
+      "tag": "T52_COMPLETE"
+    }
+  ],
+  "freeze_marker_precedes_all_110_evaluation_markers": true,
+  "scope": "Independent local read of saved API/log/ZIP receipts; no new API query, decryption, training or inference.",
+  "input_API_file_sha256": {
+    "run_final.json": "610f308e3d24a3442c59c6c8b01cd99c7f866de6930760db367aabf2e66b1816",
+    "jobs_final.json": "3fdd54dea3ec95e171d505ffd9ae735a87ee31895e3e3af35854a05a0c4332b1",
+    "artifacts_final.json": "c3d575098a5138bf89dbf56b7529efa03609f2b319900cff0771df212f13b177",
+    "producer_jobs_at_auditor_publication.json": "6990f8a95634b5f374450efd973c5da32c95e56d9037db555d48e3cd2b816a9d"
+  }
+}

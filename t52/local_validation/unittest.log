@@ -1,0 +1,33 @@
+test_export_failure_never_retries_or_falls_back_to_plaintext (test_t52_export.ExportContracts.test_export_failure_never_retries_or_falls_back_to_plaintext) ... ok
+test_partial_failure_preserves_written_evidence_without_plaintext_log (test_t52_export.ExportContracts.test_partial_failure_preserves_written_evidence_without_plaintext_log) ... ok
+test_success_is_announced_only_after_single_export (test_t52_export.ExportContracts.test_success_is_announced_only_after_single_export) ... ok
+test_all12_exactly_required_before_opening (test_t52_freeze.FreezeContracts.test_all12_exactly_required_before_opening) ... ok
+test_changed_checkpoint_or_open_receipt_rejected (test_t52_freeze.FreezeContracts.test_changed_checkpoint_or_open_receipt_rejected) ... ok
+test_main_evaluation_occurs_after_the_guard (test_t52_freeze.FreezeContracts.test_main_evaluation_occurs_after_the_guard) ... ok
+test_current_run_may_remain_running_but_unique_producer_must_be_complete (test_t52_log_relay.DiscoveryTests.test_current_run_may_remain_running_but_unique_producer_must_be_complete) ... ok
+test_environment_must_match_pinned_repository_and_valid_identity (test_t52_log_relay.DiscoveryTests.test_environment_must_match_pinned_repository_and_valid_identity) ... ok
+test_failed_producer_is_recoverable (test_t52_log_relay.DiscoveryTests.test_failed_producer_is_recoverable) ... ok
+test_job_identity_state_and_ambiguity_rejected (test_t52_log_relay.DiscoveryTests.test_job_identity_state_and_ambiguity_rejected) ... ok
+test_pagination_or_incomplete_listing_rejected (test_t52_log_relay.DiscoveryTests.test_pagination_or_incomplete_listing_rejected) ... ok
+test_run_identity_mismatch_rejected (test_t52_log_relay.DiscoveryTests.test_run_identity_mismatch_rejected) ... ok
+test_all_parts_reassemble_exactly_with_tiny_and_multichunk_sources (test_t52_log_relay.ShardTests.test_all_parts_reassemble_exactly_with_tiny_and_multichunk_sources) ... ok
+test_invalid_parts_and_byte_bounds_fail_before_payload (test_t52_log_relay.ShardTests.test_invalid_parts_and_byte_bounds_fail_before_payload) ... ok
+test_selftest_is_offline (test_t52_log_relay.ShardTests.test_selftest_is_offline) ... ok
+test_404_retries_only_existing_log_with_finite_budget (test_t52_log_relay.TransportTests.test_404_retries_only_existing_log_with_finite_budget) ... ok
+test_api_path_cannot_select_external_host (test_t52_log_relay.TransportTests.test_api_path_cannot_select_external_host) ... ok
+test_failure_log_contains_only_error_class_and_hash (test_t52_log_relay.TransportTests.test_failure_log_contains_only_error_class_and_hash) ... ok
+test_other_http_errors_do_not_retry (test_t52_log_relay.TransportTests.test_other_http_errors_do_not_retry) ... ok
+test_response_bounds_status_and_declared_length (test_t52_log_relay.TransportTests.test_response_bounds_status_and_declared_length) ... ok
+test_second_redirect_is_rejected_without_third_request (test_t52_log_relay.TransportTests.test_second_redirect_is_rejected_without_third_request) ... ok
+test_signed_redirect_uses_fresh_anonymous_request (test_t52_log_relay.TransportTests.test_signed_redirect_uses_fresh_anonymous_request) ... ok
+test_untrusted_redirect_hosts_are_rejected_before_network (test_t52_log_relay.TransportTests.test_untrusted_redirect_hosts_are_rejected_before_network) ... ok
+test_common_mask_anchor_clock_no_nuisance_shortcut (test_t52_pairs.PairingContracts.test_common_mask_anchor_clock_no_nuisance_shortcut) ... ok
+test_denominator_and_positive_clock_required (test_t52_pairs.PairingContracts.test_denominator_and_positive_clock_required) ... ok
+test_identical_reference_cohort_rejected (test_t52_pairs.PairingContracts.test_identical_reference_cohort_rejected) ... ok
+test_same_recording_preference_and_different_reference (test_t52_pairs.PairingContracts.test_same_recording_preference_and_different_reference) ... ok
+test_zero_common_support_is_kept_and_receipt_contains_no_arrays (test_t52_pairs.PairingContracts.test_zero_common_support_is_kept_and_receipt_contains_no_arrays) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.084s
+
+OK

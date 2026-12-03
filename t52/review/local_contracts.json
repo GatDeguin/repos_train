@@ -1,0 +1,22 @@
+{
+  "dependency_overlay": "unchanged T51 tools used for the T52 delta directory",
+  "errors": 0,
+  "failures": 0,
+  "log_sha256": "e4c32091b65dd9b1783305c69471571f143bcd6241734cb8948b7429fa4a5676",
+  "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "scope": "synthetic software contracts only",
+  "skipped": 0,
+  "source_hashes": {
+    "t52/repo_files/tests/test_t52_export.py": "c20ab4ef8cc4984b8b46cfa807d8b4876f96d3e473cf2f5e60d05bc763376818",
+    "t52/repo_files/tests/test_t52_freeze.py": "b027602017a6ce0c03f3eadf0d1acf5cf6f001ecb310f7935174a366e7474659",
+    "t52/repo_files/tests/test_t52_log_relay.py": "3dbfa59960320e44b5f40f4f2696172d10826b784f0af8384bd3f180c00337d1",
+    "t52/repo_files/tests/test_t52_pairs.py": "120e7e26f15514d2333541743a9e71fa252543d865812d307f45d8d47f7e7017",
+    "t52/repo_files/tools/t52_log_relay.py": "18059a90c57e4dd7f1a9cb7f36d33ce167c3bd4a25b19e959c15675b74fc7be7",
+    "t52/repo_files/tools/t52_pairs.py": "9f0a4e24659bc6913dbce1cbd6ed9037fc0b4d40dba616f3c551e4c91839faa4",
+    "t52/repo_files/tools/t52_private_envelope.py": "be95a33df2cffe0c3075d3fb25d25aebf87d41de46d661a2403eeb322c8bb929",
+    "t52/repo_files/tools/t52_source_contrast.py": "3247ce50f58848f9acd0a2e9a7577da675c37711f7b22ce303fd02b0d1e4b359"
+  },
+  "successful": true,
+  "tests_run": 28,
+  "torch_executed": false
+}

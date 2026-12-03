@@ -1,0 +1,73 @@
+{
+  "files": {
+    "t52/repo_files/.github/workflows/t52-source-contrast.yml": {
+      "bytes": 2731,
+      "sha256": "4175cd054ee139757dbb9edfea099caf0e6bbcce274675e5646cff2becf41cb5"
+    },
+    "t52/repo_files/tests/test_t52_export.py": {
+      "bytes": 3916,
+      "sha256": "c20ab4ef8cc4984b8b46cfa807d8b4876f96d3e473cf2f5e60d05bc763376818"
+    },
+    "t52/repo_files/tests/test_t52_freeze.py": {
+      "bytes": 3177,
+      "sha256": "b027602017a6ce0c03f3eadf0d1acf5cf6f001ecb310f7935174a366e7474659"
+    },
+    "t52/repo_files/tests/test_t52_log_relay.py": {
+      "bytes": 11386,
+      "sha256": "3dbfa59960320e44b5f40f4f2696172d10826b784f0af8384bd3f180c00337d1"
+    },
+    "t52/repo_files/tests/test_t52_pairs.py": {
+      "bytes": 3881,
+      "sha256": "120e7e26f15514d2333541743a9e71fa252543d865812d307f45d8d47f7e7017"
+    },
+    "t52/repo_files/tools/t52_log_relay.py": {
+      "bytes": 11728,
+      "sha256": "18059a90c57e4dd7f1a9cb7f36d33ce167c3bd4a25b19e959c15675b74fc7be7"
+    },
+    "t52/repo_files/tools/t52_pairs.py": {
+      "bytes": 6056,
+      "sha256": "9f0a4e24659bc6913dbce1cbd6ed9037fc0b4d40dba616f3c551e4c91839faa4"
+    },
+    "t52/repo_files/tools/t52_private_envelope.py": {
+      "bytes": 958,
+      "sha256": "be95a33df2cffe0c3075d3fb25d25aebf87d41de46d661a2403eeb322c8bb929"
+    },
+    "t52/repo_files/tools/t52_source_contrast.py": {
+      "bytes": 43726,
+      "sha256": "3247ce50f58848f9acd0a2e9a7577da675c37711f7b22ce303fd02b0d1e4b359"
+    },
+    "t52/review/README_REVIEW_T52.md": {
+      "bytes": 9333,
+      "sha256": "e1bb4781191d1c3a63f8fa25ef2e47c895813b12f308295e5230814860f3df7d"
+    },
+    "t52/review/audit_prior_identity.py": {
+      "bytes": 2027,
+      "sha256": "0a38e93064ae3f60c40052599efd80493326a425d4b660b25442436387201924"
+    },
+    "t52/review/audit_t52_envelope.py": {
+      "bytes": 5912,
+      "sha256": "d863afd7b98e01aec3c1880a4727de465a45264381e7f499f7d84b771bdc7bd9"
+    },
+    "t52/review/envelope_prelaunch.json": {
+      "bytes": 3688,
+      "sha256": "e47d15beb1913d4733128776a87e50c5a4f158da2e09a2b121ae58251426fa48"
+    },
+    "t52/review/local_contracts.json": {
+      "bytes": 1356,
+      "sha256": "56c5f75531818052fcb9ca27d8940e6bf82402db46ea2d39253cbbb754a0f891"
+    },
+    "t52/review/local_contracts.log": {
+      "bytes": 4109,
+      "sha256": "e4c32091b65dd9b1783305c69471571f143bcd6241734cb8948b7429fa4a5676"
+    },
+    "t52/review/prior_identity.json": {
+      "bytes": 1356,
+      "sha256": "503a950666eb775b35ab61173a21bd8d536ae2415dc4cf8e8f0cf38e57b95525"
+    },
+    "t52/review/run_prelaunch_tests.py": {
+      "bytes": 1806,
+      "sha256": "b7190d858ee1f9b57eb2875c116d7a521f4bcb61125001448ade3dda667becb9"
+    }
+  },
+  "scope": "T52 prelaunch source review; no T52 experiment results"
+}

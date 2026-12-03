@@ -1,0 +1,31 @@
+# Próxima hipótesis si T52 no demuestra fidelidad
+
+**Recomendación única: una extensión controlada del presupuesto, de 12 a 48 épocas, conservando la arquitectura, la representación y todos los brazos pareados de T52.** Es una prueba para identificar el límite actual de optimización; no una promesa de que entrenar más resuelva la traducción. No leí código, resultados ni artefactos de T52. Su diseño se conoce únicamente por la descripción del responsable; el único archivo leído bajo `t52/` fue el análisis histórico de T51 expresamente autorizado.
+
+## Qué permite afirmar la evidencia existente
+
+| Posible explicación | Evidencia | Lo que todavía no demuestra |
+|---|---|---|
+| Presupuesto insuficiente | En T51 los seis NLL CAL bajan entre las épocas 9 y 12, entre 0,046108 y 0,063851. Cuatro mínimos están en 12 y dos en 11; estos últimos empeoran ligeramente en la última transición. | No demuestra falta de convergencia ni que más épocas mejoren fidelidad. La NLL FIT online mezcla estados de pesos y no permite calcular una brecha comparable FIT/CAL. |
+| Cuello arquitectónico | La red comprime 873 canales a 48, usa dos convoluciones y una GRU de 48 unidades. Sin embargo, la atención accede a **las 48 posiciones**; la media del clip solo inicializa la GRU. No es un decoder restringido a un único vector medio. | La capacidad es pequeña, pero no se ha aislado un techo. T50 alcanzó 63/64 frases —el techo de su antiguo tokenizador— con ambos brazos visuales y ambas semillas. Es capacidad de memorización en un subconjunto corto, no capacidad de generalización sobre 4.150 clips. |
+| Información u objetivo insuficientes | T51 usa 48 posiciones: el informe cuenta 1.446/4.150 FIT y 49/144 CAL con menos de 5 Hz únicos. Solo se entrega la geometría observada y sus máscaras/reloj; no pueden reconstruirse detalles descartados. CE permite explotar el prefijo correcto. | No conocemos cuánto contenido necesario está ausente de las coordenadas o de los intervalos anotados. Las referencias y los donors no tienen una certificación lingüística de correspondencia/contradicción. Un fracaso de contraste entre clips tampoco probaría que la LSA sea irrecuperable de la entrada. |
+
+La atención del decoder contribuye a los logits, pero su contexto no se realimenta directamente a la GRU: es una limitación arquitectónica plausible, no un fallo demostrado. No justifica reemplazar el modelo antes de separar ajuste y generalización. T50 tuvo 160 pasadas por 64 ejemplos; T51, 12 por 4.150. Comparar únicamente sus 640 y 1.560 actualizaciones oculta esa diferencia.
+
+El fallo de T51 tampoco es solo un techo de tokenización: el nuevo BPE reconstruye exactamente 4.150 FIT y 144 CAL. En CAL, raw 511204 obtiene WER 97,7062% con su fuente, 97,5598% estática y 97,2182% con otra geometría; relaciones mejora WER al desordenar o sustituir en ambas semillas. Más texto correcto bajo teacher forcing no equivale a mayor dependencia semántica de la fuente.
+
+El antecedente T41 que resume el cierre T51 tampoco autoriza adoptar 16 Hz: en la semilla allí reseñada dio 35/119 frente a 36/119 y costó 2,72 veces. Era otra tarea y otro modelo; no descarta una futura representación temporal para generación. No reabrí su DEV ni extrapolé esa comparación a T51.
+
+## Intervención concreta que conviene fijar antes de ejecutar
+
+Extender el protocolo completo a **48 épocas y 6.240 actualizaciones por red** —130 batches por época—, sin barrer learning rates, tamaños o pérdidas. Conservar FIT/CAL, tokenizador, semillas, inicialización, agenda, máscaras/reloj, donors, objetivos y controles. Reproducir el prefijo de 12 épocas desde la misma inicialización; una continuación basada solo en pesos sin el estado de AdamW no es equivalente. Si se dispone del estado íntegro, la continuación exacta también sirve.
+
+Guardar snapshots predeterminados en 12, 24 y 48 y conservar la regla previa de selección por NLL CAL. Congelar todos los modelos antes de leer generación o controles. El presupuesto adicional es la única intervención; esos snapshots permiten observar la trayectoria sin seleccionar una duración por el resultado deseado. Las seis redes T51 tardaron 29,629–34,797 segundos cada una en ajustar, mientras que el proceso completo tardó 959,804 segundos: hay margen razonable para estudiar presupuesto, aunque esto no estima el coste del contraste T52.
+
+**Medición que falta y debe incorporarse:** reevaluar el FIT completo con cada checkpoint ya congelado, tanto con teacher forcing como con generación libre, y repetir el control de otra geometría con máscara/reloj del receptor. Reportar NLL FIT/CAL del *mismo estado de pesos*, WER/exactitud, EOS y diferencia original–otra fuente. CAL conserva los controles ya fijados. Ponderar semillas por igual y presentar variación entre las seis grabaciones CAL; no escoger la semilla, el brazo o el snapshot que dé la mejor narrativa. Una caída de WER producida solo por acabar antes con EOS, o compartida por nuisance y otra fuente, no cuenta como fidelidad.
+
+La lectura queda fijada: **FIT aprende y CAL no** señala memorización o falta de transferencia; **solo mejora NLL sin ventaja de la fuente correcta** señala optimización del texto sin resolver correspondencia; **FIT sigue mal** deja sin identificar optimización frente a capacidad/representación y no certifica convergencia al llegar a 48. Una mejora CAL consistente entre semillas y grabaciones, acompañada por deterioro al sustituir geometría y ventaja frente a nuisance, sí justificaría atribuir parte del límite al presupuesto. Seguiría siendo CAL histórico, no validación ciega ni evidencia sobre nuevos señantes.
+
+## Reproducción y alcance
+
+`FUENTES_Y_CALCULOS.json` registra SHA-256, tamaño y función de cada archivo consultado, los deltas de curvas recalculados desde `checkpoint.json`, las cifras CAL citadas y las comprobaciones de identidad con el protocolo/manifiesto T51. Los deltas son `history[11].cal_token_nll - history[8].cal_token_nll` y, para la última transición, `history[11] - history[10]`. Las WER proceden de `results.models[modelo][condición].summary`; los conteos de muestreo proceden del informe T51, no de una nueva extracción. No hubo nueva inferencia, entrenamiento, revisión de medios, apertura de DEV/TEST ni modificación de fuentes.

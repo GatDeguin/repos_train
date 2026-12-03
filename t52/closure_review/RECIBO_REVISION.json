@@ -1,0 +1,57 @@
+{
+  "verdict": "READY_NO_MATERIAL_FINDINGS",
+  "scope": "Closure review only; no new experiment, selection, source modification, media review, or remote publication.",
+  "sources": {
+    "t52/decision.json": {
+      "bytes": 4595,
+      "sha256": "f4ba51f7c27c31be2e8bd12f0fa9a8381dc3268f852cb83aeb2cea93b7b147b0"
+    },
+    "t52/research/T52_RESULTS_AND_STATE.md": {
+      "bytes": 15817,
+      "sha256": "1450677adcdb4eee4e45aac1cb095a3162f983309d5e9880b0890b4b535f521f"
+    },
+    "t52/research/T52_STATE.json": {
+      "bytes": 293775,
+      "sha256": "175f13035d37abf8aed986374cb384069e35101deae0e0df6ef666ea8c3211bb"
+    },
+    "t52/postrun_audit/completed_t52_audit.json": {
+      "bytes": 2885342,
+      "sha256": "7552bc1fb7df95bd1709c88a1d9b0df13a27c8d1845dc10baa9fb9e56257edf9"
+    },
+    "t52/recovery/artifact/results.json": {
+      "bytes": 10210835,
+      "sha256": "63eec1f5f7a1d21713d2b8ff662a1d78a19cc246cff68f9069e891556bbf1a38"
+    },
+    "t52/recovery/artifact/paired_cal.json": {
+      "bytes": 871312,
+      "sha256": "6b1b3ecf1f846ae46871d4dc7274baca0e500060ad2af4f50ea463a4793bf6ff"
+    }
+  },
+  "completed_comparisons": {
+    "identity": 18,
+    "public_prior_subset": 1569,
+    "source_metrics": 172,
+    "independent_metrics": 1068,
+    "selection": 60,
+    "tables": 51
+  },
+  "comparison_issues": [],
+  "privacy_review": {
+    "all_final_public_JSON_fields_and_strings_inspected": true,
+    "captions_found": false,
+    "generated_hypotheses_found": false,
+    "coordinate_or_token_sequences_found": false,
+    "private_keys_or_credentials_found": false
+  },
+  "redundancy": {
+    "initial_public_state_bytes": 741069,
+    "final_public_state_bytes": 293775,
+    "bytes_removed": 447294,
+    "resolution": "Detailed repeated T51 comparisons retained in private audit; own T52 recording metrics and rankings preserved."
+  },
+  "limits": [
+    "Did not rerun model inference, training, acquisition, tokenizer or text metric computation.",
+    "No new remote execution or preservation verification; assessed coherence against the available audit and artifacts.",
+    "Next-hypothesis review was not modified."
+  ]
+}

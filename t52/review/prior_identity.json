@@ -1,0 +1,37 @@
+{
+  "T52_source_sha256": "3247ce50f58848f9acd0a2e9a7577da675c37711f7b22ce303fd02b0d1e4b359",
+  "no_caption_or_pose_file_read": true,
+  "prior_provenance": {
+    "BASE_SOURCE_SHA": {
+      "matched": true,
+      "path": "t51/repo_files/tools/t50_fit_probe.py",
+      "sha256": "6a8a193ad7ad1cbc7ab976c0c7679f5892c7c779b3aad426ce0c27db61dc3f35"
+    },
+    "PRIOR_FEATURES_SHA": {
+      "matched": true,
+      "path": "t51/repo_files/tools/t51_features.py",
+      "sha256": "2787be1a790ad6708b0a2b9f7959120fd201af330feaa093b36940fe273790d7"
+    },
+    "PRIOR_SCHEDULE_SHA": {
+      "matched": true,
+      "path": "t51/recovery/artifact/schedules.json",
+      "sha256": "0246b41f316102ed15cd91ff8478c77ccc96269cc61ac32d450e9966f6bc6a87"
+    },
+    "PRIOR_SELECTION_SHA": {
+      "matched": true,
+      "path": "t51/recovery/artifact/selection.json",
+      "sha256": "0f343b60014e4530c1cd0a82c30ef47f4954e6b11ef8c7821a9f3f7d2f6ba66d"
+    },
+    "PRIOR_SOURCE_SHA": {
+      "matched": true,
+      "path": "t51/repo_files/tools/t51_direct_translation.py",
+      "sha256": "9b0f510937d48eeafdca15301741bca24e38c6906359a52df5b78892b35d143f"
+    },
+    "PRIOR_TOKENIZER_SHA": {
+      "matched": true,
+      "path": "t51/recovery/artifact/text.model",
+      "sha256": "26954d6572be6e40737603f5607464243fc85751764705de7659c050ea9538af"
+    }
+  },
+  "status": "PASS"
+}

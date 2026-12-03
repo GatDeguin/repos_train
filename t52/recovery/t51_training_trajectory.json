@@ -1,0 +1,98 @@
+{
+  "source_sha256": "d175a6b024ba1fa47272fc29e7cb00deeb3b31a2a2e45a4e4143ac04151483ba",
+  "stage": "T51 existing training trajectory only",
+  "models": {
+    "511203_relation": {
+      "epochs": 12,
+      "selected_epoch": 12,
+      "cal_nll_first": 5.355167118863263,
+      "cal_nll_last": 4.044521097310168,
+      "cal_nll_best": 4.044521097310168,
+      "cal_nll_epoch9": 4.098986914724857,
+      "last3_epoch_cal_nll_change": -0.05446581741468837,
+      "cal_steps_with_improvement": 11,
+      "fit_online_nll_first": 5.690885051727783,
+      "fit_online_nll_last": 3.7409770505682722,
+      "teacher_forced_perplexity_first": 211.69935235193196,
+      "teacher_forced_perplexity_best": 57.083841881650386
+    },
+    "511203_raw": {
+      "epochs": 12,
+      "selected_epoch": 12,
+      "cal_nll_first": 5.359694069752808,
+      "cal_nll_last": 4.0570250507531,
+      "cal_nll_best": 4.0570250507531,
+      "cal_nll_epoch9": 4.103132984505815,
+      "last3_epoch_cal_nll_change": -0.04610793375271527,
+      "cal_steps_with_improvement": 11,
+      "fit_online_nll_first": 5.692200917425143,
+      "fit_online_nll_last": 3.7448699401055423,
+      "teacher_forced_perplexity_first": 212.65987740789708,
+      "teacher_forced_perplexity_best": 57.802096737351015
+    },
+    "511203_nuisance": {
+      "epochs": 12,
+      "selected_epoch": 12,
+      "cal_nll_first": 5.354689652660025,
+      "cal_nll_last": 4.064314909737309,
+      "cal_nll_best": 4.064314909737309,
+      "cal_nll_epoch9": 4.110821189088001,
+      "last3_epoch_cal_nll_change": -0.04650627935069185,
+      "cal_steps_with_improvement": 11,
+      "fit_online_nll_first": 5.695200391913149,
+      "fit_online_nll_last": 3.79361612162264,
+      "teacher_forced_perplexity_first": 211.5982971930679,
+      "teacher_forced_perplexity_best": 58.22500547122326
+    },
+    "511204_relation": {
+      "epochs": 12,
+      "selected_epoch": 11,
+      "cal_nll_first": 5.31779249061109,
+      "cal_nll_last": 4.0818676012660955,
+      "cal_nll_best": 4.078010691682784,
+      "cal_nll_epoch9": 4.145718369558738,
+      "last3_epoch_cal_nll_change": -0.06385076829264236,
+      "cal_steps_with_improvement": 10,
+      "fit_online_nll_first": 5.696067632481371,
+      "fit_online_nll_last": 3.7407423248064955,
+      "teacher_forced_perplexity_first": 203.93320027960155,
+      "teacher_forced_perplexity_best": 59.027928226811184
+    },
+    "511204_raw": {
+      "epochs": 12,
+      "selected_epoch": 12,
+      "cal_nll_first": 5.326310142009326,
+      "cal_nll_last": 4.0827905025053655,
+      "cal_nll_best": 4.0827905025053655,
+      "cal_nll_epoch9": 4.136170934246172,
+      "last3_epoch_cal_nll_change": -0.05338043174080642,
+      "cal_steps_with_improvement": 11,
+      "fit_online_nll_first": 5.698680148127169,
+      "fit_online_nll_last": 3.727242068926381,
+      "teacher_forced_perplexity_first": 205.67765095276627,
+      "teacher_forced_perplexity_best": 59.31074592608267
+    },
+    "511204_nuisance": {
+      "epochs": 12,
+      "selected_epoch": 11,
+      "cal_nll_first": 5.326073349406528,
+      "cal_nll_last": 4.096961163322316,
+      "cal_nll_best": 4.091334622307519,
+      "cal_nll_epoch9": 4.1542051799623785,
+      "last3_epoch_cal_nll_change": -0.05724401664006251,
+      "cal_steps_with_improvement": 10,
+      "fit_online_nll_first": 5.703306252469075,
+      "fit_online_nll_last": 3.775182370694938,
+      "teacher_forced_perplexity_first": 205.62895377225328,
+      "teacher_forced_perplexity_best": 59.81967512478618
+    }
+  },
+  "not_a_new_experiment": true,
+  "not_a_semantic_improvement": true,
+  "limitations": [
+    "Online FIT NLL mixes parameter states during each epoch; not an exact selected-model FIT versus CAL gap.",
+    "Teacher-forced token perplexity does not measure free generation fidelity.",
+    "CAL is historical and selected checkpoints; these trends do not select T52 hyperparameters or certify convergence."
+  ],
+  "next_diagnostic_question": "Does longer predeclared optimization improve frozen-source generalization, or only FIT memorization?"
+}

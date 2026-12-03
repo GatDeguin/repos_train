@@ -1,0 +1,12 @@
+{
+  "scope": "local software tests, no LSA fitting or acquisition",
+  "unittest_exit": 0,
+  "tests_passed": 28,
+  "log_sha256": "fbc0cee5574e119a645674ebd83bea1640a59a615aa9e856ff8a52acb6cb7fd0",
+  "torch_smoke_executed": false,
+  "torch_smoke_required_before_real_training_in_CI": true,
+  "manifest_sha256": "7b3d30dedbfca78c6af0816ea2e792e28badf793e7d1f067e2584daad6fd4f99",
+  "workflow": "parsed, producer and relay contracts checked",
+  "all_10_manifest_file_hashes_verified": true,
+  "new_code_files": 11
+}
