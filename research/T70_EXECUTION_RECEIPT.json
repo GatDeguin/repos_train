@@ -1,0 +1,58 @@
+{
+  "iteration": "T70",
+  "previous_verified_geometry": {
+    "run": 47145529905,
+    "fit_windows": 2151,
+    "holdout_windows": 2065,
+    "holdout_pairs": 92,
+    "mae_persistence": 0.14896975863998743,
+    "mae_ordered": [
+      0.14248402693267279,
+      0.14204932795081715
+    ]
+  },
+  "local": {
+    "checks": 13,
+    "kinematics_blob": "55693cc559cfc4777431d8f9c59587f2c7556d02",
+    "kinematics_sha256": "937271a97d16455d4ab9e216a762a7dc7b15e65e8f36fc304c866b91652c9f1c",
+    "fixture_blob": "fa9ed93ff5a171e0bc05d93207121aaeb707e397",
+    "fixture_sha256": "f07d205464ec2854bfa26a6404cf41514af9c736c3ec803c337563ea78465b3a",
+    "synthetic_multilag_mae": 0.00021559950255323201,
+    "synthetic_persistence_mae": 0.1632968634366989,
+    "hybrid_fixture": {
+      "fit_examples": 128,
+      "holdout_examples": 64,
+      "steps": 40,
+      "baseline_mae": 0.037510283291339874,
+      "hybrid_mae": [
+        0.02183680422604084,
+        0.022056961432099342
+      ],
+      "reduction": [
+        0.4178448598632051,
+        0.41197561050700704
+      ],
+      "scope": "synthetic cue deliberately inaccessible to kinematic baseline; capability check only"
+    },
+    "bundle_sha256": "de2d42c12897d45a7f87cbd74bcaef385031628e8ef745092625cb8354d60d18"
+  },
+  "external": {
+    "run": 47150884944,
+    "job": 144411696939,
+    "commit": "c3465f961757e5e1b11353b0ca6d4250c5be5030",
+    "status": "in_progress",
+    "software_contracts": "completed successfully",
+    "real_metrics": "not yet available",
+    "protocol": "Exact replay of T68B historical diagnostic: require plan hash and both acquisition receipt hashes, fit 278 clips, held 192 clips, verify all four target denominators. Two fixed FIT-calibrated baselines (damped velocity and multiscale robust regression), re-train ordered and hybrid in two seeds, four fixed epochs. Match controls, anchor, and target mask. No holdout-based selection."
+  },
+  "parallel_completed": {
+    "run": 47143649945,
+    "job": 144385637554,
+    "conclusion": "success",
+    "fit_triples": 55,
+    "validation_triples": 2,
+    "trained": false,
+    "reason": "metadata triple support too small"
+  },
+  "decision": "Do not promote; preserve T68B as geometry reference and check T70 against calibrated baselines on all recordings and horizons. Historical diagnostic, not blind confirmation. No new semantic or authentic geometry improvement claimed in this iteration. No production, main or official TEST change. Original RGB experiment archive not recovered; no compatible measured V6.2 comparison."
+}
