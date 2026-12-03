@@ -1,0 +1,184 @@
+{
+  "stage": "T66/T66B",
+  "scope": "real isolated LSA64 historical TRAIN, not translation",
+  "parent_T65_commit": "33882b575806240ee1852af55ac7d16050e43cc0",
+  "parent_T65_archive_sha256": "ea22b2691a97c0fcb83974c3411b5b6b880939b7a89a4a2ffddbf8a76d5ff683",
+  "parent_payloads_verified": 35,
+  "cache_sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+  "fit": 1280,
+  "fit_admitted": 1258,
+  "fit_signers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "diagnostic": 640,
+  "diagnostic_admitted": 619,
+  "diagnostic_signers": [
+    5,
+    6
+  ],
+  "lags": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "countsketch_bins_per_lag_per_parity": 384,
+  "selection": "leave-one-participant-out in FIT, lambda grid .01/.1/1/10; fit frozen before T66 diagnostic; T66B posthoc hypothesis with nested cross-fitted FIT scores and no diagnostic labels for coefficients",
+  "readers": 6,
+  "fusions": 4,
+  "cv_top1": {
+    "base": 1006,
+    "even": 974,
+    "directed": 962,
+    "random_direction": 941,
+    "odd_only": 461,
+    "nuisance": 107
+  },
+  "diagnostic_top1": {
+    "base": 527,
+    "even": 501,
+    "directed": 512,
+    "random_direction": 482,
+    "odd_only": 246,
+    "nuisance": 65
+  },
+  "odd_only_controls": {
+    "global_reverse": 21,
+    "mask_fixed_reverse": 14,
+    "static": 9,
+    "shuffle": 49,
+    "zero": 9,
+    "empty": 0
+  },
+  "fusion_top1": {
+    "base_only": 527,
+    "base_even": 526,
+    "base_even_directed": 530,
+    "base_even_random": 526
+  },
+  "fusion_fit_oof_top1": {
+    "base_only": 1004,
+    "base_even": 1023,
+    "base_even_directed": 1024,
+    "base_even_random": 1020
+  },
+  "fusion_directed": {
+    "top1": 530,
+    "top3": 586,
+    "top5": 604,
+    "macro_f1": 0.8283793536028758,
+    "emitted": 619,
+    "precision_conditional": 0.8562197092084006,
+    "by_signer": [
+      252,
+      278
+    ],
+    "gain": 12,
+    "loss": 9,
+    "base_top3": 588,
+    "base_top5": 602,
+    "base_macro_f1": 0.8222895420236499,
+    "base_by_signer": [
+      249,
+      278
+    ]
+  },
+  "fusion_controls": {
+    "global_reverse": 319,
+    "mask_fixed_reverse": 283,
+    "shuffle": 173,
+    "static": 349,
+    "track_shuffle": 204,
+    "zero_raw": 10,
+    "zero_guarded_emissions": 0,
+    "empty": 0
+  },
+  "direction_vs_random": {
+    "gain": 48,
+    "loss": 18
+  },
+  "direction_vs_even": {
+    "gain": 28,
+    "loss": 17
+  },
+  "parity": {
+    "even_max": 1.1920928955078125e-7,
+    "odd_sign_max": 1.2852251529693604e-7,
+    "nuisance_max": 0
+  },
+  "audit": {
+    "checks": 15188,
+    "prediction_rows_recounted": 70400,
+    "reports": 96,
+    "weights_verified": 6,
+    "audit_sha256": "5618276f754727668c6eeaee94dfca0721442cdf4022e4a979b1ae036cc543d6",
+    "frozen_inference_replayed": 25600,
+    "exact_rank_and_metric_match": true
+  },
+  "private_artifact": {
+    "file": "SLT_LSA_T66_T66B_trayectorias_fusion_evidencia.zip",
+    "bytes": 3627082,
+    "sha256": "b8b52f2c3f9e4e154f775d3f65ff50de72aa33b236e18ef7fd132d3a1a7bee84",
+    "payload_members_verified": 57,
+    "public_summary_sha256": "54363acae7d9d19e2611baefd6883f3145042577e035eb3b32c4a64303fd540b",
+    "public_corpus_or_weights_upload": false
+  },
+  "T64_natural": {
+    "run": 47124765495,
+    "audit_commit": "97398a3857a74da7818764552cdf0fdc4a3322b9",
+    "source_supervised": [
+      385,
+      307
+    ],
+    "source_shuffled": [
+      3,
+      0
+    ],
+    "holdout_pairs": 24,
+    "target_strict": {
+      "transfer": [
+        4,
+        2
+      ],
+      "shuffled_labels": [
+        2,
+        4
+      ],
+      "scratch": [
+        0,
+        4
+      ],
+      "nuisance": [
+        0,
+        1
+      ]
+    },
+    "audit_matrices": 960,
+    "audit_checks": 5375,
+    "exclusive_across_both_seeds": 0,
+    "weights_exported": false
+  },
+  "main_heads": [
+    {
+      "repo": "GatDeguin/repos_train",
+      "sha": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520"
+    },
+    {
+      "repo": "GatDeguin/SLT_v2",
+      "sha": "7be832659f0e9fe8241eb49c83bda5d8c32091e9"
+    }
+  ],
+  "active_runs": [],
+  "queued_runs": [],
+  "limits": [
+    "Single fixed seed for random sketch; historical participant groups, no project-wide blind bank.",
+    "Underlying base features include direction, so even arm omits only added odd channel.",
+    "T66B hypothesized after T66 diagnostic. Its FIT fusion metrics are in-sample for fusion; no independent fusion validation.",
+    "No V6.2/RGB binary recovery or full model inference, no natural sentence training, no live camera or factual evaluation.",
+    "No new external job or production modification."
+  ],
+  "decision": "No promotion; small descriptive isolated recognition gain, natural transfer fails. Next test native signed path geometry directly with natural LSA-T weak semantic association and recording-separated matched controls, without selection on the historical diagnostic."
+}
