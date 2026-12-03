@@ -1,0 +1,215 @@
+{
+  "schema": "t74-independent-prefix-diagnostic-v1",
+  "date": "2026-12-03",
+  "scope": "Historical exposed LSA64 only. Fit subjects 1–4, diagnostic 5–6; no 7–10 reads; fixed 8 epochs; no selection; no translation or live boundary claim.",
+  "n": 640,
+  "fit": 1280,
+  "prefix_frames": [
+    16,
+    24
+  ],
+  "source_sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+  "stable_archive_sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+  "rgb_archive_sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+  "t73_checkpoint_sha256": "7cc1b6bc63f99f37ce978fff202d81ab7e4d14e7c0ef1cf08f4ad9b015df4395",
+  "admitted": [
+    538,
+    532
+  ],
+  "reference_native": {
+    "stable": {
+      "top1": [
+        209,
+        356
+      ],
+      "top3": [
+        331,
+        430
+      ],
+      "top5": [
+        388,
+        467
+      ],
+      "admitted": [
+        556,
+        533
+      ]
+    },
+    "rgb": {
+      "top1": [
+        241,
+        381
+      ],
+      "top3": [
+        335,
+        445
+      ],
+      "top5": [
+        392,
+        476
+      ],
+      "admitted": [
+        556,
+        533
+      ]
+    }
+  },
+  "reference_intersection": {
+    "stable": [
+      196,
+      356
+    ],
+    "rgb": [
+      229,
+      381
+    ]
+  },
+  "seeds": [
+    {
+      "seed": 202612031,
+      "parent": [
+        163,
+        303
+      ],
+      "plain": [
+        364,
+        435
+      ],
+      "contrast": [
+        365,
+        438
+      ],
+      "contrast_top3": [
+        464,
+        508
+      ],
+      "contrast_top5": [
+        489,
+        518
+      ],
+      "contrast_macro_f1": [
+        0.5791944195,
+        0.7258120363
+      ],
+      "contrast_controls": {
+        "shuffle": [
+          330,
+          274
+        ],
+        "static": [
+          316,
+          303
+        ],
+        "reverse": [
+          276,
+          154
+        ],
+        "zero": [
+          11,
+          15
+        ],
+        "empty": [
+          0,
+          0
+        ],
+        "trained_nuisance": [
+          17,
+          37
+        ]
+      },
+      "strict_plain": [
+        36,
+        106
+      ],
+      "strict_contrast": [
+        38,
+        106
+      ],
+      "full_parent": 562,
+      "head_sha256": "ca707c94575ec7ec16aefbd1718ceba723a154c8de854605f3a4f9469a8cda1a"
+    },
+    {
+      "seed": 202612032,
+      "parent": [
+        180,
+        302
+      ],
+      "plain": [
+        359,
+        440
+      ],
+      "contrast": [
+        357,
+        440
+      ],
+      "contrast_top3": [
+        473,
+        514
+      ],
+      "contrast_top5": [
+        504,
+        519
+      ],
+      "contrast_macro_f1": [
+        0.5665899461,
+        0.7225517007
+      ],
+      "contrast_controls": {
+        "shuffle": [
+          321,
+          267
+        ],
+        "static": [
+          320,
+          306
+        ],
+        "reverse": [
+          273,
+          134
+        ],
+        "zero": [
+          8,
+          8
+        ],
+        "empty": [
+          0,
+          0
+        ],
+        "trained_nuisance": [
+          33,
+          43
+        ]
+      },
+      "strict_plain": [
+        28,
+        109
+      ],
+      "strict_contrast": [
+        36,
+        111
+      ],
+      "full_parent": 558,
+      "head_sha256": "e5431282df5dcaa88b623730da1de6574070cc81b9f9cd9ddedd875b808761fd"
+    }
+  ],
+  "runtime": {
+    "wall_seconds": 10.336774078,
+    "peak_rss_kib": 1022336,
+    "suffix_invariance_fixtures": 128,
+    "full_parent_weights_unchanged": true
+  },
+  "artifact": {
+    "name": "SLT_LSA_T74_cabezal_incremental.zip",
+    "sha256": "a294675d97a84e29a467de75b1018c4fa7e4e956d2ee3c0c7c7a00c5414063d2",
+    "bytes": 1393149,
+    "verified_payloads": 19,
+    "library_upload": "AccessDeny"
+  },
+  "limitations": [
+    "Reference run timed out after both prefixes; full and reference controls incomplete.",
+    "All subjects 5–6 historically exposed, including in stable/RGB training; not a generalization claim.",
+    "Frame index is not elapsed time. Endpoint selection not measured. Frozen full route is not an actual live switch.",
+    "No semantic improvement. No meaningful consistent Top-1 benefit from order margin versus plain head."
+  ],
+  "decision": "Preserve V6.2. Keep separate head as engineering diagnostic, do not tune historical bank. Next prioritize T73D original-pose development with a predeclared recording-separated lineage and clip-level visual/text alignment; any historically exposed validation remains descriptive; find independent semantic bank."
+}
