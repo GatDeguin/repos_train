@@ -1,0 +1,51 @@
+{
+  "scope": "synthetic software/learnability only; zero real LSA samples; no translation claims",
+  "checks": 227,
+  "source_t55_sha256": "2a322657bba912448b13e675ed1f5608e778076f3aa3462abb92b21bf7dd5687",
+  "readout_sha256": "16473f5948a0b0a9c89a8b91403cd35d1d18342923c1852a4be032f3a312bd58",
+  "test_sha256": "afed669ae163b88285b385eab372deb8777b79a6f0fdcf411abddfd015522966",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "python": "3.13.5",
+  "bypass": {
+    "unit_gradient_max": 0.0,
+    "logit_change_after_unit_perturbation": 0.0,
+    "context_only_correct": 128,
+    "n": 128,
+    "uniform_unit_error": 0.0
+  },
+  "chunk_error_max": 2.9802322387695312e-08,
+  "first_order_collision": [
+    "AABAB",
+    "ABAAB"
+  ],
+  "order_fixture": {
+    "test_n": 256,
+    "train_n": 256,
+    "seeds": [
+      6101,
+      6102,
+      6103
+    ],
+    "correct": {
+      "hist": [
+        128,
+        128,
+        128
+      ],
+      "directed": [
+        256,
+        256,
+        256
+      ]
+    }
+  },
+  "state_bytes_fp32_k64_batch1": 16905,
+  "limitations": [
+    "Synthetic pair reversal task, not sign recognition.",
+    "Adjacent-transition average cannot distinguish all higher-order sequences.",
+    "Observation and continuity flags need real certification; not provided by a frame mask alone.",
+    "No event training, no calibration, no physical camera or end-to-end latency.",
+    "Unit labels are permutation-invariant and not certified linguistic units."
+  ]
+}
