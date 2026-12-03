@@ -1,0 +1,111 @@
+{
+  "iteration": "T68",
+  "t67_signed_audit": {
+    "commit": "e9c1e63349bb7089e8125cb0a2b76f1f6ffc354c",
+    "source_run": 47141338984,
+    "checks": 1086,
+    "matched_base_strict": [
+      9,
+      9
+    ],
+    "matched_admitted": 22,
+    "independent_base_strict": [
+      8,
+      8
+    ],
+    "independent_admitted": 23,
+    "matched_exclusive_both": 3,
+    "limitation": "Matched conditions use both clips; independently processed original has no matching independent temporal controls. Base arm across seeds not independent training evidence."
+  },
+  "local": {
+    "core_git_blob": "51f29f4dc4d1e283c53a344ccb490db177cdb7fc",
+    "core_sha256": "ae5b77e7dddab359f24d7638d05508c264c85e5cd272e239d077e2ec05fb3534",
+    "result_sha256": "1d8eed43258b97fd18bf0f010260338a14836541a4f7ae6feccb8bb4625f3773",
+    "bundle_sha256": "a16a5b9a1a9e948c0ab53943fc37124a06c2304954ac8e1a60deeb478c201b22",
+    "initial_mae": 0.13134363293647766,
+    "final_mae": 0.00878582801669836,
+    "steps": 60,
+    "parameters": 60240,
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scope": "synthetic constant motion smoke; no new authentic LSA training locally"
+  },
+  "external": {
+    "run": 47144630002,
+    "commit": "cf00fd2064c277cff8daaac671785ba734a6e6a5",
+    "trainer_git_blob": "c82992597f742720dc3605dc55a0eb341ecf86b3",
+    "jobs": [
+      {
+        "id": 144389140992,
+        "status": "completed",
+        "conclusion": "failure",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install pinned research CPU dependencies",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verify predictive encoder and pipeline",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Quarantine previous evaluation intervals, train geometry-only then freeze caption probes",
+            "status": "completed",
+            "conclusion": "failure"
+          },
+          {
+            "name": "Remove ephemeral research directories",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "planned_cap": 800,
+    "realized_cohort_not_yet_verified": true,
+    "protocol": "Replay T63/T64/T67 signed plans by hashes; exclude T63 and T67 signed CAL/holdout intervals and T67 recurrence internal validation intervals within T64 FIT groups, with one-second clearance. Split new clip intervals by recording within historical TRAIN. No global blindness claim. Geometry-only prediction of four future sampled offsets from 12 past observations at nominal 16Hz, fixed 4 epochs, 2 seeds, ordered/shuffled-context/nuisance. Frozen caption probe comparison with random encoder and direct summary; select ridge on CAL before holdout acquisition. Abort if insufficient support. Standard public CPU, no cache/artifact upload."
+  },
+  "limits": "No corpus accessible via local DNS; no original RGB ZIP recovered in this execution; no V6.2 comparison on incompatible input. Local synthetic result not linguistic evidence. Model predicts shoulder-normalized coordinates, not metric-space velocity. Source slot identity not certified; 104-point subset, not H553. Prior recordings were exposed historically. No new semantic improvement, no main or production modification, no official TEST opened. Next: read T68 actual protocol/support and outcome; compare forecast error vs persistence/constant velocity and frozen ordered representation vs all matched alternatives, before deciding scale."
+}
