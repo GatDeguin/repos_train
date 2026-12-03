@@ -1,0 +1,386 @@
+{
+  "stage": "T71_T72",
+  "geometry": {
+    "source_runs": [
+      47145529905,
+      47150884944
+    ],
+    "audit_commit": "bfc5e17c710a3cbda573ac4e4febbf157d9151f2",
+    "audit_checks": 21619,
+    "admitted_matrices": 5980,
+    "all_pair_rows": 6110,
+    "hybrid_strict": [
+      12,
+      10
+    ],
+    "ordered_strict": [
+      8,
+      9
+    ],
+    "admitted_pairs": 92,
+    "hybrid_vs_ordered_relative_mae_gain": [
+      0.03143399707319174,
+      0.031684721975269274
+    ],
+    "hybrid_vs_persistence_relative_mae_gain": [
+      0.07390185400807468,
+      0.07683666822771397
+    ],
+    "positive_recording_horizon_cells_per_seed": [
+      12,
+      12
+    ],
+    "exclusive_hybrid_strict_both_seeds": 5,
+    "scope": "historical geometry diagnostic, not meaning or translation"
+  },
+  "source_swap": {
+    "source": "frozen T52 historical CAL free generations",
+    "source_sha256": "3907e9afd35005ff5a99e70a64bfa594e73a25f6a73671186d7383121b442590",
+    "audit_checks": 39544,
+    "rows": 24192,
+    "denominator_per_condition": 144,
+    "same_recording_donors": 144,
+    "unique_donors": 122,
+    "mask_and_clock_identical": true,
+    "coordinate_frames_changed": 6878,
+    "total_coordinate_frames": 6912,
+    "strict_all_words": {
+      "ce_raw": [
+        2,
+        2
+      ],
+      "ce_relation": [
+        2,
+        2
+      ],
+      "contrast_raw": [
+        4,
+        9
+      ],
+      "contrast_relation": [
+        4,
+        6
+      ],
+      "nuisance": [
+        0,
+        0
+      ]
+    },
+    "strict_long_or_number": {
+      "ce_raw": [
+        0,
+        0
+      ],
+      "ce_relation": [
+        0,
+        0
+      ],
+      "contrast_raw": [
+        0,
+        1
+      ],
+      "contrast_relation": [
+        0,
+        0
+      ],
+      "nuisance": [
+        0,
+        0
+      ]
+    },
+    "exclusive_both_seeds": 0,
+    "literal_changed_visual_range": [
+      120,
+      142
+    ],
+    "archive": {
+      "name": "SLT_LSA_T71_atribucion_fuente_evidencia.zip",
+      "sha256": "2e12d7fe9943c77b11072d9a09fff85435bdd5d355b19ad45719f19c13cfb875",
+      "bytes": 298052,
+      "verified_payloads": 8
+    },
+    "audit_code_sha256": "e6160dc4c884a62a4f4fd5277c3e55aec448163887b0f69e93492e66989132d9",
+    "replay_byte_identical": true,
+    "scope": "lexical source attribution on frozen outputs, no new inference or factual validation; no public captions or per-item data"
+  },
+  "T72": {
+    "run": 47152615113,
+    "job": 144417900380,
+    "producer": "0807ea920cd031befbdd76ae2cdcee4d6fb70f29",
+    "audit_invariants": 99,
+    "protocol": {
+      "admission": ">=2 nonoverlapping contrast edges in >=3 recordings, conditional residual norm fraction >=.2 in full and leave-one-recording-out designs",
+      "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+      "decision": "no semantic fit if strict pool lacks enough recording groups; do not relax quarantine",
+      "max_vocab": 128,
+      "no_caption_or_id_export": true,
+      "primary_threshold": 0.25,
+      "prior_replayed": {
+        "descriptive_fit_recordings": 3,
+        "descriptive_fit_rows": 219,
+        "excluded_geometry_cal_recordings": 3,
+        "excluded_geometry_holdout_recordings": 3,
+        "quarantine_entries": 454,
+        "replayed_plan_hashes": {
+          "T63": "c643f393c7680c2a2a4859b17db0a53bf772aedfd5f0aadd860f3fb7a3463a64",
+          "T64": "c3f07eb1461281250e1e6b8269a4c46ab68815b3394cbbe715f485c83733c8e1",
+          "T67": "f63e45f1948708d2f66df64ef48cef87daf1c7842ebc6112ea33fcc22111f065",
+          "T68": "d8d49aadb09f7b2dd774e69769115adca0582681d2145fe8cc8aed945acb5f0c"
+        },
+        "strict_recordings": 1,
+        "strict_rows": 63
+      },
+      "revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+      "scope": "TRAIN metadata descriptive, not model fit or global blindness",
+      "script_sha256": "fe40a9182242d3eb07f46184a8264a1816de80da4052cab23876f12f5f78a13f",
+      "thresholds": [
+        0.15,
+        0.25,
+        0.35
+      ]
+    },
+    "results": [
+      {
+        "clips": 6046,
+        "conditional_ratio_ge_point2": 93,
+        "context_jaccard_min": 0.15,
+        "contrast_matrix_sha256": "9dda44013c99a94cd75b37a36b15326ac6b304c62c4b715ccb00ae25df5c2f46",
+        "cues_2_edges_in_3_recordings": 93,
+        "cues_in_3_recordings": 128,
+        "disjoint_pairs": 659,
+        "leave_one_recording_out_robust": 93,
+        "matrix_rank": 128,
+        "matrix_shape": [
+          659,
+          128
+        ],
+        "max_recording_pairs": 30,
+        "min_loo_ratio_for_robust": 0.31960005406051867,
+        "nonzero_cues": 128,
+        "numerical_rank_tolerance": 1.9601875959082148e-12,
+        "pair_plan_sha256": "6df5aa8309372b369130b3b089dc3eb26a750c857b5651f9af6d4eb2a5bdeb23",
+        "pair_recordings": 48,
+        "pool": "all_historical_train_descriptive",
+        "scope": "finite vocabulary linear identifiability diagnostic only; unmodelled text or visual confounding remains",
+        "source_recordings": 51,
+        "vocab_size": 128
+      },
+      {
+        "clips": 6046,
+        "conditional_ratio_ge_point2": 12,
+        "context_jaccard_min": 0.25,
+        "contrast_matrix_sha256": "10bcbc63593d312e95404de3d27f82a69c0eb141675d020e6f903ce3499dad36",
+        "cues_2_edges_in_3_recordings": 12,
+        "cues_in_3_recordings": 93,
+        "disjoint_pairs": 176,
+        "leave_one_recording_out_robust": 12,
+        "matrix_rank": 123,
+        "matrix_shape": [
+          176,
+          128
+        ],
+        "max_recording_pairs": 12,
+        "min_loo_ratio_for_robust": 0.2827351232960838,
+        "nonzero_cues": 123,
+        "numerical_rank_tolerance": 2.5779492677013387e-13,
+        "pair_plan_sha256": "413f0c0f06438a351e37be64f92a6d7605e5228af6ff1d7caec1036b64ce95c0",
+        "pair_recordings": 41,
+        "pool": "all_historical_train_descriptive",
+        "scope": "finite vocabulary linear identifiability diagnostic only; unmodelled text or visual confounding remains",
+        "source_recordings": 51,
+        "vocab_size": 128
+      },
+      {
+        "clips": 6046,
+        "conditional_ratio_ge_point2": 0,
+        "context_jaccard_min": 0.35,
+        "contrast_matrix_sha256": "57663e29739294739d8719177d049e02bf0a59617dcf4e10cdbe22b0bdb54ec0",
+        "cues_2_edges_in_3_recordings": 0,
+        "cues_in_3_recordings": 19,
+        "disjoint_pairs": 51,
+        "leave_one_recording_out_robust": 0,
+        "matrix_rank": 48,
+        "matrix_shape": [
+          51,
+          128
+        ],
+        "max_recording_pairs": 5,
+        "min_loo_ratio_for_robust": null,
+        "nonzero_cues": 80,
+        "numerical_rank_tolerance": 1.0523659026669346e-13,
+        "pair_plan_sha256": "a2bb608b89102e8c08b3641925f831dd7db347ca88b0c2ac6872ba117cf9c43d",
+        "pair_recordings": 29,
+        "pool": "all_historical_train_descriptive",
+        "scope": "finite vocabulary linear identifiability diagnostic only; unmodelled text or visual confounding remains",
+        "source_recordings": 51,
+        "vocab_size": 128
+      },
+      {
+        "clips": 219,
+        "conditional_ratio_ge_point2": 0,
+        "context_jaccard_min": 0.15,
+        "contrast_matrix_sha256": "a67ca85c5ee598f68fd41b1db684875b44997064c6ce3b96f58a231d167d2039",
+        "cues_2_edges_in_3_recordings": 0,
+        "cues_in_3_recordings": 2,
+        "disjoint_pairs": 26,
+        "leave_one_recording_out_robust": 0,
+        "matrix_rank": 23,
+        "matrix_shape": [
+          26,
+          27
+        ],
+        "max_recording_pairs": 19,
+        "min_loo_ratio_for_robust": null,
+        "nonzero_cues": 24,
+        "numerical_rank_tolerance": 2.2152395011147135e-14,
+        "pair_plan_sha256": "26b65c19d9f63307c34d0a241fa5cddc49a434362af597129a7a3597f5099462",
+        "pair_recordings": 3,
+        "pool": "quarantined_geometry_fit",
+        "scope": "finite vocabulary linear identifiability diagnostic only; unmodelled text or visual confounding remains",
+        "source_recordings": 3,
+        "vocab_size": 27
+      },
+      {
+        "clips": 219,
+        "conditional_ratio_ge_point2": 0,
+        "context_jaccard_min": 0.25,
+        "contrast_matrix_sha256": "7fa1ea1d340c9001fce20dcfd46c4a5d87ebe288ee2181138080980e5accc60a",
+        "cues_2_edges_in_3_recordings": 0,
+        "cues_in_3_recordings": 0,
+        "disjoint_pairs": 5,
+        "leave_one_recording_out_robust": 0,
+        "matrix_rank": 4,
+        "matrix_shape": [
+          5,
+          27
+        ],
+        "max_recording_pairs": 4,
+        "min_loo_ratio_for_robust": null,
+        "nonzero_cues": 7,
+        "numerical_rank_tolerance": 1.46851915195136e-14,
+        "pair_plan_sha256": "e4f5a8a1082ce8f373ab9790d5873f852baa437e6c0bd3320f853490ecddd968",
+        "pair_recordings": 2,
+        "pool": "quarantined_geometry_fit",
+        "scope": "finite vocabulary linear identifiability diagnostic only; unmodelled text or visual confounding remains",
+        "source_recordings": 3,
+        "vocab_size": 27
+      },
+      {
+        "clips": 219,
+        "conditional_ratio_ge_point2": 0,
+        "context_jaccard_min": 0.35,
+        "contrast_matrix_sha256": "f94c8375e576f4cf238ef64c552c4286fe1feaaff5ad838729f5d1ca9326a1a9",
+        "cues_2_edges_in_3_recordings": 0,
+        "cues_in_3_recordings": 0,
+        "disjoint_pairs": 1,
+        "leave_one_recording_out_robust": 0,
+        "matrix_rank": 1,
+        "matrix_shape": [
+          1,
+          27
+        ],
+        "max_recording_pairs": 1,
+        "min_loo_ratio_for_robust": null,
+        "nonzero_cues": 3,
+        "numerical_rank_tolerance": 1.0383998506471244e-14,
+        "pair_plan_sha256": "b0354d473a0de0dfa25c5e8eac897f6d48062823b86396d389ef57bcee89be2a",
+        "pair_recordings": 1,
+        "pool": "quarantined_geometry_fit",
+        "scope": "finite vocabulary linear identifiability diagnostic only; unmodelled text or visual confounding remains",
+        "source_recordings": 3,
+        "vocab_size": 27
+      },
+      {
+        "clips": 63,
+        "conditional_ratio_ge_point2": 0,
+        "context_jaccard_min": 0.15,
+        "contrast_matrix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "cues_2_edges_in_3_recordings": 0,
+        "cues_in_3_recordings": 0,
+        "disjoint_pairs": 6,
+        "leave_one_recording_out_robust": 0,
+        "matrix_rank": 0,
+        "matrix_shape": [
+          6,
+          0
+        ],
+        "max_recording_pairs": 6,
+        "min_loo_ratio_for_robust": null,
+        "nonzero_cues": 0,
+        "numerical_rank_tolerance": 0,
+        "pair_plan_sha256": "288c8a5cc3086d8c1df7299e5370ad277b9d91ad1a443f1c0877b7f6596c0b84",
+        "pair_recordings": 1,
+        "pool": "quarantined_common_fit",
+        "scope": "finite vocabulary linear identifiability diagnostic only; unmodelled text or visual confounding remains",
+        "source_recordings": 1,
+        "vocab_size": 0
+      },
+      {
+        "clips": 63,
+        "conditional_ratio_ge_point2": 0,
+        "context_jaccard_min": 0.25,
+        "contrast_matrix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "cues_2_edges_in_3_recordings": 0,
+        "cues_in_3_recordings": 0,
+        "disjoint_pairs": 1,
+        "leave_one_recording_out_robust": 0,
+        "matrix_rank": 0,
+        "matrix_shape": [
+          1,
+          0
+        ],
+        "max_recording_pairs": 1,
+        "min_loo_ratio_for_robust": null,
+        "nonzero_cues": 0,
+        "numerical_rank_tolerance": 0,
+        "pair_plan_sha256": "b0354d473a0de0dfa25c5e8eac897f6d48062823b86396d389ef57bcee89be2a",
+        "pair_recordings": 1,
+        "pool": "quarantined_common_fit",
+        "scope": "finite vocabulary linear identifiability diagnostic only; unmodelled text or visual confounding remains",
+        "source_recordings": 1,
+        "vocab_size": 0
+      },
+      {
+        "clips": 63,
+        "conditional_ratio_ge_point2": 0,
+        "context_jaccard_min": 0.35,
+        "contrast_matrix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "cues_2_edges_in_3_recordings": 0,
+        "cues_in_3_recordings": 0,
+        "disjoint_pairs": 1,
+        "leave_one_recording_out_robust": 0,
+        "matrix_rank": 0,
+        "matrix_shape": [
+          1,
+          0
+        ],
+        "max_recording_pairs": 1,
+        "min_loo_ratio_for_robust": null,
+        "nonzero_cues": 0,
+        "numerical_rank_tolerance": 0,
+        "pair_plan_sha256": "b0354d473a0de0dfa25c5e8eac897f6d48062823b86396d389ef57bcee89be2a",
+        "pair_recordings": 1,
+        "pool": "quarantined_common_fit",
+        "scope": "finite vocabulary linear identifiability diagnostic only; unmodelled text or visual confounding remains",
+        "source_recordings": 1,
+        "vocab_size": 0
+      }
+    ],
+    "completion": {
+      "official_test_geometry_opened": false,
+      "pose_acquired": false,
+      "promotion": false,
+      "test_text_used": false,
+      "trained": false
+    }
+  },
+  "main_heads": {
+    "GatDeguin/repos_train": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+    "GatDeguin/SLT_v2": "7be832659f0e9fe8241eb49c83bda5d8c32091e9"
+  },
+  "active_runs": [],
+  "queued_runs": [],
+  "robust_semantic_improvement": false,
+  "promotion": false,
+  "decision": "Retain T70 geometric predictor candidate only. T71 finds sensitivity without reproducible lexical source attribution. T72 finds partial recurring lexical contrasts in broad historical TRAIN, zero in quarantined strict pool. Do not relax historical separation to manufacture independent validation. Next intervention: establish admissible independent natural LSA meaning supervision/reserve, or use strictly declared FIT-only diagnostics without promotion. No new model trained by this audit turn."
+}
