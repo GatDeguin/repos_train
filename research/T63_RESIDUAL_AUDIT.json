@@ -1,0 +1,3219 @@
+{
+  "run": 47124228988,
+  "job": 144316092706,
+  "producer": "fb2052d9a86fc1657cc95211bd5384420e5ddc24",
+  "scope": "real historical LSA-T; weak caption association, no new inference or free translation",
+  "log_characters": 313333,
+  "checks": 4812,
+  "matrices": 1080,
+  "protocol": {
+    "pairs": {
+      "cal": 30,
+      "fit": 144,
+      "holdout": 30
+    },
+    "recordings": {
+      "cal": 5,
+      "fit": 11,
+      "holdout": 5
+    },
+    "excluded_groups": 30
+  },
+  "frozen": {
+    "baseline/631203": {
+      "arm": "baseline",
+      "epoch": 3,
+      "initial_sha256": "681e41654d7d9fc3cb62a30e3142c04b14100d44b10093c98c85b5a2aeebc4db",
+      "seed": 631203,
+      "weights_sha256": "e616814079b0e8cdfd590cf328c17dea289cd5b3df756ecae00090221e387c6b"
+    },
+    "baseline/631204": {
+      "arm": "baseline",
+      "epoch": 5,
+      "initial_sha256": "086f03aa8925659fa7fc73b15f337b0b8e88854041857e422d937d075c51e950",
+      "seed": 631204,
+      "weights_sha256": "10c1f25def25e26ba497f23d34aad8e84580ebd40cf5be13f6aab0111ee1d4b8"
+    },
+    "geometry_residual/631203": {
+      "arm": "geometry_residual",
+      "epoch": 3,
+      "initial_sha256": "681e41654d7d9fc3cb62a30e3142c04b14100d44b10093c98c85b5a2aeebc4db",
+      "seed": 631203,
+      "weights_sha256": "d0cc60ad8f90600f2e7110ed3c5edea170f0425f83eb3690017b8b0c886771fa"
+    },
+    "geometry_residual/631204": {
+      "arm": "geometry_residual",
+      "epoch": 2,
+      "initial_sha256": "086f03aa8925659fa7fc73b15f337b0b8e88854041857e422d937d075c51e950",
+      "seed": 631204,
+      "weights_sha256": "a3e0b9be1e5ef3c2fba1ada3cf4bbab0f9ed0d017f69ea11d8d2305d471c856f"
+    },
+    "motion_residual/631203": {
+      "arm": "motion_residual",
+      "epoch": 1,
+      "initial_sha256": "681e41654d7d9fc3cb62a30e3142c04b14100d44b10093c98c85b5a2aeebc4db",
+      "seed": 631203,
+      "weights_sha256": "01a9382581d1dd850397817f910c552784833e59470bcb064fcfde512f77c657"
+    },
+    "motion_residual/631204": {
+      "arm": "motion_residual",
+      "epoch": 1,
+      "initial_sha256": "086f03aa8925659fa7fc73b15f337b0b8e88854041857e422d937d075c51e950",
+      "seed": 631204,
+      "weights_sha256": "088f9de0b92fce40933124084199fd914ec34ca341c1c8ded2d4161d913e071b"
+    }
+  },
+  "metrics": {
+    "baseline/631203/original": {
+      "strict": 5,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 63.436668395996094,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 3
+        }
+      },
+      "intervention": null,
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631204/original": {
+      "strict": 3,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 11,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 63.00236511230469,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 3,
+          "eligible_clips": 56,
+          "hit_slots": 3
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        }
+      },
+      "intervention": null,
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631203/static": {
+      "strict": 6,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 62.89799499511719,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 5,
+          "eligible_clips": 56,
+          "hit_slots": 7
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 1,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631204/static": {
+      "strict": 1,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 62.327659606933594,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631203/reverse": {
+      "strict": 4,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 11,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 63.478424072265625,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 5
+        }
+      },
+      "intervention": {
+        "changed_frames": 14000,
+        "changed_observations": 1370656,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631204/reverse": {
+      "strict": 1,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 63.05231475830078,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 3,
+          "eligible_clips": 56,
+          "hit_slots": 3
+        }
+      },
+      "intervention": {
+        "changed_frames": 14000,
+        "changed_observations": 1370656,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631203/shuffle": {
+      "strict": 4,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 63.65392303466797,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 3,
+          "eligible_clips": 56,
+          "hit_slots": 3
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        }
+      },
+      "intervention": {
+        "changed_frames": 13894,
+        "changed_observations": 1361630,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 1,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631204/shuffle": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 13,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 63.30845260620117,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        }
+      },
+      "intervention": {
+        "changed_frames": 13894,
+        "changed_observations": 1361630,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631203/track_shuffle": {
+      "strict": 5,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 15,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 63.460025787353516,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 5,
+          "eligible_clips": 56,
+          "hit_slots": 5
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1371950,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631204/track_shuffle": {
+      "strict": 2,
+      "assigned": 17,
+      "ties": 0,
+      "wrong": 10,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 63.167240142822266,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1371950,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631203/zero": {
+      "strict": 1,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 17,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 62.1436653137207,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 1,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631204/zero": {
+      "strict": 1,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 59.088043212890625,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "baseline/631203/empty": {
+      "strict": 0,
+      "assigned": 0,
+      "coverage": 0
+    },
+    "baseline/631204/empty": {
+      "strict": 0,
+      "assigned": 0,
+      "coverage": 0
+    },
+    "geometry_residual/631203/original": {
+      "strict": 6,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.70670700073242,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        }
+      },
+      "intervention": null,
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 2,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631204/original": {
+      "strict": 2,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 17,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.86562728881836,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        }
+      },
+      "intervention": null,
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631203/static": {
+      "strict": 3,
+      "assigned": 17,
+      "ties": 0,
+      "wrong": 10,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.195796966552734,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 3,
+          "eligible_clips": 56,
+          "hit_slots": 3
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631204/static": {
+      "strict": 2,
+      "assigned": 11,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 60.85893630981445,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631203/reverse": {
+      "strict": 4,
+      "assigned": 17,
+      "ties": 0,
+      "wrong": 10,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.87745666503906,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 5,
+          "eligible_clips": 56,
+          "hit_slots": 5
+        }
+      },
+      "intervention": {
+        "changed_frames": 14000,
+        "changed_observations": 1370656,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631204/reverse": {
+      "strict": 2,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 17,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 62.0355110168457,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        }
+      },
+      "intervention": {
+        "changed_frames": 14000,
+        "changed_observations": 1370656,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631203/shuffle": {
+      "strict": 5,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 62.702781677246094,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 3,
+          "eligible_clips": 56,
+          "hit_slots": 3
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        }
+      },
+      "intervention": {
+        "changed_frames": 13894,
+        "changed_observations": 1361630,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631204/shuffle": {
+      "strict": 1,
+      "assigned": 9,
+      "ties": 0,
+      "wrong": 18,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 63.01032638549805,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 3,
+          "eligible_clips": 56,
+          "hit_slots": 3
+        }
+      },
+      "intervention": {
+        "changed_frames": 13894,
+        "changed_observations": 1361630,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631203/track_shuffle": {
+      "strict": 3,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 11,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.965003967285156,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 4,
+          "eligible_clips": 56,
+          "hit_slots": 4
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1371950,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631204/track_shuffle": {
+      "strict": 2,
+      "assigned": 10,
+      "ties": 0,
+      "wrong": 17,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 62.30115509033203,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 2,
+          "eligible_clips": 56,
+          "hit_slots": 2
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1371950,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "geometry_residual/631203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "wrong": 0,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.05562973022461,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 15,
+          "eligible_clips": 56,
+          "hit_slots": 15
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 39,
+          "eligible_clips": 56,
+          "hit_slots": 58
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 41,
+          "eligible_clips": 56,
+          "hit_slots": 95
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 3
+        }
+      }
+    },
+    "geometry_residual/631204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "wrong": 0,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 60.12005615234375,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 15,
+          "eligible_clips": 56,
+          "hit_slots": 15
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 39,
+          "eligible_clips": 56,
+          "hit_slots": 58
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 41,
+          "eligible_clips": 56,
+          "hit_slots": 95
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 3
+        }
+      }
+    },
+    "geometry_residual/631203/empty": {
+      "strict": 0,
+      "assigned": 0,
+      "coverage": 0
+    },
+    "geometry_residual/631204/empty": {
+      "strict": 0,
+      "assigned": 0,
+      "coverage": 0
+    },
+    "motion_residual/631203/original": {
+      "strict": 3,
+      "assigned": 17,
+      "ties": 0,
+      "wrong": 10,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.342342376708984,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 9,
+          "eligible_clips": 56,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 11,
+          "eligible_clips": 56,
+          "hit_slots": 11
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 12,
+          "eligible_clips": 56,
+          "hit_slots": 12
+        }
+      },
+      "intervention": null,
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "motion_residual/631204/original": {
+      "strict": 4,
+      "assigned": 21,
+      "ties": 0,
+      "wrong": 6,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 59.51829147338867,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 3,
+          "eligible_clips": 56,
+          "hit_slots": 3
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 6,
+          "eligible_clips": 56,
+          "hit_slots": 6
+        }
+      },
+      "intervention": null,
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 6,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "motion_residual/631203/static": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "wrong": 0,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.25920867919922,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 15,
+          "eligible_clips": 56,
+          "hit_slots": 15
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 39,
+          "eligible_clips": 56,
+          "hit_slots": 58
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 41,
+          "eligible_clips": 56,
+          "hit_slots": 95
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 3
+        }
+      }
+    },
+    "motion_residual/631204/static": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "wrong": 0,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 59.46714401245117,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 15,
+          "eligible_clips": 56,
+          "hit_slots": 15
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 39,
+          "eligible_clips": 56,
+          "hit_slots": 58
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 41,
+          "eligible_clips": 56,
+          "hit_slots": 95
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 3
+        }
+      }
+    },
+    "motion_residual/631203/reverse": {
+      "strict": 1,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.43091583251953,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 9,
+          "eligible_clips": 56,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 9,
+          "eligible_clips": 56,
+          "hit_slots": 9
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 11,
+          "eligible_clips": 56,
+          "hit_slots": 12
+        }
+      },
+      "intervention": {
+        "changed_frames": 14000,
+        "changed_observations": 1370656,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0
+        }
+      }
+    },
+    "motion_residual/631204/reverse": {
+      "strict": 1,
+      "assigned": 21,
+      "ties": 0,
+      "wrong": 6,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 59.59738540649414,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 1,
+          "eligible_clips": 56,
+          "hit_slots": 1
+        }
+      },
+      "intervention": {
+        "changed_frames": 14000,
+        "changed_observations": 1370656,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 6,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "motion_residual/631203/shuffle": {
+      "strict": 1,
+      "assigned": 13,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.997039794921875,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 11,
+          "eligible_clips": 56,
+          "hit_slots": 11
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 11,
+          "eligible_clips": 56,
+          "hit_slots": 12
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 11,
+          "eligible_clips": 56,
+          "hit_slots": 12
+        }
+      },
+      "intervention": {
+        "changed_frames": 13894,
+        "changed_observations": 1361630,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "motion_residual/631204/shuffle": {
+      "strict": 0,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 60.106239318847656,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        }
+      },
+      "intervention": {
+        "changed_frames": 13894,
+        "changed_observations": 1361630,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 1,
+          "ties": 0
+        }
+      }
+    },
+    "motion_residual/631203/track_shuffle": {
+      "strict": 0,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.502315521240234,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 10,
+          "eligible_clips": 56,
+          "hit_slots": 10
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 11,
+          "eligible_clips": 56,
+          "hit_slots": 11
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 11,
+          "eligible_clips": 56,
+          "hit_slots": 11
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1371950,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "motion_residual/631204/track_shuffle": {
+      "strict": 2,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 11,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 59.698753356933594,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 0,
+          "eligible_clips": 56,
+          "hit_slots": 0
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1371950,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0
+        }
+      }
+    },
+    "motion_residual/631203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "wrong": 0,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 61.25920867919922,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 15,
+          "eligible_clips": 56,
+          "hit_slots": 15
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 39,
+          "eligible_clips": 56,
+          "hit_slots": 58
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 41,
+          "eligible_clips": 56,
+          "hit_slots": 95
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 3
+        }
+      }
+    },
+    "motion_residual/631204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "wrong": 0,
+      "admitted_pairs": 27,
+      "coverage": 0.9333333333333333,
+      "unit_effective_count": 59.46714401245117,
+      "top_k": {
+        "1": {
+          "all_clips": 60,
+          "clips_with_hit": 15,
+          "eligible_clips": 56,
+          "hit_slots": 15
+        },
+        "3": {
+          "all_clips": 60,
+          "clips_with_hit": 39,
+          "eligible_clips": 56,
+          "hit_slots": 58
+        },
+        "5": {
+          "all_clips": 60,
+          "clips_with_hit": 41,
+          "eligible_clips": 56,
+          "hit_slots": 95
+        }
+      },
+      "intervention": {
+        "changed_frames": 14088,
+        "changed_observations": 1378025,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14145,
+        "native_observations": 1378025
+      },
+      "by_recording": {
+        "bb584d173c627512": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "43201f546d03b012": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "7523914a206517e3": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "f2fad6758ec9485e": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6
+        },
+        "31261be6b5173e9a": {
+          "pairs": 6,
+          "supported": 6,
+          "admitted_pairs": 3,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 3
+        }
+      }
+    },
+    "motion_residual/631203/empty": {
+      "strict": 0,
+      "assigned": 0,
+      "coverage": 0
+    },
+    "motion_residual/631204/empty": {
+      "strict": 0,
+      "assigned": 0,
+      "coverage": 0
+    }
+  },
+  "decomp": {
+    "baseline/631203/original": {
+      "mean_interaction": -0.0003690810839611071,
+      "mean_abs_row_bias": 0.02444823257004221,
+      "mean_abs_column_bias": 0.05336408944869483,
+      "max_identity_error": 0,
+      "assignment_only": 8
+    },
+    "baseline/631204/original": {
+      "mean_interaction": 0.006995142515127857,
+      "mean_abs_row_bias": 0.04366216943944218,
+      "mean_abs_column_bias": 0.08150838188723558,
+      "max_identity_error": 0,
+      "assignment_only": 13
+    },
+    "baseline/631203/static": {
+      "mean_interaction": 0.001904255753658988,
+      "mean_abs_row_bias": 0.029493859822482423,
+      "mean_abs_column_bias": 0.07959899110547095,
+      "max_identity_error": 0,
+      "assignment_only": 9
+    },
+    "baseline/631204/static": {
+      "mean_interaction": -0.001086951578380885,
+      "mean_abs_row_bias": 0.060096191759738654,
+      "mean_abs_column_bias": 0.11571087098369996,
+      "max_identity_error": 0,
+      "assignment_only": 14
+    },
+    "baseline/631203/reverse": {
+      "mean_interaction": 0.002346407742825923,
+      "mean_abs_row_bias": 0.021487176573524874,
+      "mean_abs_column_bias": 0.05127715509108923,
+      "max_identity_error": 0,
+      "assignment_only": 12
+    },
+    "baseline/631204/reverse": {
+      "mean_interaction": -0.0010732399661921794,
+      "mean_abs_row_bias": 0.04090773375463431,
+      "mean_abs_column_bias": 0.07794366869213129,
+      "max_identity_error": 0,
+      "assignment_only": 12
+    },
+    "baseline/631203/shuffle": {
+      "mean_interaction": 0.003904326348910453,
+      "mean_abs_row_bias": 0.009893388828021233,
+      "mean_abs_column_bias": 0.041732828094003104,
+      "max_identity_error": 0,
+      "assignment_only": 11
+    },
+    "baseline/631204/shuffle": {
+      "mean_interaction": 0.00033595261198503,
+      "mean_abs_row_bias": 0.02584068059783291,
+      "mean_abs_column_bias": 0.050146737342907324,
+      "max_identity_error": 0,
+      "assignment_only": 12
+    },
+    "baseline/631203/track_shuffle": {
+      "mean_interaction": -0.00156654326107215,
+      "mean_abs_row_bias": 0.017249052464548085,
+      "mean_abs_column_bias": 0.04906408469779072,
+      "max_identity_error": 0,
+      "assignment_only": 7
+    },
+    "baseline/631204/track_shuffle": {
+      "mean_interaction": 0.002814612256501008,
+      "mean_abs_row_bias": 0.04078513696893222,
+      "mean_abs_column_bias": 0.07376059932047846,
+      "max_identity_error": 0,
+      "assignment_only": 15
+    },
+    "baseline/631203/zero": {
+      "mean_interaction": -0.005672123852289385,
+      "mean_abs_row_bias": 0.011085959341101072,
+      "mean_abs_column_bias": 0.08291928292493578,
+      "max_identity_error": 0,
+      "assignment_only": 9
+    },
+    "baseline/631204/zero": {
+      "mean_interaction": -0.00315982250807186,
+      "mean_abs_row_bias": 0.015645125992941083,
+      "mean_abs_column_bias": 0.11928209439092488,
+      "max_identity_error": 0,
+      "assignment_only": 14
+    },
+    "geometry_residual/631203/original": {
+      "mean_interaction": 0.008465654095979753,
+      "mean_abs_row_bias": 0.03793458380150022,
+      "mean_abs_column_bias": 0.0571321426131935,
+      "max_identity_error": 0,
+      "assignment_only": 9
+    },
+    "geometry_residual/631204/original": {
+      "mean_interaction": -0.003065210723973535,
+      "mean_abs_row_bias": 0.02684679231606424,
+      "mean_abs_column_bias": 0.06071005734890975,
+      "max_identity_error": 0,
+      "assignment_only": 8
+    },
+    "geometry_residual/631203/static": {
+      "mean_interaction": 0.00847376775669141,
+      "mean_abs_row_bias": 0.04381878063065448,
+      "mean_abs_column_bias": 0.05693226845296859,
+      "max_identity_error": 0,
+      "assignment_only": 14
+    },
+    "geometry_residual/631204/static": {
+      "mean_interaction": -0.008008586441132205,
+      "mean_abs_row_bias": 0.03681589082676779,
+      "mean_abs_column_bias": 0.05696631929216286,
+      "max_identity_error": 0,
+      "assignment_only": 9
+    },
+    "geometry_residual/631203/reverse": {
+      "mean_interaction": 0.015684932681593905,
+      "mean_abs_row_bias": 0.03737423927264495,
+      "mean_abs_column_bias": 0.05677524036986546,
+      "max_identity_error": 0,
+      "assignment_only": 13
+    },
+    "geometry_residual/631204/reverse": {
+      "mean_interaction": -0.009333195798616443,
+      "mean_abs_row_bias": 0.026849176342323148,
+      "mean_abs_column_bias": 0.06212525756563991,
+      "max_identity_error": 0,
+      "assignment_only": 8
+    },
+    "geometry_residual/631203/shuffle": {
+      "mean_interaction": 0.00946086763266336,
+      "mean_abs_row_bias": 0.037878957120011804,
+      "mean_abs_column_bias": 0.06059462046768102,
+      "max_identity_error": 0,
+      "assignment_only": 10
+    },
+    "geometry_residual/631204/shuffle": {
+      "mean_interaction": -0.007209670833415455,
+      "mean_abs_row_bias": 0.01799539631853501,
+      "mean_abs_column_bias": 0.07949263233415506,
+      "max_identity_error": 0,
+      "assignment_only": 8
+    },
+    "geometry_residual/631203/track_shuffle": {
+      "mean_interaction": 0.008286383908448948,
+      "mean_abs_row_bias": 0.0375438550469914,
+      "mean_abs_column_bias": 0.055743494959272166,
+      "max_identity_error": 0,
+      "assignment_only": 13
+    },
+    "geometry_residual/631204/track_shuffle": {
+      "mean_interaction": -0.0051253436400589564,
+      "mean_abs_row_bias": 0.025822954446387787,
+      "mean_abs_column_bias": 0.06542586133798102,
+      "max_identity_error": 0,
+      "assignment_only": 8
+    },
+    "geometry_residual/631203/zero": {
+      "mean_interaction": 0,
+      "mean_abs_row_bias": 0,
+      "mean_abs_column_bias": 0,
+      "max_identity_error": 0,
+      "assignment_only": 0
+    },
+    "geometry_residual/631204/zero": {
+      "mean_interaction": 0,
+      "mean_abs_row_bias": 0,
+      "mean_abs_column_bias": 0,
+      "max_identity_error": 0,
+      "assignment_only": 0
+    },
+    "motion_residual/631203/original": {
+      "mean_interaction": 0.00032421373395697664,
+      "mean_abs_row_bias": 0.0011038931342126387,
+      "mean_abs_column_bias": 0.0034294915859828944,
+      "max_identity_error": 0,
+      "assignment_only": 14
+    },
+    "motion_residual/631204/original": {
+      "mean_interaction": 0.0008852459626117101,
+      "mean_abs_row_bias": 0.0011393412580084125,
+      "mean_abs_column_bias": 0.0016713355868921132,
+      "max_identity_error": 0,
+      "assignment_only": 17
+    },
+    "motion_residual/631203/static": {
+      "mean_interaction": 0,
+      "mean_abs_row_bias": 0,
+      "mean_abs_column_bias": 0,
+      "max_identity_error": 0,
+      "assignment_only": 0
+    },
+    "motion_residual/631204/static": {
+      "mean_interaction": 0,
+      "mean_abs_row_bias": 0,
+      "mean_abs_column_bias": 0,
+      "max_identity_error": 0,
+      "assignment_only": 0
+    },
+    "motion_residual/631203/reverse": {
+      "mean_interaction": 0.00008106166367522544,
+      "mean_abs_row_bias": 0.0017753489686314155,
+      "mean_abs_column_bias": 0.007540858139421929,
+      "max_identity_error": 0,
+      "assignment_only": 12
+    },
+    "motion_residual/631204/reverse": {
+      "mean_interaction": 0.000634545862542129,
+      "mean_abs_row_bias": 0.001663519116576666,
+      "mean_abs_column_bias": 0.003036498193304632,
+      "max_identity_error": 0,
+      "assignment_only": 20
+    },
+    "motion_residual/631203/shuffle": {
+      "mean_interaction": -0.002582676327114718,
+      "mean_abs_row_bias": 0.0064770830471792985,
+      "mean_abs_column_bias": 0.036923026392253595,
+      "max_identity_error": 0,
+      "assignment_only": 12
+    },
+    "motion_residual/631204/shuffle": {
+      "mean_interaction": 0.0010566836081798774,
+      "mean_abs_row_bias": 0.003797644012525712,
+      "mean_abs_column_bias": 0.012121925087908662,
+      "max_identity_error": 0,
+      "assignment_only": 15
+    },
+    "motion_residual/631203/track_shuffle": {
+      "mean_interaction": -0.0007581094999935616,
+      "mean_abs_row_bias": 0.002563142482863946,
+      "mean_abs_column_bias": 0.01089270222561296,
+      "max_identity_error": 0,
+      "assignment_only": 15
+    },
+    "motion_residual/631204/track_shuffle": {
+      "mean_interaction": 0.0005174279280321638,
+      "mean_abs_row_bias": 0.0014681034735986032,
+      "mean_abs_column_bias": 0.00449349230809646,
+      "max_identity_error": 0,
+      "assignment_only": 14
+    },
+    "motion_residual/631203/zero": {
+      "mean_interaction": 0,
+      "mean_abs_row_bias": 0,
+      "mean_abs_column_bias": 0,
+      "max_identity_error": 0,
+      "assignment_only": 0
+    },
+    "motion_residual/631204/zero": {
+      "mean_interaction": 0,
+      "mean_abs_row_bias": 0,
+      "mean_abs_column_bias": 0,
+      "max_identity_error": 0,
+      "assignment_only": 0
+    }
+  },
+  "comparisons": {
+    "baseline/631203": {
+      "original": 5,
+      "controls": {
+        "static": 6,
+        "reverse": 4,
+        "shuffle": 4,
+        "track_shuffle": 5,
+        "zero": 1
+      },
+      "exclusive": 0,
+      "exclusive_indices": []
+    },
+    "baseline/631204": {
+      "original": 3,
+      "controls": {
+        "static": 1,
+        "reverse": 1,
+        "shuffle": 2,
+        "track_shuffle": 2,
+        "zero": 1
+      },
+      "exclusive": 1,
+      "exclusive_indices": [
+        5
+      ]
+    },
+    "geometry_residual/631203": {
+      "original": 6,
+      "controls": {
+        "static": 3,
+        "reverse": 4,
+        "shuffle": 5,
+        "track_shuffle": 3,
+        "zero": 0
+      },
+      "exclusive": 0,
+      "exclusive_indices": []
+    },
+    "geometry_residual/631204": {
+      "original": 2,
+      "controls": {
+        "static": 2,
+        "reverse": 2,
+        "shuffle": 1,
+        "track_shuffle": 2,
+        "zero": 0
+      },
+      "exclusive": 0,
+      "exclusive_indices": []
+    },
+    "motion_residual/631203": {
+      "original": 3,
+      "controls": {
+        "static": 0,
+        "reverse": 1,
+        "shuffle": 1,
+        "track_shuffle": 0,
+        "zero": 0
+      },
+      "exclusive": 3,
+      "exclusive_indices": [
+        2,
+        22,
+        26
+      ]
+    },
+    "motion_residual/631204": {
+      "original": 4,
+      "controls": {
+        "static": 0,
+        "reverse": 1,
+        "shuffle": 0,
+        "track_shuffle": 2,
+        "zero": 0
+      },
+      "exclusive": 2,
+      "exclusive_indices": [
+        17,
+        21
+      ]
+    }
+  },
+  "both": {
+    "baseline": {
+      "exclusive_both": 0
+    },
+    "geometry_residual": {
+      "exclusive_both": 0
+    },
+    "motion_residual": {
+      "exclusive_both": 0
+    }
+  },
+  "decision": "No promotion. Zero-geometry and static cancellation are structural, not semantic validation."
+}
