@@ -28,7 +28,7 @@ jobs:
         run: |
           pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
           pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
-      - name: Verify temporal features, masking, gradients and T34 parity
+      - name: Verify temporal model, parity and paced source acquisition
         run: |
           mkdir -p audit_t41
           python - <<'PY'
@@ -37,7 +37,7 @@ jobs:
           result = unittest.TextTestRunner(verbosity=2).run(suite)
           record = {'tests': result.testsRun, 'failures': len(result.failures), 'errors': len(result.errors), 'skipped': len(result.skipped), 'scope': 'synthetic engineering tests, not linguistic evidence'}
           pathlib.Path('audit_t41/engineering_tests.json').write_text(json.dumps(record, indent=2))
-          if not result.wasSuccessful() or result.skipped or result.testsRun < 20:
+          if not result.wasSuccessful() or result.skipped or result.testsRun < 36:
               raise SystemExit(1)
           PY
       - name: Train matched views and controls; freeze before DEV
@@ -49,4 +49,5 @@ jobs:
           path: audit_t41/
           retention-days: 14
           if-no-files-found: error
+
 

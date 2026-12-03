@@ -28,6 +28,7 @@ import train_data as data
 import lsat_pose_bridge as bridge
 from t41_temporal_model import Atlas, K, FEATURE_DIM
 from t41_temporal_views import features, sample_indices, sampling_receipt
+from t41_temporal_downloads import PacedDownloader
 
 OUT = Path("audit_t41")
 CACHE = Path("_t41_private_cache")
@@ -40,6 +41,9 @@ EPOCHS = 6
 BATCH = 16
 PAIR_BATCH = 4
 EPS = 1e-6
+DOWNLOAD_WORKERS = 4
+DOWNLOADS = PacedDownloader(requests_per_second=6., max_attempts=6, max_elapsed=900.,
+                           reporter=lambda message: print(message, flush=True))
 for directory in (OUT, CACHE):
     directory.mkdir(exist_ok=True)
 
@@ -82,36 +86,37 @@ def acquire_one(task):
     receipt = {"id": row["id"], "episode": row["video_ref"], "split": row["split"],
                "expected_sha256": expected["sha256"]}
     destination = CACHE / (expected["sha256"] + ".npz")
-    for attempt in range(3):
-        try:
-            raw = data.get(row["pose_url"], 40 * 1024 * 1024)
-            digest = hashlib.sha256(raw).hexdigest()
-            if digest != expected["sha256"]:
-                raise ValueError("source bytes differ from frozen T34 receipt")
-            data.check_data(row, "pose", raw)
-            decoded = bridge.decode(raw)
-            if len(decoded["xy"]) != int(row["n_frames"]):
-                raise ValueError("source/annotation frame mismatch")
-            if abs(decoded["fps"] - float(row["fps"])) > .05:
-                raise ValueError("source/annotation clock mismatch")
-            x, mask = old.normalization(decoded)
-            fps = float(decoded["fps"])
-            duration = float(row["duration"])
-            if x.shape != (len(mask), K, 2) or not np.isfinite(x).all():
-                raise ValueError("normalized geometry contract")
-            # Preserve the historic admission; do not reselect by the new view.
-            ix = sample_indices(len(x), fps, "fixed48")
-            if mask[ix, 33:75].mean() < .20 or mask[ix, 33:75].any(1).mean() < .55:
-                raise ValueError("frozen admission no longer reproduces")
-            np.savez_compressed(destination, x=x, mask=mask, fps=fps, duration=duration)
-            receipt.pop("error", None)
-            receipt.update(status="admitted", sha256=digest, cache_sha256=sha(destination),
-                           frames=len(x), fps=fps, bytes=len(raw), attempts=attempt + 1,
-                           source_manual_support=float(mask[:, 33:75].mean()),
-                           views={v: sampling_receipt(len(x), fps, v) for v in VIEWS})
-            return receipt
-        except Exception as exc:
-            receipt["error"] = type(exc).__name__ + ": " + str(exc)
+    try:
+        # Retry only transport, once centrally; deterministic hash/admission
+        # failures must not multiply the bounded download retry budget.
+        download = DOWNLOADS.fetch(row["pose_url"], 40 * 1024 * 1024)
+        raw = download.body
+        digest = hashlib.sha256(raw).hexdigest()
+        if digest != expected["sha256"]:
+            raise ValueError("source bytes differ from frozen T34 receipt")
+        data.check_data(row, "pose", raw)
+        decoded = bridge.decode(raw)
+        if len(decoded["xy"]) != int(row["n_frames"]):
+            raise ValueError("source/annotation frame mismatch")
+        if abs(decoded["fps"] - float(row["fps"])) > .05:
+            raise ValueError("source/annotation clock mismatch")
+        x, mask = old.normalization(decoded)
+        fps = float(decoded["fps"])
+        duration = float(row["duration"])
+        if x.shape != (len(mask), K, 2) or not np.isfinite(x).all():
+            raise ValueError("normalized geometry contract")
+        # Preserve the historic admission; do not reselect by the new view.
+        ix = sample_indices(len(x), fps, "fixed48")
+        if mask[ix, 33:75].mean() < .20 or mask[ix, 33:75].any(1).mean() < .55:
+            raise ValueError("frozen admission no longer reproduces")
+        np.savez_compressed(destination, x=x, mask=mask, fps=fps, duration=duration)
+        receipt.update(status="admitted", sha256=digest, cache_sha256=sha(destination),
+                       frames=len(x), fps=fps, bytes=len(raw), attempts=download.attempts,
+                       source_manual_support=float(mask[:, 33:75].mean()),
+                       views={v: sampling_receipt(len(x), fps, v) for v in VIEWS})
+        return receipt
+    except Exception as exc:
+        receipt["error"] = type(exc).__name__ + ": " + str(exc)
     receipt["status"] = "rejected"
     return receipt
 
@@ -122,9 +127,10 @@ def acquire(stage, rows, expected, require_all):
     ordered = sorted(expected)
     for start in range(0, len(ordered), 64):
         batch = ordered[start:start + 64]
-        with cf.ThreadPoolExecutor(max_workers=12) as pool:
+        with cf.ThreadPoolExecutor(max_workers=DOWNLOAD_WORKERS) as pool:
             records.extend(pool.map(acquire_one, [(rows[i], expected[i]) for i in batch]))
         dump(stage + "_acquisition.json", records)
+        dump("transport_audit.json", DOWNLOADS.snapshot())
         if start % 512 == 0 or start + 64 >= len(ordered):
             print("T41_ACQUIRE", stage, len(records), "/", len(ordered),
                   "admitted", sum(r["status"] == "admitted" for r in records),
@@ -424,7 +430,17 @@ def main():
         "export_policy": "No source poses, videos, complete captions or private cache in audit artifact.",
     }
     dump("protocol.json", protocol)
-    raw = data.get(data.SOURCE["lsat"]["annotations"], 24 * 1024 * 1024)
+    # Operational recovery policy is separate from the unchanged scientific protocol.
+    dump("acquisition_policy.json", {
+        "revision": "t41-paced-https-v1", "workers": DOWNLOAD_WORKERS,
+        "requests_per_second": DOWNLOADS.rate, "max_attempts_per_download": DOWNLOADS.max_attempts,
+        "retry_and_queue_window_seconds": DOWNLOADS.max_elapsed,
+        "socket_timeout_seconds": DOWNLOADS.timeout,
+        "cooldown": "Shared across workers; honor Retry-After HTTP-date/seconds and provider reset headers including Hugging Face RateLimit t. If required wait exceeds budget, fail explicitly without early retry.",
+        "retry_scope": "Transport only, without nested acquire_one or train_data.get retries.",
+        "science": "Pinned URLs, hashes, admission, splits, cohorts, coverage floors, model, seeds and training remain unchanged.",
+    })
+    raw = DOWNLOADS.get(data.SOURCE["lsat"]["annotations"], 24 * 1024 * 1024)
     assert hashlib.sha256(raw).hexdigest() == old.ANNOT_SHA
     rows = data.read_t(raw)
     train_rows = {r["id"]: e for r in rows if r["split"] == "train" and (e := old.eligible(r)) is not None}
@@ -538,3 +554,4 @@ if __name__ == "__main__":
     except Exception:
         dump("failure.json", {"status": "failed", "traceback": traceback.format_exc()})
         raise
+
