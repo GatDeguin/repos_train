@@ -1,0 +1,16 @@
+{
+  "scope": "synthetic shape-compatible random model",
+  "torch": "2.10.0+cpu",
+  "seed": 431202,
+  "lengths": [
+    1,
+    17,
+    49
+  ],
+  "padding_max_error": 1.0728836059570312e-06,
+  "prefix_local_max_error": 1.1920928955078125e-06,
+  "future_gradient_max": 0.0,
+  "padding_gradient_max": 0.0,
+  "optimizer_step": true,
+  "interior_hole_rejected": true
+}
