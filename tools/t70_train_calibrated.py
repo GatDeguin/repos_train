@@ -84,7 +84,7 @@ def result(arm,seed,condition,pred,bank,pairs,change=None,elapsed=None):
 
 def smoke():
     rr=k.smoke();torch.set_num_threads(1);torch.manual_seed(701203)
-    n=4;x=np.zeros((n,12,104,2),np.float32);m=np.ones(x.shape[:-1],bool)
+    n=8;x=np.zeros((n,12,104,2),np.float32);m=np.ones(x.shape[:-1],bool)
     t=np.broadcast_to(np.arange(12,dtype=np.float32)/16,(n,12)).copy()
     x[:,:,:,0]=t[:,:,None]
     y=np.zeros((n,4,42,2),np.float32);mask=np.ones(y.shape[:-1],bool)
