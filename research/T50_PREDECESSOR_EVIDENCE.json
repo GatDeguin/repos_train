@@ -1,0 +1,803 @@
+{
+  "schema": "SLT-LSA predecessor evidence references v1",
+  "scope": "Reference-only closure of previously executed T48,T49R,T49,T49-C; no corpus or code duplication, no new training/replay/TEST",
+  "runs": [
+    {
+      "id": 47024743597,
+      "name": "T48 frozen language residual feasibility",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "a5b2073e112cb38b526ceaf0d8cd80e94383c738",
+      "head_branch": "lsat-t48-residual-feasibility",
+      "created_at": "2026-12-03T03:04:09Z",
+      "updated_at": "2026-12-03T03:04:54Z",
+      "html_url": "https://github.com/GatDeguin/repos_train/actions/runs/47024743597",
+      "path": ".github/workflows/t48-feasibility.yml"
+    },
+    {
+      "id": 47026943644,
+      "name": "T49R slope-matched residual caps",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "805d4a58f13c6b3f734395d6a581d1906512c115",
+      "head_branch": "lsat-t49r-cap8-20261203",
+      "created_at": "2026-12-03T03:20:55Z",
+      "updated_at": "2026-12-03T03:29:44Z",
+      "html_url": "https://github.com/GatDeguin/repos_train/actions/runs/47026943644",
+      "path": ".github/workflows/t49-caps.yml"
+    },
+    {
+      "id": 47027163645,
+      "name": "T49 unbounded visual logits and anatomical proxy audit",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "e913d90a6b88d175428322f7b434ca5724f39172",
+      "branch": "lsat-t49-unbounded-visual",
+      "created_at": "2026-12-03T03:22:36Z",
+      "updated_at": "2026-12-03T03:30:56Z",
+      "run_started_at": "2026-12-03T03:22:36Z",
+      "html_url": "https://github.com/GatDeguin/repos_train/actions/runs/47027163645",
+      "artifact": {
+        "id": 15683015974,
+        "name": "t49-unbounded-and-proxy-audit",
+        "size_in_bytes": 4192122,
+        "url": "https://api.github.com/repos/GatDeguin/repos_train/actions/artifacts/15683015974",
+        "archive_download_url": "https://api.github.com/repos/GatDeguin/repos_train/actions/artifacts/15683015974/zip",
+        "expired": false,
+        "created_at": "2026-12-03T03:30:53Z",
+        "expires_at": "2026-12-10T03:30:50Z",
+        "updated_at": "2026-12-03T03:30:53Z",
+        "digest": "sha256:eb7566d7e3d7cde28caf85d5fdabdfb6315cb306489b6d59747fb14f90428017",
+        "workflow_run": {
+          "id": 47027163645,
+          "repository_id": 1480064357,
+          "head_repository_id": 1480064357,
+          "head_branch": "lsat-t49-unbounded-visual",
+          "head_sha": "e913d90a6b88d175428322f7b434ca5724f39172"
+        }
+      }
+    }
+  ],
+  "T48": {
+    "fit": {
+      "caps": {
+        "0.0": {
+          "impossible_eos": 7,
+          "impossible_first": 969,
+          "impossible_sequences": 1023,
+          "impossible_tokens": 25374,
+          "oracle_token_nll_infimum": 4.865541521945871
+        },
+        "0.5": {
+          "impossible_eos": 7,
+          "impossible_first": 969,
+          "impossible_sequences": 1023,
+          "impossible_tokens": 21479,
+          "oracle_token_nll_infimum": 3.939410689089222
+        },
+        "1.0": {
+          "impossible_eos": 5,
+          "impossible_first": 586,
+          "impossible_sequences": 1019,
+          "impossible_tokens": 15651,
+          "oracle_token_nll_infimum": 3.0552635349419335
+        },
+        "2.0": {
+          "impossible_eos": 0,
+          "impossible_first": 165,
+          "impossible_sequences": 938,
+          "impossible_tokens": 4813,
+          "oracle_token_nll_infimum": 1.5313024487521525
+        },
+        "4.0": {
+          "impossible_eos": 0,
+          "impossible_first": 0,
+          "impossible_sequences": 55,
+          "impossible_tokens": 62,
+          "oracle_token_nll_infimum": 0.12552986067783176
+        },
+        "8.0": {
+          "impossible_eos": 0,
+          "impossible_first": 0,
+          "impossible_sequences": 0,
+          "impossible_tokens": 0,
+          "oracle_token_nll_infimum": 5.378494385221158e-05
+        }
+      },
+      "clips": 1023,
+      "gap_quantiles": [
+        -7.1416449546813965,
+        0.8785795569419861,
+        2.1505311727523804,
+        3.426442041993141,
+        4.558718110620975,
+        6.515579053163506,
+        10.347260266542435
+      ],
+      "prior_exact_ties": 0,
+      "prior_token_nll": 4.865541521945871,
+      "reference_words": 14438,
+      "split": "fit",
+      "target_tokens_including_eos": 29452
+    },
+    "cal": {
+      "caps": {
+        "0.0": {
+          "impossible_eos": 1,
+          "impossible_first": 138,
+          "impossible_sequences": 144,
+          "impossible_tokens": 3944,
+          "oracle_token_nll_infimum": 5.211511083120632
+        },
+        "0.5": {
+          "impossible_eos": 1,
+          "impossible_first": 138,
+          "impossible_sequences": 144,
+          "impossible_tokens": 3470,
+          "oracle_token_nll_infimum": 4.276698749836498
+        },
+        "1.0": {
+          "impossible_eos": 1,
+          "impossible_first": 79,
+          "impossible_sequences": 144,
+          "impossible_tokens": 2670,
+          "oracle_token_nll_infimum": 3.3765436043386243
+        },
+        "2.0": {
+          "impossible_eos": 0,
+          "impossible_first": 28,
+          "impossible_sequences": 139,
+          "impossible_tokens": 980,
+          "oracle_token_nll_infimum": 1.7873407516721436
+        },
+        "4.0": {
+          "impossible_eos": 0,
+          "impossible_first": 0,
+          "impossible_sequences": 15,
+          "impossible_tokens": 17,
+          "oracle_token_nll_infimum": 0.1799452465653099
+        },
+        "8.0": {
+          "impossible_eos": 0,
+          "impossible_first": 0,
+          "impossible_sequences": 0,
+          "impossible_tokens": 0,
+          "oracle_token_nll_infimum": 8.798217561797651e-05
+        }
+      },
+      "clips": 144,
+      "gap_quantiles": [
+        -6.721195936203003,
+        1.2063899040222168,
+        2.5041868686676025,
+        3.818306267261505,
+        5.018636578321457,
+        7.138882064819337,
+        11.472746729850769
+      ],
+      "prior_exact_ties": 0,
+      "prior_token_nll": 5.211511083120632,
+      "reference_words": 2049,
+      "split": "cal",
+      "target_tokens_including_eos": 4437
+    }
+  },
+  "T49R": {
+    "originals": {
+      "s461202_nuisance_cap2": {
+        "bleu4": 0.02651937020341479,
+        "bleu_counts": [
+          86,
+          7,
+          2,
+          0
+        ],
+        "bleu_totals": [
+          896,
+          658,
+          420,
+          183
+        ],
+        "cer": 0.9075251845318231,
+        "chrfpp": 2.9680811090508827,
+        "clips": 238,
+        "distinct_predictions": 7,
+        "eos": 238,
+        "exact": 0,
+        "ref_len": 4212,
+        "sys_len": 896,
+        "wer": 0.9950372208436724
+      },
+      "s461202_nuisance_cap8": {
+        "bleu4": 0.025942041390791818,
+        "bleu_counts": [
+          87,
+          7,
+          2,
+          0
+        ],
+        "bleu_totals": [
+          886,
+          648,
+          410,
+          172
+        ],
+        "cer": 0.9070609535304768,
+        "chrfpp": 2.969051861968482,
+        "clips": 238,
+        "distinct_predictions": 6,
+        "eos": 238,
+        "exact": 0,
+        "ref_len": 4212,
+        "sys_len": 886,
+        "wer": 0.9950372208436724
+      },
+      "s461202_visual_cap2": {
+        "bleu4": 0.01660492203172612,
+        "bleu_counts": [
+          61,
+          5,
+          2,
+          0
+        ],
+        "bleu_totals": [
+          763,
+          525,
+          287,
+          49
+        ],
+        "cer": 0.9178311127617103,
+        "chrfpp": 2.5401850235381853,
+        "clips": 238,
+        "distinct_predictions": 6,
+        "eos": 237,
+        "exact": 0,
+        "ref_len": 4212,
+        "sys_len": 763,
+        "wer": 0.996415770609319
+      },
+      "s461202_visual_cap8": {
+        "bleu4": 0.017497676886922716,
+        "bleu_counts": [
+          60,
+          6,
+          2,
+          0
+        ],
+        "bleu_totals": [
+          775,
+          537,
+          299,
+          61
+        ],
+        "cer": 0.9208021911703264,
+        "chrfpp": 2.5811447803708942,
+        "clips": 238,
+        "distinct_predictions": 8,
+        "eos": 236,
+        "exact": 0,
+        "ref_len": 4212,
+        "sys_len": 775,
+        "wer": 0.9966914805624483
+      },
+      "s461203_nuisance_cap2": {
+        "bleu4": 0.027817940830778647,
+        "bleu_counts": [
+          80,
+          5,
+          1,
+          0
+        ],
+        "bleu_totals": [
+          1034,
+          796,
+          558,
+          333
+        ],
+        "cer": 0.9336149668074833,
+        "chrfpp": 2.886278787563135,
+        "clips": 238,
+        "distinct_predictions": 13,
+        "eos": 238,
+        "exact": 0,
+        "ref_len": 4212,
+        "sys_len": 1034,
+        "wer": 1.0157154673283706
+      },
+      "s461203_nuisance_cap8": {
+        "bleu4": 0.024589183670626524,
+        "bleu_counts": [
+          82,
+          6,
+          1,
+          0
+        ],
+        "bleu_totals": [
+          959,
+          721,
+          483,
+          258
+        ],
+        "cer": 0.9203843832691148,
+        "chrfpp": 2.915928140381203,
+        "clips": 238,
+        "distinct_predictions": 14,
+        "eos": 238,
+        "exact": 0,
+        "ref_len": 4212,
+        "sys_len": 959,
+        "wer": 1.0033085194375517
+      },
+      "s461203_visual_cap2": {
+        "bleu4": 0.01872344792913442,
+        "bleu_counts": [
+          72,
+          7,
+          2,
+          0
+        ],
+        "bleu_totals": [
+          777,
+          539,
+          301,
+          68
+        ],
+        "cer": 0.9174133048604985,
+        "chrfpp": 2.667409920708028,
+        "clips": 238,
+        "distinct_predictions": 9,
+        "eos": 234,
+        "exact": 0,
+        "ref_len": 4212,
+        "sys_len": 777,
+        "wer": 0.9944858009374138
+      },
+      "s461203_visual_cap8": {
+        "bleu4": 0.01994241983363074,
+        "bleu_counts": [
+          76,
+          7,
+          2,
+          0
+        ],
+        "bleu_totals": [
+          796,
+          558,
+          320,
+          83
+        ],
+        "cer": 0.9171811893598254,
+        "chrfpp": 2.788451990159682,
+        "clips": 238,
+        "distinct_predictions": 10,
+        "eos": 235,
+        "exact": 0,
+        "ref_len": 4212,
+        "sys_len": 796,
+        "wer": 0.995588640749931
+      }
+    },
+    "cap8_minus_cap2_visual": {
+      "461202": {
+        "wer_delta": 0.00027570995312931057,
+        "additional_word_errors": 1,
+        "chrfpp_delta": 0.040959756832708916,
+        "predictions_changed": 8,
+        "per_recording": {
+          "como-se-hace-el-compost-episodio-6-en-lengua-de-senas-argentina-lsa": {
+            "wer_delta": 0.0034129692832765013,
+            "chrfpp_delta": 0.048900932178460366
+          },
+          "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-05092021": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.0
+          },
+          "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-11072021": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.0
+          },
+          "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-19092021": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.04580702391573421
+          },
+          "noticias-en-lengua-de-senas-argentina-resumen-semanal-11042021": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.029645128055882264
+          },
+          "noticias-en-lengua-de-senas-argentina-resumen-semanal-29112020": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.07336043271432846
+          },
+          "noticias-en-lengua-de-senas-argentina-resumen-semanal-31012021": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.07778140647240406
+          }
+        }
+      },
+      "461203": {
+        "wer_delta": 0.0011028398125172423,
+        "additional_word_errors": 4,
+        "chrfpp_delta": 0.12104206945165386,
+        "predictions_changed": 11,
+        "per_recording": {
+          "como-se-hace-el-compost-episodio-6-en-lengua-de-senas-argentina-lsa": {
+            "wer_delta": 0.0034129692832763903,
+            "chrfpp_delta": 0.1402232516470292
+          },
+          "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-05092021": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.0
+          },
+          "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-11072021": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": -0.035860986726805155
+          },
+          "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-19092021": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.13191500378526655
+          },
+          "noticias-en-lengua-de-senas-argentina-resumen-semanal-11042021": {
+            "wer_delta": 0.004918032786885296,
+            "chrfpp_delta": 0.3408960601473976
+          },
+          "noticias-en-lengua-de-senas-argentina-resumen-semanal-29112020": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.16037205988292458
+          },
+          "noticias-en-lengua-de-senas-argentina-resumen-semanal-31012021": {
+            "wer_delta": 0.0,
+            "chrfpp_delta": 0.0698850461020073
+          }
+        }
+      }
+    },
+    "checks_passed": 1274,
+    "internal_hashes_verified": 62,
+    "generation_rows_audited": 7854,
+    "weights_recovered": 8,
+    "initial_states_recovered": 2,
+    "artifact_id": 15681194346,
+    "zip_bytes": 7729091,
+    "zip_sha256": "46c6c0c31af9c49a351c54cbc2e0a340b52cad67dc42e3c3fbc6be9ab7d12073"
+  },
+  "T49": {
+    "generation_originals": {
+      "491203_visual_ce_original": {
+        "clips": 238,
+        "wer": 0.9986214502343534,
+        "macro_wer": 0.9988075568930588,
+        "bleu4": 0.0,
+        "chrfpp": 2.199791176007143,
+        "cer": 0.9238661157792117,
+        "distinct_predictions": 2,
+        "exact": 0,
+        "eos": 237,
+        "sys_len": 713,
+        "ref_len": 4212,
+        "word_edits": 3622,
+        "reference_words": 3627,
+        "generated_words": 476,
+        "association": {
+          "strict": 0,
+          "assigned": 72,
+          "ties": 0,
+          "correct_diagonal_nll": 4.797368412258244,
+          "mean_joint": 0.020195562298558338
+        }
+      },
+      "491203_nuisance_ce_zero": {
+        "clips": 238,
+        "wer": 0.9801488833746899,
+        "macro_wer": 0.9806559790290564,
+        "bleu4": 0.02922825197993699,
+        "chrfpp": 3.4753495475957656,
+        "cer": 0.9054825681258994,
+        "distinct_predictions": 4,
+        "exact": 0,
+        "eos": 191,
+        "sys_len": 847,
+        "ref_len": 4212,
+        "word_edits": 3555,
+        "reference_words": 3627,
+        "generated_words": 656,
+        "association": {
+          "strict": 0,
+          "assigned": 65,
+          "ties": 0,
+          "correct_diagonal_nll": 4.787793487560849,
+          "mean_joint": 0.010897898874362977
+        }
+      },
+      "491204_visual_ce_original": {
+        "clips": 238,
+        "wer": 0.9944858009374138,
+        "macro_wer": 0.9947210597740022,
+        "bleu4": 0.015541472027828438,
+        "chrfpp": 2.4021923244903816,
+        "cer": 0.9321294276031753,
+        "distinct_predictions": 7,
+        "exact": 0,
+        "eos": 221,
+        "sys_len": 752,
+        "ref_len": 4212,
+        "word_edits": 3607,
+        "reference_words": 3627,
+        "generated_words": 515,
+        "association": {
+          "strict": 1,
+          "assigned": 79,
+          "ties": 0,
+          "correct_diagonal_nll": 4.792814591351678,
+          "mean_joint": 0.025308319500514438
+        }
+      },
+      "491204_nuisance_ce_zero": {
+        "clips": 238,
+        "wer": 0.9980700303280948,
+        "macro_wer": 0.9982627559638144,
+        "bleu4": 0.01537993664444937,
+        "chrfpp": 2.2612427184502963,
+        "cer": 0.9229840768766538,
+        "distinct_predictions": 4,
+        "exact": 0,
+        "eos": 237,
+        "sys_len": 720,
+        "ref_len": 4212,
+        "word_edits": 3620,
+        "reference_words": 3627,
+        "generated_words": 482,
+        "association": {
+          "strict": 0,
+          "assigned": 63,
+          "ties": 0,
+          "correct_diagonal_nll": 4.789492223443103,
+          "mean_joint": 0.003144107946828634
+        }
+      },
+      "t42_language": {
+        "clips": 238,
+        "wer": 0.9988971601874828,
+        "macro_wer": 0.9990280154468507,
+        "bleu4": 0.0,
+        "chrfpp": 2.207707422976036,
+        "cer": 0.9236340002785386,
+        "distinct_predictions": 1,
+        "exact": 0,
+        "eos": 238,
+        "sys_len": 714,
+        "ref_len": 4212,
+        "word_edits": 3623,
+        "reference_words": 3627,
+        "generated_words": 476
+      }
+    },
+    "paired_wer": {
+      "visual_minus_nuisance_wer": 0.007444168734491315,
+      "macro_delta": 0.00730494083709501,
+      "bootstrap95_micro": [
+        0.005007363770250369,
+        0.009261819187171689
+      ],
+      "bootstrap95_macro": [
+        0.005054490157681478,
+        0.00925171364904692
+      ],
+      "recordings_visual_worse": 7,
+      "recordings": 7,
+      "method": "Post hoc paired recording bootstrap, 50000 draws seed501203, 7 historical recording clusters; two trained seeds held fixed. Positive delta is worse. Not blind or signer population inference."
+    },
+    "checks_passed": 5416,
+    "internal_hashes_verified": {
+      "audit_t49": 14,
+      "audit_t49c": 4
+    },
+    "generation_rows_audited": 3570,
+    "matrices_audited": 1666,
+    "artifact_id": 15683015974,
+    "zip_bytes": 4192122,
+    "zip_sha256": "eb7566d7e3d7cde28caf85d5fdabdfb6315cb306489b6d59747fb14f90428017"
+  },
+  "T49C": {
+    "rows": 826,
+    "recordings": 7,
+    "mask_audit": {
+      "target_homologue": {
+        "windows_with_proxy_channel": 530,
+        "windows_mask_changed": 530,
+        "observed_proxy_steps_removed": 3180
+      },
+      "same_hand_all": {
+        "windows_with_proxy_channel": 826,
+        "windows_mask_changed": 826,
+        "observed_proxy_steps_removed": 14868
+      }
+    },
+    "summary": {
+      "relation_before": {
+        "mae": 0.22243507415141922,
+        "delta_vs_before": 0.0,
+        "relative_delta_vs_before": 0.0
+      },
+      "relation_target_homologue": {
+        "mae": 0.22242041526526163,
+        "delta_vs_before": -1.4658886157547411e-05,
+        "relative_delta_vs_before": -6.590186468347081e-05
+      },
+      "relation_same_hand_all": {
+        "mae": 0.2225486093908819,
+        "delta_vs_before": 0.00011353523946270237,
+        "relative_delta_vs_before": 0.0005104196804204264
+      },
+      "raw_before": {
+        "mae": 0.2612412775392382,
+        "delta_vs_before": 0.0,
+        "relative_delta_vs_before": 0.0
+      },
+      "raw_target_homologue": {
+        "mae": 0.26127516460786115,
+        "delta_vs_before": 3.3887068623011024e-05,
+        "relative_delta_vs_before": 0.00012971559832397617
+      },
+      "raw_same_hand_all": {
+        "mae": 0.2617073195014537,
+        "delta_vs_before": 0.0004660419622155039,
+        "relative_delta_vs_before": 0.001783952239881037
+      },
+      "nuisance_before": {
+        "mae": 0.3620594119768863,
+        "delta_vs_before": 0.0,
+        "relative_delta_vs_before": 0.0
+      },
+      "nuisance_target_homologue": {
+        "mae": 0.36207062870608325,
+        "delta_vs_before": 1.1216729196860689e-05,
+        "relative_delta_vs_before": 3.098035522874909e-05
+      },
+      "nuisance_same_hand_all": {
+        "mae": 0.36210771972581124,
+        "delta_vs_before": 4.830774892485273e-05,
+        "relative_delta_vs_before": 0.0001334249223385875
+      }
+    },
+    "comparisons": {
+      "before": {
+        "raw": {
+          "mean_gain": 0.038806203387818976,
+          "relative_reduction": 0.14854545098444605,
+          "recordings_better": 7,
+          "recordings": 7,
+          "recording_gains": {
+            "como-se-hace-el-compost-episodio-6-en-lengua-de-senas-argentina-lsa": 0.0655039958241913,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-05092021": 0.042365339824056394,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-11072021": 0.04170590473400174,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-19092021": 0.035105956311190074,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-11042021": 0.04105940327416499,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-29112020": 0.039496413976917055,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-31012021": 0.01742581644351458
+          }
+        },
+        "nuisance": {
+          "mean_gain": 0.13962433782546715,
+          "relative_reduction": 0.38563929898439053,
+          "recordings_better": 7,
+          "recordings": 7,
+          "recording_gains": {
+            "como-se-hace-el-compost-episodio-6-en-lengua-de-senas-argentina-lsa": 0.20344573683622805,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-05092021": 0.15279189789257308,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-11072021": 0.16459366960337324,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-19092021": 0.13187136090121393,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-11042021": 0.13170113837230923,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-29112020": 0.13022385921240565,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-31012021": 0.0896348575952501
+          }
+        }
+      },
+      "target_homologue": {
+        "raw": {
+          "mean_gain": 0.03885474934259955,
+          "relative_reduction": 0.1487119887606435,
+          "recordings_better": 7,
+          "recordings": 7,
+          "recording_gains": {
+            "como-se-hace-el-compost-episodio-6-en-lengua-de-senas-argentina-lsa": 0.06573965152104694,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-05092021": 0.042460228371733834,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-11072021": 0.041795449899815616,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-19092021": 0.03508730167573919,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-11042021": 0.041094748158903086,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-29112020": 0.039554488560070794,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-31012021": 0.01736048829322408
+          }
+        },
+        "nuisance": {
+          "mean_gain": 0.13965021344082157,
+          "relative_reduction": 0.3856988177690187,
+          "recordings_better": 7,
+          "recordings": 7,
+          "recording_gains": {
+            "como-se-hace-el-compost-episodio-6-en-lengua-de-senas-argentina-lsa": 0.2035019257830249,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-05092021": 0.152785262056116,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-11072021": 0.16446517776487998,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-19092021": 0.13189084883372154,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-11042021": 0.13180869238184004,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-29112020": 0.13038271738748466,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-31012021": 0.08963999682928474
+          }
+        }
+      },
+      "same_hand_all": {
+        "raw": {
+          "mean_gain": 0.03915871011057179,
+          "relative_reduction": 0.14962787508262376,
+          "recordings_better": 7,
+          "recordings": 7,
+          "recording_gains": {
+            "como-se-hace-el-compost-episodio-6-en-lengua-de-senas-argentina-lsa": 0.06623446995185482,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-05092021": 0.04303136108821984,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-11072021": 0.04221142123195347,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-19092021": 0.035034902938361714,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-11042021": 0.0414190260610406,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-29112020": 0.03996545864509887,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-31012021": 0.017406652128726944
+          }
+        },
+        "nuisance": {
+          "mean_gain": 0.1395591103349293,
+          "relative_reduction": 0.3854077191190616,
+          "recordings_better": 7,
+          "recordings": 7,
+          "recording_gains": {
+            "como-se-hace-el-compost-episodio-6-en-lengua-de-senas-argentina-lsa": 0.20309653182824455,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-05092021": 0.1531587353996975,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-11072021": 0.16372050539953328,
+            "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-19092021": 0.13159141728471294,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-11042021": 0.1322096533326129,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-29112020": 0.1309244750530085,
+            "noticias-en-lengua-de-senas-argentina-resumen-semanal-31012021": 0.0889840249642076
+          }
+        }
+      }
+    },
+    "original_t43_comparison": {
+      "max_mae_difference": 5.960464477539062e-07,
+      "comparisons": 7434,
+      "parent_report_sha256": "76fd852a08bc533bfd702406ecb928720a2fde83642c168c8350a0fa10d7ca55"
+    },
+    "producer_verification": {
+      "before_reinferred_values": 356832,
+      "before_max_archived_mae_difference": 5.960464477539062e-07,
+      "unaffected_middle_ring_windows": 296,
+      "unaffected_middle_ring_exact": true,
+      "test_opened": false
+    }
+  },
+  "parent_requirements": {
+    "T42_run_id": 47009060797,
+    "T42_producer_commit": "6cd36e54bcb8af9e874d814e6dcb59425ccfa62a",
+    "T42_artifact_id": 15675570594,
+    "T42_zip_sha256": "4e88be99f781153d0de8f6fab40ffbd588d94769b1c22941b93f6f73d961bfd2",
+    "language_sha256": "680f517f57c48cb70fdfa7a6e224da371051ee1b5dbb1ab072bf0b9a182ace4a",
+    "tokenizer_sha256": "3e32161916a925fa12852355d779b072041ab8e4821f318438518ea114eb17a8",
+    "T43C_run_id": 47021826248,
+    "T43C_artifact_id": 15679033420,
+    "T43C_zip_sha256": "b9846e455ec96b2ff3babdcb309dbbf6058f1a9e91d5589c784fe1dfc3926f4c"
+  },
+  "audit_receipts": [
+    {
+      "name": "T49R audit_results.json",
+      "sha256": "37cb734d719933db521d3ed84c0b4f4991484b58af50e0fe3cd79b502810a1e5"
+    },
+    {
+      "name": "T49 AUDIT_RESULTS.json",
+      "sha256": "45df1d15f6ff4ea1c8478bc4be14068e9896ba22a08dca7b701e3212f30bf510"
+    },
+    {
+      "name": "T50_PREDECESSOR_SOURCE_PINS.json",
+      "sha256": "db4c6bbb2597ac14049a7079fe1d99bdc2644afdf8baa3ac93f04202576b47bd"
+    }
+  ],
+  "decisions": {
+    "promotion": false,
+    "semantic_improvement_demonstrated": false,
+    "T50_FIT64_is_holdout": false
+  }
+}

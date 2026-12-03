@@ -1,0 +1,265 @@
+{
+  "main_heads": {
+    "GatDeguin/repos_train": {
+      "branch": "main",
+      "sha": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+      "github_branch_protection_reported": false,
+      "source_url": "https://api.github.com/repos/GatDeguin/repos_train/branches/main",
+      "observed_at_utc": "2026-12-03T03:44:58Z",
+      "equal_to_T47_record": true
+    },
+    "GatDeguin/SLT_v2": {
+      "branch": "main",
+      "sha": "7be832659f0e9fe8241eb49c83bda5d8c32091e9",
+      "github_branch_protection_reported": false,
+      "source_url": "https://api.github.com/repos/GatDeguin/SLT_v2/branches/main",
+      "observed_at_utc": "2026-12-03T03:44:58Z",
+      "equal_to_T47_record": true
+    }
+  },
+  "pins": {
+    "a5b2073e112cb38b526ceaf0d8cd80e94383c738": {
+      "tree": "944a44b84a8d14c51549676bae59473923689338",
+      "files": [
+        {
+          "path": ".github/workflows/t48-feasibility.yml",
+          "git_blob_sha1": "fcf83184b99c011e66976848a09d9cef492677f2",
+          "bytes": 1064,
+          "url": "https://github.com/GatDeguin/repos_train/blob/a5b2073e112cb38b526ceaf0d8cd80e94383c738/.github/workflows/t48-feasibility.yml",
+          "local_bytes_verified": false
+        },
+        {
+          "path": "research/T48_RESIDUAL_FEASIBILITY.md",
+          "git_blob_sha1": "29123e1355927bb73c27ac8c3f5e76406c135d3f",
+          "bytes": 1745,
+          "url": "https://github.com/GatDeguin/repos_train/blob/a5b2073e112cb38b526ceaf0d8cd80e94383c738/research/T48_RESIDUAL_FEASIBILITY.md",
+          "sha256": "bcfdd0be49fe0c995cfe145d62ec82c649d9e06749a16d25da149f92d32c10c3",
+          "local_bytes_verified": true
+        },
+        {
+          "path": "tools/t48_residual_feasibility.py",
+          "git_blob_sha1": "d775b465baddb24ef3e0336a16f5689345147b5f",
+          "bytes": 5410,
+          "url": "https://github.com/GatDeguin/repos_train/blob/a5b2073e112cb38b526ceaf0d8cd80e94383c738/tools/t48_residual_feasibility.py",
+          "sha256": "e6bb6d38661f66ac1ca1a6e7ffeb770514dc17972b48ae5fefca2da8aeabfe3e",
+          "local_bytes_verified": true
+        }
+      ]
+    },
+    "805d4a58f13c6b3f734395d6a581d1906512c115": {
+      "tree": "8ed4abf676c3c6b9e9937df58820e94580418ce1",
+      "files": [
+        {
+          "path": ".github/workflows/t48-feasibility.yml",
+          "git_blob_sha1": "fcf83184b99c011e66976848a09d9cef492677f2",
+          "bytes": 1064,
+          "url": "https://github.com/GatDeguin/repos_train/blob/805d4a58f13c6b3f734395d6a581d1906512c115/.github/workflows/t48-feasibility.yml",
+          "local_bytes_verified": false
+        },
+        {
+          "path": ".github/workflows/t49-caps.yml",
+          "git_blob_sha1": "f172c312ff86f8ee1345ff0a853bac7053f2d3df",
+          "bytes": 1678,
+          "url": "https://github.com/GatDeguin/repos_train/blob/805d4a58f13c6b3f734395d6a581d1906512c115/.github/workflows/t49-caps.yml",
+          "sha256": "c237d4b25698859d5d3303a250ca638011547608cb99e84932496ba0f41bc364",
+          "local_bytes_verified": true
+        },
+        {
+          "path": "research/T48_RESIDUAL_FEASIBILITY.md",
+          "git_blob_sha1": "29123e1355927bb73c27ac8c3f5e76406c135d3f",
+          "bytes": 1745,
+          "url": "https://github.com/GatDeguin/repos_train/blob/805d4a58f13c6b3f734395d6a581d1906512c115/research/T48_RESIDUAL_FEASIBILITY.md",
+          "sha256": "bcfdd0be49fe0c995cfe145d62ec82c649d9e06749a16d25da149f92d32c10c3",
+          "local_bytes_verified": true
+        },
+        {
+          "path": "research/T49_CAP_PROTOCOL.md",
+          "git_blob_sha1": "9fc6e17e05d3f71f5f08bc7577d0d0e8b0036d64",
+          "bytes": 3797,
+          "url": "https://github.com/GatDeguin/repos_train/blob/805d4a58f13c6b3f734395d6a581d1906512c115/research/T49_CAP_PROTOCOL.md",
+          "sha256": "187738381725153d8eee5cc9dd2de3efc9c8d0c85be3b8705096d9791300e4b2",
+          "local_bytes_verified": true
+        },
+        {
+          "path": "tests/test_t49_cap_rules.py",
+          "git_blob_sha1": "96512c64c6f090a8091b62f811ad8e72b96dff0d",
+          "bytes": 2268,
+          "url": "https://github.com/GatDeguin/repos_train/blob/805d4a58f13c6b3f734395d6a581d1906512c115/tests/test_t49_cap_rules.py",
+          "sha256": "5f3918849bf7f378144642da02636d392581dcc3a82402616369586f85adb50c",
+          "local_bytes_verified": true
+        },
+        {
+          "path": "tools/t48_residual_feasibility.py",
+          "git_blob_sha1": "d775b465baddb24ef3e0336a16f5689345147b5f",
+          "bytes": 5410,
+          "url": "https://github.com/GatDeguin/repos_train/blob/805d4a58f13c6b3f734395d6a581d1906512c115/tools/t48_residual_feasibility.py",
+          "sha256": "e6bb6d38661f66ac1ca1a6e7ffeb770514dc17972b48ae5fefca2da8aeabfe3e",
+          "local_bytes_verified": true
+        },
+        {
+          "path": "tools/t49_cap_rules.py",
+          "git_blob_sha1": "b02b4fa95e8a6e6d6d4d65f38631d83df9d9e78a",
+          "bytes": 801,
+          "url": "https://github.com/GatDeguin/repos_train/blob/805d4a58f13c6b3f734395d6a581d1906512c115/tools/t49_cap_rules.py",
+          "sha256": "a996471ca235892cc2972da0027bacf0fcf05bbea45e223d68e513c2b4cc29c7",
+          "local_bytes_verified": true
+        },
+        {
+          "path": "tools/t49_residual_caps.py",
+          "git_blob_sha1": "30c8e5ccadd9c53b25b86fbe5e12c2b736d592ff",
+          "bytes": 20057,
+          "url": "https://github.com/GatDeguin/repos_train/blob/805d4a58f13c6b3f734395d6a581d1906512c115/tools/t49_residual_caps.py",
+          "sha256": "4416d65a05bb726a344f302da9a0ba5d7069bb086a28c0c3f564a1c10c02c493",
+          "local_bytes_verified": true
+        }
+      ]
+    },
+    "e913d90a6b88d175428322f7b434ca5724f39172": {
+      "tree": "41d9ab3429a99b1805180976928d2a913eda424a",
+      "files": [
+        {
+          "path": ".github/workflows/t49-unbounded.yml",
+          "git_blob_sha1": "610b685b4c4c6ecc73951be0464938ff773f7749",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/.github/workflows/t49-unbounded.yml",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "e60ececc00f29fff96fdd3ca304b811643540f8740ad1b24c12f28ff0a583953",
+          "bytes": 1894
+        },
+        {
+          "path": "tools/t49_visual_logits.py",
+          "git_blob_sha1": "9b11271caec7d5b8b57cf3ad7138e233696bde28",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t49_visual_logits.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "603104c35aa2ecb43c2b83d753b33422e5cc10acff20f1eb28748a6f80ea3ccb",
+          "bytes": 17286
+        },
+        {
+          "path": "tools/t49c_proxy_audit.py",
+          "git_blob_sha1": "5472bfb0195637dd1bc992c33630cc311facd2ac",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t49c_proxy_audit.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "2bae634cb2de0cae09f1c5c3263c2a4918192274646ac7b3cc443a10d52839cf",
+          "bytes": 17622
+        },
+        {
+          "path": "research/T49_UNBOUNDED_PROTOCOL.md",
+          "git_blob_sha1": "0a7c866a7f5b8102b0ef5b75fecdc1730fcafa48",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/research/T49_UNBOUNDED_PROTOCOL.md",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "a3442cfb0a5f1699ad6b3edeec0ca06cdee1fa259333ff698dd5a4d75c9bf4be",
+          "bytes": 4527
+        },
+        {
+          "path": "tools/t49_logits.py",
+          "git_blob_sha1": "6e8a67228145956d4a555f03b8f2db022017855d",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t49_logits.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "2ff79eacfb6b4314d96ea9a4a86eedcb7d27eff59b164fbae916e1f993102fba",
+          "bytes": 235
+        },
+        {
+          "path": "tests/test_t49_logits.py",
+          "git_blob_sha1": "5280c5bc0d8d9fca62b959cc12752b0aa3729dcb",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tests/test_t49_logits.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "010914217f482978dbf7bef6bca3e1b9bef1f33d07d31c9f991fcc194234696f",
+          "bytes": 995
+        },
+        {
+          "path": "tests/test_t49c_proxy_audit.py",
+          "git_blob_sha1": "9c0f01929a6e1082b94876ec5ca58605f7ada5b2",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tests/test_t49c_proxy_audit.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "3cde8bbbd87fe56eab337184ace4c0f996ebc57a716d61c5d8e9bade1fce1654",
+          "bytes": 3473
+        },
+        {
+          "path": "tools/t46_residual.py",
+          "git_blob_sha1": "261344d3d42e579895655b965eed01270ccc5120",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t46_residual.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "f848034e471c66d50ba6430323f5212dc372fbb69859a75f76acec060f283084",
+          "bytes": 11933
+        },
+        {
+          "path": "tools/t42_reference.py",
+          "git_blob_sha1": "4bf73c45a539eda8ffef0956a86274b92f6261a9",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t42_reference.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "1d5b218cc7dab11d9abeaea716d53d5b7bfe813f63426d5300cc807516ccf717",
+          "bytes": 15388
+        },
+        {
+          "path": "tools/t43c_native.py",
+          "git_blob_sha1": "b76e648b41890d68dd4286dfa2b43ba3087605b5",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t43c_native.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "9ecda09f1ad1fb5f59ea67b5d3db13ce2f6c03763e5336cb30dc5bd9d7927fdc",
+          "bytes": 12888
+        },
+        {
+          "path": "tools/t41_temporal_resolution.py",
+          "git_blob_sha1": "b21654bb25fc80c77fea326c986968c2b69a125a",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t41_temporal_resolution.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "e4d106aca05d87ab470ae91a932b973b1716ca007c60afc6c567841601fa0993",
+          "bytes": 29053
+        },
+        {
+          "path": "tools/t41_temporal_model.py",
+          "git_blob_sha1": "3e5a6e25c4b23a34fc8c1070ad0112dc6c1f3300",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t41_temporal_model.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "599ba421110e735329b3e251a055162ee026995337a55b948296c562f74dbed8",
+          "bytes": 6203
+        },
+        {
+          "path": "tools/t41_temporal_views.py",
+          "git_blob_sha1": "7e2a4b3c1187b50f1b0cd07a76bb5733e2e5f320",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t41_temporal_views.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "6e87bc98f088106e46e89af42fe89a2de5be3c8626e1de896e2cdeeda51ba439",
+          "bytes": 7546
+        },
+        {
+          "path": "tools/t41_temporal_downloads.py",
+          "git_blob_sha1": "13f281983a3f15d8a9524c0663a2070fa702f289",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t41_temporal_downloads.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "18a91258a59c323d459eac32cfbee6ac54a283c5f3eed4de7a9863c6f78827bb",
+          "bytes": 9240
+        },
+        {
+          "path": "tools/t30_lsat_semantic.py",
+          "git_blob_sha1": "967829f68f561f9c471235c61d6f5839aae80ab2",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/t30_lsat_semantic.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "76f332695f714174fdad7a682ed6025ff674fc3a360b4224b5df8ecdd7e6253f",
+          "bytes": 22939
+        },
+        {
+          "path": "tools/train_data.py",
+          "git_blob_sha1": "7d5509f12a494f6b97f1bd66bf0cdead05ed8ca6",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/train_data.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "567c8a4c23ee925a29240cbcaefac67a1d3b591535a70ff7f527497500bf1fbd",
+          "bytes": 14921
+        },
+        {
+          "path": "tools/lsat_pose_bridge.py",
+          "git_blob_sha1": "7c352ea9714b4549fcafee390b954c751e700edd",
+          "url": "https://github.com/GatDeguin/repos_train/blob/e913d90a6b88d175428322f7b434ca5724f39172/tools/lsat_pose_bridge.py",
+          "producer_commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+          "sha256": "02359c42dbc374d068d868ae0af9c412bb0625b0a7cf47b579d46c82c70a8228",
+          "bytes": 8067
+        }
+      ],
+      "local_bytes_verified": true
+    }
+  },
+  "baseline_main_comparison": {
+    "record": "T47_STATE.json",
+    "sha256": "cddb60b4fe4f4847ad80dfa1288a5d83ff7fee0a2a3c334dd5700505dcabe2e0",
+    "matching_repositories": 2
+  }
+}
