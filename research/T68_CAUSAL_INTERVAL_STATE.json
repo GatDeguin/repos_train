@@ -1,0 +1,99 @@
+{
+  "stage": "T68 partial completed engineering and active natural pilot",
+  "prior_recurrence": {
+    "run": 47140527632,
+    "audit": "b058a3909c1f99f00c7b29de128b59395e67d85b",
+    "planned_cycles": 32,
+    "admitted_cycles": 16,
+    "strict": {
+      "local": [
+        5,
+        5
+      ],
+      "global": [
+        7,
+        7
+      ],
+      "shuffled": [
+        6,
+        8
+      ],
+      "nuisance": [
+        2,
+        2
+      ]
+    },
+    "exclusive_local_both_seeds": 0,
+    "audit_checks": 209,
+    "flags": 1536
+  },
+  "natural": {
+    "initial_run": 47143844969,
+    "initial_producer": "660c71832bd9dc3b7ecb2bb07d4f62ae25e591c3",
+    "initial_failure": "NameError nn at gradient clipping before completion of first update; no held-out geometry acquired",
+    "repair_commit": "ff31abec1970909fc04c98d4404900ee2d182d84",
+    "repaired_run": 47144652465,
+    "status": "completed",
+    "conclusion": "success",
+    "planned_pairs": {
+      "fit": 240,
+      "cal": 30,
+      "holdout": 30
+    },
+    "fit_supported_pairs_first_attempt": 230,
+    "fit_admitted_supported_first_attempt": 182,
+    "text_vocabulary_first_attempt": 176,
+    "recordings": {
+      "fit": 13,
+      "cal": 4,
+      "holdout": 4
+    },
+    "excluded_recent_ids": 574,
+    "plan_sha256": "d8d49aadb09f7b2dd774e69769115adca0582681d2145fe8cc8aed945acb5f0c",
+    "audit_frozen_commit": "a0dfb4d0fa0caaa08628a445a140b737c1039c32",
+    "final_metrics_recovered": false
+  },
+  "local": {
+    "cache_sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+    "clips": 128,
+    "frames_per_arm": 4166,
+    "arms": 4,
+    "prefix_comparisons": 16664,
+    "admitted_argmax_matches": 15276,
+    "admitted_argmax_denominator": 15276,
+    "maximum_prefix_error": 0.0000011920928955078125,
+    "maximum_frame_error": 0.0000015795230865478516,
+    "local_median_update_plus_score_us": 323.4035,
+    "state_tensor_bytes": 9128,
+    "rolling": {
+      "capacity_completed_blocks": 64,
+      "block_frames": 4,
+      "queries": 11916,
+      "rejected_future_or_stale": 4620,
+      "maximum_error": 0.000001430511474609375,
+      "state_tensor_bytes": 74728,
+      "local_median_update_us": 361.531,
+      "local_median_interval_query_us": 73.311
+    },
+    "evidence": {
+      "file": "SLT_LSA_T68_lectura_causal_e_intervalos.zip",
+      "bytes": 40165,
+      "sha256": "51d69716f86834ec1266511e351463df4c0e5a0fbde187e4d2701acef492f9d4",
+      "payloads_verified": 10,
+      "local_core_git_blob": "22ad327190b79e761a57dac5ef672f882b374990"
+    },
+    "limitations": [
+      "Real isolated FIT inputs with face landmarks absent; random frozen weights, no accuracy or semantic training claim.",
+      "Repeated prefixes and conditions are dependent, not independent linguistic samples.",
+      "Interval stress uses concatenation of isolated clips, not natural continuous signing.",
+      "State bytes omit weights/allocator/Python; timing excludes camera and landmark extraction. No learned segmentation or text generation."
+    ]
+  },
+  "main_heads": {
+    "GatDeguin/repos_train": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+    "GatDeguin/SLT_v2": "7be832659f0e9fe8241eb49c83bda5d8c32091e9"
+  },
+  "promotion": false,
+  "robust_semantic_improvement": false,
+  "decision": "Retain incremental engineering component, no promotion. Audit repaired T68 after completion; do not duplicate active run, no historical test fitting."
+}
