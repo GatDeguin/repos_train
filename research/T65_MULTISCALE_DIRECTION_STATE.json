@@ -1,0 +1,231 @@
+{
+  "stage": "T65",
+  "scope": "historical LSA64 TRAIN real RGB poses; isolated recognition, no semantic promotion",
+  "prior_zip_sha256": "52e4ab1599d2a2aaca7ea781167df26b64548a5fb303d46453644e0e60112ef5",
+  "cache_sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+  "prior_payloads_verified": 32,
+  "fit": 1280,
+  "admitted_fit": 1258,
+  "validation": 640,
+  "emitted": 619,
+  "seeds": [
+    631203,
+    631204
+  ],
+  "fit_signers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "historical_eval_signers": [
+    5,
+    6
+  ],
+  "lags_frames": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "ridge_alpha": 10,
+  "std_floor": 0.00001,
+  "heads": 12,
+  "top1": {
+    "hist": [
+      248,
+      250
+    ],
+    "symmetric": [
+      410,
+      392
+    ],
+    "directed": [
+      414,
+      383
+    ],
+    "direction_only": [
+      285,
+      288
+    ],
+    "sign_randomized_fit": [
+      383,
+      366
+    ],
+    "nuisance": [
+      28,
+      32
+    ],
+    "prior_directed": [
+      323,
+      316
+    ],
+    "prior_continuous_ridge": 516
+  },
+  "directed_controls": {
+    "global_reverse": [
+      250,
+      253
+    ],
+    "mask_preserving_reverse": [
+      231,
+      218
+    ],
+    "mask_preserving_shuffle": [
+      253,
+      222
+    ],
+    "static": [
+      255,
+      276
+    ],
+    "track_shuffle": [
+      259,
+      243
+    ],
+    "zero": [
+      13,
+      9
+    ],
+    "empty": [
+      0,
+      0
+    ],
+    "odd_removed": [
+      360,
+      360
+    ]
+  },
+  "direction_only_controls": {
+    "global_reverse": [
+      34,
+      40
+    ],
+    "mask_preserving_reverse": [
+      56,
+      64
+    ],
+    "static": [
+      39,
+      38
+    ]
+  },
+  "paired_sym_to_directed": [
+    {
+      "gain": 47,
+      "loss": 43
+    },
+    {
+      "gain": 39,
+      "loss": 48
+    }
+  ],
+  "paired_sign_randomized_to_directed": [
+    {
+      "gain": 57,
+      "loss": 26
+    },
+    {
+      "gain": 60,
+      "loss": 43
+    }
+  ],
+  "directed_top3": [
+    534,
+    519
+  ],
+  "directed_top5": [
+    562,
+    564
+  ],
+  "directed_macroF1": [
+    0.6413982989816269,
+    0.5943336690655573
+  ],
+  "directed_by_signer": [
+    {
+      "signer5": 211,
+      "signer6": 203
+    },
+    {
+      "signer5": 184,
+      "signer6": 199
+    }
+  ],
+  "audit": {
+    "checks": 9335,
+    "reports": 100,
+    "prediction_rows": 64000,
+    "replayed_rows": 15360,
+    "weights_verified": 12,
+    "result_sha256": "1f5705da512c9d08e1963c5d51fd1873d841551361939c6805500cee0873180e"
+  },
+  "stream": {
+    "full_clip_prediction_matches": 1280,
+    "prefix_comparisons": 2096,
+    "max_feature_error": 0,
+    "max_logit_error": 0,
+    "observed_updates": 42772,
+    "state_array_bytes": 35104,
+    "median_update_us": 13.4095,
+    "p95_update_us": 20.53695,
+    "scope": "precomputed unit probabilities; state update only; no physical camera, extraction, classification or segmentation timing"
+  },
+  "natural_LSAT_audit": {
+    "run": 47124228988,
+    "commit": "773d680d98bfe7cfc1a29049c6030a4c3d2cb37c",
+    "checks": 4812,
+    "matrices": 1080,
+    "baseline_strict": [
+      5,
+      3
+    ],
+    "geometry_residual_strict": [
+      6,
+      2
+    ],
+    "motion_residual_strict": [
+      3,
+      4
+    ],
+    "pairs": 30,
+    "motion_exclusive": [
+      3,
+      2
+    ],
+    "exclusive_both_seeds": 0
+  },
+  "private_artifact": {
+    "filename": "SLT_LSA_T65_direccion_multiescala_evidencia.zip",
+    "bytes": 17094698,
+    "sha256": "ea22b2691a97c0fcb83974c3411b5b6b880939b7a89a4a2ffddbf8a76d5ff683",
+    "payloads_verified": 35,
+    "public_summary_sha256": "a86352b5e7b5e19d1593b242d6e9e4887d48b81daeb9cca3b661422156dd6852"
+  },
+  "main_heads": [
+    {
+      "repo": "GatDeguin/repos_train",
+      "sha": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520"
+    },
+    {
+      "repo": "GatDeguin/SLT_v2",
+      "sha": "7be832659f0e9fe8241eb49c83bda5d8c32091e9"
+    }
+  ],
+  "T64_run": 47124765495,
+  "T64_status": [
+    {
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "limits": [
+    "Prior neural and new ridge readout differ in lags, standardization, optimizer and active capacity; cannot isolate effect of each.",
+    "Same historical signers; not an independent project-wide holdout.",
+    "Geometry support is not certified physical hand identity; global reversal changes mask order, mask-fixed reversal is distinct.",
+    "No V6.2/RGB binary recovery or new direct reference inference in this turn.",
+    "No new LSA-T model trained locally, no camera or factual translation metrics.",
+    "No new external jobs, no main edits or private array publication."
+  ],
+  "decision": "Keep as research component; no promotion. Audit T64 when available. Test signed multiscale geometry in natural LSA-T with recording-separated, direction-sensitive meaning contrasts; do not tune on historical holdout."
+}
