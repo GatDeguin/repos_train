@@ -1,0 +1,149 @@
+{
+  "stage": "T67",
+  "natural": {
+    "run": 47141338984,
+    "producer": "218c46ad9e1a6329231f37f5429fb3db09f3662f",
+    "audit_commit": "7b0d599321385cfb5af048f26fe401b296d8df5d",
+    "fit_pairs": 180,
+    "fit_admitted_pairs": 150,
+    "cal_pairs": 24,
+    "holdout_pairs": 24,
+    "holdout_admitted": 22,
+    "recordings": {
+      "fit": 13,
+      "cal": 4,
+      "holdout": 4
+    },
+    "vocabulary": 520,
+    "trained_readers": 12,
+    "model_checkpoint_hashes": "research/T67_NATURAL_MATCHED_AUDIT.json",
+    "weights_exported": false,
+    "strict": {
+      "base": [
+        9,
+        9
+      ],
+      "even": [
+        8,
+        3
+      ],
+      "directed": [
+        4,
+        6
+      ],
+      "random_direction": [
+        2,
+        7
+      ],
+      "odd_only": [
+        4,
+        2
+      ],
+      "nuisance": [
+        0,
+        0
+      ]
+    },
+    "assignment": {
+      "base": [
+        12,
+        12
+      ],
+      "even": [
+        16,
+        14
+      ],
+      "directed": [
+        12,
+        16
+      ],
+      "random_direction": [
+        14,
+        14
+      ],
+      "odd_only": [
+        13,
+        8
+      ],
+      "nuisance": [
+        0,
+        0
+      ]
+    },
+    "exclusive_original_both_perturbation_seeds": {
+      "base": 3,
+      "even": 0,
+      "directed": 2,
+      "random_direction": 0,
+      "odd_only": 0,
+      "nuisance": 0
+    },
+    "base_weights_and_original_scores_identical_across_seeds": true,
+    "holdout_observations_before": 689266,
+    "holdout_observations_after": 660434,
+    "audit_checks": 10472,
+    "matrices": 2304
+  },
+  "local": {
+    "source_T66_sha256": "b8b52f2c3f9e4e154f775d3f65ff50de72aa33b236e18ef7fd132d3a1a7bee84",
+    "verified_parent_members": 57,
+    "cache_sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+    "pairs": 320,
+    "admitted_before": 299,
+    "admitted_after": 291,
+    "frames_before": 21386,
+    "frames_after": 21072,
+    "point_observations_before": 396837,
+    "point_observations_after": 274512,
+    "odd_only": {
+      "matched_strict": 97,
+      "reverse_strict": 7,
+      "matched_assigned": 218,
+      "reverse_assigned": 42,
+      "matched_only_assigned": 200,
+      "reverse_only_assigned": 24
+    },
+    "nuisance": {
+      "original_strict": 104,
+      "matched_strict": 0,
+      "matched_ties": 291
+    },
+    "fusion": {
+      "original_top1": 530,
+      "matched_top1": 409,
+      "matched_strict": 267,
+      "matched_assigned": 287
+    },
+    "exact_replayed_predictions": 4480,
+    "matrices": 15680,
+    "audit_checks": 31779,
+    "private_archive": {
+      "name": "SLT_LSA_T67_soporte_compartido_evidencia.zip",
+      "bytes": 920103,
+      "sha256": "1773cc0dd59ea9f4fee50af7a423bc7a3c4c642924c3d8e71dca48666ae564e5",
+      "members_verified": 9
+    },
+    "new_training": false
+  },
+  "main_heads": [
+    {
+      "repo": "GatDeguin/repos_train",
+      "sha": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520"
+    },
+    {
+      "repo": "GatDeguin/SLT_v2",
+      "sha": "7be832659f0e9fe8241eb49c83bda5d8c32091e9"
+    }
+  ],
+  "active_runs": [],
+  "queued_runs": [],
+  "decision": "No production promotion; no robust semantic improvement. Matching neutralizes explicit mask/time channel within pair; it does not eliminate all nuisance interactions. Next test local segment-level geometric/text correspondence across recordings, independently scored clips; avoid global pooling and repeated historical holdout selection.",
+  "limitations": [
+    "Historical TRAIN, no project-wide blind or certified new-signer claim.",
+    "Pair-dependent support equalization loses observations and normalized-time warping; no camera or real-time inference.",
+    "Caption pairs weakly related, not certified direction-sensitive semantic contradictions.",
+    "Base model is deterministic and identical across seeds; perturbation seeds are not independent data.",
+    "Source receipts and hashes not persisted coordinate cache; T67 weights not exported.",
+    "No free translation, factual error metrics or BERTScore; original V6.2/RGB binaries not recovered this turn."
+  ]
+}
