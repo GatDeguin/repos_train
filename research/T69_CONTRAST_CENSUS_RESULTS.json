@@ -1,0 +1,132 @@
+{
+  "iteration": "T69",
+  "source_run": 47147202976,
+  "source_job": 144398397911,
+  "source_commit": "d309f892c5048d082eeea8ffb9d92b0f746dd884",
+  "checks": 36,
+  "protocol": {
+    "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+    "criterion": "same-recording captions with identical normalized context, 1 or 2 contiguous equal-length substituted tokens, >=3 shared tokens, >=1s gap and <=25% duration mismatch; contrast must recur in distinct recording and context; not a semantic fact or seña-palabra claim",
+    "descriptive_fit_recordings": 3,
+    "descriptive_fit_rows": 219,
+    "excluded_geometry_cal_recordings": 3,
+    "excluded_geometry_holdout_recordings": 3,
+    "quarantine_entries": 454,
+    "replayed_plan_hashes": {
+      "T63": "c643f393c7680c2a2a4859b17db0a53bf772aedfd5f0aadd860f3fb7a3463a64",
+      "T64": "c3f07eb1461281250e1e6b8269a4c46ab68815b3394cbbe715f485c83733c8e1",
+      "T67": "f63e45f1948708d2f66df64ef48cef87daf1c7842ebc6112ea33fcc22111f065",
+      "T68": "d8d49aadb09f7b2dd774e69769115adca0582681d2145fe8cc8aed945acb5f0c"
+    },
+    "revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+    "scope": "TRAIN metadata only, no geometry or model training, no globally blind claim",
+    "script_sha256": "71a3efaecce01360a704c05af84b9a703dd045f007d019686a2f2b17946d8689",
+    "strict_recordings": 1,
+    "strict_rows": 63
+  },
+  "results": [
+    {
+      "clips": 6046,
+      "cycle_plan_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "distinct_unordered_contrasts": 2,
+      "greedy_clip_disjoint_cycles": 0,
+      "matched_text_pairs": 2,
+      "max_substitution_span": 1,
+      "pool": "all_historical_train_descriptive",
+      "possible_cycles": 0,
+      "recording_contexts": 2,
+      "recordings": 51,
+      "recordings_with_cycles": 0,
+      "recurrent_contexts": 0,
+      "recurrent_contrasts_different_recording_and_context": 0
+    },
+    {
+      "clips": 6046,
+      "cycle_plan_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "distinct_unordered_contrasts": 5,
+      "greedy_clip_disjoint_cycles": 0,
+      "matched_text_pairs": 5,
+      "max_substitution_span": 2,
+      "pool": "all_historical_train_descriptive",
+      "possible_cycles": 0,
+      "recording_contexts": 5,
+      "recordings": 51,
+      "recordings_with_cycles": 0,
+      "recurrent_contexts": 0,
+      "recurrent_contrasts_different_recording_and_context": 0
+    },
+    {
+      "clips": 219,
+      "cycle_plan_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "distinct_unordered_contrasts": 0,
+      "greedy_clip_disjoint_cycles": 0,
+      "matched_text_pairs": 0,
+      "max_substitution_span": 1,
+      "pool": "quarantined_geometry_fit",
+      "possible_cycles": 0,
+      "recording_contexts": 0,
+      "recordings": 3,
+      "recordings_with_cycles": 0,
+      "recurrent_contexts": 0,
+      "recurrent_contrasts_different_recording_and_context": 0
+    },
+    {
+      "clips": 219,
+      "cycle_plan_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "distinct_unordered_contrasts": 0,
+      "greedy_clip_disjoint_cycles": 0,
+      "matched_text_pairs": 0,
+      "max_substitution_span": 2,
+      "pool": "quarantined_geometry_fit",
+      "possible_cycles": 0,
+      "recording_contexts": 0,
+      "recordings": 3,
+      "recordings_with_cycles": 0,
+      "recurrent_contexts": 0,
+      "recurrent_contrasts_different_recording_and_context": 0
+    },
+    {
+      "clips": 63,
+      "cycle_plan_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "distinct_unordered_contrasts": 0,
+      "greedy_clip_disjoint_cycles": 0,
+      "matched_text_pairs": 0,
+      "max_substitution_span": 1,
+      "pool": "quarantined_common_fit",
+      "possible_cycles": 0,
+      "recording_contexts": 0,
+      "recordings": 1,
+      "recordings_with_cycles": 0,
+      "recurrent_contexts": 0,
+      "recurrent_contrasts_different_recording_and_context": 0
+    },
+    {
+      "clips": 63,
+      "cycle_plan_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "distinct_unordered_contrasts": 0,
+      "greedy_clip_disjoint_cycles": 0,
+      "matched_text_pairs": 0,
+      "max_substitution_span": 2,
+      "pool": "quarantined_common_fit",
+      "possible_cycles": 0,
+      "recording_contexts": 0,
+      "recordings": 1,
+      "recordings_with_cycles": 0,
+      "recurrent_contexts": 0,
+      "recurrent_contrasts_different_recording_and_context": 0
+    }
+  ],
+  "completion": {
+    "official_test_geometry_opened": false,
+    "promotion": false,
+    "raw_captions_exported": false,
+    "test_text_used": false,
+    "trained": false
+  },
+  "interpretation": "Exact same-context textual substitutions are extremely sparse under the declared criterion; the counts are contrast incidences, not necessarily distinct clip pairs. A zero count does not prove that LSA-T lacks other semantic correspondences. Common FIT across the recent branches after quarantine has one recording and therefore cannot support cross-recording training or evaluation simultaneously. All-TRAIN census is descriptive only; no geometry or model scoring accessed.",
+  "related_audits": {
+    "local_cues": "ce6e602ffbd72b30f768b57e90c4bec090431202",
+    "predictive": "67f835458dbd7fbb5b92aa7ca59b8eb221d46751"
+  },
+  "decision": "Keep T68B as a geometric research reference, not a translator. Next compare prediction against FIT-calibrated damped velocity and regularized autoregression using a fixed diagnostic protocol, then test frozen predictive embeddings with new semantic supervision/support. Do not treat prior recording reuse as blind confirmation; require a new admitted semantic evaluation bank before promotion."
+}
