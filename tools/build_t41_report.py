@@ -24,6 +24,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--aggregate', required=True, type=Path)
     parser.add_argument('--assessment', required=True, type=Path)
+    parser.add_argument('--source-commit', required=True)
     parser.add_argument('--out', required=True, type=Path)
     args = parser.parse_args()
     a = read(args.aggregate)
@@ -173,7 +174,8 @@ def main():
         '- Código productor original: https://github.com/GatDeguin/repos_train/tree/88c5b3632e52af2d287e9cb6819578bb5dfc656e',
         '- Código productor de la réplica: https://github.com/GatDeguin/repos_train/tree/7bea9be17ebe85f866963f5a0d66eea84c6632dd',
         '- Auditoría y estadísticas, publicados antes de inspeccionar DEV de T41: https://github.com/GatDeguin/repos_train/tree/b18ce98985e2a6f416a539958bda1e49ba07f4a7',
-        '- Gráfico y diseño T42: https://github.com/GatDeguin/repos_train/tree/fd7daa95767c6d0836c84712029c83c5f0a73173',
+        '- Diseño T42 y primera versión del gráfico: https://github.com/GatDeguin/repos_train/tree/fd7daa95767c6d0836c84712029c83c5f0a73173',
+        '- Código consolidado y gráfico final: https://github.com/GatDeguin/repos_train/tree/' + args.source_commit,
         '- Referencia T42 de los autores: https://github.com/pedroodb/slt_models_tryout/tree/f34b97b0d1a0ff8c88bad4a4c996dbc4c2b9bb3f',
         '- Artículo oficial: https://sedici.unlp.edu.ar/bitstream/handle/10915/176192/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1',
         '',

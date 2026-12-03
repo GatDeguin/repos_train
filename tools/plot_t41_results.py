@@ -180,7 +180,7 @@ def render(input_path, out_prefix, dpi=220):
                        color="white" if nuisance else COLORS[view], edgecolor=COLORS[view],
                        linewidth=1.2, hatch="///" if nuisance else None, label=label, zorder=3)
         for bar, count in zip(bars, counts):
-            ax1.annotate(f"{count}/119", (bar.get_x() + bar.get_width() / 2, count),
+            ax1.annotate(str(count), (bar.get_x() + bar.get_width() / 2, count),
                          xytext=(0, 5), textcoords="offset points", ha="center", va="bottom",
                          fontsize=8.2, color="#263242")
     ax1.set_xticks(positions, [f"Semilla {seed}" for seed in values["seeds"]])
@@ -192,7 +192,7 @@ def render(input_path, out_prefix, dpi=220):
     ax1.text(0, 1.035, "119 pares por condición", transform=ax1.transAxes,
              fontsize=9.5, color="#596574")
     ax1.grid(axis="y", color="#E4E8EC", linewidth=.8, zorder=0)
-    ax1.legend(loc="upper left", bbox_to_anchor=(-.02, -.155), ncol=2, frameon=False,
+    ax1.legend(loc="upper left", bbox_to_anchor=(-.02, -.13), ncol=2, frameon=False,
                fontsize=8.4, handlelength=1.5, columnspacing=1.1, labelspacing=.8)
 
     rows = values["recordings"]
@@ -236,19 +236,19 @@ def render(input_path, out_prefix, dpi=220):
     ax2.grid(axis="x", color="#ECEDF0", linewidth=.7, zorder=0)
     mean_handle = Line2D([], [], marker="D", color="#253243", markersize=5.5,
                          linewidth=0, label="Media de semillas")
-    ax2.legend(handles=seed_handles + [mean_handle], loc="upper left", bbox_to_anchor=(-.02, -.16),
+    ax2.legend(handles=seed_handles + [mean_handle], loc="upper left", bbox_to_anchor=(-.02, -.13),
                ncol=min(3, len(seed_handles) + 1), frameon=False, fontsize=8.5,
                handlelength=1.0, columnspacing=1.2)
     for ax in (ax1, ax2):
         ax.spines["top"].set_visible(False)
         ax.spines["right"].set_visible(False)
 
-    fig.text(.065, .155, "Control entrenado: conserva duración y visibilidad, con coordenadas anuladas.",
+    fig.text(.065, .128, "Control entrenado: conserva duración y visibilidad, con coordenadas anuladas.",
              fontsize=9.2, color="#4C596A")
-    fig.text(.065, .116,
+    fig.text(.065, .092,
              "Media macro: mismo peso por grabación. La barra muestra su intervalo descriptivo del 95% por bootstrap de grabaciones.",
              fontsize=9.2, color="#4C596A")
-    fig.text(.065, .068,
+    fig.text(.065, .047,
              "DEV reutilizado: 119 pares (238 clips) de 7 grabaciones. Estos resultados no validan traducción ni comprensión semántica.",
              fontsize=9.2, color="#303D4F")
 
