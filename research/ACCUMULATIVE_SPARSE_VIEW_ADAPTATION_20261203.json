@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-03",
+  "scope": "Fixed three-epoch LSA64 sparse-view adaptation; historical development only, no selection or promotion; parent fit signers 1–4; diagnosis signers 5–6, historically exposed; 7–10 not read",
+  "fit": 1280,
+  "admitted_fit": 1244,
+  "diagnostic": 640,
+  "admitted": 606,
+  "source_sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+  "sparse_view": "two shoulders, both hands; no certified KP79 equivalence",
+  "seed1": {
+    "frozen_sparse": 417,
+    "supervised_sparse": 528,
+    "distill_sparse": 522,
+    "frozen_full": 550,
+    "supervised_full": 558,
+    "distill_full": 554,
+    "corrected": 128,
+    "regressed": 17,
+    "supervised_top3": 582,
+    "supervised_top5": 594,
+    "macro_f1": 0.8320630661504543,
+    "conditional_precision": 0.8712871287128713,
+    "controls": {
+      "static": 288,
+      "reverse": 175,
+      "shuffle": 262,
+      "zero": 10,
+      "empty": 0,
+      "trained_nuisance": 38
+    }
+  },
+  "seed2": {
+    "frozen_sparse": 462,
+    "supervised_sparse": 519,
+    "distill_sparse": 519,
+    "frozen_full": 549,
+    "supervised_full": 556,
+    "distill_full": 538,
+    "corrected": 73,
+    "regressed": 16,
+    "supervised_top3": 576,
+    "supervised_top5": 588,
+    "macro_f1": 0.8124104016069914,
+    "conditional_precision": 0.8564356435643564,
+    "controls": {
+      "static": 267,
+      "reverse": 182,
+      "shuffle": 252,
+      "zero": 8,
+      "empty": 0,
+      "trained_nuisance": 26
+    }
+  },
+  "reference_partial": {
+    "V6_2_full": 559,
+    "RGB_full": 590,
+    "n": 640,
+    "scope": "both references trained on these signers; partial run log; sparse comparison timed out"
+  },
+  "artifact": {
+    "name": "SLT_LSA_adaptacion_vistas_20261203.zip",
+    "sha256": "2a13d060bd579d7229dba87762f873f0bb04c9813ee369da2ad8481d13347eef",
+    "bytes": 1524518,
+    "members": 20,
+    "checkpoints": 4,
+    "private": true
+  },
+  "audit_checks": 268,
+  "runtime": {
+    "wall_seconds": 14.491825857999999,
+    "parameters": 91610,
+    "torch": "2.10.0+cpu",
+    "test_reads": 0
+  },
+  "lsa_t": {
+    "legacy_cache": 562,
+    "provisional_fit": 26,
+    "recordings": 3,
+    "training": "not authorized by prior guard, no new training"
+  },
+  "T70": {
+    "run": 47150884944,
+    "job": 144411696939,
+    "conclusion": "success",
+    "hybrid_strict": [
+      12,
+      10
+    ],
+    "ordered_strict": [
+      8,
+      9
+    ],
+    "denominator": 92,
+    "scope": "historical predictive geometry only"
+  },
+  "decision": "No promotion; sparse supervised adaptation improves both seeds; distillation not superior; next obtain original LSA-T train-only poses in authorized private persistence and validate transfer of both sparse and full representations without using quarantined heads; no semantic improvement claimed."
+}
