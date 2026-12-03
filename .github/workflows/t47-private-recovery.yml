@@ -1,0 +1,41 @@
+name: T47 private historical RGB coordinate recovery
+on:
+  push:
+    branches: [lsa64-t47-recover-historical-256]
+    paths:
+      - 'tools/t47_recover_missing.py'
+      - 'tools/t47_private_envelope.py'
+      - 'requests/t47_recovery.json'
+      - 'requests/t47_recipient_public.pem'
+      - '.github/workflows/t47-private-recovery.yml'
+permissions:
+  contents: read
+concurrency:
+  group: lsa64-t47-private-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - name: Install frozen research runtime
+        run: |
+          python -m pip -q install numpy==2.3.5 mediapipe==0.10.32 opencv-contrib-python==4.13.0.92 gdown==5.2.0 cryptography==50.0.0
+          mkdir -p /tmp/t47-models
+          for model in hand_landmarker pose_landmarker_full; do
+            curl -fL --retry 3 --max-time 120 "https://raw.githubusercontent.com/GatDeguin/SLT_v2/7be832659f0e9fe8241eb49c83bda5d8c32091e9/models/$model.task" -o "/tmp/t47-models/$model.task"
+          done
+          echo 'db33a8590f7725ac804d82b168cb085dcddf6cc99295102f207a61116662e004  tools/v62_tasks_extractor.py' | sha256sum -c
+          echo '507e7eef0491ab4a594820cd3662e0ef3d21e4054cc22951ca32fbc3b200a662  tools/extract_camera_panel.py' | sha256sum -c
+          echo 'fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1  /tmp/t47-models/hand_landmarker.task' | sha256sum -c
+          echo '4eaa5eb7a98365221087693fcc286334cf0858e2eb6e15b506aa4a7ecdcec4ad  /tmp/t47-models/pose_landmarker_full.task' | sha256sum -c
+      - name: Retrieve one official original RGB archive
+        run: |
+          timeout 300s gdown 1C7k_m2m4n5VzI4lljMoezc-uowDEgIUh -O /tmp/t47-lsa64-original.zip
+          echo '218197acaa188583c1f06d149750af6af0d6b2bd44a627550d55773f5eefb20e  /tmp/t47-lsa64-original.zip' | sha256sum -c
+      - name: Recover historical256 and emit encrypted private envelope
+        run: python tools/t47_recover_missing.py --archive /tmp/t47-lsa64-original.zip --models /tmp/t47-models --out /tmp/t47-coordinates --workers 2

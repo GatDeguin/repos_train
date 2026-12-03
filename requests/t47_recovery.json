@@ -1,0 +1,1314 @@
+{
+  "schema": 1,
+  "source": "https://facundoq.github.io/datasets/lsa64/",
+  "archive_id": "1C7k_m2m4n5VzI4lljMoezc-uowDEgIUh",
+  "archive_sha256": "218197acaa188583c1f06d149750af6af0d6b2bd44a627550d55773f5eefb20e",
+  "prior_manifest_sha256": "5d17eb88b19d3e6f475778e2b6c16a5be832af7c4532a33b9689beb8e36906a4",
+  "prior_run": 46760922105,
+  "prior_artifact": 15547662405,
+  "prior_artifact_sha256": "649252954be2f334b08f1731b39d6f0ea887909abc0476ca1f359a3ddb6588d3",
+  "historical_exposure": true,
+  "test_opened": false,
+  "groups": [
+    {
+      "name": "historical_train_rep1_recovery",
+      "split": "train",
+      "signers": [
+        1,
+        4
+      ],
+      "repetition": 1
+    },
+    {
+      "name": "historical_dev_rep1_recovery",
+      "split": "dev",
+      "signers": [
+        7,
+        8
+      ],
+      "repetition": 1
+    }
+  ],
+  "rows": {
+    "001_001_001": {
+      "video_sha256": "866e85bc0fae247147e1b430b29437e773b146d1c38230531d704cfd774284f2",
+      "previous_frames": 22,
+      "previous_hand_frames": 22
+    },
+    "001_004_001": {
+      "video_sha256": "802b76560b7e8ef7732165341aa2f5fcb5d7a99b983b57697c33b15cfb1f041e",
+      "previous_frames": 37,
+      "previous_hand_frames": 37
+    },
+    "001_007_001": {
+      "video_sha256": "607448afc8900745ce72dd743adfc867d50275c0b0a4e1e68a8ade57bfb9ba99",
+      "previous_frames": 22,
+      "previous_hand_frames": 22
+    },
+    "001_008_001": {
+      "video_sha256": "1047639a4c9e296869403c84c174908fabfd89a8f083b6541945633dbfccac2d",
+      "previous_frames": 22,
+      "previous_hand_frames": 22
+    },
+    "002_001_001": {
+      "video_sha256": "c4b42e94f1ce36332406b6a8342d7ca8edd6075b909e8f1e5f2a20e61a2ba12e",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "002_004_001": {
+      "video_sha256": "4ba168a347664ca9e3db4da7092273d2c1f95514c85bd55ce4c977c73a3ab76e",
+      "previous_frames": 37,
+      "previous_hand_frames": 34
+    },
+    "002_007_001": {
+      "video_sha256": "bdd4d262de258137597b49ad1b3307e3f2ff1f330b977afb558d2d2d5e352470",
+      "previous_frames": 30,
+      "previous_hand_frames": 29
+    },
+    "002_008_001": {
+      "video_sha256": "b6973d0e4791ea974259e3662fd278099ae528c4059282d2ce0cd6835736600e",
+      "previous_frames": 30,
+      "previous_hand_frames": 17
+    },
+    "003_001_001": {
+      "video_sha256": "9f0213b91d57cc45274af9a2edc5cad9b1bd31218b138cdd92eb23575be07184",
+      "previous_frames": 30,
+      "previous_hand_frames": 29
+    },
+    "003_004_001": {
+      "video_sha256": "97d23fb5897aa8046aea2a45c9de2280d82db8c655bed3f74079bf6cbd1860d4",
+      "previous_frames": 37,
+      "previous_hand_frames": 35
+    },
+    "003_007_001": {
+      "video_sha256": "45593161ee1f7fac1f725eea4961157c78207371a4e48282c6f5f79a212c8a07",
+      "previous_frames": 22,
+      "previous_hand_frames": 22
+    },
+    "003_008_001": {
+      "video_sha256": "053d4939d5fba902d6ce35c7ab0ec30abdb4c76bedc77c694e22e4046c5e3919",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "004_001_001": {
+      "video_sha256": "cc4dbac52fe16c5fdf7ef835e4943c74a4cba6e8993046b6e659265b8ded327e",
+      "previous_frames": 22,
+      "previous_hand_frames": 22
+    },
+    "004_004_001": {
+      "video_sha256": "bb7ca13d3f4a0da91e18a07405550a7ad0d3878211ffb81c8c18dba2f538cdf7",
+      "previous_frames": 30,
+      "previous_hand_frames": 29
+    },
+    "004_007_001": {
+      "video_sha256": "851ff6cfd7fa0450fedbdbd1590091b78472f06f6bbd05ffe923816518de1624",
+      "previous_frames": 22,
+      "previous_hand_frames": 22
+    },
+    "004_008_001": {
+      "video_sha256": "2f8aa27f00ace464f5ad7bc5bde1baa02e97fdd85409a6fe23f67d1b0ba82f05",
+      "previous_frames": 22,
+      "previous_hand_frames": 18
+    },
+    "005_001_001": {
+      "video_sha256": "5f9b4f96b36c93f96eb353da44f37f667e23ae98a755698e25f362f4492b2231",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "005_004_001": {
+      "video_sha256": "1317064753d5df9acdba27fbfd681825b0eec2c5be58f77218f2156b36b2437b",
+      "previous_frames": 37,
+      "previous_hand_frames": 35
+    },
+    "005_007_001": {
+      "video_sha256": "2e856db1cfd670ff5792b3795cd97e840350926ba92915c6cbcc8898f11aa3d1",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "005_008_001": {
+      "video_sha256": "a3e136245a55f3aa9fff0aebff9ce99f8089b5d9a8169cf93664d46376023aa5",
+      "previous_frames": 37,
+      "previous_hand_frames": 36
+    },
+    "006_001_001": {
+      "video_sha256": "b477dd7296297d4c9c45631dcfbeff53d1c4475f522c6507cb7dbf99f720824d",
+      "previous_frames": 37,
+      "previous_hand_frames": 0
+    },
+    "006_004_001": {
+      "video_sha256": "fb3e4faa4ba3e40d9f849618783ddcac5fb13073831eb4a33cd35fb90e844d46",
+      "previous_frames": 45,
+      "previous_hand_frames": 36
+    },
+    "006_007_001": {
+      "video_sha256": "46a6f75eb64cdd74520ec30116b4979f72594e5147688a6f9570dc6301695792",
+      "previous_frames": 37,
+      "previous_hand_frames": 30
+    },
+    "006_008_001": {
+      "video_sha256": "431154fd9fdf7609d3b3166a5761e67c08b7df520331ac9e5c6d09dd82d98096",
+      "previous_frames": 52,
+      "previous_hand_frames": 52
+    },
+    "007_001_001": {
+      "video_sha256": "c680cb2e8dadf249e3cdf6d0c3e86332c9516666544c8c961b05ce8fec616d60",
+      "previous_frames": 30,
+      "previous_hand_frames": 10
+    },
+    "007_004_001": {
+      "video_sha256": "27aeffb4f7ed742406b2d43e040fe2cdcae83916946bff5b35df430b7fc95811",
+      "previous_frames": 30,
+      "previous_hand_frames": 15
+    },
+    "007_007_001": {
+      "video_sha256": "09843ee8c77312e2be9a11fd718c35c238193541fb18337b3fb3f551eeb5998a",
+      "previous_frames": 22,
+      "previous_hand_frames": 8
+    },
+    "007_008_001": {
+      "video_sha256": "6478a7ec08ecc17041392072dbb80d7cacd8830318608e23f0a9a5c45d9abd5e",
+      "previous_frames": 37,
+      "previous_hand_frames": 12
+    },
+    "008_001_001": {
+      "video_sha256": "a892eb2baa89871a6246eb7a5c3e6d41837f182114a7f243d1353d12e018c02b",
+      "previous_frames": 22,
+      "previous_hand_frames": 11
+    },
+    "008_004_001": {
+      "video_sha256": "873b28b008499034d64019059a79db11a825ce8d0ecb37c28564d9faa02091eb",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "008_007_001": {
+      "video_sha256": "6512e859458d2ee33c9ec511a933ef6702ce82cbeee0dab1dda4b859264ac1cd",
+      "previous_frames": 22,
+      "previous_hand_frames": 22
+    },
+    "008_008_001": {
+      "video_sha256": "d1cb79f7ed29d93ab8824947f7352a50e0f1bf758352a23456374dd37cea0b47",
+      "previous_frames": 22,
+      "previous_hand_frames": 13
+    },
+    "009_001_001": {
+      "video_sha256": "983b6fdeabeb9b6e0393b4f952033e0e808ff1d1c2be1c7c10568abe07df0587",
+      "previous_frames": 30,
+      "previous_hand_frames": 13
+    },
+    "009_004_001": {
+      "video_sha256": "007d6f7e5e0173c372cbf64513f6952145d6d39a97f4dbfa9cd72862c1010589",
+      "previous_frames": 30,
+      "previous_hand_frames": 27
+    },
+    "009_007_001": {
+      "video_sha256": "38a56a5bc461bacbe64e4af757ee207bfcc4b66213adabe4b81049f90e455625",
+      "previous_frames": 30,
+      "previous_hand_frames": 19
+    },
+    "009_008_001": {
+      "video_sha256": "179a98961f6025bc8e5536269bd0e2a5a0547f6fa0742e49b0359651c15fbb6b",
+      "previous_frames": 30,
+      "previous_hand_frames": 8
+    },
+    "010_001_001": {
+      "video_sha256": "742c57de6809b741ff7f6ef4ec547226b580a9948bef56600e33e816416af0bd",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "010_004_001": {
+      "video_sha256": "9f14758df9114173cf02eae7a2f0e7a5653ddada01deb77aba8eb81bc737a51a",
+      "previous_frames": 22,
+      "previous_hand_frames": 12
+    },
+    "010_007_001": {
+      "video_sha256": "61ce308ea6e649b4aae47988896a135b0d05318d68f0a619fa3a126b18fff902",
+      "previous_frames": 22,
+      "previous_hand_frames": 22
+    },
+    "010_008_001": {
+      "video_sha256": "fd3416ca4266146f3ab79e6d04469922bae546d0c3452484d3a1520da045bef6",
+      "previous_frames": 30,
+      "previous_hand_frames": 19
+    },
+    "011_001_001": {
+      "video_sha256": "df902a1039b79446a288dfce6c4cb10fa55587c2c026c87d8f4aaac33101fb6e",
+      "previous_frames": 30,
+      "previous_hand_frames": 18
+    },
+    "011_004_001": {
+      "video_sha256": "5a72f3c54c821dc27c89b6849fc4f72f71ddefce95b0b28022ae6cf97b9dbd8e",
+      "previous_frames": 22,
+      "previous_hand_frames": 21
+    },
+    "011_007_001": {
+      "video_sha256": "a948274eaeeafdf6f9a2917497e9185ca3124367d278efaba6df2aad245a7699",
+      "previous_frames": 30,
+      "previous_hand_frames": 29
+    },
+    "011_008_001": {
+      "video_sha256": "c0f283db284b282e770c1084d388382a5008fbbc92f54c5491c6bd3a3a31b267",
+      "previous_frames": 22,
+      "previous_hand_frames": 9
+    },
+    "012_001_001": {
+      "video_sha256": "8d2d31be32afecfb72725cb1521e6305b274e83e72ecd2c58e175fe3061d0143",
+      "previous_frames": 22,
+      "previous_hand_frames": 8
+    },
+    "012_004_001": {
+      "video_sha256": "c95f7fad5df3551577be2ffea008754a2f72012dbe9dbd1304d502927c3d9eb6",
+      "previous_frames": 37,
+      "previous_hand_frames": 16
+    },
+    "012_007_001": {
+      "video_sha256": "76b0d148792baa3ce25736d44f5f99916472b9dba76c7fbf993468e2403b0c66",
+      "previous_frames": 30,
+      "previous_hand_frames": 19
+    },
+    "012_008_001": {
+      "video_sha256": "a88876af0ccd6bf115cbee3dcaf586cb23b52edcdbcf48546b5f0e46de168ac4",
+      "previous_frames": 30,
+      "previous_hand_frames": 12
+    },
+    "013_001_001": {
+      "video_sha256": "0f0085ea549045cc895418186c0d2d50d3b3ec5cf9acf805b6f5a3d11a22e8b1",
+      "previous_frames": 37,
+      "previous_hand_frames": 37
+    },
+    "013_004_001": {
+      "video_sha256": "165275e7acfb8809de2075be8d7507a6c982071e3be5b9a41fcb7889683c4a53",
+      "previous_frames": 37,
+      "previous_hand_frames": 37
+    },
+    "013_007_001": {
+      "video_sha256": "ec8263a62ff24219339ccf209d2d21ea6b740fcc963aac839fb8ee6f41f17bd9",
+      "previous_frames": 22,
+      "previous_hand_frames": 21
+    },
+    "013_008_001": {
+      "video_sha256": "bcfa8c39d186b18c82341cfde3d2b9bb5c81f253e276368ff9c77a8d9601c76a",
+      "previous_frames": 22,
+      "previous_hand_frames": 9
+    },
+    "014_001_001": {
+      "video_sha256": "43b8f82009b3a081ae584ab3dd4b8addae9e1ab0997290e2c8909a66dcb8668b",
+      "previous_frames": 30,
+      "previous_hand_frames": 2
+    },
+    "014_004_001": {
+      "video_sha256": "bf21237e95fa60c93a05ae06df26e783432f7d908afa7dd898aa61b78789d41c",
+      "previous_frames": 30,
+      "previous_hand_frames": 15
+    },
+    "014_007_001": {
+      "video_sha256": "c29e41f22eee4924b253b4e94012868697847ae5820a0cd83ac3a33a709ef1c6",
+      "previous_frames": 22,
+      "previous_hand_frames": 10
+    },
+    "014_008_001": {
+      "video_sha256": "cd0d9e2de832ab92fb94f8b414f3ec54606f4b4add8e11b3ccd2b37b6536c3c5",
+      "previous_frames": 30,
+      "previous_hand_frames": 0
+    },
+    "015_001_001": {
+      "video_sha256": "1ad5266618b990cc1988d9db01c8299d2595eb640947720dc047bc825d56a7cc",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "015_004_001": {
+      "video_sha256": "a0ca949f0de34942cb58ee3382af8fbb46c2b85a210d6d3b95250ccd7b816598",
+      "previous_frames": 30,
+      "previous_hand_frames": 13
+    },
+    "015_007_001": {
+      "video_sha256": "50a3e6f310926cf658d0ae90c336d4ccaba24854f60113f306291a86651c5611",
+      "previous_frames": 22,
+      "previous_hand_frames": 8
+    },
+    "015_008_001": {
+      "video_sha256": "90893e4d951c5ea569817ab826e29d31a617ad9ee148152046d34f4108a0e8c5",
+      "previous_frames": 22,
+      "previous_hand_frames": 1
+    },
+    "016_001_001": {
+      "video_sha256": "e820f2c8e84a723f2a8587723ff62d73ea7832b1fd9a22bd9594788508be9400",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "016_004_001": {
+      "video_sha256": "8558845614294eb041bd4f8dd6a5d8fc6ee9f05ca35385de25a595590c0e192c",
+      "previous_frames": 30,
+      "previous_hand_frames": 29
+    },
+    "016_007_001": {
+      "video_sha256": "0f6f22322f2ed7103063710878c889035031e20446530ecff6d1ad77a6da763f",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "016_008_001": {
+      "video_sha256": "9c71347ad5a7b48682e8e86c8cea7c43a5678605cd05487bd96385884d67b56a",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "017_001_001": {
+      "video_sha256": "f381b8fbb197b782c98f12dccd9718a5fd689eb83598597818286fe90dc3d280",
+      "previous_frames": 30,
+      "previous_hand_frames": 26
+    },
+    "017_004_001": {
+      "video_sha256": "f5536b6727956a87d1a895703630e89d93042690bf94d951da1768770c0331a7",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "017_007_001": {
+      "video_sha256": "4660bbc32c40b9a3a324a64892c8cb7c5f3094d74ba3b6fb4de6739cbde71299",
+      "previous_frames": 22,
+      "previous_hand_frames": 19
+    },
+    "017_008_001": {
+      "video_sha256": "d5e6c42c1adeaab7d46bc275a3723135addbf9d597788ffb581c32ed8c6cfb82",
+      "previous_frames": 22,
+      "previous_hand_frames": 17
+    },
+    "018_001_001": {
+      "video_sha256": "b65b8ff6dc8291801219e6d20d42e4a6c75d53ce671cdc61a711dfbdd96cfdf7",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "018_004_001": {
+      "video_sha256": "9b13016b42db733b33757361aa13e1fe59b8d07b2581e9f3b7e4ef0f43b11e80",
+      "previous_frames": 30,
+      "previous_hand_frames": 29
+    },
+    "018_007_001": {
+      "video_sha256": "ec90363b9baeb8c7003013e5776a7b541cf6a87c9cf0e592af08b1af929eeb16",
+      "previous_frames": 30,
+      "previous_hand_frames": 29
+    },
+    "018_008_001": {
+      "video_sha256": "1bd41e431e6f57182c796e18d94649a4bd158db39bd5c4f96f2de742cab4ac61",
+      "previous_frames": 30,
+      "previous_hand_frames": 29
+    },
+    "019_001_001": {
+      "video_sha256": "92c2f7c841c814bb91a0530a199313657da8011271a41633b482a0142557f032",
+      "previous_frames": 22,
+      "previous_hand_frames": 20
+    },
+    "019_004_001": {
+      "video_sha256": "9bc214cbfb59d2988f90ea6edd1ade53713952d02292ba0c6d0a87151b380f89",
+      "previous_frames": 22,
+      "previous_hand_frames": 22
+    },
+    "019_007_001": {
+      "video_sha256": "154a12186ea501adbd62da419583148c2eece13ee74c55c15bbc871631eedcb3",
+      "previous_frames": 22,
+      "previous_hand_frames": 21
+    },
+    "019_008_001": {
+      "video_sha256": "0efa053df7161f999b0eb7a9d2243d0dcfc68f19fe0031f6ced350798100a646",
+      "previous_frames": 30,
+      "previous_hand_frames": 13
+    },
+    "020_001_001": {
+      "video_sha256": "d81d24675bde2702217ec470072c31e9f36a742f1298b4eeacc21c0f47eaeae5",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "020_004_001": {
+      "video_sha256": "c0340bd38c6b8538d8d7700f1661514f70453cdd820c431dd5247b342925458a",
+      "previous_frames": 30,
+      "previous_hand_frames": 29
+    },
+    "020_007_001": {
+      "video_sha256": "d0a79475c725da3939f8667e45f17cadf8e9c7660b38f8ad0ac1449767d5833a",
+      "previous_frames": 22,
+      "previous_hand_frames": 21
+    },
+    "020_008_001": {
+      "video_sha256": "54b51ad73caa94455851d89c5d0f81516f21e981fedd0af780698c8fe09c4856",
+      "previous_frames": 22,
+      "previous_hand_frames": 8
+    },
+    "021_001_001": {
+      "video_sha256": "f09df2920a0ab4e763ad0ef046370dba61cadeb353b6ee775d0f8c175c14bbe8",
+      "previous_frames": 37,
+      "previous_hand_frames": 37
+    },
+    "021_004_001": {
+      "video_sha256": "2bb412e674eb09b850b353c16487d7cb1de7f7dee2da7708d5544edccc833ec8",
+      "previous_frames": 37,
+      "previous_hand_frames": 37
+    },
+    "021_007_001": {
+      "video_sha256": "1b0e76e513f12ee6b8606291c8c2fd3b5157690375a8a5695714c917a3b5bb83",
+      "previous_frames": 30,
+      "previous_hand_frames": 22
+    },
+    "021_008_001": {
+      "video_sha256": "742d6713b1ed9d028ba06a52a6341442e2f06da4730e8475529685ec60974c28",
+      "previous_frames": 30,
+      "previous_hand_frames": 25
+    },
+    "022_001_001": {
+      "video_sha256": "66a7970f8202776b9040005d35132caa65f52ef602facf1ce590652bfba5ccef",
+      "previous_frames": 30,
+      "previous_hand_frames": 26
+    },
+    "022_004_001": {
+      "video_sha256": "5d85c97fbe9f3df7ea035ec2417556597dcda3f31fc8b2c375c63c812e182dc3",
+      "previous_frames": 30,
+      "previous_hand_frames": 30
+    },
+    "022_007_001": {
+      "video_sha256": "21521be9a0d0623fa6b5b6fe6cb2df2467efb41b08e840cc20c90a12be6cf8e8",
+      "previous_frames": 30,
+      "previous_hand_frames": 26
+    },
+    "022_008_001": {
+      "video_sha256": "24d06d8810f9c6367b6a19f18d75f82640d3d24062579f03ae6be34104294fa0",
+      "previous_frames": 37,
+      "previous_hand_frames": 28
+    },
+    "023_001_001": {
+      "video_sha256": "f51e5dcc33e9dd07817630a46335f2416b116a629d7124b384d6f1eea9b4f290",
+      "previous_frames": 30,
+      "previous_hand_frames": 22
+    },
+    "023_004_001": {
+      "video_sha256": "41445daa8fc40c594a96522c42e089e8a8918739bd8663241dbd1cc10755714a",
+      "previous_frames": 30,
+      "previous_hand_frames": 20
+    },
+    "023_007_001": {
+      "video_sha256": "0a5a61eb924aa72138088bf8c58912486efdca35c551389b73e6fd0551157222",
+      "previous_frames": 30,
+      "previous_hand_frames": 25
+    },
+    "023_008_001": {
+      "video_sha256": "2c255ef865ffa79f60d1995c1cbe5275161c877a4fc3fa8691daf8f1c9f462ad",
+      "previous_frames": 30,
+      "previous_hand_frames": 21
+    },
+    "024_001_001": {
+      "video_sha256": "52e3afd7089579bdbedfedde28cca163b25ae9e4ca84e953af80fe7514a32a0d",
+      "previous_frames": 31,
+      "previous_hand_frames": 28
+    },
+    "024_004_001": {
+      "video_sha256": "20033d46a31dcc43481f0a4fc6548e40ab89aece5bbe2ad55b6314c72c5be03c",
+      "previous_frames": 31,
+      "previous_hand_frames": 15
+    },
+    "024_007_001": {
+      "video_sha256": "61cd008b5fb3723800d875fb62a9a56ecb07d277b7f61a74d5e47822fb0b4b16",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "024_008_001": {
+      "video_sha256": "8f507718ea6d0985acc364276d3e85a17c5f3c64ea9d2099e8f276d60076e62f",
+      "previous_frames": 23,
+      "previous_hand_frames": 8
+    },
+    "025_001_001": {
+      "video_sha256": "17233976087ca275d3dcb7068a7e298efb3a3358d5c033cb042761a3abc5a6da",
+      "previous_frames": 38,
+      "previous_hand_frames": 23
+    },
+    "025_004_001": {
+      "video_sha256": "00e348fec22259eb02ad61dcc495aa24162856f8c4c14f902ac0338a9a659817",
+      "previous_frames": 38,
+      "previous_hand_frames": 21
+    },
+    "025_007_001": {
+      "video_sha256": "7e036b200a08f7f388ff7bb083d17d7a98f1df32333f30bed9694b3c4ffc950a",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "025_008_001": {
+      "video_sha256": "907b69f03a901a611774424cd43779fbeb39f876a78ea402fd3dc008e2c4eb41",
+      "previous_frames": 31,
+      "previous_hand_frames": 29
+    },
+    "026_001_001": {
+      "video_sha256": "33eb99fa13b91f759103bda753c1832b835f66400d8cb13ed1365c62a91bcdba",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "026_004_001": {
+      "video_sha256": "363eace04c245019eb5e383f0c0150d6cebc98b946972b03cfe43f49f9e1b417",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "026_007_001": {
+      "video_sha256": "03bf2bc135347b2a4efc308abd08cff7ad965e4514a3d7c6da0241808fe90477",
+      "previous_frames": 23,
+      "previous_hand_frames": 22
+    },
+    "026_008_001": {
+      "video_sha256": "89356ffd44ea76021beac2a3514eeddd05a4a485875f8b3d0e5f82a02994d2ec",
+      "previous_frames": 23,
+      "previous_hand_frames": 19
+    },
+    "027_001_001": {
+      "video_sha256": "7c704849c30f238f85e4fd66d97a7fa985bce765f03fb4acba2753d840f639c3",
+      "previous_frames": 31,
+      "previous_hand_frames": 29
+    },
+    "027_004_001": {
+      "video_sha256": "9451e7d80df6a7ac6df5effa12e96f44fa6d6bee23b2ffd72d92c30375f3907d",
+      "previous_frames": 38,
+      "previous_hand_frames": 34
+    },
+    "027_007_001": {
+      "video_sha256": "f4dc84fd496d4d72a66a370031d0b0dda2f8ccc84aef4da6441f3c3ac1b8ba33",
+      "previous_frames": 23,
+      "previous_hand_frames": 21
+    },
+    "027_008_001": {
+      "video_sha256": "6daee1da51f7af3b11652d14ab25d3fbf144dbcac66ae59ad424724f761c6123",
+      "previous_frames": 31,
+      "previous_hand_frames": 23
+    },
+    "028_001_001": {
+      "video_sha256": "45cbff8e90f0cdca55a656258b4f4c861954d34a32513a2d14acf112c04df0c6",
+      "previous_frames": 23,
+      "previous_hand_frames": 4
+    },
+    "028_004_001": {
+      "video_sha256": "000994b4f66fdf1cca197c44cae590b634d830af062332bc6b32be0cf1921f2f",
+      "previous_frames": 38,
+      "previous_hand_frames": 24
+    },
+    "028_007_001": {
+      "video_sha256": "b56248ebd2552b2055561013f95eaae5bf12db2d9cdbfe9888e8dd18516323e5",
+      "previous_frames": 38,
+      "previous_hand_frames": 32
+    },
+    "028_008_001": {
+      "video_sha256": "d9ef05fb582497db95e7b3659b08b91f107fd06dc640201b0bdb79c1c9bd87f2",
+      "previous_frames": 31,
+      "previous_hand_frames": 25
+    },
+    "029_001_001": {
+      "video_sha256": "fa18570e9724b2546e13200a0681766f8a63bb6966b7b2389c4887d2c3ef4565",
+      "previous_frames": 23,
+      "previous_hand_frames": 10
+    },
+    "029_004_001": {
+      "video_sha256": "d4470db65a1dbb9bbef0d75af3ee6b42c9244321c4af10a6793b55d399ec70c9",
+      "previous_frames": 31,
+      "previous_hand_frames": 9
+    },
+    "029_007_001": {
+      "video_sha256": "432aed20f910075fddf12e769cc7be313c5c0854a662156b36f6bef12654768f",
+      "previous_frames": 31,
+      "previous_hand_frames": 28
+    },
+    "029_008_001": {
+      "video_sha256": "d313c2fd8f002cbc4e1b9ff531ab9ce774e000d09c0c2b4512e77331a446a3f4",
+      "previous_frames": 31,
+      "previous_hand_frames": 0
+    },
+    "030_001_001": {
+      "video_sha256": "e5ebe0ffffb7532fa5ef1f9c59ad4f8bbbb8665d6b362f6c5feaa35600508c91",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "030_004_001": {
+      "video_sha256": "75149db30d302e84c8dc50ff6d0bd9238c0cbed8f29bd2e624a88ff733a89371",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "030_007_001": {
+      "video_sha256": "79cfd1a67a3cdde93656d0e62aebc052bea438d780053e204da838f6896364ff",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "030_008_001": {
+      "video_sha256": "d6c32e3bcac7e439699e6bc194cb4dcc4ec0cc7f5c89b01666807ef51d1cb904",
+      "previous_frames": 31,
+      "previous_hand_frames": 29
+    },
+    "031_001_001": {
+      "video_sha256": "85c0110bee0609911c55662c373d072c92df269b446a1cf9f0ab3155fd4b1a6a",
+      "previous_frames": 46,
+      "previous_hand_frames": 37
+    },
+    "031_004_001": {
+      "video_sha256": "7f48c3fefc469bdbed7433840858a91149f6a62e0bbcf209f3fa794401c028a2",
+      "previous_frames": 38,
+      "previous_hand_frames": 33
+    },
+    "031_007_001": {
+      "video_sha256": "0031f34a7e5e12221319c9195cb37efdd250999c8ede25297442b579c1c009aa",
+      "previous_frames": 38,
+      "previous_hand_frames": 31
+    },
+    "031_008_001": {
+      "video_sha256": "5201cf0c213bc72d5ab0561a9218c63db3d2d5be1fb25bed8c2ac519d4801b41",
+      "previous_frames": 38,
+      "previous_hand_frames": 28
+    },
+    "032_001_001": {
+      "video_sha256": "aceea7fb618528269c03c4a587b0bbf423e10461de6d1af6ab0bb1bfb5d7b3a1",
+      "previous_frames": 38,
+      "previous_hand_frames": 37
+    },
+    "032_004_001": {
+      "video_sha256": "5d7973b6eabc0e89bd6d4a0f6258b5b2ac6d7b680d9e5e3a34f49bdc08b93dec",
+      "previous_frames": 38,
+      "previous_hand_frames": 34
+    },
+    "032_007_001": {
+      "video_sha256": "a07a3e5561fc78e909652f746890d7d4042b3b7840d0fc1e6572179fb0a62dd1",
+      "previous_frames": 31,
+      "previous_hand_frames": 20
+    },
+    "032_008_001": {
+      "video_sha256": "4718f66c6aa49ed474d8aecf8451276ee57f0cbb1d6fa92b48eaea4ee08223ae",
+      "previous_frames": 38,
+      "previous_hand_frames": 37
+    },
+    "033_001_001": {
+      "video_sha256": "eac349da3dfc0eaa7af2268913114a225bbfef0791fe12ff5b7083cd5288993d",
+      "previous_frames": 31,
+      "previous_hand_frames": 25
+    },
+    "033_004_001": {
+      "video_sha256": "7225f6e49c3a943fb3924c23c0075aae90803a4763f805da70a23c9e2ce82983",
+      "previous_frames": 38,
+      "previous_hand_frames": 0
+    },
+    "033_007_001": {
+      "video_sha256": "df869cafbb17da19e25fccd321ed4bd2e5e1f8b2a824dc49505c4593107f3d05",
+      "previous_frames": 31,
+      "previous_hand_frames": 0
+    },
+    "033_008_001": {
+      "video_sha256": "65a789cb7e04db0dd287cfe671424f8e56069b4eb338679fbc8a97f367ca23db",
+      "previous_frames": 38,
+      "previous_hand_frames": 28
+    },
+    "034_001_001": {
+      "video_sha256": "fc49490e4c6af9dc18d143aab479d7048c24cc320c038bec8a33b34d2c36eb2e",
+      "previous_frames": 53,
+      "previous_hand_frames": 53
+    },
+    "034_004_001": {
+      "video_sha256": "9c2e95767e48b635a059cdae920bd0e9647fcf02767ed48133c4245cc9be5288",
+      "previous_frames": 46,
+      "previous_hand_frames": 39
+    },
+    "034_007_001": {
+      "video_sha256": "b62fc2238a72c732f365c48d82eea14bc2e7416e25776bdc5e735b7753511fe8",
+      "previous_frames": 46,
+      "previous_hand_frames": 42
+    },
+    "034_008_001": {
+      "video_sha256": "7f4a4f3dbd613f1fafb3a44aeb441111ccc89e77c5f6d3b0a4a9ea7c9c9a0b63",
+      "previous_frames": 46,
+      "previous_hand_frames": 25
+    },
+    "035_001_001": {
+      "video_sha256": "5617c518a399c9ba1fdee43cad29c030926e805dfffd34fb49131a63656d32da",
+      "previous_frames": 38,
+      "previous_hand_frames": 24
+    },
+    "035_004_001": {
+      "video_sha256": "7e2e102a2bfaa0ba74fb29135119ea97071b940871a31bd949a6c78f01c7d3a8",
+      "previous_frames": 38,
+      "previous_hand_frames": 35
+    },
+    "035_007_001": {
+      "video_sha256": "ef5f3b5a967edd5cd43a8a61c982b042960aa2ba3d0bd5679ebae398a2773fa3",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "035_008_001": {
+      "video_sha256": "0780872f48048000cfcc8f472dd5b4e067afafc2ce415b07c581668dc1b805a9",
+      "previous_frames": 38,
+      "previous_hand_frames": 38
+    },
+    "036_001_001": {
+      "video_sha256": "fc92ad7a60724aee1f152a26019a2e4dc35e097a6d19da517c1e7decb4ee2f4b",
+      "previous_frames": 31,
+      "previous_hand_frames": 29
+    },
+    "036_004_001": {
+      "video_sha256": "807936803932f6ab8d1e31bc520bba560601299249787a82eb29218e0588d37d",
+      "previous_frames": 31,
+      "previous_hand_frames": 27
+    },
+    "036_007_001": {
+      "video_sha256": "1d83e924f5619778f71a7307773ca4b1dae9b1aeef48b56fb66570d90b56e0c7",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "036_008_001": {
+      "video_sha256": "097f4b81922ae1660bf18ca0911e1e27af0f3b5d911f98538507ce5065bb46ae",
+      "previous_frames": 31,
+      "previous_hand_frames": 29
+    },
+    "037_001_001": {
+      "video_sha256": "2076317045e3fc53c3766667525013fa1ae529b5b7b81bdabcea8ab39143dbbc",
+      "previous_frames": 31,
+      "previous_hand_frames": 28
+    },
+    "037_004_001": {
+      "video_sha256": "b4beab154ea3f862873f9c5e48553b7299f135ada0e428819a020655e1268020",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "037_007_001": {
+      "video_sha256": "d813cb12bc7c4345a80a28f8aa55c5be5bf1e4d32d798b29d4c1c027cdebdb5a",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "037_008_001": {
+      "video_sha256": "0847191e938d654da9b42ab9c7107991b22245fbbbc82d116bcbc11711c8856b",
+      "previous_frames": 23,
+      "previous_hand_frames": 14
+    },
+    "038_001_001": {
+      "video_sha256": "f99eea600f56b5d26d4a28e43d1b3bdbd612c7633405ce1054257b2e280ff694",
+      "previous_frames": 31,
+      "previous_hand_frames": 18
+    },
+    "038_004_001": {
+      "video_sha256": "7fcc9aec80cda02e2e73edf3337273936cbf44645821720f57156ec5055dda36",
+      "previous_frames": 31,
+      "previous_hand_frames": 11
+    },
+    "038_007_001": {
+      "video_sha256": "1c4f907be19622c2f98b0f1bfdb46bb2ea0429944f3ed1ed3b0e3b3a7e9b0cde",
+      "previous_frames": 31,
+      "previous_hand_frames": 15
+    },
+    "038_008_001": {
+      "video_sha256": "c37ce76198a8714501a7ed39d90ef83c235657dd15099d2163fa13a4dcdc16f1",
+      "previous_frames": 23,
+      "previous_hand_frames": 9
+    },
+    "039_001_001": {
+      "video_sha256": "11717150e401e2f2629be81e693c84435dbef1d06893317a52cf83a5f6f7a321",
+      "previous_frames": 23,
+      "previous_hand_frames": 23
+    },
+    "039_004_001": {
+      "video_sha256": "f3b5ef3471cad29a7e8905c45886d4c04f9bcc58a9379135ff3f146465929727",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "039_007_001": {
+      "video_sha256": "70aab14a233b3cca2fa85da34e75348beea6ee76fa9230ec53b8d9fa3fd372a2",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "039_008_001": {
+      "video_sha256": "7254403b62c9b479154c322f7a2e9e0146becbf7162201e38fe349d6a7ac4cad",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "040_001_001": {
+      "video_sha256": "2c2ecb8c1c926ec526588f64a1e9de94de5a01d122d2e2c6fce34b279b05f80e",
+      "previous_frames": 38,
+      "previous_hand_frames": 0
+    },
+    "040_004_001": {
+      "video_sha256": "ef5fca1bf3e1209922d819f7b575a3a3de196fe0dbe02477e79882ec9a9c6fa7",
+      "previous_frames": 31,
+      "previous_hand_frames": 16
+    },
+    "040_007_001": {
+      "video_sha256": "a962e8b371c6d014bbee17abc11d177b8dd082533d35a7ed75d52074924ddcfc",
+      "previous_frames": 31,
+      "previous_hand_frames": 2
+    },
+    "040_008_001": {
+      "video_sha256": "1ddd01366205e3d48cb7a4c56f1f74f4126128a699839a4f908d06e0fbe62d30",
+      "previous_frames": 31,
+      "previous_hand_frames": 14
+    },
+    "041_001_001": {
+      "video_sha256": "47d13a99a1e05b7c390fd5bf26de36d5f8f76b4007de3b120905ebcfd0b4c7fc",
+      "previous_frames": 38,
+      "previous_hand_frames": 22
+    },
+    "041_004_001": {
+      "video_sha256": "0c922b06ac791852e131979a7cce5b722a16ab7263f78c5d7bcaf2b0965092f2",
+      "previous_frames": 46,
+      "previous_hand_frames": 46
+    },
+    "041_007_001": {
+      "video_sha256": "5b1afac7d0a6520ec67b9b49d24b2bb2dcd87f233e51596e6a28481b5d4cdecf",
+      "previous_frames": 38,
+      "previous_hand_frames": 33
+    },
+    "041_008_001": {
+      "video_sha256": "4539b1e0217e9821b4a46f3d5c1f605e02e0edb03b6335a3202cb422df592838",
+      "previous_frames": 46,
+      "previous_hand_frames": 37
+    },
+    "042_001_001": {
+      "video_sha256": "87269da3345514c53ad4ee0179e1328996212fff5f78ac7ae7cdc2653ee09220",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "042_004_001": {
+      "video_sha256": "952069e1b2580c843ce262d76c519e9e2a7b4dcff6d214eae93a681a24131996",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "042_007_001": {
+      "video_sha256": "cc4d5d494d5feefe3b05a24b81a688cecef398a9c8dbaeaed046e6ef571c7f32",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "042_008_001": {
+      "video_sha256": "9de10feace9821f612ea4ec6fe1ca22983f58099e002a8cdd16cee332c6bf5bd",
+      "previous_frames": 31,
+      "previous_hand_frames": 25
+    },
+    "043_001_001": {
+      "video_sha256": "0138e0308915515f83a372d8be0a3f8a4f50ff89f79a60f30a1a8e1d99bb601f",
+      "previous_frames": 23,
+      "previous_hand_frames": 22
+    },
+    "043_004_001": {
+      "video_sha256": "4db971c8df7afda9d6bc7cd79b44b42c595df9ae3095bc8284b36be9d7b9cadb",
+      "previous_frames": 38,
+      "previous_hand_frames": 38
+    },
+    "043_007_001": {
+      "video_sha256": "2cbb5c2104b237affd5c8546be6e86a18741df4f9342203afc708c8ac04a195f",
+      "previous_frames": 23,
+      "previous_hand_frames": 21
+    },
+    "043_008_001": {
+      "video_sha256": "d0f474e1f625238eb26996033f02899bbb21f86be0562e2a2287585d7fef06d1",
+      "previous_frames": 23,
+      "previous_hand_frames": 23
+    },
+    "044_001_001": {
+      "video_sha256": "b0854662c6c3af3cf99a4fb6b942d4f8b887625787007b3c6389ac2f4fad063d",
+      "previous_frames": 46,
+      "previous_hand_frames": 38
+    },
+    "044_004_001": {
+      "video_sha256": "638b827d0b4a7d167cc81b16e4468dbf86e1441e2d8e0eb9cc1d389b12c1706b",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "044_007_001": {
+      "video_sha256": "c2de07a5382ad7844a0dcf0f9af8271e46bfd01f933ff6ac2861452b5d70843c",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "044_008_001": {
+      "video_sha256": "65a34f872de3c52809c82f7f908252349999305231adf50905f08a9620d5aece",
+      "previous_frames": 31,
+      "previous_hand_frames": 0
+    },
+    "045_001_001": {
+      "video_sha256": "942b818551a897ededf996d3e501954b2ba9204f4f792cd6e75a2b9a873f8472",
+      "previous_frames": 46,
+      "previous_hand_frames": 40
+    },
+    "045_004_001": {
+      "video_sha256": "d359b4e2e295a49bc9fe6d23eed2f380dce68c1c893c62ca34fb342d2a9a253c",
+      "previous_frames": 38,
+      "previous_hand_frames": 20
+    },
+    "045_007_001": {
+      "video_sha256": "b7764620a3d284ab3de28989755b2e0c4ab4fd4410621241ad6e113aa40ed1a3",
+      "previous_frames": 38,
+      "previous_hand_frames": 30
+    },
+    "045_008_001": {
+      "video_sha256": "a2b829c95d26ab0567845c23dbe6b08efc318781cc89c292470e2d9e048ed833",
+      "previous_frames": 38,
+      "previous_hand_frames": 25
+    },
+    "046_001_001": {
+      "video_sha256": "64b89f729b2d9d4cae072563be8ab522df194ee0aeb34a80e74bcb3188158331",
+      "previous_frames": 46,
+      "previous_hand_frames": 46
+    },
+    "046_004_001": {
+      "video_sha256": "0a8f7701b892c9644413096eaf308a3a5e30f3c87c2c797cf8513b00da55ef93",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "046_007_001": {
+      "video_sha256": "b509fee4741326fffa440b0fe0073f0b8e962848cd2aa29dfa607e881d486945",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "046_008_001": {
+      "video_sha256": "280e0ecd959bb0cb1389aa1e87e624649546b38b1ef6580ece9e0d78c72ca557",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "047_001_001": {
+      "video_sha256": "0d20b80c3b2c93df32a2e195a05c5d752df241565326a0802d5cd0ee79b7dc16",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "047_004_001": {
+      "video_sha256": "342917f2a67878205852f9e103e0456048ba51c6c0824a1c2ec9eecdb1b5031e",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "047_007_001": {
+      "video_sha256": "304cddab00fffe504d58b580098fd8a750fe3f14009e2f8f0297955c06528363",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "047_008_001": {
+      "video_sha256": "65c2cd28e4901a05fc115e49246e185c8151f3c3d086b61603a2cad29f8ee22c",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "048_001_001": {
+      "video_sha256": "24924c22dd2e9654d5c4803baff2a31fe310bfdb36161b8436b47d4ccf69aabd",
+      "previous_frames": 38,
+      "previous_hand_frames": 32
+    },
+    "048_004_001": {
+      "video_sha256": "56207312343106e469d602446cdeae1d412452fd501636ec6d4b1faa6e07c2a2",
+      "previous_frames": 38,
+      "previous_hand_frames": 20
+    },
+    "048_007_001": {
+      "video_sha256": "12f923902b00bef14c767ef181016941e9322e707d940119bcd8b36d46b3e0ba",
+      "previous_frames": 31,
+      "previous_hand_frames": 29
+    },
+    "048_008_001": {
+      "video_sha256": "31aa4180df2004ed63976e0cd9d148012edbc697edcbba3f5d0e95e7f8bdde25",
+      "previous_frames": 38,
+      "previous_hand_frames": 30
+    },
+    "049_001_001": {
+      "video_sha256": "677b43886c532385dca466d2b76df6f24634676b85c7cf1775621bef200b4e6b",
+      "previous_frames": 38,
+      "previous_hand_frames": 38
+    },
+    "049_004_001": {
+      "video_sha256": "81ba1c603200e1ca27793413973c41074b515fe381f416fd886343512dc9a730",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "049_007_001": {
+      "video_sha256": "b972053a76df586744d9a10210305a9a922987adec7ef958f4878cfb807cfb8b",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "049_008_001": {
+      "video_sha256": "54f50573e3b8117a787e9b795a1d4995ee005a204399261d6601f6e14036217e",
+      "previous_frames": 38,
+      "previous_hand_frames": 38
+    },
+    "050_001_001": {
+      "video_sha256": "e0fa8025188ee8badc8e4efdafcf7caf2514ef0e7a8dee70f42b897a1cb004bb",
+      "previous_frames": 31,
+      "previous_hand_frames": 16
+    },
+    "050_004_001": {
+      "video_sha256": "b761137475251dbf4780de5ecc20b426e945178724a77be3216668fbaa18bd0a",
+      "previous_frames": 31,
+      "previous_hand_frames": 13
+    },
+    "050_007_001": {
+      "video_sha256": "e3656f165c195a694cc766f7266ac4b482ea20951c0d7cea924807e835419895",
+      "previous_frames": 23,
+      "previous_hand_frames": 9
+    },
+    "050_008_001": {
+      "video_sha256": "d446043775e6ca236caefbb679a7019ae0630c19c56028d96900a49b398c69cb",
+      "previous_frames": 31,
+      "previous_hand_frames": 25
+    },
+    "051_001_001": {
+      "video_sha256": "230170c9e3f766cfc186007d27a08bba02936d2ad2861324bb0f2fc3b87faf56",
+      "previous_frames": 38,
+      "previous_hand_frames": 38
+    },
+    "051_004_001": {
+      "video_sha256": "e2fdb8f0eb67a02c66c852dbb5126cd457add2e900d3a64ed6dab4e5c5e07816",
+      "previous_frames": 38,
+      "previous_hand_frames": 32
+    },
+    "051_007_001": {
+      "video_sha256": "ba088df9c59d29b844bdfe3cbbd4709702befa982e8191045b6086dffbf86bee",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "051_008_001": {
+      "video_sha256": "9cf9b0585d30766649cb7c15062da80727602aea209d142109eecc5f7e4b276b",
+      "previous_frames": 31,
+      "previous_hand_frames": 23
+    },
+    "052_001_001": {
+      "video_sha256": "773e00f3f482ee4830140f1840b80c224a7ad6482597000cc6eb494ce7d68eee",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "052_004_001": {
+      "video_sha256": "59817a351fd974781e94c2ad907e9eeefd10db6fb2ceeb86bf96330c7ef75ae0",
+      "previous_frames": 38,
+      "previous_hand_frames": 36
+    },
+    "052_007_001": {
+      "video_sha256": "09329a891141500f2d9274e0b2603002057d4568ba529dd0aff5a19e42dc0ffb",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "052_008_001": {
+      "video_sha256": "e17ca918a053cbc412ce3403e8d1f538fbc200d1b4590c2bbb5175bf877b7049",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "053_001_001": {
+      "video_sha256": "bc76364e332253053ebdbe0bd771679f907315e1497ff0f545ad4ff100eebc76",
+      "previous_frames": 31,
+      "previous_hand_frames": 29
+    },
+    "053_004_001": {
+      "video_sha256": "9a0229c37ab07315fdc54c3760c9f964a0aafdb6c750672e967444989d8f645d",
+      "previous_frames": 38,
+      "previous_hand_frames": 27
+    },
+    "053_007_001": {
+      "video_sha256": "22f82d622d82b1631aa974cf73a2edd965cf4f6c04e8c13ce92b847aee6d3877",
+      "previous_frames": 31,
+      "previous_hand_frames": 23
+    },
+    "053_008_001": {
+      "video_sha256": "5555c5721cda0a548c56f16c559e70749b9d4bd9979206c6387c5e17c65c803b",
+      "previous_frames": 31,
+      "previous_hand_frames": 13
+    },
+    "054_001_001": {
+      "video_sha256": "c50de85c6babcd14a481cbb7121df25a9a0310443bcfd17a5c5ddfa4515d54b8",
+      "previous_frames": 31,
+      "previous_hand_frames": 24
+    },
+    "054_004_001": {
+      "video_sha256": "3499d613e8d73b705b6c752d5c0f3d54893e6da225d4e2812c7f066ff6c6ae1d",
+      "previous_frames": 38,
+      "previous_hand_frames": 37
+    },
+    "054_007_001": {
+      "video_sha256": "5e65ab1866ed58aecb638933890cc95fa88cf5ccafc72462735a32d950314f3b",
+      "previous_frames": 23,
+      "previous_hand_frames": 13
+    },
+    "054_008_001": {
+      "video_sha256": "b8e739118d0e9cdd0e3386927828797b2a44db7708f7f050c96881301bfbe547",
+      "previous_frames": 31,
+      "previous_hand_frames": 17
+    },
+    "055_001_001": {
+      "video_sha256": "ab2e69a15412babe0adc9bae956b2b12e2505e94685b49e9d9ae55d724c6e497",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "055_004_001": {
+      "video_sha256": "a88e843eb85f3fb4c96afcf4f23afe3659b7bfc4d2114f8cc99b0ba5c8e0109f",
+      "previous_frames": 23,
+      "previous_hand_frames": 20
+    },
+    "055_007_001": {
+      "video_sha256": "fd84fb387a9b4160ac7b94e4045e331bc6ab75ca5f8d1d230b9c1b4c12496098",
+      "previous_frames": 23,
+      "previous_hand_frames": 23
+    },
+    "055_008_001": {
+      "video_sha256": "dff87f1ede042ac019c1168e7171ef5e349ef9ca60a119de5abe190ef4cc26b4",
+      "previous_frames": 23,
+      "previous_hand_frames": 21
+    },
+    "056_001_001": {
+      "video_sha256": "90f6b8d77c28fdad3cf6816127e84e8cd22385b731a2a20d1b5af10bdc5b5d77",
+      "previous_frames": 31,
+      "previous_hand_frames": 15
+    },
+    "056_004_001": {
+      "video_sha256": "e6b2ef9d10b5b57316a580d57bd93e0f869a856c001f2da68b656eaf954ae628",
+      "previous_frames": 38,
+      "previous_hand_frames": 32
+    },
+    "056_007_001": {
+      "video_sha256": "35a81578460cdff3fefb61554ab14767dfc96bdcdba0461008a27ed92fdb619a",
+      "previous_frames": 23,
+      "previous_hand_frames": 21
+    },
+    "056_008_001": {
+      "video_sha256": "dfc8c035048e603819cddc335ffe2deef68ce6c5a9b8869e9424fef3fc208d16",
+      "previous_frames": 23,
+      "previous_hand_frames": 18
+    },
+    "057_001_001": {
+      "video_sha256": "41e5c40677e27d4ef2f61304ad6eddbad186ba3d3eed5c623fd9faf27be13865",
+      "previous_frames": 31,
+      "previous_hand_frames": 25
+    },
+    "057_004_001": {
+      "video_sha256": "98050ebeca472d947dfeae3f725dbc5811041a2d2f8e946d124b4065e5085601",
+      "previous_frames": 38,
+      "previous_hand_frames": 38
+    },
+    "057_007_001": {
+      "video_sha256": "b642310b56d0ad19a916e9aa504fbf1e6a931bd9e90e214fad2e396eab62d280",
+      "previous_frames": 31,
+      "previous_hand_frames": 19
+    },
+    "057_008_001": {
+      "video_sha256": "aa4a4dc6da95271514d8af352e17ff378040890ff2ba889bab0f560538225227",
+      "previous_frames": 31,
+      "previous_hand_frames": 27
+    },
+    "058_001_001": {
+      "video_sha256": "4bd88adac2896547c064bcb17c959b87a7fa154587c789862ca270c6ed998a4f",
+      "previous_frames": 38,
+      "previous_hand_frames": 38
+    },
+    "058_004_001": {
+      "video_sha256": "0b46ab8ece23876e975a74c70c5a0874bd2a43df9b360cf5c3c5a02b0d783cf9",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "058_007_001": {
+      "video_sha256": "dfdb7e2f5ebf697fa166da9ad6968173b974e4ee2c4b0986e85d25531d59b2de",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "058_008_001": {
+      "video_sha256": "7d7da8e497f3eef529c3fe1483c79e5f16209c021a1bd728b6d27a6aa6c798fd",
+      "previous_frames": 23,
+      "previous_hand_frames": 23
+    },
+    "059_001_001": {
+      "video_sha256": "63341777fe5830d6220ae21b5a802357f3bbe1162c0aee33bd46fd6cf4387e7c",
+      "previous_frames": 31,
+      "previous_hand_frames": 29
+    },
+    "059_004_001": {
+      "video_sha256": "85bbba7ca355ec83499ee29a1c5f11c033e1cb648a90e6ecd48f39bfb474a1e5",
+      "previous_frames": 38,
+      "previous_hand_frames": 38
+    },
+    "059_007_001": {
+      "video_sha256": "dc6d70d6133fa0c90dfe01b333af80120fa44767bd1b0ae175b51e56002ee5c1",
+      "previous_frames": 23,
+      "previous_hand_frames": 23
+    },
+    "059_008_001": {
+      "video_sha256": "ff046d72084eb3cef3a127e31678f94afcf8e7a78a11dab388e6ca6506368328",
+      "previous_frames": 23,
+      "previous_hand_frames": 12
+    },
+    "060_001_001": {
+      "video_sha256": "ce76dd2a3811e393c812c5c170b570501ef370376ef7d07f4a4f76f8c2d19b65",
+      "previous_frames": 38,
+      "previous_hand_frames": 37
+    },
+    "060_004_001": {
+      "video_sha256": "96383236ce76b4c80b979e6cd6a5203f948ce34e4a496da4cd0c86a7656fcfb7",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "060_007_001": {
+      "video_sha256": "c3796f9790fbdcaa6c1e3681b1381f392e8dc3334441191181fb51743869f45b",
+      "previous_frames": 31,
+      "previous_hand_frames": 24
+    },
+    "060_008_001": {
+      "video_sha256": "7135ea66681cf5484b7acd0c4aea54808452144055b1a4731ee4cab5e12800d3",
+      "previous_frames": 31,
+      "previous_hand_frames": 10
+    },
+    "061_001_001": {
+      "video_sha256": "cc92bd9c14dce9915663217cf8fc2a37010477c362e9d058ec5a81809e5364a3",
+      "previous_frames": 38,
+      "previous_hand_frames": 31
+    },
+    "061_004_001": {
+      "video_sha256": "728e74a850ae6804e8ac91d00a6338380cf7a7d4e9fc613cdb7fcf08dfc38703",
+      "previous_frames": 31,
+      "previous_hand_frames": 27
+    },
+    "061_007_001": {
+      "video_sha256": "99f18597b06ede38625c7f3ee1035a39cce64ef7edbf9610be7a0913274ebc4b",
+      "previous_frames": 23,
+      "previous_hand_frames": 16
+    },
+    "061_008_001": {
+      "video_sha256": "ff3d8f7794ed17b8745c53469bb5d6a9c51d415a28c21cfd2ae1d97e0b234a3f",
+      "previous_frames": 31,
+      "previous_hand_frames": 13
+    },
+    "062_001_001": {
+      "video_sha256": "939a7fc11e9cca39db4b6d6e3bed635a004eff8fd9ccc407563350924ea5b559",
+      "previous_frames": 31,
+      "previous_hand_frames": 0
+    },
+    "062_004_001": {
+      "video_sha256": "8541e850ebc3fc8f211d8057047fd31f378cfc4b49d15b16f6da95b166f06fa8",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "062_007_001": {
+      "video_sha256": "98f75d5e7a7edf439258d1c2b879fd9ab8edc3b670a40be27090b69f34dd9cc0",
+      "previous_frames": 23,
+      "previous_hand_frames": 20
+    },
+    "062_008_001": {
+      "video_sha256": "b8162bf8e5936352333a1c836c147e8a5239bb7ac5bbd5fc71602e87c81e4855",
+      "previous_frames": 23,
+      "previous_hand_frames": 0
+    },
+    "063_001_001": {
+      "video_sha256": "5d1b948a3bb13de32d934cd521dd5cb300e0c20555d8b1c6218193067ddb0032",
+      "previous_frames": 31,
+      "previous_hand_frames": 30
+    },
+    "063_004_001": {
+      "video_sha256": "0fefcab076eb9c6d62f095c30d1691ee35b11a34446059fb0cce7f0b70dbd18e",
+      "previous_frames": 31,
+      "previous_hand_frames": 31
+    },
+    "063_007_001": {
+      "video_sha256": "dfb79814b66a3b27461aea0b407f27e1fd4ab31e99c46a733bccc048e76e32d4",
+      "previous_frames": 23,
+      "previous_hand_frames": 23
+    },
+    "063_008_001": {
+      "video_sha256": "b64aa287c2a42bf64bd4ecca7865f6e68b63bc4a9282dc16e3ef2b085dd3abb1",
+      "previous_frames": 31,
+      "previous_hand_frames": 18
+    },
+    "064_001_001": {
+      "video_sha256": "d214e79a358048742c2927a8b080514989fc64c1a31142ed7e18ab23d3a97234",
+      "previous_frames": 31,
+      "previous_hand_frames": 14
+    },
+    "064_004_001": {
+      "video_sha256": "4d440a92f43c5e3156bae5618ae8f1501c390ae4d12dd70ce8192dc25f64132d",
+      "previous_frames": 31,
+      "previous_hand_frames": 29
+    },
+    "064_007_001": {
+      "video_sha256": "68831599b70bc34c28c57327eff5e5688d8ac4ed0e39cc3b179ce02a60164e02",
+      "previous_frames": 23,
+      "previous_hand_frames": 23
+    },
+    "064_008_001": {
+      "video_sha256": "4158529ab69a8bc17b77fe80cca8c0d7cf147c3e8f96d79d14be0e0cda3ea60b",
+      "previous_frames": 23,
+      "previous_hand_frames": 23
+    }
+  }
+}
