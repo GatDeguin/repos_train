@@ -1,0 +1,32 @@
+name: T48 frozen language residual feasibility
+on:
+  push:
+    branches: [lsat-t48-residual-feasibility]
+    paths: ['tools/t48_residual_feasibility.py','.github/workflows/t48-feasibility.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: t48-feasibility
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v7
+        with:
+          name: t42-reference-audit
+          run-id: 47009060797
+          github-token: ${{ github.token }}
+          path: t42_frozen
+      - name: Install pinned CPU runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging sentencepiece==0.2.1 sacrebleu==2.5.1
+      - name: Measure exact feasibility bound
+        run: python tools/t48_residual_feasibility.py
