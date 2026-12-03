@@ -1,0 +1,291 @@
+{
+  "stage": "T57",
+  "date": "2026-12-03",
+  "source_revision": "3d96957e4931dede612558a0712c47e7f507357a",
+  "catalog_blob": "b7ef9905f84e76d57544efe4087f11b5d7980727",
+  "predeclared_amendment": "108ec6648683453cf494846504e92b52e12181d6",
+  "meta": [
+    {
+      "id": "001_001_001",
+      "n": 67,
+      "sha": "d3f125ada93e1f298f6baf6bb1749e3fa9c8e339",
+      "bytes": 120728,
+      "catalog_match": true
+    },
+    {
+      "id": "001_005_001",
+      "n": 45,
+      "sha": "d66d3a05042ffd4ef100778c647652409a06ce26",
+      "bytes": 81128,
+      "catalog_match": true
+    },
+    {
+      "id": "002_001_001",
+      "n": 65,
+      "sha": "66de508e81ced4d627ff8b0cdd8d4f8ebe1c1642",
+      "bytes": 117128,
+      "catalog_match": true
+    },
+    {
+      "id": "002_005_001",
+      "n": 82,
+      "sha": "390885acacc6866ca3b419fdf1fda8970e8fc57b",
+      "bytes": 147728,
+      "catalog_match": true
+    },
+    {
+      "id": "003_001_001",
+      "n": 61,
+      "sha": "08f4ecdce5a301555ca3b03ce9acdf850aa2b378",
+      "bytes": 109928,
+      "catalog_match": true
+    },
+    {
+      "id": "003_005_001",
+      "n": 71,
+      "sha": "af96ba25bb7e33289d753582e406b459c68e08fc",
+      "bytes": 127928,
+      "catalog_match": true
+    },
+    {
+      "id": "004_001_001",
+      "n": 53,
+      "sha": "6a18c7dbe76ab92966e3471cfdc14ccb89c568fd",
+      "bytes": 95528,
+      "catalog_match": true
+    },
+    {
+      "id": "004_005_001",
+      "n": 48,
+      "sha": "d6e5d8218c4975e7cc6b5b03940c6eee9a09c573",
+      "bytes": 86528,
+      "catalog_match": true
+    }
+  ],
+  "frames": 492,
+  "bytes": 886624,
+  "fit": 4,
+  "diagnostic": 4,
+  "signers": {
+    "fit": 1,
+    "diagnostic": 5
+  },
+  "controls": [
+    "original",
+    "static",
+    "reversed",
+    "shuffled",
+    "mask",
+    "empty"
+  ],
+  "results": {
+    "mean": {
+      "top1": [
+        3,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "top3": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "macroF1": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.1,
+        0.1
+      ],
+      "predictions": [
+        [
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "ranks": [
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    "temporal": {
+      "top1": [
+        3,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "top3": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "macroF1": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.1,
+        0.1
+      ],
+      "predictions": [
+        [
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "ranks": [
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          2,
+          4
+        ]
+      ]
+    }
+  },
+  "coverage": 1,
+  "ties": 0,
+  "top5": null,
+  "decision": "Acquisition and decoding real third-party poses via connector succeeded; no improvement over mean or temporal controls; no production or LSA-T comparison. Mask-only intervention not independently fitted. No novel signers, no DEV/TEST, no new Actions, no corpus published. Original 32-file script hit connector ceiling, no results available."
+}
