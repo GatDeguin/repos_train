@@ -1,0 +1,44 @@
+name: T42 monolingual Transformer reference
+on:
+  push:
+    branches: [lsat-t42-reference-transformer]
+    paths: ['tools/t42_reference.py','.github/workflows/t42-reference.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 38
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v7
+        with:
+          name: t41-third-seed-audit
+          run-id: 47000420051
+          github-token: ${{ github.token }}
+          path: t41_frozen
+      - uses: actions/download-artifact@v7
+        with:
+          name: t32-bottleneck-audit
+          run-id: 46969475795
+          github-token: ${{ github.token }}
+          path: t32_frozen
+      - name: Install pinned CPU runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging sentencepiece==0.2.1 sacrebleu==2.5.1
+      - name: Verify Transformer invariance and masking before source acquisition
+        run: python tools/t42_reference.py --smoke
+      - name: Train monolingual reference and matched controls; freeze before DEV
+        run: python tools/t42_reference.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: t42-reference-audit
+          path: audit_t42/
+          retention-days: 3
+          if-no-files-found: error
