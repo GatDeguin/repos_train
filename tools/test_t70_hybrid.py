@@ -51,5 +51,4 @@ def main():
     r={'scope':'synthetic fixture deliberately contains a context cue unavailable to the kinematic baseline; tests capacity, not linguistic or real-motion generalization','fit_examples':128,'holdout_examples':64,'results':results}
     print(json.dumps(r,indent=2))
 
-
 if __name__=='__main__':main()
