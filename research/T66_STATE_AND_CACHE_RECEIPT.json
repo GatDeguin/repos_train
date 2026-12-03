@@ -1,0 +1,108 @@
+{
+  "iteration": "T66",
+  "t64_audit_commit": "b8b56319055af2c1b62244c53079cb8641ccf7a8",
+  "t64_checks": 626,
+  "t64_exclusive_both_seeds": 0,
+  "t67": {
+    "run_id": 47140527632,
+    "jobs": [
+      {
+        "id": 144374440557,
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install pinned CPU research dependencies",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check code and smoke test",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run fixed-epoch FIT-only cross-recording feasibility",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Remove ephemeral research data",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ]
+  },
+  "glosl": {
+    "version": "0.1.0",
+    "pypi": "https://pypi.org/project/glosl/0.1.0/",
+    "wheel_sha256": "1a1d303c8fca5d0b3e18662d4dc4816b3aad6bf3cdcbc94e9aabb7728f748a50",
+    "publishing_commit": "5a37361cd438ba37818312454f17e8d56f75e13c",
+    "installed": false,
+    "reason": "Package download and source inspection failed in available environment. Documented interface only."
+  },
+  "private_cache": {
+    "bundle": "SLT_LSA_T66_cache_privada.zip",
+    "sha256": "f02fcee396d81ce6aac65e1f1fc66ce4cab4dcce3ab5315706de62740ed39771",
+    "module_sha256": "975ab1472da7623664005ba6636638b1e578be3fb45a3945013f039d65eaa295",
+    "tests_sha256": "e1faee9cff1e5a9123c8402e395af93518ec598c787a42b7715161ee5db81d34",
+    "tests_passed": 33,
+    "concurrent_requests": 8,
+    "fetches": 1,
+    "hits": 7,
+    "scope": "Synthetic byte fixtures on Linux; no real poses cached; Windows and durable authorized storage not verified; bundle delivered in conversation, no corpus export."
+  },
+  "decision": "Do not promote T64. Do not duplicate T67. Next audit T67, then test private cache against authenticated pinned corpus with a real decoder when authorized durable storage is available. No production/main/TEST change. No new semantic improvement."
+}
