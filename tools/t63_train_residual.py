@@ -61,7 +61,9 @@ def smoke():
         if arm=="motion_residual":
             x0=x.clone();x0[:,:,312:520]=0
             q,_=net(x0,valid);assert not q.any()
-    p.emit("T62_SMOKE",{"passed":True,"synthetic_only":True,"arms":ARMS})
+    counts=[sum(w.numel() for w in Residual(4,arm).parameters()) for arm in ARMS]
+    assert len(set(counts))==1 and p.parameter_count(4)==counts[0]
+    p.emit("T62_SMOKE",{"passed":True,"synthetic_only":True,"arms":ARMS,"trainer_parameter_count":counts[0]})
 
 p.plan=plan;p.smoke=smoke
 if __name__=="__main__":

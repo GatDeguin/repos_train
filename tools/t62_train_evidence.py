@@ -160,6 +160,10 @@ def smoke():
             o,oi=net(v,b);assert not o.any() and not oi["obs"].any()
     emit("T62_SMOKE",{"passed":True,"synthetic_only":True,"arms":ARMS})
 
+def parameter_count(vocab):
+    # Select an admitted arm from the current trainer, not a historical literal.
+    return sum(p.numel() for p in Evidence(vocab, ARMS[0]).parameters())
+
 def main():
     smoke();torch.use_deterministic_algorithms(True)
     pp=plan(DL.fetch(data.SOURCE["lsat"]["annotations"],24*1024*1024).body)
@@ -172,7 +176,7 @@ def main():
         z=text_embedding(y,idf,center);support=support&((z[::2]-z[1::2]).norm(dim=-1)>EPS)
         target[s]=(y,z,support)
         assert int(support.sum())>=({"fit":100,"cal":20,"holdout":20}[s]),s
-    emit("T62_SUPPORT",{"vocab_size":len(words),"supported_pairs":{s:int(v[2].sum()) for s,v in target.items()},"parameters":sum(p.numel() for p in Evidence(len(words),"units").parameters())})
+    emit("T62_SUPPORT",{"vocab_size":len(words),"supported_pairs":{s:int(v[2].sum()) for s,v in target.items()},"parameters":parameter_count(len(words))})
     fit=acquire(pp["fit"],"fit");cal=acquire(pp["cal"],"cal")
     models={};initial={}
     for arm in ARMS:
