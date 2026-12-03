@@ -1,0 +1,32 @@
+name: T46 frozen-language visual residual pilot
+on:
+  push:
+    branches: [lsat-t46-frozen-language-residual]
+    paths: ['tools/t46_residual.py','.github/workflows/t46-residual.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: t46-residual
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v7
+        with:
+          name: t42-reference-audit
+          run-id: 47009060797
+          github-token: ${{ github.token }}
+          path: t42_frozen
+      - name: Install pinned CPU runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging sentencepiece==0.2.1 sacrebleu==2.5.1
+      - name: Train and evaluate frozen-language residual
+        run: python tools/t46_residual.py
