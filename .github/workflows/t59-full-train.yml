@@ -1,0 +1,43 @@
+name: T59 full historical TRAIN cross-signer screening
+on:
+  push:
+    branches: [lsa64-t59-full-train-crosssigner]
+    paths: ['.github/workflows/t59-full-train.yml']
+permissions:
+  contents: read
+concurrency:
+  group: lsa64-t59-full-train-crosssigner
+  cancel-in-progress: false
+jobs:
+  screen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - run: python -m pip -q install --no-cache-dir numpy==2.3.5
+      - name: Software smoke before any download
+        run: |
+          python -m py_compile tools/t59_full_train.py
+          PYTHONPATH=tools python - <<'PY'
+          import numpy as np
+          import t59_full_train as t
+          a=np.random.default_rng(2).normal(size=(9,75,3))
+          for c in t.CONDITIONS:
+              f=t.features(a,"fixture",c)
+              assert all(np.isfinite(x).all() for x in f.values())
+          assert np.count_nonzero(t.features(a,"fixture","static")["dynamic"])==0
+          assert np.count_nonzero(t.features(a,"fixture","empty")["joint"])==0
+          x=np.arange(64*3,dtype=float).reshape(64,3)
+          m=t.fit(x,np.arange(1,65))
+          assert t.infer(x,m).shape==(64,64)
+          print("T59_SMOKE software only")
+          PY
+      - name: Acquire exact catalog blobs and screen four independently fitted modes
+        run: python tools/t59_full_train.py
+      # No artifact/cache uploads, no raw data, no external paid services.
