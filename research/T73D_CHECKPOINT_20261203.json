@@ -1,0 +1,54 @@
+{
+  "schema": "t73d-completed-private-checkpoint-v1",
+  "date": "2026-12-03",
+  "complete": true,
+  "source_code_commit": "264482c7c20c3484ec53b3404dd6a597ebec452a",
+  "archives": [
+    {
+      "file": "SLT_LSA_T73D_evidencia_20261203.zip",
+      "bytes": 12402049,
+      "sha256": "7cc1b6bc63f99f37ce978fff202d81ab7e4d14e7c0ef1cf08f4ad9b015df4395",
+      "verified_members": 61
+    },
+    {
+      "file": "SLT_LSA_T73D_poses_01_of_04.zip",
+      "bytes": 217583980,
+      "sha256": "889b311704ca3c4900dcb682716d02bcc16761586c0929a51264f41e6868594b",
+      "verified_members": 178
+    },
+    {
+      "file": "SLT_LSA_T73D_poses_02_of_04.zip",
+      "bytes": 199920106,
+      "sha256": "096b74493b9ed8288737d9afbdaf8082834a690200cd878d677c0c350ac851bc",
+      "verified_members": 178
+    },
+    {
+      "file": "SLT_LSA_T73D_poses_03_of_04.zip",
+      "bytes": 130974569,
+      "sha256": "712ddba1aa1221f20591218779dd1ebb58f0973661a9bb2bec4558d4bfdcca64",
+      "verified_members": 178
+    },
+    {
+      "file": "SLT_LSA_T73D_poses_04_of_04.zip",
+      "bytes": 174961816,
+      "sha256": "723cff5a8f24dec9e856c96bc3466c7eedf386417f96f1e6dabecab245052440",
+      "verified_members": 178
+    }
+  ],
+  "compressed_bytes": 735842520,
+  "successful_private_file_writes": 5,
+  "confirmed_file_identity_and_local_metadata": true,
+  "contains_new_models": 8,
+  "contains_source_parent_models": 2,
+  "contains_original_pose_clips": 352,
+  "raw_geometry_in_public_repository": false,
+  "restored_staging_manifest_exact": true,
+  "restored_staging_public_aggregate_exact": true,
+  "tests_tools_passed": 107,
+  "tests_existing_passed": 7,
+  "fit_only": true,
+  "blind_validation": false,
+  "semantic_evaluation": false,
+  "promotion": false,
+  "public_report": "research/T73D_RESULTADOS_20261203.md"
+}

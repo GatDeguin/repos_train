@@ -27,7 +27,7 @@ Official TRAIN only; exact 352 IDs / 24 recordings; original pose bytes remain p
 - [x] Acquire original FIT poses and replay the entire cache without network: 352 clips, 118,998 native frames, 352 offline hits, zero requests.
 - [x] Implement and test causal adaptation, execute the fixed budget, reload all saved checkpoints and recalculate diagnostics: 8 models, 4,579 FIT windows, six fixed epochs, exact reload parity.
 - [x] Independently review outputs and prepare code/aggregates for publication: all 114 engineering tests pass; the public report contains no private clip/recording IDs.
-- [ ] Persist the verified private evidence archive and all four original-pose shards; record completed delivery.
+- [x] Persist the verified private evidence archive and all four original-pose shards: five successful writes with confirmed file identities and local metadata; 735,842,520 compressed bytes total. See `research/T73D_CHECKPOINT_20261203.json`.
 
 ## Completed scientific result
 
