@@ -1,0 +1,46 @@
+name: T51 direct translation on frozen full FIT and historical CAL
+on:
+  push:
+    branches: [lsat-t51-direct-full-fit]
+    paths:
+      - tools/t51*.py
+      - tests/test_t51*.py
+      - .github/workflows/t51-direct.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: t51-direct-full-fit
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6, observed T50 run
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6, observed T50 run
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7, observed T50 run
+        with:
+          name: t41-third-seed-audit
+          run-id: 47000420051
+          github-token: ${{ github.token }}
+          path: t41_frozen
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7, observed T50 run
+        with:
+          name: t42-reference-audit
+          run-id: 47009060797
+          github-token: ${{ github.token }}
+          path: t42_frozen
+      - name: Install pinned CPU research runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging sentencepiece==0.2.1 sacrebleu==2.5.1 cryptography==50.0.0
+      - name: Validate features, short native clocks, and tokenizer/network contracts
+        run: |
+          python -m unittest discover -s tests -p 'test_t51*.py' -v
+          python tools/t51_direct_translation.py --smoke
+      - name: Train matched direct models, select on CAL, transfer private evidence
+        run: python tools/t51_direct_translation.py
+      # No upload-artifact or Actions cache: one ciphertext-only log envelope.
