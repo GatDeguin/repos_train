@@ -1,0 +1,43 @@
+name: T68 causal predictive visual pretraining
+on:
+  push:
+    branches: [lsat-t68-predictive-visual]
+    paths:
+      - .github/workflows/t68-predictive.yml
+      - tools/t68_*.py
+permissions:
+  contents: read
+concurrency:
+  group: t68-predictive-visual
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: 31ff88edb754003c1e7ff771e3f138b12c41b51d
+          path: causal
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Install pinned research CPU dependencies
+        run: |
+          python -m pip -q install --no-cache-dir torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip -q install --no-cache-dir numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Verify predictive encoder and pipeline
+        run: |
+          git rev-parse HEAD
+          git -C causal rev-parse HEAD
+          python -m py_compile tools/t68_core.py tools/t68_train_predictive.py
+          python tools/t68_train_predictive.py --smoke
+      - name: Quarantine previous evaluation intervals, train geometry-only then freeze caption probes
+        run: python tools/t68_train_predictive.py
+      - name: Remove ephemeral research directories
+        if: always()
+        run: rm -rf t60_local audit_t30
