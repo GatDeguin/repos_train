@@ -1,0 +1,44 @@
+{
+  "stage": "T67",
+  "parent": "6f7fbd07330a34322c22d70f8adec5eddb7ca7df",
+  "code_commit": "7a188037a3d9830d74174dc5dff9751873db0f99",
+  "workflow_commit": "180e324d15b22de5e47425d605ef9ae592923aa1",
+  "code_blob": "e0625678ab374f0fa2c92d291515e59d774fadc1",
+  "workflow_blob": "6914d45c1c0a0c05174e4629446d863d3fb03bbe",
+  "run_id": 47140527632,
+  "job_id": 144374440557,
+  "observed_status": "in_progress; pinned dependency installation; training not yet observed",
+  "scope": "T64 FIT only; pre-geometry recording-disjoint internal diagnostic, not globally blind, no prior CAL or holdout geometry and no official TEST; no promotion",
+  "reference": {
+    "T64_strict_transfer_both_seeds_exclusive": "0/24",
+    "T66_isolated": "530/640 vs 527/640 historical, not comparable to recurrence"
+  },
+  "local_fixture": {
+    "synthetic_only": true,
+    "local_clean_positive": 0.5986428260803223,
+    "local_clean_negatives": [
+      0,
+      0
+    ],
+    "global_clean_positive": 0.05882352590560913,
+    "global_clean_negatives": [
+      0,
+      0
+    ],
+    "local_adversarial_positive": 0.5986428260803223,
+    "local_adversarial_negatives": [
+      0.9442377090454102,
+      0.9442377090454102
+    ],
+    "global_adversarial_positive": 0.05882352590560913,
+    "global_adversarial_negatives": [
+      0.9411764144897461,
+      0.9411764144897461
+    ],
+    "padding_invariance": true,
+    "finite_empty_score": true,
+    "limitation": "Core score only tested locally; full module smoke and training pending in GitHub. Both scores can prefer irrelevant recurring backgrounds; multi-recording recurrence and negative controls necessary, not sufficient."
+  },
+  "decision": "No real metric yet; do not promote. Check run and cross-recording support before further experiment. If insufficient support, expand TRAIN metadata recurrence graph without using historical eval. If context dominates, require independent third-recording recurrence and counterexample negatives. No corpus/weights export. V6.2/main untouched.",
+  "zip_recovery": "Named historical ZIP not found in current library search; T64 run has no artifacts."
+}
