@@ -1,0 +1,131 @@
+{
+  "allowed_clips": 0,
+  "allowed_recordings": 0,
+  "audit_script_sha256": "a9823bdbf9d8d8a8e59da2c25ecfc2397cae1d38c3b4af1ea0fc4eb6a76a3c60",
+  "catalog_train": 6747,
+  "complete_for_conservative_denial": true,
+  "complete_global_history": false,
+  "date": "2026-12-03",
+  "decision": "Global conservative acquisition manifest remains empty. A separately declared lineage-specific historical FIT diagnostic is outside this policy's scope and does not become independent validation.",
+  "declaration_only_reserved_recordings": 1,
+  "eligible_train": 6046,
+  "model_trained": false,
+  "new_geometry_acquired": false,
+  "promotion": false,
+  "reason": "A verified subset of declared historical reservations already covers every official TRAIN recording. Additional unresolved history cannot create permitted rows.",
+  "reservation_union_recordings": 51,
+  "schema": "slt-lsa-reservation-set-cover-v2",
+  "scope": "Metadata-only replay under the global union of whole-recording historical CAL/holdout reservations. No poses, fitting, or semantic assessment.",
+  "selected_pair_reservation_recordings": 50,
+  "selector_sha256": "71a3efaecce01360a704c05af84b9a703dd045f007d019686a2f2b17946d8689",
+  "source_annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+  "source_execution": {
+    "T60": {
+      "acquired_clips": {
+        "cal": 72,
+        "fit": 640,
+        "holdout": 72
+      },
+      "commit": "a52a6711a57ea7a682dd52575449d0be5420b35b",
+      "job": 144271672917,
+      "run": 47111648250,
+      "run_url": "https://github.com/GatDeguin/repos_train/actions/runs/47111648250",
+      "script": "tools/t60_causal_alignment.py",
+      "script_sha256": "94c0922e1ab8aaf2c3e06a4faa5672a124a1fa90490bd554a58fe6711a9834b3",
+      "source_url": "https://github.com/GatDeguin/repos_train/blob/a52a6711a57ea7a682dd52575449d0be5420b35b/tools/t60_causal_alignment.py"
+    },
+    "T62": {
+      "acquired_clips": {
+        "cal": 72,
+        "fit": 480,
+        "holdout": 72
+      },
+      "commit": "e5512feb8c7440593852ed0c38b366dedf9f5353",
+      "job": 144304006056,
+      "run": 47120810833,
+      "run_url": "https://github.com/GatDeguin/repos_train/actions/runs/47120810833",
+      "script": "tools/t62_train_evidence.py",
+      "script_sha256": "c523ede2cb1d36ebda6dcce3e1caff5b88b5873d8336324733a587f747902783",
+      "source_url": "https://github.com/GatDeguin/repos_train/blob/e5512feb8c7440593852ed0c38b366dedf9f5353/tools/t62_train_evidence.py"
+    },
+    "T69": {
+      "commit": "d309f892c5048d082eeea8ffb9d92b0f746dd884",
+      "job": 144398397911,
+      "run": 47147202976,
+      "run_url": "https://github.com/GatDeguin/repos_train/actions/runs/47147202976",
+      "script": "tools/t69_contrast_census.py",
+      "script_sha256": "71a3efaecce01360a704c05af84b9a703dd045f007d019686a2f2b17946d8689",
+      "source_url": "https://github.com/GatDeguin/repos_train/blob/d309f892c5048d082eeea8ffb9d92b0f746dd884/tools/t69_contrast_census.py"
+    },
+    "T72": {
+      "commit": "0807ea920cd031befbdd76ae2cdcee4d6fb70f29",
+      "job": 144417900380,
+      "run": 47152615113,
+      "run_url": "https://github.com/GatDeguin/repos_train/actions/runs/47152615113",
+      "script": "tools/t72_partial_rank.py",
+      "script_sha256": "fe40a9182242d3eb07f46184a8264a1816de80da4052cab23876f12f5f78a13f",
+      "source_url": "https://github.com/GatDeguin/repos_train/blob/0807ea920cd031befbdd76ae2cdcee4d6fb70f29/tools/t72_partial_rank.py"
+    }
+  },
+  "source_revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+  "steps": [
+    {
+      "cumulative_reserved": 6,
+      "declared_reserve": 6,
+      "newly_excluded": 6,
+      "remaining_train_recordings": 45,
+      "stage": "T30"
+    },
+    {
+      "cumulative_reserved": 18,
+      "declared_reserve": 12,
+      "newly_excluded": 12,
+      "remaining_train_recordings": 33,
+      "stage": "T60"
+    },
+    {
+      "cumulative_reserved": 30,
+      "declared_reserve": 12,
+      "newly_excluded": 12,
+      "remaining_train_recordings": 21,
+      "stage": "T62"
+    },
+    {
+      "cumulative_reserved": 40,
+      "declared_reserve": 10,
+      "newly_excluded": 10,
+      "remaining_train_recordings": 11,
+      "stage": "T63"
+    },
+    {
+      "cumulative_reserved": 43,
+      "declared_reserve": 8,
+      "newly_excluded": 3,
+      "remaining_train_recordings": 8,
+      "stage": "T64"
+    },
+    {
+      "cumulative_reserved": 51,
+      "declared_reserve": 8,
+      "newly_excluded": 8,
+      "remaining_train_recordings": 0,
+      "stage": "T67"
+    },
+    {
+      "cumulative_reserved": 51,
+      "declared_reserve": 8,
+      "newly_excluded": 0,
+      "remaining_train_recordings": 0,
+      "stage": "T68"
+    }
+  ],
+  "train_recordings": 51,
+  "verified_plan_sha256": {
+    "T60": "c88c023f5fe740281bba0d071108fee0fb73f634741a4662bb93306212a38be7",
+    "T62": "a244bfa4ff09ac0dd543fb6129cbf50a7f32642b0dfbc22cd2cdd5dcb43b1886",
+    "T63": "c643f393c7680c2a2a4859b17db0a53bf772aedfd5f0aadd860f3fb7a3463a64",
+    "T64": "c3f07eb1461281250e1e6b8269a4c46ab68815b3394cbbe715f485c83733c8e1",
+    "T67": "f63e45f1948708d2f66df64ef48cef87daf1c7842ebc6112ea33fcc22111f065",
+    "T68": "d8d49aadb09f7b2dd774e69769115adca0582681d2145fe8cc8aed945acb5f0c"
+  }
+}

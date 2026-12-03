@@ -1,0 +1,65 @@
+{
+  "schema": "t73-lineage-fit-diagnostic-v1",
+  "scope": "historical_lineage_fit_diagnostic",
+  "revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+  "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+  "annotations_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+  "fit_only": true,
+  "historically_exposed": true,
+  "blind_validation": false,
+  "promotion": false,
+  "test_access": false,
+  "global_reservations_are_not_released": true,
+  "cohort_source_protocol_sha256": "b00097392e95f1b8d24522ad4dc8b35949f5f3f9d492c8d174bf8296ce208940",
+  "fit_ids_sha256": "120850b6a665a8b3282ee3e9c835ffd13cc3f2709c89df925056102ae13c6ffa",
+  "source_parent_protocol_sha256": "1fedb106a7ea9ce16ff1ca59afe3a49213dded972a31a4b3ba4875d6eb44d6f6",
+  "source_parent_frozen_sha256": "a20e4c7182953488f3fd77a3e9dc467359a80467b511f9571378bfe51baf5a48",
+  "source_parent_weights": {
+    "681203": {
+      "file": "cross_681203.safetensors",
+      "sha256": "5d33956a134375a3911f8418a34e35fee5f78bebeb7fc5144e96d5d17b70b6e7"
+    },
+    "681204": {
+      "file": "cross_681204.safetensors",
+      "sha256": "b32475f2305a279a096ea222d6fda7637aba1e4486a529b7c4527d54c32994bd"
+    }
+  },
+  "historical_roles_sha256": "c25cfb8df8f26123318c80b60e86776d0155c73f9ae5813e84e6d455b671b534",
+  "prior_source_receipts_sha256": "bc9a127675612b8ba40de25fe219913afd859958e0687b76f8e1b186470ccc10",
+  "source_receipts_archive_sha256": "f99e5f6a40e76cb5c9e1863b81f9c9c3140866b2f0e8e20269e56df4c04a01b3",
+  "epochs": 6,
+  "seeds": [
+    681203,
+    681204
+  ],
+  "arms": [
+    "frozen",
+    "adapter",
+    "scratch",
+    "nuisance"
+  ],
+  "sampling_hz": 16,
+  "context_frames": 16,
+  "horizons": [
+    1,
+    2,
+    4
+  ],
+  "window_stride": 8,
+  "max_windows_per_clip": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "loss": "smooth_l1_observed_only_beta_0.05",
+  "selection": "fixed final epoch; all scores are in-sample FIT diagnostics",
+  "counts": {
+    "clips": 352,
+    "recordings": 24,
+    "predeclared_source_sha256": 61
+  },
+  "manifest_sha256": "9f08a8a236a874a0a13d9e65547aeae315ce819798767a01fd54c1a86661de72",
+  "stage": "T73D_preregistered_before_fitting",
+  "code_sha256": "b2092f1fdc50b7559f6df51a862dc66484ee322bbf456565c296f3d149ae4697",
+  "date": "2026-12-03",
+  "raw_geometry_published": false
+}

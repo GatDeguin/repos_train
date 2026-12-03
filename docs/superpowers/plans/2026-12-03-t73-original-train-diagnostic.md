@@ -1,0 +1,29 @@
+# T73 Original TRAIN Diagnostic Implementation Plan
+
+> **For agentic workers:** Follow the frozen design and implement each task with independent review. Do not change the cohort after inspecting outcomes.
+
+**Goal:** Execute an original-pose, source-authenticated, FIT-only perceptual adaptation and preserve it reproducibly.
+
+**Architecture:** Keep conservative global denial separate from a lineage-specific development manifest. Reuse the T66 content-addressed cache and original GloSL decoder. A causal source encoder and new prediction heads learn only from the specified FIT data.
+
+**Tech Stack:** Python, NumPy, PyTorch 2.10 CPU, pose-format 0.15, safetensors.
+
+**Spec:** docs/superpowers/specs/2026-12-03-t73-original-train-diagnostic-design.md
+
+## Global Constraints
+Official TRAIN only; exact 352 IDs / 24 recordings; original pose bytes remain private; no evaluation-based checkpoint selection; six fixed epochs; all performance is in-sample diagnostic; no production promotion.
+
+## Review Focus
+- Metadata altered to relabel DEV/TEST as TRAIN must fail before acquisition.
+- Original source hashes, decoded clocks and missing-value masks must survive offline replay.
+- Loading another head or a target-exposed encoder must fail parent verification.
+- Future target values must not enter causal input or normalization.
+- Private identifiers and coordinates must not enter the public commit.
+
+## Tasks
+- [x] Replay historical roles and verify six plan hashes; freeze the empty conservative manifest.
+- [x] Implement the strict cache interface and rejection tests for metadata, reservations, source URLs and empty admission.
+- [x] Implement and freeze the separate lineage-specific diagnostic manifest with parent and cohort authentication.
+- [ ] Acquire original FIT poses and replay the entire cache without network.
+- [ ] Implement and test causal adaptation, execute the fixed budget, reload all saved checkpoints and recalculate diagnostics.
+- [ ] Independently review outputs, publish code/aggregates and persist private evidence plus original-pose shards.
