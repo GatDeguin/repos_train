@@ -1,0 +1,84 @@
+{
+  "stage": "T58 independent readback",
+  "catalog_blob": "4aca68834c65b1d3af953eaa575353e6ad5eca68",
+  "results_blob": "5d3f49822fd24818c849b705263e403a5df11745",
+  "checks": [
+    {
+      "id": "001_001_002",
+      "match": true
+    },
+    {
+      "id": "001_005_002",
+      "match": true
+    },
+    {
+      "id": "002_001_002",
+      "match": true
+    },
+    {
+      "id": "002_005_002",
+      "match": true
+    },
+    {
+      "id": "003_001_002",
+      "match": true
+    },
+    {
+      "id": "003_005_002",
+      "match": true
+    },
+    {
+      "id": "004_001_002",
+      "match": true
+    },
+    {
+      "id": "004_005_002",
+      "match": true
+    }
+  ],
+  "all_match": true,
+  "pooled_crossfit_descriptive_only": {
+    "mean": {
+      "original": 8,
+      "static": 7,
+      "reverse": 8,
+      "shuffle": 8,
+      "zero": 2,
+      "empty": 0
+    },
+    "bins": {
+      "original": 7,
+      "static": 6,
+      "reverse": 7,
+      "shuffle": 6,
+      "zero": 2,
+      "empty": 0
+    },
+    "shape": {
+      "original": 8,
+      "static": 7,
+      "reverse": 8,
+      "shuffle": 8,
+      "zero": 2,
+      "empty": 0
+    },
+    "dynamic": {
+      "original": 5,
+      "static": 2,
+      "reverse": 2,
+      "shuffle": 4,
+      "zero": 2,
+      "empty": 0
+    },
+    "nuisance": {
+      "original": 0,
+      "static": 0,
+      "reverse": 0,
+      "shuffle": 0,
+      "zero": 0,
+      "empty": 0
+    }
+  },
+  "denominator": 8,
+  "limitations": "Only two reused participants, crossfit directions not independent replications; dynamic 5/8 vs mean 8/8; no selection; source blob hash returned by connector agrees with catalog, not independently recomputed from bytes in connector evaluation; CLI recomputes SHA. Empty abstention is hard policy, not learned. No physical timestamp or hand identity certification."
+}
