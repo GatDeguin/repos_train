@@ -1,0 +1,48 @@
+{
+  "T51_files_modified": false,
+  "files": {
+    "README.md": {
+      "bytes": 7534,
+      "sha256": "c1073452fa400668035aef2769847e1a549b2ca9f40bde76f01c1ce9c9affd05"
+    },
+    "REVIEW_NOTES.md": {
+      "bytes": 2834,
+      "sha256": "7719dca0fa2b00c30e76bcac7a80bbb10a29bf2e0a34fdb0a9cef924202624a1"
+    },
+    "audit_completed_t52.py": {
+      "bytes": 40247,
+      "sha256": "e9d4837e23163e20479eefb71d509457b78d02e5c2471067b82df8c123257bc8"
+    },
+    "audit_t52_saved_decodes.py": {
+      "bytes": 5525,
+      "sha256": "aa4b9e99f8ae0b87eb22d0608d4160c60aa35cdfa7e8ca97be2fdbf0c9fb096e"
+    },
+    "audit_t52_training.py": {
+      "bytes": 43069,
+      "sha256": "4910012400a4ddc13e263a9fc5dec7f6df5692e9ee046d700b457fac742c245c"
+    },
+    "main_selftest.json": {
+      "bytes": 90,
+      "sha256": "eea567ae0cf4cbec4c1f514d53688b9c8705c6766f54b29f9c8143cb689eb0be"
+    },
+    "preparation_validation.json": {
+      "bytes": 989,
+      "sha256": "21bbf04650fd64a2e5f86c653ea07708c7cce597e4ed0c444c017af644356f83"
+    },
+    "test_audit_t52_training.py": {
+      "bytes": 23213,
+      "sha256": "7154cac176f55fa0c2f21bc0c7fe5595ee0797373bd42c067951d5fab8950b15"
+    },
+    "training_selftest.log": {
+      "bytes": 3949,
+      "sha256": "164987d75e0748a8a313535761ab23919b44e20eb81182c4a2a6bdc808276116"
+    }
+  },
+  "phase": "prepared before T52 predictions or weights were opened",
+  "prepared_at_utc": "2026-12-03T05:21:21.039626+00:00",
+  "producer_commit": "0362510b6bc07471b1bec4161e3aef3bb889c45d",
+  "relay_jobs_are_additional_training": false,
+  "training_job_expected": 144025057087,
+  "training_job_name_expected": "T52 research",
+  "workflow_run_expected": 47039823279
+}

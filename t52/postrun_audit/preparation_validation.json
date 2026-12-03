@@ -1,0 +1,26 @@
+{
+  "cross_review_material_findings_open": 0,
+  "main_selftest": {
+    "real_artifact_read": false,
+    "status": "self_test_pass",
+    "training_or_inference": false
+  },
+  "no_T52_predictions_or_weights_read": true,
+  "no_Torch_executed": true,
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "reviewed_source_hashes": {
+    "audit_completed_t52.py": "e9d4837e23163e20479eefb71d509457b78d02e5c2471067b82df8c123257bc8",
+    "audit_t52_saved_decodes.py": "aa4b9e99f8ae0b87eb22d0608d4160c60aa35cdfa7e8ca97be2fdbf0c9fb096e",
+    "audit_t52_training.py": "4910012400a4ddc13e263a9fc5dec7f6df5692e9ee046d700b457fac742c245c",
+    "test_audit_t52_training.py": "7154cac176f55fa0c2f21bc0c7fe5595ee0797373bd42c067951d5fab8950b15"
+  },
+  "scope": "preparation software contracts only; no T52 evidence opened",
+  "status": "PASS",
+  "training_tests": {
+    "count": 26,
+    "exit_code": 0,
+    "log_sha256": "164987d75e0748a8a313535761ab23919b44e20eb81182c4a2a6bdc808276116",
+    "seconds": 0.172
+  }
+}

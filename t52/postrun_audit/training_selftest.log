@@ -1,0 +1,31 @@
+test_all_visible_known_mask (test_audit_t52_training.EqualityTests.test_all_visible_known_mask) ... ok
+test_clock_reconstruction_and_annotation_duration_are_distinct (test_audit_t52_training.EqualityTests.test_clock_reconstruction_and_annotation_duration_are_distinct) ... ok
+test_corrupt_visibility_hash_clock_source_and_identity_rejected (test_audit_t52_training.EqualityTests.test_corrupt_visibility_hash_clock_source_and_identity_rejected) ... ok
+test_reused_mask_hash_cannot_claim_different_counts (test_audit_t52_training.EqualityTests.test_reused_mask_hash_cannot_claim_different_counts) ... ok
+test_ce_cannot_claim_contrast_term (test_audit_t52_training.HistoryTests.test_ce_cannot_claim_contrast_term) ... ok
+test_ce_contrast_and_earliest_exact_minimum (test_audit_t52_training.HistoryTests.test_ce_contrast_and_earliest_exact_minimum) ... ok
+test_late_tie_wrong_denominators_steps_missing_epoch_rejected (test_audit_t52_training.HistoryTests.test_late_tie_wrong_denominators_steps_missing_epoch_rejected) ... ok
+test_closer_global_donor_cannot_replace_available_local (test_audit_t52_training.PairPlanTests.test_closer_global_donor_cannot_replace_available_local) ... ok
+test_equal_distance_wrong_hash_winner_rejected (test_audit_t52_training.PairPlanTests.test_equal_distance_wrong_hash_winner_rejected) ... ok
+test_exact_plan_local_preference_global_fallback_and_ties (test_audit_t52_training.PairPlanTests.test_exact_plan_local_preference_global_fallback_and_ties) ... ok
+test_missing_field_order_reference_and_donor_metadata_corruptions (test_audit_t52_training.PairPlanTests.test_missing_field_order_reference_and_donor_metadata_corruptions) ... ok
+test_self_consistent_nonminimum_global_donor_rejected (test_audit_t52_training.PairPlanTests.test_self_consistent_nonminimum_global_donor_rejected) ... ok
+test_all_twelve_ranking_models_required (test_audit_t52_training.RankingTests.test_all_twelve_ranking_models_required) ... ok
+test_identical_geometry_requires_tie (test_audit_t52_training.RankingTests.test_identical_geometry_requires_tie) ... ok
+test_inclusive_tolerance_sign_half_credit_and_macro_anchor (test_audit_t52_training.RankingTests.test_inclusive_tolerance_sign_half_credit_and_macro_anchor) ... ok
+test_margins_outcomes_denominators_and_missing_rows_rejected (test_audit_t52_training.RankingTests.test_margins_outcomes_denominators_and_missing_rows_rejected) ... ok
+test_nuisance_all_ties_without_requiring_zero_margin (test_audit_t52_training.RankingTests.test_nuisance_all_ties_without_requiring_zero_margin) ... ok
+test_nuisance_non_tie_rejected (test_audit_t52_training.RankingTests.test_nuisance_non_tie_rejected) ... ok
+test_4150_indices_130_batches_12_epochs_1560_steps (test_audit_t52_training.ScheduleTests.test_4150_indices_130_batches_12_epochs_1560_steps) ... ok
+test_duplicate_membership_rejected (test_audit_t52_training.ScheduleTests.test_duplicate_membership_rejected) ... ok
+test_order_corruption_preserving_membership_rejected (test_audit_t52_training.ScheduleTests.test_order_corruption_preserving_membership_rejected) ... ok
+test_exact_architecture_and_one_ulp_difference (test_audit_t52_training.WeightsAndPrivacyTests.test_exact_architecture_and_one_ulp_difference) ... ok
+test_helper_hash_checked_before_execution (test_audit_t52_training.WeightsAndPrivacyTests.test_helper_hash_checked_before_execution) ... ok
+test_nonfinite_and_truncated_weights_rejected (test_audit_t52_training.WeightsAndPrivacyTests.test_nonfinite_and_truncated_weights_rejected) ... ok
+test_public_errors_do_not_echo_private_input_values (test_audit_t52_training.WeightsAndPrivacyTests.test_public_errors_do_not_echo_private_input_values) ... ok
+test_signed_zero_changes_hash_but_has_zero_numeric_distance (test_audit_t52_training.WeightsAndPrivacyTests.test_signed_zero_changes_hash_but_has_zero_numeric_distance) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.172s
+
+OK
