@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-03",
+  "scope": "historically exposed official TRAIN, retrospective by recording; no independent test or production promotion",
+  "parent": "dfa8245360149ee2818fd077ed9c6a11b1c651cc",
+  "source": {
+    "manifest_sha256": "9f08a8a236a874a0a13d9e65547aeae315ce819798767a01fd54c1a86661de72",
+    "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+    "verified_raw_objects": 352,
+    "recordings": 24,
+    "stable_sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb_sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+    "t74_sha256": "a294675d97a84e29a467de75b1018c4fa7e4e956d2ee3c0c7c7a00c5414063d2"
+  },
+  "t75": {
+    "code_sha256": "271a239bee1e12b40422b274cfb37e45be35482a07ea6e33456aa9f7119c5e05",
+    "split_sha256": "cff988d49f53f16e71445d530fe52df83ae359e6505148d002c1050d74f957a1",
+    "fit": 289,
+    "holdout": 63,
+    "recordings_fit": 18,
+    "recordings_holdout": 6,
+    "alpha": 100,
+    "features": 4281,
+    "wall_seconds": 6.1606188469999665,
+    "metrics_columns": [
+      "top1",
+      "top3",
+      "top5",
+      "within_recording_top1",
+      "within_recording_pair_auc"
+    ],
+    "metrics": {
+      "original": [
+        3,
+        4,
+        7,
+        9,
+        0.5586734693877551
+      ],
+      "static": [
+        2,
+        5,
+        8,
+        3,
+        0.4987244897959184
+      ],
+      "reverse": [
+        2,
+        5,
+        10,
+        10,
+        0.6173469387755102
+      ],
+      "shuffle": [
+        1,
+        8,
+        15,
+        9,
+        0.5229591836734694
+      ],
+      "zero": [
+        1,
+        3,
+        5,
+        6,
+        0.5051020408163265
+      ],
+      "empty": [
+        1,
+        3,
+        5,
+        6,
+        0.5
+      ],
+      "trained_nuisance": [
+        1,
+        3,
+        6,
+        6,
+        0.5459183673469388
+      ],
+      "text_prior": [
+        1,
+        3,
+        5,
+        6,
+        0.5
+      ]
+    }
+  },
+  "t75b": {
+    "code_sha256": "8a625a098626cd3e81c7c07c68d79e4e9c5a66addbd846dd235f141ca515df19",
+    "folds": 4,
+    "holdout_counts": [
+      93,
+      83,
+      82,
+      94
+    ],
+    "fit_counts": [
+      259,
+      269,
+      270,
+      258
+    ],
+    "pairs": 6068,
+    "seeds": [
+      753,
+      754
+    ],
+    "epochs": 16,
+    "models": 16,
+    "wall_seconds": 22.52662960500004,
+    "metrics_columns": [
+      "top1",
+      "top3",
+      "top5",
+      "within_recording_top1",
+      "within_recording_pair_auc"
+    ],
+    "metrics": {
+      "753": {
+        "original": [
+          7,
+          15,
+          24,
+          26,
+          0.507910349373764
+        ],
+        "static": [
+          4,
+          14,
+          23,
+          30,
+          0.49324324324324326
+        ],
+        "reverse": [
+          7,
+          16,
+          24,
+          26,
+          0.5095583388266315
+        ],
+        "shuffle": [
+          7,
+          14,
+          22,
+          28,
+          0.508569545154911
+        ],
+        "zero": [
+          5,
+          13,
+          20,
+          25,
+          0.505273566249176
+        ],
+        "empty": [
+          4,
+          12,
+          20,
+          24,
+          0.5
+        ],
+        "trained_nuisance": [
+          4,
+          13,
+          21,
+          25,
+          0.4995056031641397
+        ]
+      },
+      "754": {
+        "original": [
+          5,
+          18,
+          23,
+          29,
+          0.5120303230059328
+        ],
+        "static": [
+          7,
+          15,
+          20,
+          26,
+          0.4945616348055372
+        ],
+        "reverse": [
+          4,
+          16,
+          24,
+          31,
+          0.5117007251153592
+        ],
+        "shuffle": [
+          6,
+          15,
+          24,
+          31,
+          0.5100527356624918
+        ],
+        "zero": [
+          4,
+          12,
+          21,
+          24,
+          0.5024719841793013
+        ],
+        "empty": [
+          4,
+          12,
+          20,
+          24,
+          0.5
+        ],
+        "trained_nuisance": [
+          3,
+          13,
+          21,
+          24,
+          0.5024719841793013
+        ]
+      }
+    }
+  },
+  "artifact": {
+    "name": "SLT_LSA_T75_T75B_evidencia.zip",
+    "bytes": 16547,
+    "sha256": "28c8fb5860727942b5dc0c35095187bd52fa2dab3a3660341ae64cafdb6b2a6d",
+    "contains": "code, protocols, aggregates, logs, weight hashes; no corpus or weights",
+    "persistence": "conversation attachment only; no library persistence verified"
+  },
+  "limitations": [
+    "Text embeddings learned exclusively on each fit partition; retrieval candidates include holdout references for scoring only, not free translation.",
+    "Historical exposure, not a blind test; recordings not certified unique signers. T75B changed hypothesis after T75, uses same historical corpus; not head-to-head identical folds.",
+    "Uniform 64-frame full-clip sampling is offline, loses timing detail; local convolution is causal but pooling is not streaming.",
+    "Fixed binary decoder validated layout, counts, FPS, raw SHA256 and confidence, not independently cross-checked against pose_format in this environment.",
+    "Neither model is demonstrably superior to all temporal controls; no language accuracy improvement, no chrF/WER/BLEU or physical latency claim.",
+    "No stable/RGB caption retrieval comparison because isolated-sign class space is incompatible. No official DEV/TEST geometry read."
+  ],
+  "decision": "Preserve V6.2. Stop optimizing global caption retrieval on this historical panel; next test learned local recurrent segment alignment with a within-recording contrastive objective and explicit duration/mask nuisance, on an independently reserved corpus if available. No external run dispatched."
+}
