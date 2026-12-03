@@ -1,0 +1,68 @@
+name: T52 matched source contrast on frozen FIT and historical CAL
+on:
+  push:
+    branches: [lsat-t52-source-contrast]
+    paths:
+      - tools/t52*.py
+      - tests/test_t52*.py
+      - .github/workflows/t52-source-contrast.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: t52-source-contrast
+  cancel-in-progress: false
+jobs:
+  research:
+    name: T52 research
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # unchanged T51 pin
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # unchanged T51 pin
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # unchanged T51 pin
+        with:
+          name: t41-third-seed-audit
+          run-id: 47000420051
+          github-token: ${{ github.token }}
+          path: t41_frozen
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          name: t42-reference-audit
+          run-id: 47009060797
+          github-token: ${{ github.token }}
+          path: t42_frozen
+      - name: Install the unchanged pinned CPU research runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging sentencepiece==0.2.1 sacrebleu==2.5.1 cryptography==50.0.0
+      - name: Validate inherited contracts and actual PyTorch objective smoke
+        run: |
+          python -m unittest discover -s tests -p 'test_t51*.py' -v
+          python -m unittest discover -s tests -p 'test_t52*.py' -v
+          python tools/t52_source_contrast.py --smoke
+      - name: Acquire once, train twelve matched models, freeze, evaluate, encrypt
+        run: python tools/t52_source_contrast.py
+      # No upload-artifact or Actions cache. Coordinates stay in the transient runner.
+  relay:
+    name: T52 log relay ${{ matrix.part }}
+    needs: research
+    if: ${{ always() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Verify relay software contracts without network
+        run: python tools/t52_log_relay.py --selftest
+      - name: Copy one bounded shard of this completed producer log
+        env:
+          T52_RELAY_GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/t52_log_relay.py --part ${{ matrix.part }}
+      # Standard-library GET only; no corpus, model, key, decryption or storage upload.

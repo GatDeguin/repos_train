@@ -1,0 +1,42 @@
+{
+  "stage": "T52",
+  "status": "prepared_not_launched",
+  "branch": "lsat-t52-source-contrast",
+  "base_commit": "f6ac4f77c818da69fb68bcd699393ca5be1e84cb",
+  "base_tree": "a3397f5af64dc05275e4ad7a2bc24dc697c6ce29",
+  "prior_T51_producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+  "prior_T51_source_sha256": "9b0f510937d48eeafdca15301741bca24e38c6906359a52df5b78892b35d143f",
+  "prior_T51_features_sha256": "2787be1a790ad6708b0a2b9f7959120fd201af330feaa093b36940fe273790d7",
+  "fit": 4150,
+  "cal": 144,
+  "models": 12,
+  "parameters_per_model": 216144,
+  "seeds": [
+    511203,
+    511204
+  ],
+  "epochs": 12,
+  "envelope_max_log_bytes": 24000000,
+  "relay_source_max_bytes": 32000000,
+  "relay_shards": 8,
+  "local_validation": {
+    "unittest_passed": 28,
+    "python_syntax": "all parsed",
+    "torch_available": false,
+    "real_PyTorch_smoke_executed_locally": false,
+    "real_PyTorch_smoke_required_in_CI": true,
+    "no_corpus_training_or_new_acquisition": true
+  },
+  "files_sha256": {
+    ".github/workflows/t52-source-contrast.yml": "4175cd054ee139757dbb9edfea099caf0e6bbcce274675e5646cff2becf41cb5",
+    "research/T52_SOURCE_CONTRAST_PROTOCOL.md": "400a1fcc04f06724205bc492416a4af717d22414663775e7209f418ea65c9e5e",
+    "tests/test_t52_export.py": "c20ab4ef8cc4984b8b46cfa807d8b4876f96d3e473cf2f5e60d05bc763376818",
+    "tests/test_t52_freeze.py": "b027602017a6ce0c03f3eadf0d1acf5cf6f001ecb310f7935174a366e7474659",
+    "tests/test_t52_log_relay.py": "3dbfa59960320e44b5f40f4f2696172d10826b784f0af8384bd3f180c00337d1",
+    "tests/test_t52_pairs.py": "120e7e26f15514d2333541743a9e71fa252543d865812d307f45d8d47f7e7017",
+    "tools/t52_log_relay.py": "18059a90c57e4dd7f1a9cb7f36d33ce167c3bd4a25b19e959c15675b74fc7be7",
+    "tools/t52_pairs.py": "9f0a4e24659bc6913dbce1cbd6ed9037fc0b4d40dba616f3c551e4c91839faa4",
+    "tools/t52_private_envelope.py": "be95a33df2cffe0c3075d3fb25d25aebf87d41de46d661a2403eeb322c8bb929",
+    "tools/t52_source_contrast.py": "3247ce50f58848f9acd0a2e9a7577da675c37711f7b22ce303fd02b0d1e4b359"
+  }
+}
