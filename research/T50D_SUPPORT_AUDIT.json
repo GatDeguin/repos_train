@@ -1,0 +1,81 @@
+{
+  "schema": "T50D independent receipt support audit v1",
+  "source": {
+    "run": 47031100934,
+    "job": 143995877262,
+    "producer": "d9f11979c95280b668dda36ff0a34568ab46a8a7",
+    "reported_receipt_sha256": "3225ead5736e15031751f1fc024f4baa498dad4918cc5cd919ecf40157242825"
+  },
+  "checks_passed": 3507,
+  "total": {
+    "clips": 233,
+    "frames": 54420,
+    "source_bytes": 476112589,
+    "hand_any": 52346,
+    "both_hands": 41920,
+    "left_only": 2468,
+    "right_only": 7958,
+    "neither_hand": 2074,
+    "zero_hand_clips": 1,
+    "under_half_hand_clips": 6,
+    "under_90pct_hand_clips": 36,
+    "body_valid": 1780878,
+    "body_total": 1795860,
+    "face_valid": 25007580,
+    "face_total": 25468560
+  },
+  "by_recording": [
+    {
+      "clips": 4,
+      "frames": 1301,
+      "source_bytes": 11359940,
+      "hand_any": 1276,
+      "both_hands": 986,
+      "left_only": 51,
+      "right_only": 239,
+      "neither_hand": 25,
+      "zero_hand_clips": 0,
+      "under_half_hand_clips": 0,
+      "under_90pct_hand_clips": 0,
+      "body_valid": 42438,
+      "body_total": 42933,
+      "face_valid": 600444,
+      "face_total": 608868
+    },
+    {
+      "clips": 114,
+      "frames": 26274,
+      "source_bytes": 229888794,
+      "hand_any": 24636,
+      "both_hands": 19163,
+      "left_only": 1095,
+      "right_only": 4378,
+      "neither_hand": 1638,
+      "zero_hand_clips": 1,
+      "under_half_hand_clips": 5,
+      "under_90pct_hand_clips": 28,
+      "body_valid": 854436,
+      "body_total": 867042,
+      "face_valid": 11900772,
+      "face_total": 12296232
+    },
+    {
+      "clips": 115,
+      "frames": 26845,
+      "source_bytes": 234863855,
+      "hand_any": 26434,
+      "both_hands": 21771,
+      "left_only": 1322,
+      "right_only": 3341,
+      "neither_hand": 411,
+      "zero_hand_clips": 0,
+      "under_half_hand_clips": 1,
+      "under_90pct_hand_clips": 8,
+      "body_valid": 884004,
+      "body_total": 885885,
+      "face_valid": 12506364,
+      "face_total": 12563460
+    }
+  ],
+  "interpretation": "Derived from producer metadata; no array/source digest recomputation, no new inference, no quality exclusion. Hand support means any visible landmark in a slot, not verified hand identity or semantic adequacy. No source/array retention."
+}
