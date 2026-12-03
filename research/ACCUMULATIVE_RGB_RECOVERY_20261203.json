@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-03",
+  "stage": "accumulative recovery",
+  "scope": "Historical TRAIN and DEV; frozen V6.2 and earlier RGB candidate; no TEST arrays opened, no selection or new signer claim.",
+  "sources": {
+    "stable": {
+      "name": "LSA64_V6_2_Windows_UTF8.zip",
+      "sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3"
+    },
+    "candidate": {
+      "name": "LSA64_V6_2_experimento_RGB_128.zip",
+      "sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+      "weight_sha256": "afb5bece3daa1b20ce093af8862b227b8eba67e7da1fd91d59f0af3bac1e8045",
+      "stable_fusion_weight": 0.25
+    },
+    "cache": {
+      "name": "LSA64_V62_RGB_3200_privado.zip",
+      "sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+      "original": 2944,
+      "reextracted": 256,
+      "total": 3200,
+      "train": 1920,
+      "dev": 640,
+      "test": 640
+    }
+  },
+  "integrity": {
+    "all_stable_manifest_entries_verified": true,
+    "all_2560_train_dev_npz_hashes_verified": true,
+    "test_npz_opened": 0
+  },
+  "results": {
+    "n": 640,
+    "stable": {
+      "top1": 542,
+      "top3": 583,
+      "top5": 591,
+      "coverage": 599,
+      "macro_f1": 0.8590397266857629
+    },
+    "candidate": {
+      "top1": 558,
+      "top3": 584,
+      "top5": 590,
+      "coverage": 599,
+      "macro_f1": 0.8877685243508028
+    },
+    "paired": {
+      "both_correct": 530,
+      "candidate_only": 28,
+      "stable_only": 12,
+      "both_incorrect_or_abstain": 70
+    },
+    "signers": {
+      "7": [
+        281,
+        292
+      ],
+      "8": [
+        261,
+        266
+      ]
+    },
+    "repetitions_1_2": {
+      "n": 256,
+      "stable": 217,
+      "candidate": 225,
+      "prior_selection_exposed": true
+    },
+    "repetitions_3_5": {
+      "n": 384,
+      "stable": 325,
+      "candidate": 333,
+      "historical_not_blind": true
+    },
+    "reextracted_rep1": {
+      "n": 128,
+      "stable": 110,
+      "candidate": 114
+    },
+    "legacy_rep2": {
+      "n": 128,
+      "stable": 107,
+      "candidate": 111
+    },
+    "nuisance": {
+      "trained_on": 1920,
+      "alpha": 100,
+      "top1": 103,
+      "top3": 206,
+      "top5": 271,
+      "coverage": 640,
+      "features": "duration and masks only"
+    },
+    "static": {
+      "stable": 175,
+      "candidate": 161,
+      "n": 640,
+      "evidence": "stdout observed from interrupted full run; per-item reports not saved"
+    }
+  },
+  "runtime": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0",
+    "original_wall_seconds": 15.637621224000213,
+    "max_rss_kib": 613944
+  },
+  "evidence": {
+    "zip": "SLT_LSA_recuperacion_acumulativa_20261203.zip",
+    "sha256": "9f1a6ae1d87bc185b77270ede01bee7b93bbe41860b35539d5af303c7525c8a9",
+    "archive_verified": true,
+    "library_upload_status": "AccessDeny; do not claim persisted private archive; original source archives materialized from Library successfully"
+  },
+  "decision": "No promotion: historical DEV, one fewer top5 hit, no camera or semantic evaluation. Full RGB-derived coordinate cache recovered, no need to repeat extraction. Next use recovered cache for persistent corpus-scale visual training, preserve frozen candidate and stable; complete missing temporal controls without opening TEST."
+}
