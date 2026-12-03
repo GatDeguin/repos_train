@@ -1,0 +1,57 @@
+{
+  "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+  "base_commit": "f6ac4f77c818da69fb68bcd699393ca5be1e84cb",
+  "byte_projection_from_T50D": {
+    "count": 233,
+    "new_source_bytes_are_unobserved": true,
+    "observed_T50D_receipts_sha256": "3225ead5736e15031751f1fc024f4baa498dad4918cc5cd919ecf40157242825",
+    "source_bytes_equals": {
+      "header": 14213,
+      "per_frame": 8688
+    }
+  },
+  "catalog_sha256": "7c31b6ad5ee653caed1a221e26af16782eae6b4526ef6dfda1b2b1c285d53adc",
+  "dataset_revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+  "excluded_selection_file": "t52d_excluded_t51_selection.json",
+  "excluded_selection_sha256": "0f343b60014e4530c1cd0a82c30ef47f4954e6b11ef8c7821a9f3f7d2f6ba66d",
+  "expected_count": 612,
+  "expected_duration_strata": {
+    "1.3_to_20_seconds": 96,
+    "above_20_seconds": 510,
+    "below_1.3_seconds": 6
+  },
+  "expected_max_native_frames": 2695,
+  "expected_native_frames": 423585,
+  "expected_recordings": 43,
+  "historical_calibration_recordings": [
+    "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-23052021",
+    "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-24102021",
+    "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-25072021",
+    "noticias-en-lengua-de-senas-argentina-resumen-semanal-18042021",
+    "noticias-en-lsa-especial-aniversario-resumen-semanal-28112021",
+    "que-son-los-ecoladrillos-y-las-botellas-de-amor-episodio-7-en-lengua-de-senas-argentina-lsa"
+  ],
+  "limits": {
+    "address_space_bytes_linux": 2147483648,
+    "final_source_body_read_budget_bytes": 8000000000,
+    "max_attempts": 4,
+    "per_download_retry_window_seconds": 180,
+    "requests_per_second": 2,
+    "scheduling_seconds": 1200,
+    "socket_timeout_seconds": 45,
+    "source_bytes": 33554432,
+    "workers": 2
+  },
+  "manifest_file": "t52d_pending_fit_manifest.json",
+  "manifest_sha256": "498fa20d562e224e24e9449dfc0e029d13914428e1e7e6b74e202e113cd957fb",
+  "name": "T52D fixed remaining FIT source receipts only",
+  "new_signer_or_blind_bank_claim": false,
+  "quality_or_duration_filter": false,
+  "source_base": "https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/",
+  "source_helper_sha256": {
+    "lsat_pose_bridge.py": "02359c42dbc374d068d868ae0af9c412bb0625b0a7cf47b579d46c82c70a8228",
+    "t41_temporal_downloads.py": "18a91258a59c323d459eac32cfbee6ac54a283c5f3eed4de7a9863c6f78827bb",
+    "train_data.py": "567c8a4c23ee925a29240cbcaefac67a1d3b591535a70ff7f527497500bf1fbd"
+  },
+  "training_performed": false
+}

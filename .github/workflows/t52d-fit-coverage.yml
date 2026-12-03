@@ -1,0 +1,33 @@
+name: T52D fixed remaining FIT source coverage receipts
+on:
+  push:
+    branches: [lsat-t52d-fit-coverage]
+    paths:
+      - 'tools/t52d*.py'
+      - 'tools/t52d*.json'
+      - 'tools/test_t52d*.py'
+      - '.github/workflows/t52d-fit-coverage.yml'
+permissions:
+  contents: read
+concurrency:
+  group: lsat-t52d-fit-coverage
+  cancel-in-progress: false
+jobs:
+  receipts:
+    name: T52D receipts only
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Install unchanged decoder dependencies
+        run: python -m pip -q install --no-cache-dir numpy==2.3.5 pose-format==0.15.0
+      - name: Verify the fixed cohort and bounded software contracts
+        run: |
+          python -m unittest discover -s tools -p 'test_t52d*.py' -v
+          python tools/t52d_transport_recovery.py --dry-run
+      - name: Acquire exact FIT sources once and emit metadata receipts only
+        run: python tools/t52d_transport_recovery.py --out /tmp/t52d-audit --workers 2 --requests-per-second 2 --max-total-seconds 1200
+      # No artifact or cache upload. Per-source files and arrays are transient.
