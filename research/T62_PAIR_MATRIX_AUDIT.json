@@ -1,0 +1,5048 @@
+{
+  "stage": "T62 audit after completed run",
+  "scope": "real historical LSA-T weak caption association; no new inference, no free translation, no global blind test",
+  "run": 47120810833,
+  "job": 144304006056,
+  "producer": "e5512feb8c7440593852ed0c38b366dedf9f5353",
+  "log_characters": 676160,
+  "checks": 11311,
+  "reported_matrix_rows": 82,
+  "score_matrix_rows": 2592,
+  "cohorts": {
+    "cal": 36,
+    "fit": 240,
+    "holdout": 36
+  },
+  "recordings": {
+    "cal": 5,
+    "fit": 21,
+    "holdout": 6
+  },
+  "support": {
+    "parameters": 167713,
+    "supported_pairs": {
+      "cal": 36,
+      "fit": 240,
+      "holdout": 35
+    },
+    "vocab_size": 689
+  },
+  "comparisons": {
+    "context/621203": {
+      "original": 5,
+      "controls": {
+        "static": 6,
+        "reverse": 5,
+        "shuffle": 6,
+        "track_shuffle": 6,
+        "zero": 0
+      },
+      "nuisance": 4,
+      "hard": 5,
+      "uniform": 5,
+      "original_only_no_control_or_nuisance": 0,
+      "original_only_indices": [],
+      "hard_preserved_original": 5,
+      "paired": {
+        "static": {
+          "original_only": 0,
+          "control_only": 1,
+          "both": 5
+        },
+        "reverse": {
+          "original_only": 0,
+          "control_only": 0,
+          "both": 5
+        },
+        "shuffle": {
+          "original_only": 2,
+          "control_only": 3,
+          "both": 3
+        },
+        "track_shuffle": {
+          "original_only": 0,
+          "control_only": 1,
+          "both": 5
+        },
+        "zero": {
+          "original_only": 5,
+          "control_only": 0,
+          "both": 0
+        }
+      }
+    },
+    "context/621204": {
+      "original": 9,
+      "controls": {
+        "static": 8,
+        "reverse": 7,
+        "shuffle": 5,
+        "track_shuffle": 6,
+        "zero": 2
+      },
+      "nuisance": 5,
+      "hard": 9,
+      "uniform": 9,
+      "original_only_no_control_or_nuisance": 2,
+      "original_only_indices": [
+        29,
+        30
+      ],
+      "hard_preserved_original": 9,
+      "paired": {
+        "static": {
+          "original_only": 3,
+          "control_only": 2,
+          "both": 6
+        },
+        "reverse": {
+          "original_only": 3,
+          "control_only": 1,
+          "both": 6
+        },
+        "shuffle": {
+          "original_only": 6,
+          "control_only": 2,
+          "both": 3
+        },
+        "track_shuffle": {
+          "original_only": 3,
+          "control_only": 0,
+          "both": 6
+        },
+        "zero": {
+          "original_only": 9,
+          "control_only": 2,
+          "both": 0
+        }
+      }
+    },
+    "units/621203": {
+      "original": 2,
+      "controls": {
+        "static": 4,
+        "reverse": 5,
+        "shuffle": 3,
+        "track_shuffle": 4,
+        "zero": 2
+      },
+      "nuisance": 4,
+      "hard": 3,
+      "uniform": 0,
+      "original_only_no_control_or_nuisance": 0,
+      "original_only_indices": [],
+      "hard_preserved_original": 2,
+      "paired": {
+        "static": {
+          "original_only": 0,
+          "control_only": 2,
+          "both": 2
+        },
+        "reverse": {
+          "original_only": 0,
+          "control_only": 3,
+          "both": 2
+        },
+        "shuffle": {
+          "original_only": 0,
+          "control_only": 1,
+          "both": 2
+        },
+        "track_shuffle": {
+          "original_only": 0,
+          "control_only": 2,
+          "both": 2
+        },
+        "zero": {
+          "original_only": 1,
+          "control_only": 1,
+          "both": 1
+        }
+      }
+    },
+    "units/621204": {
+      "original": 6,
+      "controls": {
+        "static": 7,
+        "reverse": 9,
+        "shuffle": 9,
+        "track_shuffle": 6,
+        "zero": 2
+      },
+      "nuisance": 5,
+      "hard": 7,
+      "uniform": 0,
+      "original_only_no_control_or_nuisance": 0,
+      "original_only_indices": [],
+      "hard_preserved_original": 6,
+      "paired": {
+        "static": {
+          "original_only": 2,
+          "control_only": 3,
+          "both": 4
+        },
+        "reverse": {
+          "original_only": 0,
+          "control_only": 3,
+          "both": 6
+        },
+        "shuffle": {
+          "original_only": 1,
+          "control_only": 4,
+          "both": 5
+        },
+        "track_shuffle": {
+          "original_only": 1,
+          "control_only": 1,
+          "both": 5
+        },
+        "zero": {
+          "original_only": 5,
+          "control_only": 1,
+          "both": 1
+        }
+      }
+    },
+    "hist/621203": {
+      "original": 7,
+      "controls": {
+        "static": 6,
+        "reverse": 5,
+        "shuffle": 6,
+        "track_shuffle": 7,
+        "zero": 2
+      },
+      "nuisance": 4,
+      "hard": 3,
+      "uniform": 0,
+      "original_only_no_control_or_nuisance": 1,
+      "original_only_indices": [
+        9
+      ],
+      "hard_preserved_original": 3,
+      "paired": {
+        "static": {
+          "original_only": 3,
+          "control_only": 2,
+          "both": 4
+        },
+        "reverse": {
+          "original_only": 2,
+          "control_only": 0,
+          "both": 5
+        },
+        "shuffle": {
+          "original_only": 2,
+          "control_only": 1,
+          "both": 5
+        },
+        "track_shuffle": {
+          "original_only": 2,
+          "control_only": 2,
+          "both": 5
+        },
+        "zero": {
+          "original_only": 6,
+          "control_only": 1,
+          "both": 1
+        }
+      }
+    },
+    "hist/621204": {
+      "original": 4,
+      "controls": {
+        "static": 6,
+        "reverse": 4,
+        "shuffle": 4,
+        "track_shuffle": 5,
+        "zero": 1
+      },
+      "nuisance": 5,
+      "hard": 3,
+      "uniform": 0,
+      "original_only_no_control_or_nuisance": 0,
+      "original_only_indices": [],
+      "hard_preserved_original": 2,
+      "paired": {
+        "static": {
+          "original_only": 0,
+          "control_only": 2,
+          "both": 4
+        },
+        "reverse": {
+          "original_only": 1,
+          "control_only": 1,
+          "both": 3
+        },
+        "shuffle": {
+          "original_only": 1,
+          "control_only": 1,
+          "both": 3
+        },
+        "track_shuffle": {
+          "original_only": 0,
+          "control_only": 1,
+          "both": 4
+        },
+        "zero": {
+          "original_only": 4,
+          "control_only": 1,
+          "both": 0
+        }
+      }
+    },
+    "units_raw/621203": {
+      "original": 5,
+      "controls": {
+        "static": 3,
+        "reverse": 5,
+        "shuffle": 4,
+        "track_shuffle": 3,
+        "zero": 1
+      },
+      "nuisance": 4,
+      "hard": 3,
+      "uniform": 0,
+      "original_only_no_control_or_nuisance": 0,
+      "original_only_indices": [],
+      "hard_preserved_original": 3,
+      "paired": {
+        "static": {
+          "original_only": 2,
+          "control_only": 0,
+          "both": 3
+        },
+        "reverse": {
+          "original_only": 0,
+          "control_only": 0,
+          "both": 5
+        },
+        "shuffle": {
+          "original_only": 1,
+          "control_only": 0,
+          "both": 4
+        },
+        "track_shuffle": {
+          "original_only": 2,
+          "control_only": 0,
+          "both": 3
+        },
+        "zero": {
+          "original_only": 5,
+          "control_only": 1,
+          "both": 0
+        }
+      }
+    },
+    "units_raw/621204": {
+      "original": 5,
+      "controls": {
+        "static": 6,
+        "reverse": 6,
+        "shuffle": 6,
+        "track_shuffle": 6,
+        "zero": 0
+      },
+      "nuisance": 5,
+      "hard": 5,
+      "uniform": 0,
+      "original_only_no_control_or_nuisance": 0,
+      "original_only_indices": [],
+      "hard_preserved_original": 5,
+      "paired": {
+        "static": {
+          "original_only": 0,
+          "control_only": 1,
+          "both": 5
+        },
+        "reverse": {
+          "original_only": 0,
+          "control_only": 1,
+          "both": 5
+        },
+        "shuffle": {
+          "original_only": 1,
+          "control_only": 2,
+          "both": 4
+        },
+        "track_shuffle": {
+          "original_only": 0,
+          "control_only": 1,
+          "both": 5
+        },
+        "zero": {
+          "original_only": 5,
+          "control_only": 0,
+          "both": 0
+        }
+      }
+    }
+  },
+  "both": {
+    "context": {
+      "strict_both_seeds": 2,
+      "unique_control_gap_both_seeds": 0
+    },
+    "units": {
+      "strict_both_seeds": 1,
+      "unique_control_gap_both_seeds": 0
+    },
+    "hist": {
+      "strict_both_seeds": 3,
+      "unique_control_gap_both_seeds": 0
+    },
+    "units_raw": {
+      "strict_both_seeds": 2,
+      "unique_control_gap_both_seeds": 0
+    }
+  },
+  "summaries": {
+    "context/621203/original": {
+      "strict": 5,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 62.96031951904297,
+      "unit_local_entropy": 4.077990531921387,
+      "intervention": null
+    },
+    "context/621204/original": {
+      "strict": 9,
+      "assigned": 20,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.380157470703125,
+      "unit_local_entropy": 4.081979751586914,
+      "intervention": null
+    },
+    "context/621203/static": {
+      "strict": 6,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 62.49818801879883,
+      "unit_local_entropy": 4.0703229904174805,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1351951,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621204/static": {
+      "strict": 8,
+      "assigned": 19,
+      "ties": 0,
+      "wrong": 13,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 61.77639389038086,
+      "unit_local_entropy": 4.057655334472656,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1351951,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621203/reverse": {
+      "strict": 5,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.07817459106445,
+      "unit_local_entropy": 4.086911201477051,
+      "intervention": {
+        "changed_frames": 14374,
+        "changed_observations": 1341090,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621204/reverse": {
+      "strict": 7,
+      "assigned": 21,
+      "ties": 0,
+      "wrong": 11,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.404823303222656,
+      "unit_local_entropy": 4.090731620788574,
+      "intervention": {
+        "changed_frames": 14374,
+        "changed_observations": 1341090,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621203/shuffle": {
+      "strict": 6,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.35232925415039,
+      "unit_local_entropy": 4.113821506500244,
+      "intervention": {
+        "changed_frames": 14271,
+        "changed_observations": 1332832,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621204/shuffle": {
+      "strict": 5,
+      "assigned": 25,
+      "ties": 0,
+      "wrong": 7,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 62.95602798461914,
+      "unit_local_entropy": 4.108727931976318,
+      "intervention": {
+        "changed_frames": 14271,
+        "changed_observations": 1332832,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621203/track_shuffle": {
+      "strict": 6,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 62.915122985839844,
+      "unit_local_entropy": 4.08953332901001,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1344868,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621204/track_shuffle": {
+      "strict": 6,
+      "assigned": 21,
+      "ties": 0,
+      "wrong": 11,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.409236907958984,
+      "unit_local_entropy": 4.101502895355225,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1344868,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621203/zero": {
+      "strict": 0,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 59.27522659301758,
+      "unit_local_entropy": 4.072524547576904,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621204/zero": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 17,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 56.60981750488281,
+      "unit_local_entropy": 4.019931793212891,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "context/621203/uniform_units": {
+      "strict": 5,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "context/621204/uniform_units": {
+      "strict": 9,
+      "assigned": 20,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "context/621203/hard_units": {
+      "strict": 5,
+      "assigned": 20,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 6.983002185821533,
+      "unit_local_entropy": 0,
+      "intervention": null
+    },
+    "context/621204/hard_units": {
+      "strict": 9,
+      "assigned": 22,
+      "ties": 0,
+      "wrong": 10,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 13.580633163452148,
+      "unit_local_entropy": 0,
+      "intervention": null
+    },
+    "units/621203/original": {
+      "strict": 2,
+      "assigned": 20,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 61.69179153442383,
+      "unit_local_entropy": 3.984898328781128,
+      "intervention": null
+    },
+    "units/621204/original": {
+      "strict": 6,
+      "assigned": 21,
+      "ties": 0,
+      "wrong": 11,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 8.960551261901855,
+      "unit_local_entropy": 1.2957768440246582,
+      "intervention": null
+    },
+    "units/621203/static": {
+      "strict": 4,
+      "assigned": 17,
+      "ties": 0,
+      "wrong": 15,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 61.22951126098633,
+      "unit_local_entropy": 3.9818203449249268,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1351951,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621204/static": {
+      "strict": 7,
+      "assigned": 21,
+      "ties": 0,
+      "wrong": 11,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 8.166468620300293,
+      "unit_local_entropy": 1.1483074426651,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1351951,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621203/reverse": {
+      "strict": 5,
+      "assigned": 17,
+      "ties": 0,
+      "wrong": 15,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 62.027584075927734,
+      "unit_local_entropy": 4.005797863006592,
+      "intervention": {
+        "changed_frames": 14374,
+        "changed_observations": 1341090,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621204/reverse": {
+      "strict": 9,
+      "assigned": 23,
+      "ties": 0,
+      "wrong": 9,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 9.892478942871094,
+      "unit_local_entropy": 1.4213244915008545,
+      "intervention": {
+        "changed_frames": 14374,
+        "changed_observations": 1341090,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621203/shuffle": {
+      "strict": 3,
+      "assigned": 20,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 62.943599700927734,
+      "unit_local_entropy": 4.060251235961914,
+      "intervention": {
+        "changed_frames": 14271,
+        "changed_observations": 1332832,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621204/shuffle": {
+      "strict": 9,
+      "assigned": 23,
+      "ties": 0,
+      "wrong": 9,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 11.473955154418945,
+      "unit_local_entropy": 1.7591880559921265,
+      "intervention": {
+        "changed_frames": 14271,
+        "changed_observations": 1332832,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621203/track_shuffle": {
+      "strict": 4,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 62.179264068603516,
+      "unit_local_entropy": 4.023003101348877,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1344868,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621204/track_shuffle": {
+      "strict": 6,
+      "assigned": 21,
+      "ties": 0,
+      "wrong": 11,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 9.211085319519043,
+      "unit_local_entropy": 1.331072211265564,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1344868,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621203/zero": {
+      "strict": 2,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 56.703346252441406,
+      "unit_local_entropy": 3.957277536392212,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621204/zero": {
+      "strict": 2,
+      "assigned": 19,
+      "ties": 0,
+      "wrong": 13,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 5.394532680511475,
+      "unit_local_entropy": 1.279361605644226,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units/621203/uniform_units": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 32,
+      "wrong": 0,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "units/621204/uniform_units": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 32,
+      "wrong": 0,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "units/621203/hard_units": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 18,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 10.773750305175781,
+      "unit_local_entropy": 0,
+      "intervention": null
+    },
+    "units/621204/hard_units": {
+      "strict": 7,
+      "assigned": 19,
+      "ties": 0,
+      "wrong": 13,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 3.3752565383911133,
+      "unit_local_entropy": 0,
+      "intervention": null
+    },
+    "hist/621203/original": {
+      "strict": 7,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 36.753536224365234,
+      "unit_local_entropy": 2.7597525119781494,
+      "intervention": null
+    },
+    "hist/621204/original": {
+      "strict": 4,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 18,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 21.16385841369629,
+      "unit_local_entropy": 2.2098593711853027,
+      "intervention": null
+    },
+    "hist/621203/static": {
+      "strict": 6,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 36.16273498535156,
+      "unit_local_entropy": 2.747879981994629,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1351951,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621204/static": {
+      "strict": 6,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 17,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 18.969839096069336,
+      "unit_local_entropy": 2.078648090362549,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1351951,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621203/reverse": {
+      "strict": 5,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 37.22849655151367,
+      "unit_local_entropy": 2.7991151809692383,
+      "intervention": {
+        "changed_frames": 14374,
+        "changed_observations": 1341090,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621204/reverse": {
+      "strict": 4,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 21.161766052246094,
+      "unit_local_entropy": 2.2406351566314697,
+      "intervention": {
+        "changed_frames": 14374,
+        "changed_observations": 1341090,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621203/shuffle": {
+      "strict": 6,
+      "assigned": 19,
+      "ties": 0,
+      "wrong": 13,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 39.08447265625,
+      "unit_local_entropy": 2.990626096725464,
+      "intervention": {
+        "changed_frames": 14271,
+        "changed_observations": 1332832,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621204/shuffle": {
+      "strict": 4,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 18,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 23.272249221801758,
+      "unit_local_entropy": 2.397067070007324,
+      "intervention": {
+        "changed_frames": 14271,
+        "changed_observations": 1332832,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621203/track_shuffle": {
+      "strict": 7,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 38.944664001464844,
+      "unit_local_entropy": 2.855473756790161,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1344868,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621204/track_shuffle": {
+      "strict": 5,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 19.549575805664062,
+      "unit_local_entropy": 2.1259994506835938,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1344868,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621203/zero": {
+      "strict": 2,
+      "assigned": 12,
+      "ties": 0,
+      "wrong": 20,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 19.75046730041504,
+      "unit_local_entropy": 2.6902530193328857,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621204/zero": {
+      "strict": 1,
+      "assigned": 20,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 8.620719909667969,
+      "unit_local_entropy": 1.818644404411316,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "hist/621203/uniform_units": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 32,
+      "wrong": 0,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "hist/621204/uniform_units": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 32,
+      "wrong": 0,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "hist/621203/hard_units": {
+      "strict": 3,
+      "assigned": 19,
+      "ties": 1,
+      "wrong": 12,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 6.4066057205200195,
+      "unit_local_entropy": 0,
+      "intervention": null
+    },
+    "hist/621204/hard_units": {
+      "strict": 3,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 4.2248334884643555,
+      "unit_local_entropy": 0,
+      "intervention": null
+    },
+    "units_raw/621203/original": {
+      "strict": 5,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 17,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 16.502290725708008,
+      "unit_local_entropy": 1.8480112552642822,
+      "intervention": null
+    },
+    "units_raw/621204/original": {
+      "strict": 5,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 6.8910088539123535,
+      "unit_local_entropy": 0.8938693404197693,
+      "intervention": null
+    },
+    "units_raw/621203/static": {
+      "strict": 3,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 14.559985160827637,
+      "unit_local_entropy": 1.73969304561615,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1351951,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621204/static": {
+      "strict": 6,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 5.628233909606934,
+      "unit_local_entropy": 0.6897088885307312,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1351951,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621203/reverse": {
+      "strict": 5,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 16.290000915527344,
+      "unit_local_entropy": 1.8689340353012085,
+      "intervention": {
+        "changed_frames": 14374,
+        "changed_observations": 1341090,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621204/reverse": {
+      "strict": 6,
+      "assigned": 19,
+      "ties": 0,
+      "wrong": 13,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 7.048355579376221,
+      "unit_local_entropy": 0.9159078598022461,
+      "intervention": {
+        "changed_frames": 14374,
+        "changed_observations": 1341090,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621203/shuffle": {
+      "strict": 4,
+      "assigned": 16,
+      "ties": 0,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 19.007719039916992,
+      "unit_local_entropy": 2.099885940551758,
+      "intervention": {
+        "changed_frames": 14271,
+        "changed_observations": 1332832,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621204/shuffle": {
+      "strict": 6,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 8.52255916595459,
+      "unit_local_entropy": 1.1455028057098389,
+      "intervention": {
+        "changed_frames": 14271,
+        "changed_observations": 1332832,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621203/track_shuffle": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 18,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 15.9000825881958,
+      "unit_local_entropy": 1.8452489376068115,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1344868,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621204/track_shuffle": {
+      "strict": 6,
+      "assigned": 20,
+      "ties": 0,
+      "wrong": 12,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 5.936922550201416,
+      "unit_local_entropy": 0.7489665746688843,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1344868,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621203/zero": {
+      "strict": 1,
+      "assigned": 15,
+      "ties": 0,
+      "wrong": 17,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 22.828556060791016,
+      "unit_local_entropy": 2.855252742767334,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621204/zero": {
+      "strict": 0,
+      "assigned": 16,
+      "ties": 1,
+      "wrong": 15,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 2.273982524871826,
+      "unit_local_entropy": 0.5226922631263733,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "units_raw/621203/uniform_units": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 32,
+      "wrong": 0,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "units_raw/621204/uniform_units": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 32,
+      "wrong": 0,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "units_raw/621203/hard_units": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 1,
+      "wrong": 17,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 4.635300636291504,
+      "unit_local_entropy": 0,
+      "intervention": null
+    },
+    "units_raw/621204/hard_units": {
+      "strict": 5,
+      "assigned": 16,
+      "ties": 1,
+      "wrong": 15,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 3.1451475620269775,
+      "unit_local_entropy": 0,
+      "intervention": null
+    },
+    "nuisance/621203/original": {
+      "strict": 4,
+      "assigned": 17,
+      "ties": 0,
+      "wrong": 15,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 15.681675910949707,
+      "unit_local_entropy": 1.8117645978927612,
+      "intervention": null
+    },
+    "nuisance/621204/original": {
+      "strict": 5,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 18,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 14.210792541503906,
+      "unit_local_entropy": 1.95389723777771,
+      "intervention": null
+    },
+    "nuisance/621203/zero": {
+      "strict": 4,
+      "assigned": 17,
+      "ties": 0,
+      "wrong": 15,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 15.681675910949707,
+      "unit_local_entropy": 1.8117645978927612,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "nuisance/621204/zero": {
+      "strict": 5,
+      "assigned": 14,
+      "ties": 0,
+      "wrong": 18,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 14.210792541503906,
+      "unit_local_entropy": 1.95389723777771,
+      "intervention": {
+        "changed_frames": 14513,
+        "changed_observations": 1352001,
+        "feature_masks_clock_equal": true,
+        "native_frames": 14637,
+        "native_observations": 1352001
+      }
+    },
+    "nuisance/621203/uniform_units": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 32,
+      "wrong": 0,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "nuisance/621204/uniform_units": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 32,
+      "wrong": 0,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 63.999969482421875,
+      "unit_local_entropy": 4.1588826179504395,
+      "intervention": null
+    },
+    "nuisance/621203/hard_units": {
+      "strict": 3,
+      "assigned": 18,
+      "ties": 0,
+      "wrong": 14,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 5.7262749671936035,
+      "unit_local_entropy": 0,
+      "intervention": null
+    },
+    "nuisance/621204/hard_units": {
+      "strict": 4,
+      "assigned": 13,
+      "ties": 3,
+      "wrong": 16,
+      "admitted_pairs": 32,
+      "coverage": 0.9583333333333334,
+      "unit_effective_count": 3.1775660514831543,
+      "unit_local_entropy": 0,
+      "intervention": null
+    }
+  },
+  "by_recording": {
+    "context/621203/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "context/621204/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 4,
+        "assigned": 7,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 1,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "context/621203/static": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "context/621204/static": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 4,
+        "assigned": 7,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "context/621203/reverse": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "context/621204/reverse": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 3,
+        "assigned": 7,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "context/621203/shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 3,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "context/621204/shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 6,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 6,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 6,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "context/621203/track_shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "context/621204/track_shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 7,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "context/621203/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "context/621204/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "context/621203/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "context/621204/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 4,
+        "assigned": 7,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 1,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "context/621203/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "context/621204/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 4,
+        "assigned": 7,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units/621203/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units/621204/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 6,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "units/621203/static": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "units/621204/static": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "units/621203/reverse": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "units/621204/reverse": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 3,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 6,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 3,
+        "assigned": 6,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units/621203/shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units/621204/shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 4,
+        "assigned": 6,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 1,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "units/621203/track_shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units/621204/track_shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "units/621203/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 6,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "units/621204/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 6,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 6,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 1,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units/621203/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 2
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 4
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 5
+      }
+    },
+    "units/621204/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 2
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 4
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 5
+      }
+    },
+    "units/621203/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 1,
+        "ties": 0
+      }
+    },
+    "units/621204/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 6,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 3,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "hist/621203/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "hist/621204/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 3,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "hist/621203/static": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "hist/621204/static": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 4,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "hist/621203/reverse": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "hist/621204/reverse": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 3,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "hist/621203/shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 3,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "hist/621204/shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "hist/621203/track_shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 3,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "hist/621204/track_shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 3,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "hist/621203/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 1,
+        "ties": 0
+      }
+    },
+    "hist/621204/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 6,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "hist/621203/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 2
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 4
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 5
+      }
+    },
+    "hist/621204/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 2
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 4
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 5
+      }
+    },
+    "hist/621203/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 1
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "hist/621204/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 1,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units_raw/621203/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units_raw/621204/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units_raw/621203/static": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "units_raw/621204/static": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units_raw/621203/reverse": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 3,
+        "ties": 0
+      }
+    },
+    "units_raw/621204/reverse": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 3,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units_raw/621203/shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units_raw/621204/shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units_raw/621203/track_shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "units_raw/621204/track_shuffle": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 6,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "units_raw/621203/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 5,
+        "ties": 0
+      }
+    },
+    "units_raw/621204/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 1
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "units_raw/621203/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 2
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 4
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 5
+      }
+    },
+    "units_raw/621204/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 2
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 4
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 5
+      }
+    },
+    "units_raw/621203/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 1
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 4,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 6,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      }
+    },
+    "units_raw/621204/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 1
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "nuisance/621203/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 3,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "nuisance/621204/original": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 2,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "nuisance/621203/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 3,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "nuisance/621204/zero": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 2,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 2,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "nuisance/621203/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 2
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 4
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 5
+      }
+    },
+    "nuisance/621204/uniform_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 2
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 7
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 4
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 5
+      }
+    },
+    "nuisance/621203/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 3,
+        "ties": 0
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 5,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 4,
+        "ties": 0
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 0,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 2,
+        "assigned": 4,
+        "ties": 0
+      }
+    },
+    "nuisance/621204/hard_units": {
+      "25a46e57562923f0": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 1
+      },
+      "8307ad27a534ee18": {
+        "pairs": 2,
+        "supported": 2,
+        "admitted_pairs": 2,
+        "strict": 0,
+        "assigned": 1,
+        "ties": 1
+      },
+      "0dee5536b4ac9e95": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 2,
+        "assigned": 2,
+        "ties": 0
+      },
+      "862f6782b414a888": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 7,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 1
+      },
+      "5badfb16c55c1c02": {
+        "pairs": 7,
+        "supported": 7,
+        "admitted_pairs": 4,
+        "strict": 0,
+        "assigned": 2,
+        "ties": 0
+      },
+      "b527deeb6e8f3b1c": {
+        "pairs": 6,
+        "supported": 5,
+        "admitted_pairs": 5,
+        "strict": 1,
+        "assigned": 3,
+        "ties": 0
+      }
+    }
+  },
+  "decision": "No promotion; no robust semantic improvement. Original-only intersection is descriptive, not a new inferential test."
+}
