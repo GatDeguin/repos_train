@@ -1,0 +1,39 @@
+name: T50 FIT-only direct decoder learnability
+on:
+  push:
+    branches: [lsat-t50-fit-only-learnability]
+    paths:
+      - tools/t50*.py
+      - requests/t50_recipient_public.pem
+      - .github/workflows/t50-fit-probe.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: t50-fit-only-learnability
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v7
+        with:
+          name: t42-reference-audit
+          run-id: 47009060797
+          github-token: ${{ github.token }}
+          path: t42_frozen
+      - name: Install isolated CPU research dependencies
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging sentencepiece==0.2.1 sacrebleu==2.5.1 cryptography==50.0.0
+      - name: Validate actual network contracts
+        run: |
+          python -m unittest discover -s tests -p 'test_t50*.py'
+          python tools/t50_fit_probe.py --smoke
+      - name: Train six matched FIT-only models and export privately
+        run: python tools/t50_fit_probe.py
