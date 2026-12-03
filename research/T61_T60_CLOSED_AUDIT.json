@@ -1,0 +1,2645 @@
+{
+  "source_commit": "a52a6711a57ea7a682dd52575449d0be5420b35b",
+  "run_id": 47111648250,
+  "job_id": 144271672917,
+  "audit_checks": 260,
+  "acquired_clips": 784,
+  "native_frames": 192567,
+  "cal_epochs_with_nonzero_strict": 0,
+  "holdout_evaluations_with_nonzero_strict": 0,
+  "nonempty_evaluations": 22,
+  "unique_top1_caption_hit_counts": [
+    36
+  ],
+  "unique_top5_caption_hit_counts": [
+    124
+  ],
+  "max_abs_original_mean_joint_margin": 0.0000014614003021051758,
+  "original": [
+    {
+      "time": "2026-12-03T13:08:47.0087338Z",
+      "tag": "RESULT",
+      "assigned": 15,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.1045299500000283,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.27934463487731087,
+      "mean_joint_margin": 6.260040095185104e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:47.1016892Z",
+      "tag": "RESULT",
+      "assigned": 13,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.09286281699996835,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.27903815772798324,
+      "mean_joint_margin": 3.0697427177983627e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:53.1035353Z",
+      "tag": "RESULT",
+      "assigned": 16,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 5,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.10525165800004288,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.27928607993655735,
+      "mean_joint_margin": 9.522256050331634e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 12,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:53.2049153Z",
+      "tag": "RESULT",
+      "assigned": 15,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.10129019100008918,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.2791297833124797,
+      "mean_joint_margin": 0.0000014614003021051758,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 13,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:59.1052800Z",
+      "tag": "RESULT",
+      "assigned": 12,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.10301512500006993,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.2784344322151608,
+      "mean_joint_margin": 9.189049166025143e-8,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:59.2075748Z",
+      "tag": "RESULT",
+      "assigned": 9,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.10226440599990383,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.2792116006215413,
+      "mean_joint_margin": 5.681067705154419e-8,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 19,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    }
+  ],
+  "records": [
+    {
+      "time": "2026-12-03T13:03:27.2820682Z",
+      "tag": "SMOKE",
+      "passed": true,
+      "synthetic_only": true
+    },
+    {
+      "time": "2026-12-03T13:03:28.3254103Z",
+      "tag": "SMOKE",
+      "passed": true,
+      "synthetic_only": true
+    },
+    {
+      "time": "2026-12-03T13:03:29.6742648Z",
+      "tag": "PROTOCOL",
+      "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+      "cal_selection": "strict reciprocal count, then lower CAL loss, then earliest epoch",
+      "controls": "fixed original point masks and timestamp grid; static=per-track mean; reverse/shuffle permute observed values within each point track; zero clears coordinates; empty abstains",
+      "epochs": 6,
+      "hz": 16,
+      "modes": [
+        "relation",
+        "raw",
+        "nuisance"
+      ],
+      "numpy": "2.3.5",
+      "pairs": {
+        "cal": 36,
+        "fit": 320,
+        "holdout": 36
+      },
+      "plan_sha256": "c88c023f5fe740281bba0d071108fee0fb73f634741a4662bb93306212a38be7",
+      "recordings": {
+        "cal": 6,
+        "fit": 32,
+        "holdout": 6
+      },
+      "retired_recordings": 6,
+      "script_sha256": "94c0922e1ab8aaf2c3e06a4faa5672a124a1fa90490bd554a58fe6711a9834b3",
+      "seeds": [
+        601203,
+        601204
+      ],
+      "source_revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+      "split": "TRAIN only; recording groups disjoint within T60; earlier CAL groups reconstructed/excluded; not globally unseen",
+      "torch": "2.10.0+cpu",
+      "units": 64,
+      "width": 48
+    },
+    {
+      "time": "2026-12-03T13:06:09.9552591Z",
+      "tag": "RECEIPTS",
+      "clips": 640,
+      "manual_observations": 5509686,
+      "native_frames": 158654,
+      "receipt_sha256": "87b81bac05269d8864ec85b3b05b2336d954bbf9d53427c76651899d2d48716d",
+      "stage": "fit",
+      "transport": {
+        "cooldowns": 0,
+        "http_statuses": {},
+        "max_attempts": 5,
+        "per_download_retry_window_seconds": 300,
+        "request_attempts": 641,
+        "requests_per_second": 4,
+        "retries": 0,
+        "socket_timeout_seconds": 45,
+        "successful_downloads": 641,
+        "wait_seconds": 478.6474875130003
+      }
+    },
+    {
+      "time": "2026-12-03T13:06:27.8418399Z",
+      "tag": "RECEIPTS",
+      "clips": 72,
+      "manual_observations": 566391,
+      "native_frames": 16813,
+      "receipt_sha256": "2a3728164b81b8a68e947355a8ec7fc304057a73b5fb41cc2d838b2b339a43d5",
+      "stage": "cal",
+      "transport": {
+        "cooldowns": 0,
+        "http_statuses": {},
+        "max_attempts": 5,
+        "per_download_retry_window_seconds": 300,
+        "request_attempts": 713,
+        "requests_per_second": 4,
+        "retries": 0,
+        "socket_timeout_seconds": 45,
+        "successful_downloads": 713,
+        "wait_seconds": 533.2182096840008
+      }
+    },
+    {
+      "time": "2026-12-03T13:06:40.2284899Z",
+      "tag": "CAL",
+      "assigned": 19,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 1,
+      "loss": 0.3629042837354872,
+      "mean_joint_margin": 0.0000050628245844563935,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 2,
+      "top1_caption_token_hits": 27,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:06:42.6746215Z",
+      "tag": "CAL",
+      "assigned": 14,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 2,
+      "loss": 0.30123329824871486,
+      "mean_joint_margin": 0.0000015951486602716614,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 12,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:06:45.0718252Z",
+      "tag": "CAL",
+      "assigned": 13,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 3,
+      "loss": 0.2934419876999325,
+      "mean_joint_margin": 0.0000011454750392658752,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 13,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:06:47.4071620Z",
+      "tag": "CAL",
+      "assigned": 12,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 4,
+      "loss": 0.29265593489011127,
+      "mean_joint_margin": 0.000001034388901643979,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 14,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:06:49.7901655Z",
+      "tag": "CAL",
+      "assigned": 12,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 5,
+      "loss": 0.2922882040341695,
+      "mean_joint_margin": 0.0000010431330110804993,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 14,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:06:52.2190658Z",
+      "tag": "CAL",
+      "assigned": 12,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 6,
+      "loss": 0.292334387699763,
+      "mean_joint_margin": 0.0000010123993661181885,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:06:52.2220680Z",
+      "tag": "FROZEN",
+      "epoch": 5,
+      "initial_sha256": "43d0b8b5cbe905ddaf7664b4a3b2b77825b0214c16ef4f044575e3dde427dea0",
+      "mode": "relation",
+      "seed": 601203,
+      "weights_sha256": "72afd0fc45f4a72b358ccd4af51d6ae6cc55b50cdc27b57f9c4c58fe1b837607"
+    },
+    {
+      "time": "2026-12-03T13:06:54.7614527Z",
+      "tag": "CAL",
+      "assigned": 18,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 1,
+      "loss": 0.36677911546495223,
+      "mean_joint_margin": 0.0000038272960409813095,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 3,
+      "top1_caption_token_hits": 18,
+      "top5_caption_token_hits": 115
+    },
+    {
+      "time": "2026-12-03T13:06:57.2412401Z",
+      "tag": "CAL",
+      "assigned": 11,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 2,
+      "loss": 0.30089132653342354,
+      "mean_joint_margin": 6.75571072861203e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 108
+    },
+    {
+      "time": "2026-12-03T13:06:59.7864833Z",
+      "tag": "CAL",
+      "assigned": 10,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 3,
+      "loss": 0.29307076666090226,
+      "mean_joint_margin": 5.050872573519882e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 16,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:02.3193696Z",
+      "tag": "CAL",
+      "assigned": 8,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 4,
+      "loss": 0.2919541895389557,
+      "mean_joint_margin": 4.61884269498114e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 19,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:04.8489882Z",
+      "tag": "CAL",
+      "assigned": 9,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 5,
+      "loss": 0.2918933994240231,
+      "mean_joint_margin": 4.3627289869618835e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 18,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:07.4404251Z",
+      "tag": "CAL",
+      "assigned": 9,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 6,
+      "loss": 0.29204866621229386,
+      "mean_joint_margin": 4.5598588371831283e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 18,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:07.4414908Z",
+      "tag": "FROZEN",
+      "epoch": 5,
+      "initial_sha256": "cabbed8908b974103f9a65c4717018f98c88609875249ce191eb060f4c5e8761",
+      "mode": "relation",
+      "seed": 601204,
+      "weights_sha256": "3379aae8cf18b6c71aabb386518863e6b15a405fa6e97f0cab062fb0cee1f30c"
+    },
+    {
+      "time": "2026-12-03T13:07:19.6860710Z",
+      "tag": "CAL",
+      "assigned": 17,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 1,
+      "loss": 0.3653118809064229,
+      "mean_joint_margin": 0.00000470576605948736,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 3,
+      "top1_caption_token_hits": 27,
+      "top5_caption_token_hits": 119
+    },
+    {
+      "time": "2026-12-03T13:07:22.2112893Z",
+      "tag": "CAL",
+      "assigned": 15,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 2,
+      "loss": 0.3019356032212575,
+      "mean_joint_margin": 0.000001452087076359021,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 7,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:24.7194086Z",
+      "tag": "CAL",
+      "assigned": 15,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 3,
+      "loss": 0.2937466601530711,
+      "mean_joint_margin": 0.000001065174274117453,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 9,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:27.2077034Z",
+      "tag": "CAL",
+      "assigned": 14,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 4,
+      "loss": 0.2928375071949429,
+      "mean_joint_margin": 0.0000010088810995512176,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 10,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:29.6354421Z",
+      "tag": "CAL",
+      "assigned": 13,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 5,
+      "loss": 0.2923550307750702,
+      "mean_joint_margin": 0.0000010914066024270141,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 12,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:32.2335829Z",
+      "tag": "CAL",
+      "assigned": 13,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 6,
+      "loss": 0.2923762798309326,
+      "mean_joint_margin": 0.0000011229681149416137,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 12,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:32.2346195Z",
+      "tag": "FROZEN",
+      "epoch": 5,
+      "initial_sha256": "43d0b8b5cbe905ddaf7664b4a3b2b77825b0214c16ef4f044575e3dde427dea0",
+      "mode": "raw",
+      "seed": 601203,
+      "weights_sha256": "6ad08ecaa6d4485e98cb8a8551966a290f8d558b805ccf5a78ad9c78fd176a3f"
+    },
+    {
+      "time": "2026-12-03T13:07:34.8006159Z",
+      "tag": "CAL",
+      "assigned": 20,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 1,
+      "loss": 0.3737529085742103,
+      "mean_joint_margin": -8.530914783477783e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 0,
+      "top1_caption_token_hits": 18,
+      "top5_caption_token_hits": 106
+    },
+    {
+      "time": "2026-12-03T13:07:37.4050236Z",
+      "tag": "CAL",
+      "assigned": 19,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 2,
+      "loss": 0.30080438984764946,
+      "mean_joint_margin": -1.3250649999463349e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 2,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 108
+    },
+    {
+      "time": "2026-12-03T13:07:39.9991750Z",
+      "tag": "CAL",
+      "assigned": 15,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 3,
+      "loss": 0.2928525275654263,
+      "mean_joint_margin": -1.2505591939770966e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 7,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 115
+    },
+    {
+      "time": "2026-12-03T13:07:42.4874397Z",
+      "tag": "CAL",
+      "assigned": 14,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 4,
+      "loss": 0.29184769259558785,
+      "mean_joint_margin": -1.0001369332712784e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 10,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:44.8859368Z",
+      "tag": "CAL",
+      "assigned": 13,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 5,
+      "loss": 0.29177597496244645,
+      "mean_joint_margin": -9.799583011727009e-8,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 11,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:47.3403990Z",
+      "tag": "CAL",
+      "assigned": 15,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 6,
+      "loss": 0.2920827070871989,
+      "mean_joint_margin": -1.453380633620327e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 9,
+      "top1_caption_token_hits": 19,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:07:47.3413447Z",
+      "tag": "FROZEN",
+      "epoch": 5,
+      "initial_sha256": "cabbed8908b974103f9a65c4717018f98c88609875249ce191eb060f4c5e8761",
+      "mode": "raw",
+      "seed": 601204,
+      "weights_sha256": "78cc2c18b32a73ce26b652dccd99830b0a20a15d3ee6eab507ffb1a8c69d3b5b"
+    },
+    {
+      "time": "2026-12-03T13:07:59.0988133Z",
+      "tag": "CAL",
+      "assigned": 14,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 1,
+      "loss": 0.36842121018303764,
+      "mean_joint_margin": 0.0000017243437469005585,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 5,
+      "top1_caption_token_hits": 27,
+      "top5_caption_token_hits": 116
+    },
+    {
+      "time": "2026-12-03T13:08:01.6345166Z",
+      "tag": "CAL",
+      "assigned": 7,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 2,
+      "loss": 0.302208231555091,
+      "mean_joint_margin": 3.657510774246475e-7,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:04.1888564Z",
+      "tag": "CAL",
+      "assigned": 7,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 3,
+      "loss": 0.2940949930085076,
+      "mean_joint_margin": 3.1406267453348846e-7,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:06.9348387Z",
+      "tag": "CAL",
+      "assigned": 6,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 4,
+      "loss": 0.29269429047902423,
+      "mean_joint_margin": 3.1426964142156066e-7,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 18,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:09.4417551Z",
+      "tag": "CAL",
+      "assigned": 6,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 5,
+      "loss": 0.2922864490085178,
+      "mean_joint_margin": 2.9667796752619324e-7,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 20,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:12.0042545Z",
+      "tag": "CAL",
+      "assigned": 7,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 6,
+      "loss": 0.29217838247617084,
+      "mean_joint_margin": 3.1121695087676926e-7,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 18,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:12.0055334Z",
+      "tag": "FROZEN",
+      "epoch": 6,
+      "initial_sha256": "43d0b8b5cbe905ddaf7664b4a3b2b77825b0214c16ef4f044575e3dde427dea0",
+      "mode": "nuisance",
+      "seed": 601203,
+      "weights_sha256": "de74f35227d6928b0f4d1423a421294455352fd0f19036e475e669bda5aa23a4"
+    },
+    {
+      "time": "2026-12-03T13:08:14.7375691Z",
+      "tag": "CAL",
+      "assigned": 16,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 1,
+      "loss": 0.37019358078638714,
+      "mean_joint_margin": -0.0000014664708487543976,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 6,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:17.5775056Z",
+      "tag": "CAL",
+      "assigned": 8,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 2,
+      "loss": 0.3021649552716149,
+      "mean_joint_margin": -0.000001528403799966327,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 18,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:20.0802304Z",
+      "tag": "CAL",
+      "assigned": 6,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 3,
+      "loss": 0.29383427566952175,
+      "mean_joint_margin": -0.0000011210019010832184,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 21,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:22.6010033Z",
+      "tag": "CAL",
+      "assigned": 5,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 4,
+      "loss": 0.29208795891867745,
+      "mean_joint_margin": -8.973810281531769e-7,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 22,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:25.2689550Z",
+      "tag": "CAL",
+      "assigned": 6,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 5,
+      "loss": 0.29183472527398,
+      "mean_joint_margin": -7.50697722651239e-7,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 21,
+      "top1_caption_token_hits": 39,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:27.9514019Z",
+      "tag": "CAL",
+      "assigned": 6,
+      "clips": 72,
+      "coverage": 1,
+      "epoch": 6,
+      "loss": 0.2919963863160875,
+      "mean_joint_margin": -6.604111604247009e-7,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 22,
+      "top1_caption_token_hits": 18,
+      "top5_caption_token_hits": 122
+    },
+    {
+      "time": "2026-12-03T13:08:27.9524969Z",
+      "tag": "FROZEN",
+      "epoch": 5,
+      "initial_sha256": "cabbed8908b974103f9a65c4717018f98c88609875249ce191eb060f4c5e8761",
+      "mode": "nuisance",
+      "seed": 601204,
+      "weights_sha256": "33f8bfa7a2aa499e1c624bd2fa4691a511ff9e879119e68709f800034c26cdd2"
+    },
+    {
+      "time": "2026-12-03T13:08:27.9540020Z",
+      "tag": "ALL_FROZEN",
+      "holdout_geometry_opened": false,
+      "models": 6,
+      "official_test_opened": false
+    },
+    {
+      "time": "2026-12-03T13:08:45.9355418Z",
+      "tag": "RECEIPTS",
+      "clips": 72,
+      "manual_observations": 551250,
+      "native_frames": 17100,
+      "receipt_sha256": "47efab40333b641f4dd797140fedbd3ae7b6f2f598e3b82d23ff4488a6f50fd1",
+      "stage": "holdout",
+      "transport": {
+        "cooldowns": 0,
+        "http_statuses": {},
+        "max_attempts": 5,
+        "per_download_retry_window_seconds": 300,
+        "request_attempts": 785,
+        "requests_per_second": 4,
+        "retries": 0,
+        "socket_timeout_seconds": 45,
+        "successful_downloads": 785,
+        "wait_seconds": 585.6667970780003
+      }
+    },
+    {
+      "time": "2026-12-03T13:08:47.0087338Z",
+      "tag": "RESULT",
+      "assigned": 15,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.1045299500000283,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.27934463487731087,
+      "mean_joint_margin": 6.260040095185104e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:47.1016892Z",
+      "tag": "RESULT",
+      "assigned": 13,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.09286281699996835,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.27903815772798324,
+      "mean_joint_margin": 3.0697427177983627e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:48.2654156Z",
+      "tag": "RESULT",
+      "assigned": 15,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 5,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "static",
+      "coverage": 1,
+      "evaluation_seconds": 0.10403891199996451,
+      "geometry_intervention": {
+        "changed": 1606834,
+        "observations": 1606855
+      },
+      "loss": 0.27934373418490094,
+      "mean_joint_margin": 5.081399194750702e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 16,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:48.3693342Z",
+      "tag": "RESULT",
+      "assigned": 11,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "static",
+      "coverage": 1,
+      "evaluation_seconds": 0.10382643700006611,
+      "geometry_intervention": {
+        "changed": 1606834,
+        "observations": 1606855
+      },
+      "loss": 0.2790365649594201,
+      "mean_joint_margin": 3.604735638873535e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:49.4898225Z",
+      "tag": "RESULT",
+      "assigned": 12,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "reverse",
+      "coverage": 1,
+      "evaluation_seconds": 0.10438586899999791,
+      "geometry_intervention": {
+        "changed": 1603226,
+        "observations": 1606855
+      },
+      "loss": 0.27934438321325517,
+      "mean_joint_margin": 4.841842837777222e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 19,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:49.5927314Z",
+      "tag": "RESULT",
+      "assigned": 14,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "reverse",
+      "coverage": 1,
+      "evaluation_seconds": 0.10283630899994023,
+      "geometry_intervention": {
+        "changed": 1603226,
+        "observations": 1606855
+      },
+      "loss": 0.27903733981980217,
+      "mean_joint_margin": 4.048666255584976e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 13,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:50.7393753Z",
+      "tag": "RESULT",
+      "assigned": 16,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "shuffle",
+      "coverage": 1,
+      "evaluation_seconds": 0.10331488400004218,
+      "geometry_intervention": {
+        "changed": 1599623,
+        "observations": 1606855
+      },
+      "loss": 0.2793503867255317,
+      "mean_joint_margin": 4.5769331791234436e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 11,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:50.8408953Z",
+      "tag": "RESULT",
+      "assigned": 13,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "shuffle",
+      "coverage": 1,
+      "evaluation_seconds": 0.10141340200004834,
+      "geometry_intervention": {
+        "changed": 1599623,
+        "observations": 1606855
+      },
+      "loss": 0.27904339962535435,
+      "mean_joint_margin": 4.1645640180831833e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 10,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:51.9379652Z",
+      "tag": "RESULT",
+      "assigned": 13,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "zero",
+      "coverage": 1,
+      "evaluation_seconds": 0.10574693199998819,
+      "geometry_intervention": {
+        "changed": 1606855,
+        "observations": 1606855
+      },
+      "loss": 0.2793450918462541,
+      "mean_joint_margin": 0.0000012356581464700866,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 20,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:52.0395777Z",
+      "tag": "RESULT",
+      "assigned": 8,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "zero",
+      "coverage": 1,
+      "evaluation_seconds": 0.10152883799992196,
+      "geometry_intervention": {
+        "changed": 1606855,
+        "observations": 1606855
+      },
+      "loss": 0.27903889616330463,
+      "mean_joint_margin": 1.2205499899664574e-7,
+      "mode": "relation",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 21,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:52.0398370Z",
+      "tag": "RESULT",
+      "abstained": 72,
+      "assigned": 0,
+      "condition": "empty",
+      "coverage": 0,
+      "mode": "relation",
+      "no_forward": true,
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0
+    },
+    {
+      "time": "2026-12-03T13:08:52.0399790Z",
+      "tag": "RESULT",
+      "abstained": 72,
+      "assigned": 0,
+      "condition": "empty",
+      "coverage": 0,
+      "mode": "relation",
+      "no_forward": true,
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0
+    },
+    {
+      "time": "2026-12-03T13:08:53.1035353Z",
+      "tag": "RESULT",
+      "assigned": 16,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 5,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.10525165800004288,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.27928607993655735,
+      "mean_joint_margin": 9.522256050331634e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 12,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:53.2049153Z",
+      "tag": "RESULT",
+      "assigned": 15,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.10129019100008918,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.2791297833124797,
+      "mean_joint_margin": 0.0000014614003021051758,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 13,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:54.3511319Z",
+      "tag": "RESULT",
+      "assigned": 15,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 5,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "static",
+      "coverage": 1,
+      "evaluation_seconds": 0.10627752499999588,
+      "geometry_intervention": {
+        "changed": 1606834,
+        "observations": 1606855
+      },
+      "loss": 0.27928442425198025,
+      "mean_joint_margin": 9.986882787416107e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 13,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:54.4555586Z",
+      "tag": "RESULT",
+      "assigned": 15,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "static",
+      "coverage": 1,
+      "evaluation_seconds": 0.10436490500001128,
+      "geometry_intervention": {
+        "changed": 1606834,
+        "observations": 1606855
+      },
+      "loss": 0.27912818723254734,
+      "mean_joint_margin": 0.0000010174699127674103,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 10,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:55.5580599Z",
+      "tag": "RESULT",
+      "assigned": 16,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 5,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "reverse",
+      "coverage": 1,
+      "evaluation_seconds": 0.1030372669999906,
+      "geometry_intervention": {
+        "changed": 1603226,
+        "observations": 1606855
+      },
+      "loss": 0.27928560972213745,
+      "mean_joint_margin": 9.177149422612274e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 10,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:55.6585065Z",
+      "tag": "RESULT",
+      "assigned": 14,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "reverse",
+      "coverage": 1,
+      "evaluation_seconds": 0.10038291200010008,
+      "geometry_intervention": {
+        "changed": 1603226,
+        "observations": 1606855
+      },
+      "loss": 0.2791297568215264,
+      "mean_joint_margin": 7.657541232219955e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 10,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:56.7921704Z",
+      "tag": "RESULT",
+      "assigned": 17,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 5,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "shuffle",
+      "coverage": 1,
+      "evaluation_seconds": 0.10469501199997922,
+      "geometry_intervention": {
+        "changed": 1599623,
+        "observations": 1606855
+      },
+      "loss": 0.2792918516529931,
+      "mean_joint_margin": 0.0000013266172800285858,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 13,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:56.8943509Z",
+      "tag": "RESULT",
+      "assigned": 14,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "shuffle",
+      "coverage": 1,
+      "evaluation_seconds": 0.10208412400004363,
+      "geometry_intervention": {
+        "changed": 1599623,
+        "observations": 1606855
+      },
+      "loss": 0.2791365517510308,
+      "mean_joint_margin": 7.824144176993286e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 9,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:57.9842271Z",
+      "tag": "RESULT",
+      "assigned": 15,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "zero",
+      "coverage": 1,
+      "evaluation_seconds": 0.11151062499993714,
+      "geometry_intervention": {
+        "changed": 1606855,
+        "observations": 1606855
+      },
+      "loss": 0.2792856991291046,
+      "mean_joint_margin": 0.0000014221295714378357,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 16,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:58.0898243Z",
+      "tag": "RESULT",
+      "assigned": 11,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "zero",
+      "coverage": 1,
+      "evaluation_seconds": 0.10549337800000558,
+      "geometry_intervention": {
+        "changed": 1606855,
+        "observations": 1606855
+      },
+      "loss": 0.2791315019130707,
+      "mean_joint_margin": 2.0401138556280785e-7,
+      "mode": "raw",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 13,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:58.0901175Z",
+      "tag": "RESULT",
+      "abstained": 72,
+      "assigned": 0,
+      "condition": "empty",
+      "coverage": 0,
+      "mode": "raw",
+      "no_forward": true,
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0
+    },
+    {
+      "time": "2026-12-03T13:08:58.0902402Z",
+      "tag": "RESULT",
+      "abstained": 72,
+      "assigned": 0,
+      "condition": "empty",
+      "coverage": 0,
+      "mode": "raw",
+      "no_forward": true,
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0
+    },
+    {
+      "time": "2026-12-03T13:08:59.1052800Z",
+      "tag": "RESULT",
+      "assigned": 12,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 4,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.10301512500006993,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.2784344322151608,
+      "mean_joint_margin": 9.189049166025143e-8,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0,
+      "supported": 36,
+      "ties": 15,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:59.2075748Z",
+      "tag": "RESULT",
+      "assigned": 9,
+      "by_recording": {
+        "45f0ea8ff8b52b5a": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "5b28780157d7896f": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "913fbd9dbe51200d": {
+          "assigned": 0,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "9fae07cf1bd76f87": {
+          "assigned": 2,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "a8ae6fcf45dc83be": {
+          "assigned": 1,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        },
+        "bdda950732a96881": {
+          "assigned": 3,
+          "pairs": 6,
+          "strict": 0,
+          "supported": 6
+        }
+      },
+      "clips": 72,
+      "condition": "original",
+      "coverage": 1,
+      "evaluation_seconds": 0.10226440599990383,
+      "geometry_intervention": {
+        "changed": 0,
+        "observations": 1606855
+      },
+      "loss": 0.2792116006215413,
+      "mean_joint_margin": 5.681067705154419e-8,
+      "mode": "nuisance",
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0,
+      "supported": 36,
+      "ties": 19,
+      "top1_caption_token_hits": 36,
+      "top5_caption_token_hits": 124
+    },
+    {
+      "time": "2026-12-03T13:08:59.2078729Z",
+      "tag": "RESULT",
+      "abstained": 72,
+      "assigned": 0,
+      "condition": "empty",
+      "coverage": 0,
+      "mode": "nuisance",
+      "no_forward": true,
+      "pairs": 36,
+      "seed": 601203,
+      "strict": 0
+    },
+    {
+      "time": "2026-12-03T13:08:59.2079909Z",
+      "tag": "RESULT",
+      "abstained": 72,
+      "assigned": 0,
+      "condition": "empty",
+      "coverage": 0,
+      "mode": "nuisance",
+      "no_forward": true,
+      "pairs": 36,
+      "seed": 601204,
+      "strict": 0
+    },
+    {
+      "time": "2026-12-03T13:08:59.2080840Z",
+      "tag": "COMPLETE",
+      "models": 6,
+      "official_test_opened": false,
+      "promotion": false,
+      "scope": "weak caption association; not free translation; no corpus or weights exported"
+    }
+  ],
+  "interpretation": [
+    "No strict reciprocal pair was correct in any arm, seed, epoch or held-out condition; no semantic improvement.",
+    "Identical aggregate token hits are compatible with prior-driven outputs but do not prove identical per-clip predictions or latent collapse.",
+    "No per-example predictions, weights or corpus were exported; inability to run checkpoint ablations independently.",
+    "T61 independently proves a possible direct-context bypass in T55 architecture, not that T60 actually used it.",
+    "Holdout groups are separated only within T60; they are now development history and not a new independent test."
+  ],
+  "decision": "Do not promote. Retire T60 holdout from selection or confirmatory use; compare unit-only directed readout and direct context baseline, separating text prior from visual association with a new precommitted recording-group development split."
+}
