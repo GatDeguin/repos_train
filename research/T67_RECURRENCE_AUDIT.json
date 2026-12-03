@@ -1,0 +1,683 @@
+{
+  "stage": "T67 recurrence independent count audit",
+  "run": 47140527632,
+  "job": 144374440557,
+  "producer": "180e324d15b22de5e47425d605ef9ae592923aa1",
+  "checks": 209,
+  "flags": 1536,
+  "protocol": {
+    "fit_cues": 44,
+    "fit_cycles": 96,
+    "fit_pairs": 121,
+    "fit_recordings": 9,
+    "plan_sha256": "4545ff35b8cb88fbcb88caa872a25eb704bc276055372ba43dca0ee23406f8d6",
+    "scope": "T64 FIT only; within-experiment recording split, not blind historical test",
+    "source_sha256": "cdae046ddee52c12feb8780a7a8cfb4100acb22a43cdca73b5f74c6acb2aaa92",
+    "val_cues": 14,
+    "val_cycles": 32,
+    "val_pairs": 59,
+    "val_recordings": 4
+  },
+  "reports": {
+    "local/671203/original": {
+      "strict": 5,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.0028634481132030487,
+      "strict_indices": [
+        4,
+        11,
+        21,
+        22,
+        25
+      ]
+    },
+    "global/671203/original": {
+      "strict": 7,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.0002101212739944458,
+      "strict_indices": [
+        3,
+        4,
+        10,
+        18,
+        21,
+        22,
+        26
+      ]
+    },
+    "nuisance/671203/original": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.00008394569158554077,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671203/original": {
+      "strict": 6,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.00013410672545433044,
+      "strict_indices": [
+        3,
+        4,
+        9,
+        21,
+        22,
+        26
+      ]
+    },
+    "local/671204/original": {
+      "strict": 5,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0011554397642612457,
+      "strict_indices": [
+        3,
+        4,
+        11,
+        21,
+        22
+      ]
+    },
+    "global/671204/original": {
+      "strict": 7,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0003302842378616333,
+      "strict_indices": [
+        4,
+        7,
+        11,
+        18,
+        21,
+        22,
+        26
+      ]
+    },
+    "nuisance/671204/original": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0005077719688415527,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671204/original": {
+      "strict": 8,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.000776980072259903,
+      "strict_indices": [
+        3,
+        4,
+        9,
+        21,
+        22,
+        25,
+        26,
+        31
+      ]
+    },
+    "local/671203/static": {
+      "strict": 9,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.0059699490666389465,
+      "strict_indices": [
+        4,
+        7,
+        11,
+        18,
+        21,
+        22,
+        25,
+        26,
+        31
+      ]
+    },
+    "global/671203/static": {
+      "strict": 9,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.00012424588203430176,
+      "strict_indices": [
+        3,
+        4,
+        7,
+        10,
+        18,
+        21,
+        22,
+        25,
+        26
+      ]
+    },
+    "nuisance/671203/static": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.00008394569158554077,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671203/static": {
+      "strict": 7,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.0006021223962306976,
+      "strict_indices": [
+        3,
+        4,
+        18,
+        21,
+        22,
+        26,
+        31
+      ]
+    },
+    "local/671204/static": {
+      "strict": 8,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0031660273671150208,
+      "strict_indices": [
+        3,
+        4,
+        9,
+        11,
+        18,
+        21,
+        22,
+        31
+      ]
+    },
+    "global/671204/static": {
+      "strict": 7,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.00047402456402778625,
+      "strict_indices": [
+        4,
+        7,
+        11,
+        18,
+        22,
+        26,
+        31
+      ]
+    },
+    "nuisance/671204/static": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0005077719688415527,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671204/static": {
+      "strict": 8,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.0013925842940807343,
+      "strict_indices": [
+        3,
+        4,
+        7,
+        9,
+        18,
+        22,
+        25,
+        31
+      ]
+    },
+    "local/671203/reverse": {
+      "strict": 4,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.002883683890104294,
+      "strict_indices": [
+        4,
+        11,
+        21,
+        22
+      ]
+    },
+    "global/671203/reverse": {
+      "strict": 6,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.00024368241429328918,
+      "strict_indices": [
+        3,
+        4,
+        10,
+        21,
+        22,
+        26
+      ]
+    },
+    "nuisance/671203/reverse": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.00008394569158554077,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671203/reverse": {
+      "strict": 6,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.00007995963096618652,
+      "strict_indices": [
+        3,
+        4,
+        21,
+        22,
+        26,
+        31
+      ]
+    },
+    "local/671204/reverse": {
+      "strict": 4,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.004346076399087906,
+      "strict_indices": [
+        3,
+        4,
+        11,
+        21
+      ]
+    },
+    "global/671204/reverse": {
+      "strict": 8,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0005428921431303024,
+      "strict_indices": [
+        4,
+        7,
+        11,
+        18,
+        21,
+        22,
+        26,
+        31
+      ]
+    },
+    "nuisance/671204/reverse": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0005077719688415527,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671204/reverse": {
+      "strict": 7,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.0008276775479316711,
+      "strict_indices": [
+        3,
+        4,
+        9,
+        21,
+        22,
+        25,
+        26
+      ]
+    },
+    "local/671203/shuffle": {
+      "strict": 7,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.005890998989343643,
+      "strict_indices": [
+        3,
+        4,
+        11,
+        18,
+        21,
+        22,
+        25
+      ]
+    },
+    "global/671203/shuffle": {
+      "strict": 8,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.00020659714937210083,
+      "strict_indices": [
+        3,
+        4,
+        7,
+        10,
+        18,
+        21,
+        22,
+        26
+      ]
+    },
+    "nuisance/671203/shuffle": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.00008394569158554077,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671203/shuffle": {
+      "strict": 7,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.0003877468407154083,
+      "strict_indices": [
+        3,
+        4,
+        18,
+        19,
+        22,
+        26,
+        31
+      ]
+    },
+    "local/671204/shuffle": {
+      "strict": 5,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0018786974251270294,
+      "strict_indices": [
+        3,
+        4,
+        11,
+        21,
+        22
+      ]
+    },
+    "global/671204/shuffle": {
+      "strict": 7,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0004883166402578354,
+      "strict_indices": [
+        4,
+        7,
+        11,
+        18,
+        21,
+        22,
+        26
+      ]
+    },
+    "nuisance/671204/shuffle": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0005077719688415527,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671204/shuffle": {
+      "strict": 7,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0.0012387894093990326,
+      "strict_indices": [
+        3,
+        4,
+        7,
+        9,
+        22,
+        25,
+        31
+      ]
+    },
+    "local/671203/zero": {
+      "strict": 0,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0,
+      "strict_indices": []
+    },
+    "global/671203/zero": {
+      "strict": 0,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0,
+      "strict_indices": []
+    },
+    "nuisance/671203/zero": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.00008394569158554077,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671203/zero": {
+      "strict": 0,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0,
+      "strict_indices": []
+    },
+    "local/671204/zero": {
+      "strict": 0,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0,
+      "strict_indices": []
+    },
+    "global/671204/zero": {
+      "strict": 0,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0,
+      "strict_indices": []
+    },
+    "nuisance/671204/zero": {
+      "strict": 2,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": -0.0005077719688415527,
+      "strict_indices": [
+        4,
+        21
+      ]
+    },
+    "shuffled/671204/zero": {
+      "strict": 0,
+      "admitted": 16,
+      "planned": 32,
+      "mean_margin": 0,
+      "strict_indices": []
+    },
+    "local/671203/empty": {
+      "strict": 0,
+      "admitted": 0,
+      "planned": 32,
+      "strict_indices": []
+    },
+    "global/671203/empty": {
+      "strict": 0,
+      "admitted": 0,
+      "planned": 32,
+      "strict_indices": []
+    },
+    "nuisance/671203/empty": {
+      "strict": 0,
+      "admitted": 0,
+      "planned": 32,
+      "strict_indices": []
+    },
+    "shuffled/671203/empty": {
+      "strict": 0,
+      "admitted": 0,
+      "planned": 32,
+      "strict_indices": []
+    },
+    "local/671204/empty": {
+      "strict": 0,
+      "admitted": 0,
+      "planned": 32,
+      "strict_indices": []
+    },
+    "global/671204/empty": {
+      "strict": 0,
+      "admitted": 0,
+      "planned": 32,
+      "strict_indices": []
+    },
+    "nuisance/671204/empty": {
+      "strict": 0,
+      "admitted": 0,
+      "planned": 32,
+      "strict_indices": []
+    },
+    "shuffled/671204/empty": {
+      "strict": 0,
+      "admitted": 0,
+      "planned": 32,
+      "strict_indices": []
+    }
+  },
+  "comparisons": {
+    "local/671203": {
+      "original": 5,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 9,
+        "reverse": 4,
+        "shuffle": 7,
+        "zero": 0
+      }
+    },
+    "local/671204": {
+      "original": 5,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 8,
+        "reverse": 4,
+        "shuffle": 5,
+        "zero": 0
+      }
+    },
+    "global/671203": {
+      "original": 7,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 9,
+        "reverse": 6,
+        "shuffle": 8,
+        "zero": 0
+      }
+    },
+    "global/671204": {
+      "original": 7,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 7,
+        "reverse": 8,
+        "shuffle": 7,
+        "zero": 0
+      }
+    },
+    "nuisance/671203": {
+      "original": 2,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 2,
+        "reverse": 2,
+        "shuffle": 2,
+        "zero": 2
+      }
+    },
+    "nuisance/671204": {
+      "original": 2,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 2,
+        "reverse": 2,
+        "shuffle": 2,
+        "zero": 2
+      }
+    },
+    "shuffled/671203": {
+      "original": 6,
+      "exclusive": 1,
+      "exclusive_indices": [
+        9
+      ],
+      "controls": {
+        "static": 7,
+        "reverse": 6,
+        "shuffle": 7,
+        "zero": 0
+      }
+    },
+    "shuffled/671204": {
+      "original": 8,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 8,
+        "reverse": 7,
+        "shuffle": 7,
+        "zero": 0
+      }
+    }
+  },
+  "common": {
+    "local": {
+      "exclusive_both": 0,
+      "original_both": 4
+    },
+    "global": {
+      "exclusive_both": 0,
+      "original_both": 5
+    },
+    "nuisance": {
+      "exclusive_both": 0,
+      "original_both": 2
+    },
+    "shuffled": {
+      "exclusive_both": 0,
+      "original_both": 6
+    }
+  },
+  "limitations": [
+    "Only strict booleans logged, not score matrices or admission flags per cycle; cannot verify numeric margins or common support per item.",
+    "Same cycles reused across seeds and conditions, not independent observations.",
+    "No actual cue-specific alignment label, no free translation."
+  ],
+  "decision": "Local pooling does not beat global or shuffled training; no promotion."
+}
