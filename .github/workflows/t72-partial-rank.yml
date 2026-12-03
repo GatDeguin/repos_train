@@ -1,0 +1,24 @@
+name: T72 partial-context contrast rank census
+on:
+  push:
+    branches: [lsat-t72-partial-contrast-rank]
+    paths: ['tools/t72_partial_rank.py','.github/workflows/t72-partial-rank.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t72-partial-contrast-rank
+  cancel-in-progress: false
+jobs:
+  census:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - run: python -m pip -q install --no-cache-dir numpy==2.3.5
+      - run: python tools/t72_partial_rank.py --smoke
+      - run: python tools/t72_partial_rank.py
