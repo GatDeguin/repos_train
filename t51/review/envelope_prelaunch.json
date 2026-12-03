@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "actual_emitted_log_bytes": 1477,
+      "chunks": 1,
+      "ciphertext_bytes": 117,
+      "estimated_log_bytes": 1555,
+      "parse_roundtrip": true,
+      "synthetic_plaintext_bytes": 101
+    },
+    {
+      "actual_emitted_log_bytes": 14820867,
+      "chunks": 3581,
+      "ciphertext_bytes": 11000016,
+      "estimated_log_bytes": 14820938,
+      "parse_roundtrip": true,
+      "synthetic_plaintext_bytes": 11000000
+    }
+  ],
+  "declared_log_ceiling": 16000000,
+  "limits": [
+    "No decryption check was performed; owner private key was not accessed.",
+    "The actual final model evidence ZIP must still pass the wrapper budget.",
+    "This does not audit any other stdout produced by training or workflow."
+  ],
+  "no_corpus_or_model_payload_read": true,
+  "no_private_key_read": true,
+  "parent_sha256": "b28f5b8d4b327a8dd2d8a5606011ecc0d2d9d57f462bec561a93dfd4a0addb3c",
+  "recipient_public_sha256": "a7b46f6b1fca5adbac86f45674b8db5732e862aa325b6f3573c8c9c1bb538f81",
+  "scope": "synthetic payload transport only",
+  "status": "PASS",
+  "twelve_million_plaintext_bytes_rejected": true,
+  "wrapper_sha256": "fe5ad2809c8f85cf781571d20b06fb8caf0bc03bc970858e6d3ba3c65892ffdb"
+}

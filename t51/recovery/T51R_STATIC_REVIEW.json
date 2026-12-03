@@ -1,0 +1,56 @@
+{
+  "actions_by_reviewer": {
+    "GitHub_mutations": 0,
+    "network_calls": 0,
+    "rescue_program_runs": 0,
+    "test_suite_runs": 0,
+    "training_runs": 0
+  },
+  "blocking_findings": [],
+  "checks": {
+    "artifact_upload": false,
+    "automatic_redirect_disabled": true,
+    "cache_upload": false,
+    "chunk_characters": 4096,
+    "corpus_acquisition": false,
+    "credential_only_on_initial_GitHub_API_request": true,
+    "dependencies_installed": false,
+    "fresh_signed_request_without_Authorization": true,
+    "jobs": 8,
+    "maximum_parallel_jobs": 4,
+    "maximum_source_bytes": 32000000,
+    "opaque_bytes_only_no_decryption_or_execution": true,
+    "part_offset_end_count_and_base64_length_emitted": true,
+    "parts": 8,
+    "permissions": [
+      "contents:read",
+      "actions:read"
+    ],
+    "private_key_access": false,
+    "repository_and_API_url_fixed": true,
+    "runner": "ubuntu-24.04",
+    "second_redirect_disallowed": true,
+    "signed_URL_and_exception_text_not_logged": true,
+    "signed_redirect_HTTPS_host_allowlist_no_credentials_port443": true,
+    "source_and_piece_SHA256_emitted": true,
+    "timeout_minutes_per_job": 8,
+    "training_or_inference": false,
+    "worst_case_base64_characters_per_part": 5333336,
+    "worst_case_piece_bytes": 4000000
+  },
+  "decision": "no material blocker for the specified completed source job",
+  "files_sha256": {
+    ".github/workflows/t51r-log-recovery.yml": "fb06c9319f705f7975a70005e36a92180843730242c57cfea31363698f3629a9",
+    "tools/t51r_recover_job_log.py": "ef706c7318730292d26af7292d6fda7afac6e281aaa5f55615c56f31ad607584"
+  },
+  "limits": [
+    "Original log size and the connector acceptance limit are not measured; shard retrieval is not guaranteed at the worst-case bound.",
+    "Confidentiality of private original content depends on the T51 producer encryption; outer base64 is transport encoding, not encryption. No full original-log content inspection was possible in this review.",
+    "Reassembly must require all eight parts to agree on source byte count/hash and source identity, contiguous offsets, complete chunk indices, piece hashes and the reconstructed global hash."
+  ],
+  "nonblocking_edge_case": "For source length below 8 bytes, ceil-based sharding can report byte_start greater than byte_end for empty tail parts. The specified real Actions log is much larger; this does not block this rescue. A general-purpose helper should clamp the start or reject such inputs.",
+  "review_type": "independent static review only; rescue source not executed by reviewer",
+  "source_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+  "source_job": 144004839744,
+  "source_run": 47033788492
+}

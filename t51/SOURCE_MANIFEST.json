@@ -1,0 +1,83 @@
+{
+  "stage": "T51",
+  "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+  "producer_tree": "9075c79480175628b1cf3c906c4f617e9aa74b01",
+  "base_commit": "24e2c48f32ea452bd802d6f28a876a06e96db618",
+  "run_id": 47033788492,
+  "job_id": 144004839744,
+  "files": {
+    ".github/workflows/t51-direct.yml": {
+      "sha256": "b6515fb55ea511439e9ec61836781525ed6290fb677f24398e334b0d894ff568",
+      "bytes": 1908,
+      "publish_required": true,
+      "git_blob_sha1": "8292a82faea93ac5db3ecc7ddb51983d0dc0b480",
+      "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+      "url": "https://github.com/GatDeguin/repos_train/blob/e5b82fc3a8f65728b4c029cc2554be23a82adb0a/.github/workflows/t51-direct.yml"
+    },
+    "research/T51_DIRECT_CAL_PROTOCOL.md": {
+      "sha256": "5fdbff116e3417dff6c5a57dab0defd49da637b620dee4d8a2e63e785cfa142e",
+      "bytes": 7407,
+      "publish_required": true,
+      "git_blob_sha1": "4657a09536c9e579bb10a0a23a52ff8f1af81a5f",
+      "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+      "url": "https://github.com/GatDeguin/repos_train/blob/e5b82fc3a8f65728b4c029cc2554be23a82adb0a/research/T51_DIRECT_CAL_PROTOCOL.md"
+    },
+    "tests/test_t51_export.py": {
+      "sha256": "eff6cc27ad87553fc6df82e00292eacbd8e2f58335151a11f834a63efddae991",
+      "bytes": 3917,
+      "publish_required": true,
+      "git_blob_sha1": "196384a2e0f65287507f2e0aefe7efcc8c284876",
+      "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+      "url": "https://github.com/GatDeguin/repos_train/blob/e5b82fc3a8f65728b4c029cc2554be23a82adb0a/tests/test_t51_export.py"
+    },
+    "tests/test_t51_features.py": {
+      "sha256": "fc595db40c3dcffc258530ee1686114b04e76a77d5537a430c3fe5bcff4af44d",
+      "bytes": 2644,
+      "publish_required": true,
+      "git_blob_sha1": "f43443eb2c768fab1a90282d41cd85234afef04d",
+      "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+      "url": "https://github.com/GatDeguin/repos_train/blob/e5b82fc3a8f65728b4c029cc2554be23a82adb0a/tests/test_t51_features.py"
+    },
+    "tools/t50_fit_probe.py": {
+      "sha256": "6a8a193ad7ad1cbc7ab976c0c7679f5892c7c779b3aad426ce0c27db61dc3f35",
+      "bytes": 24294,
+      "publish_required": false,
+      "git_blob_sha1": "bd5e772f80facd43755710755265abd2600251e0",
+      "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+      "url": "https://github.com/GatDeguin/repos_train/blob/e5b82fc3a8f65728b4c029cc2554be23a82adb0a/tools/t50_fit_probe.py"
+    },
+    "tools/t50_private_envelope.py": {
+      "sha256": "b28f5b8d4b327a8dd2d8a5606011ecc0d2d9d57f462bec561a93dfd4a0addb3c",
+      "bytes": 6815,
+      "publish_required": false,
+      "git_blob_sha1": "6ef13be14526a9b8dbb2e89e6da6156169070400",
+      "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+      "url": "https://github.com/GatDeguin/repos_train/blob/e5b82fc3a8f65728b4c029cc2554be23a82adb0a/tools/t50_private_envelope.py"
+    },
+    "tools/t51_direct_translation.py": {
+      "sha256": "9b0f510937d48eeafdca15301741bca24e38c6906359a52df5b78892b35d143f",
+      "bytes": 28853,
+      "publish_required": true,
+      "git_blob_sha1": "3419e7e4b388103bd390f22532f0b3e5bd8f07b4",
+      "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+      "url": "https://github.com/GatDeguin/repos_train/blob/e5b82fc3a8f65728b4c029cc2554be23a82adb0a/tools/t51_direct_translation.py"
+    },
+    "tools/t51_features.py": {
+      "sha256": "2787be1a790ad6708b0a2b9f7959120fd201af330feaa093b36940fe273790d7",
+      "bytes": 4322,
+      "publish_required": true,
+      "git_blob_sha1": "3c8d4f9b612b32350fd3b67f90977292b610d28e",
+      "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+      "url": "https://github.com/GatDeguin/repos_train/blob/e5b82fc3a8f65728b4c029cc2554be23a82adb0a/tools/t51_features.py"
+    },
+    "tools/t51_private_envelope.py": {
+      "sha256": "fe5ad2809c8f85cf781571d20b06fb8caf0bc03bc970858e6d3ba3c65892ffdb",
+      "bytes": 787,
+      "publish_required": true,
+      "git_blob_sha1": "19017339c45ab8f589846f19cbaf2c6c48f42ba4",
+      "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+      "url": "https://github.com/GatDeguin/repos_train/blob/e5b82fc3a8f65728b4c029cc2554be23a82adb0a/tools/t51_private_envelope.py"
+    }
+  },
+  "verification": "Local hashes exact before publication; published main was read back by GitHub connector with matching blob3419e7e4b388103bd390f22532f0b3e5bd8f07b4. Final producer protocol must independently match these digests."
+}

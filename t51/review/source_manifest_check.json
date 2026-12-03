@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "manifest_files_verified": 9,
+  "files": {
+    ".github/workflows/t51-direct.yml": "b6515fb55ea511439e9ec61836781525ed6290fb677f24398e334b0d894ff568",
+    "research/T51_DIRECT_CAL_PROTOCOL.md": "5fdbff116e3417dff6c5a57dab0defd49da637b620dee4d8a2e63e785cfa142e",
+    "tests/test_t51_export.py": "eff6cc27ad87553fc6df82e00292eacbd8e2f58335151a11f834a63efddae991",
+    "tests/test_t51_features.py": "fc595db40c3dcffc258530ee1686114b04e76a77d5537a430c3fe5bcff4af44d",
+    "tools/t50_fit_probe.py": "6a8a193ad7ad1cbc7ab976c0c7679f5892c7c779b3aad426ce0c27db61dc3f35",
+    "tools/t50_private_envelope.py": "b28f5b8d4b327a8dd2d8a5606011ecc0d2d9d57f462bec561a93dfd4a0addb3c",
+    "tools/t51_direct_translation.py": "9b0f510937d48eeafdca15301741bca24e38c6906359a52df5b78892b35d143f",
+    "tools/t51_features.py": "2787be1a790ad6708b0a2b9f7959120fd201af330feaa093b36940fe273790d7",
+    "tools/t51_private_envelope.py": "fe5ad2809c8f85cf781571d20b06fb8caf0bc03bc970858e6d3ba3c65892ffdb"
+  },
+  "implementation_manifest_sha256": "24d428716c9723cf007cf8f8be93069f940d79a2ac29e1d724bdf7442b03c411"
+}

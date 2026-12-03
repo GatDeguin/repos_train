@@ -1,0 +1,35 @@
+{
+  "stage": "T51 auditor preparation before T51 predictions opened",
+  "expected_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+  "expected_run_id": 47033788492,
+  "T51_real_artifact_read": false,
+  "real_training_or_inference": false,
+  "selftests": {
+    "main_synthetic": "PASS",
+    "training_synthetic_cases": 10,
+    "training_synthetic": "PASS",
+    "historical_T42_tokenizer_contract": "PASS"
+  },
+  "files": {
+    "audit_completed_t51.py": {
+      "sha256": "4ec5c758f1b1b9fbadeec808328f1d4213e95a8b4630eb2679b60bff5dac2cc5",
+      "bytes": 30863
+    },
+    "audit_training_contract.py": {
+      "sha256": "48a680b67a5d3ad23bde024f666909b2291dd93597e9efefb865a64bd88f13eb",
+      "bytes": 38388
+    },
+    "lexical_diagnostics.py": {
+      "sha256": "89f30a7eb5c4f93b6dd60badcab5e363c2461fa22d12f445428966ec761ca767",
+      "bytes": 7635
+    },
+    "audit_saved_token_decodes.py": {
+      "sha256": "5f6d34934b30a06c112515da41e618c11e6f28129bfd4d0123c14aefc81fc2d9",
+      "bytes": 9530
+    },
+    "README.md": {
+      "sha256": "778672a05a438291f1c3cd9fcda7c61f79f78ed8e3e7a9084b3675a9684f66ee",
+      "bytes": 5668
+    }
+  }
+}

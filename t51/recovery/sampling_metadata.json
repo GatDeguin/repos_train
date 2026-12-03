@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "stage": "T51 sampling diagnostic before results",
+  "FIT": {
+    "source_receipts_sha256": "1590c744cc90a3b880e13035ca58b76df5a4771cc708396fb4792bf9d07c75bd",
+    "clips": 4150,
+    "recordings": 43,
+    "metadata_checks": 24900,
+    "native_frames": 1020760,
+    "fixed48_slots": 199200,
+    "fixed48_distinct_frames": 199157,
+    "clips_with_repeated_slots": 13,
+    "effective_unique_hz": {
+      "min": 2.355501618273681,
+      "p05": 2.7619411131914924,
+      "p25": 4.158205971128811,
+      "median": 6.585490578802947,
+      "p75": 10.357279174468097,
+      "p95": 19.034999563887315,
+      "max": 30.0
+    },
+    "duration_span_seconds": {
+      "min": 1.2666666666666666,
+      "p05": 2.469135859039741,
+      "p25": 4.53787130850547,
+      "median": 7.136903652034942,
+      "p75": 11.302969895266383,
+      "p95": 17.017017406895516,
+      "max": 19.953287077104935
+    },
+    "native_fraction_retained_per_clip": {
+      "min": 0.08013355592654424,
+      "p05": 0.09430255402750491,
+      "p25": 0.1415929203539823,
+      "median": 0.22377743968702457,
+      "p75": 0.35036496350364965,
+      "p95": 0.64,
+      "max": 1.0
+    },
+    "maximum_within_clip_gap_seconds": {
+      "min": 0.03333333333333344,
+      "p05": 0.06673340159566887,
+      "p25": 0.10010010239350331,
+      "median": 0.16683350398917174,
+      "p75": 0.2669336063826755,
+      "p95": 0.36703370877618013,
+      "max": 0.4337671103718499
+    },
+    "clips_below_5_unique_hz": 1446,
+    "clips_below_10_unique_hz": 3027,
+    "parent_physical16_total_slots": 548851,
+    "parent_physical16_to_fixed48_slot_ratio": 2.755276104417671
+  },
+  "CAL": {
+    "source_receipts_sha256": "e3c9972cb44bfd9302b6c45484a5b261a6842f185e2d1c7fd231e465d3fc3e24",
+    "clips": 144,
+    "recordings": 6,
+    "metadata_checks": 864,
+    "native_frames": 37936,
+    "fixed48_slots": 6912,
+    "fixed48_distinct_frames": 6912,
+    "clips_with_repeated_slots": 0,
+    "effective_unique_hz": {
+      "min": 2.4161062911280635,
+      "p05": 2.8093367810245438,
+      "p25": 3.9719215556064564,
+      "median": 5.993999862670899,
+      "p75": 8.817529573924137,
+      "p95": 14.185919566974244,
+      "max": 15.82685356997372
+    },
+    "duration_span_seconds": {
+      "min": 2.9696363710072564,
+      "p05": 3.31331338922495,
+      "p25": 5.330330452454036,
+      "median": 7.84117468749107,
+      "p75": 11.833834036226643,
+      "p95": 16.73006378003414,
+      "max": 19.452786565137423
+    },
+    "native_fraction_retained_per_clip": {
+      "min": 0.0821917808219178,
+      "p05": 0.09554217779495372,
+      "p25": 0.13493591248415418,
+      "median": 0.2033898305084746,
+      "p75": 0.2986024844720497,
+      "p95": 0.4785882352941176,
+      "max": 0.5333333333333333
+    },
+    "maximum_within_clip_gap_seconds": {
+      "min": 0.06673340159566887,
+      "p05": 0.10010010239350309,
+      "p25": 0.13346680319133775,
+      "median": 0.16683350398917218,
+      "p75": 0.2669336063826755,
+      "p95": 0.36703370877617836,
+      "max": 0.4337671103718481
+    },
+    "clips_below_5_unique_hz": 49,
+    "clips_below_10_unique_hz": 120,
+    "parent_physical16_total_slots": 20357,
+    "parent_physical16_to_fixed48_slot_ratio": 2.945167824074074
+  },
+  "interpretation": "Fixed48 changes physical sampling rate with clip duration. Lost frames are measurable; semantic damage is not measured here.",
+  "effective_hz_definition": "(number of distinct sampled native frames - 1) / native timestamp span; repeated slots add no observations",
+  "next_hypothesis": "Test a learned encoder at fixed physical cadence with explicit valid-time masks, preserving the native temporal evidence before downsampling; no claim of gain until controlled training and evaluation.",
+  "poses_loaded": false,
+  "targets_loaded": false,
+  "test_loaded": false,
+  "production_changed": false,
+  "model_selected": false
+}

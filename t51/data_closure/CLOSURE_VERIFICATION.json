@@ -1,0 +1,21 @@
+{
+  "LSA64_verification_scope": "ZIP bytes SHA256 only; no members or arrays opened",
+  "T41_aggregate_entries_hash_verified": 17,
+  "T41_new_inference": false,
+  "T41_seeds_reviewed": [
+    411204
+  ],
+  "T41_weights_poses_or_TEST_arrays_loaded": false,
+  "T52_implemented": false,
+  "limitations": "Historical exposure lower bound; no fresh signer or blind recording claim. T51 completion/metrics are outside this closure.",
+  "new_acquisition_training_inference_or_GitHub_mutation": false,
+  "next_manifest_count": 612,
+  "next_manifest_overlap_T51_FIT_CAL": 0,
+  "next_manifest_rows_have_only_explicit_catalog_metadata": true,
+  "official_TEST_clips": 814,
+  "official_TEST_recordings": 5,
+  "recommendation_conditional_on_T51_results": true,
+  "sampling_audit_reexecuted_here": false,
+  "sampling_checks_from_existing_audit": 25764,
+  "summary_has_only_metadata_and_hashes": true
+}

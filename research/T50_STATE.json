@@ -13,7 +13,8 @@
     "word_denominator": 607,
     "character_denominator": 3543,
     "teacher_forced_token_denominator": 1248,
-    "cal_dev_test_acquired": false
+    "cal_dev_test_acquired": false,
+    "scope_of_acquisition_flag": "geometry only; complete global annotation CSV downloaded and parsed, but targets used only from whitelisted FIT"
   },
   "original_metrics": {
     "501203_nuisance": {
@@ -138,13 +139,16 @@
   "dataset_audit": {
     "train_recordings_exposed": 51,
     "train_recordings_total": 51,
-    "fit_missing_receipts_in_audited_history": 845,
-    "transport429_to_recover": 233,
+    "fit_missing_receipts_in_audited_history": 612,
+    "transport429_to_recover": 0,
     "known_signer_ids": 0,
-    "exposure_history_complete": false
+    "exposure_history_complete": false,
+    "fit_missing_receipts_before_t50d": 845,
+    "transport429_recovered_t50d": 233,
+    "train_source_receipts_known_after_t50d": 5531
   },
   "t50d": {
-    "status": "completed_success_metadata_reconstruction_in_progress",
+    "status": "completed_success_receipts_reconstructed_and_independently_verified",
     "producer_commit": "d9f11979c95280b668dda36ff0a34568ab46a8a7",
     "run_id": 47031100934,
     "sources_received_and_decoded": 233,
@@ -152,13 +156,17 @@
     "source_data_persisted": false
   },
   "t51": {
-    "status": "implementation_in_progress_not_started",
-    "fit_planned": 4150,
+    "status": "completed_success_no_robust_semantic_gain_no_promotion",
+    "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+    "run_id": 47033788492,
+    "fit": 4150,
     "cal": 144,
-    "new_tokenizer_fit_only_lossless": true,
-    "test_acquisition_permitted_in_workflow": false
+    "new_tokenizer_roundtrip_fit": 4150,
+    "new_tokenizer_roundtrip_cal": 144,
+    "test_geometry_acquired": false,
+    "results": "research/T51_RESULTS_AND_STATE.md"
   },
   "stable_package_sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
   "candidate_rgb_package_sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
-  "next_intervention": "FIT4150 direct decoder with lossless FIT-only tokenizer; historical CAL selection and controls; TEST remains sequestered."
+  "next_intervention": "T52 source-contrastive direct training with matched geometry-free controls; separate implementation, not executed in this T51 closure."
 }

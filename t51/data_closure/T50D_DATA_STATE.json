@@ -1,0 +1,164 @@
+{
+  "LSA64_private_cache": {
+    "archive_redistributed_in_this_report": false,
+    "bytes": 32684750,
+    "cache_private": true,
+    "durable_backup_status": "Previously recorded by the project; this check verifies local archive identity, not a new remote persistence operation",
+    "filename": "LSA64_V62_RGB_3200_privado.zip",
+    "historical_consolidated_sample_count": 3200,
+    "identity_matches_prior_backup": true,
+    "sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+    "verification_performed": "SHA256 of the ZIP byte stream only; no ZIP members or TEST arrays opened"
+  },
+  "LSA_T_data_state_after_T50D": {
+    "FIT_without_known_source_receipt_after": 612,
+    "FIT_without_known_source_receipt_before": 845,
+    "T31_transport_failed_ids_with_receipts_after": 281,
+    "T31_transport_failed_ids_with_receipts_before": 48,
+    "TRAIN_without_known_source_receipt_after": 1216,
+    "catalog": {
+      "dev": {
+        "clips": 898,
+        "recordings": 8
+      },
+      "test": {
+        "clips": 814,
+        "recordings": 5
+      },
+      "train": {
+        "clips": 6747,
+        "recordings": 51
+      }
+    },
+    "catalog_clips_in_CAL_recordings": 798,
+    "historical_CAL_recordings": 6,
+    "history_complete": false,
+    "known_TRAIN_recordings_with_source_exposure": 51,
+    "known_TRAIN_source_receipt_clips_after": 5531,
+    "known_TRAIN_source_receipt_clips_before": 5298,
+    "known_historical_training_admitted_clips_unchanged": 4209,
+    "known_receipts_are_not_persistent_cache_or_training_admission": true,
+    "new_blind_TRAIN_recording_available_in_audited_catalog": false,
+    "nonempty_signer_identifiers": 0,
+    "official_TEST_policy": "814 clips / 5 recordings excluded from fitting, model selection and pose acquisition in T50D/T51; not claimed historically blind",
+    "potential_FIT_catalog_excluding_CAL_recordings": 5949
+  },
+  "T50D": {
+    "TEST_geometry_or_caption_requested": false,
+    "conclusion": "success",
+    "cpu_seconds": 4.944486,
+    "decoded_and_annotation_validated": 233,
+    "frames": 54420,
+    "global_annotations_CSV_requested": false,
+    "job_id": 143995877262,
+    "new_training_admissions": 0,
+    "no_hand_clips": 1,
+    "peak_rss_bytes": 96735232,
+    "private_source_directory_removed": true,
+    "producer_commit": "d9f11979c95280b668dda36ff0a34568ab46a8a7",
+    "receipts": 233,
+    "requested": 233,
+    "run_id": 47031100934,
+    "semantic_improvement_measured": false,
+    "source_bytes": 476112589,
+    "source_bytes_received": 233,
+    "source_data_persisted": false,
+    "status": "completed",
+    "training_performed": false,
+    "transport_attempts": 233,
+    "transport_retries": 0,
+    "unique_source_hashes": 233,
+    "wall_seconds": 116.237118
+  },
+  "T51_annotation_access_distinction": {
+    "DEV_TEST_geometry_or_acquisition_receipts_loaded_by_code": false,
+    "DEV_TEST_targets_used_for_fitting_selection_generation_or_scoring_by_code": false,
+    "basis": "Published producer source and prelaunch review; T51 completion and metrics are outside this data closure",
+    "complete_pinned_annotation_CSV_downloaded_and_parsed_by_code": true,
+    "historical_CAL_is_blind": false,
+    "interpretation": "T50D does not access the global CSV. T51 does; claiming that DEV/TEST text bytes are never read by T51 would be inaccurate. This is not a claim that earlier project stages never accessed the global CSV.",
+    "other_split_rows_materialized_before_allowlist_filter": true,
+    "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+    "run_id": 47033788492,
+    "targets_used_by_code": "Explicit existing FIT 4150 / 43 recordings and CAL 144 / 6 recordings only"
+  },
+  "actions_during_this_closure": {
+    "GitHub_mutation": false,
+    "TEST_arrays_opened": false,
+    "inference": false,
+    "new_corpus_acquisition": false,
+    "training": false
+  },
+  "hashes_sha256": {
+    "T41_aggregate_review": "077c7559c7540238db7c7d90734f2cff0df7e735a4665f7d3baca4159bd80cb6",
+    "T50D_audit_report": "fd4b3166cd5351c866fd27c9af99d8a7fa0062054fbb933e7a2e3574bce58c70",
+    "T50D_audit_script": "71cc672986168b622b9f0144369e563650c570f88d7972e4d8dd9d2dbc61e469",
+    "T50D_exposure_delta": "fe702bff61a6eaa1b292e47cdd00854d9c4dd587c69f3090dccf8fdcd74238f2",
+    "T50D_log": "95a05b9ecd426b223b7e97583ab8f18239eda8e136c001fcfc20dc3330f30332",
+    "T50D_plan": "968687ddcad6528a8f8253f22dfa152b05cbe90d3e1d6878491cfbf17c175354",
+    "T50D_producer_output": {
+      "protocol.json": "577df4edb7d3e282727552844195b4cccd6334b3f60a1077aca367c7ff2cdfd8",
+      "receipts.json": "3225ead5736e15031751f1fc024f4baa498dad4918cc5cd919ecf40157242825",
+      "summary.json": "a93e9a65edad9d2383f24a840697ff694e9e53c0276b4daba7bdf11fd5e1861b",
+      "transport.json": "d35df3edbf163bb13d701a69021f434cbe69eea8d086fb8302546fdff7b5bd8e"
+    },
+    "T50D_producer_script": "e75c8a1cb6b76ec362d3d34cd39089d71e37dfad0f3f8da9b65f4c89f0006375",
+    "T51_producer_script": "9b0f510937d48eeafdca15301741bca24e38c6906359a52df5b78892b35d143f",
+    "T51_sampling_metadata": "2679c805c0ddc6157658c1a0d2bf9ec9384208d2cf2b7656791ed0a130b1211c",
+    "annotation": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+    "catalog": "7c31b6ad5ee653caed1a221e26af16782eae6b4526ef6dfda1b2b1c285d53adc",
+    "next_612_metadata_manifest": "498fa20d562e224e24e9449dfc0e029d13914428e1e7e6b74e202e113cd957fb"
+  },
+  "next_independent_data_intervention": {
+    "T41_counterevidence": {
+      "DEV_pair_denominator": 119,
+      "conclusion": "No absolute strict improvement in preserved T41 seed; larger nuisance gap mainly came from nuisance regression",
+      "other_seeds_reviewed": false,
+      "physical16_reversed_strict": 40,
+      "seed_present": 411204,
+      "strict_fixed48": 36,
+      "strict_physical16": 35,
+      "visual_fit_time_ratio_physical16_to_fixed48": 2.7235935183643964
+    },
+    "T52_started": false,
+    "component_implemented": false,
+    "conditional_hypothesis": "Only if T51 results justify a temporal representation bottleneck: test fixed physical cadence, variable length and valid-time masks in the ordered decoder with matched examples, tokenizer, initialization, schedules and controls. Require absolute generation gain; do not tune on T41 DEV.",
+    "decision_status": "Deferred pending completed T51 results; physical16 is not an automatic next attack or a demonstrated semantic improvement",
+    "future_expansion_manifest_metadata": {
+      "CAL_recording_overlap": 0,
+      "DEV_TEST_clip_overlap": 0,
+      "T31_eligible_fit_clip_overlap": 0,
+      "T51_frozen_FIT_CAL_clip_overlap": 0,
+      "acquisition_executed_for_this_manifest": false,
+      "catalog_sha256": "7c31b6ad5ee653caed1a221e26af16782eae6b4526ef6dfda1b2b1c285d53adc",
+      "count": 612,
+      "duration_strata": {
+        "1.3_to_20_seconds": 96,
+        "above_20_seconds": 510,
+        "below_1.3_seconds": 6
+      },
+      "history_complete": false,
+      "known_prior_requests_in_audited_ledger": 0,
+      "maximum_native_seconds_from_metadata": 89.83333333333333,
+      "native_frame_count_from_metadata": 423585,
+      "native_seconds_from_metadata": 14170.39030697364,
+      "new_signer_or_blind_recording_claim": false,
+      "next_step": "Native duration ingestion and explicit source masks, with all statuses retained. Verify private persistence before calling the expansion a reusable cache. Coordinate after T51; no duplicate acquisition or training.",
+      "purpose": "Frozen metadata manifest for a future native-duration TRAIN ingestion step; not an evaluation bank",
+      "schema": 1,
+      "source_recordings": 43,
+      "source_revision": "2d50746aac2d6640a5d955e26264424b93401a28"
+    },
+    "sampling_limit_measured": {
+      "CAL_below_5_unique_hz": 49,
+      "CAL_denominator": 144,
+      "FIT_below_5_unique_hz": 1446,
+      "FIT_denominator": 4150,
+      "metadata_checks_in_existing_diagnostic": 25764,
+      "semantic_damage_measured_by_sampling_diagnostic": false
+    }
+  },
+  "schema": 1,
+  "scope": "Public metadata-only data closure; no caption/reference text, predictions, coordinates or corpus binaries",
+  "source_revision": "2d50746aac2d6640a5d955e26264424b93401a28"
+}

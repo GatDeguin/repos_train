@@ -1,0 +1,36 @@
+{
+  "stage": "T51 audited closure",
+  "producer_commit": "e5b82fc3a8f65728b4c029cc2554be23a82adb0a",
+  "original_run_id": 47033788492,
+  "original_run_status_independently_fetched": "completed/success",
+  "private_archive_sha256": "c83e81639fe51773481d1853aad234131d5f1d4a44c245f6423d6eb22ee842be",
+  "private_archive_bytes": 6843435,
+  "prepared_code_unchanged": true,
+  "promotion": false,
+  "files": {
+    "completed_t51_audit.json": {
+      "sha256": "246ba9b089169840287205aca447ee625dace3695c136e23539f9363cd5561a1",
+      "bytes": 1162381
+    },
+    "public_summary.json": {
+      "sha256": "abb747cac1451931babc9b095214795c11dba49758180bacfd652e169cf96dc7",
+      "bytes": 53772
+    },
+    "README_COMPLETED_T51.md": {
+      "sha256": "9f3a56582686396b8a5300f35b0285ae9922e95d444f1c768bf0a894e7428881",
+      "bytes": 14428
+    },
+    "original_run_api.json": {
+      "sha256": "1e79a6f49bd51e2cce470bd9b6fe9069e8e2919de3faf71530e1caf5c97738a8",
+      "bytes": 12358
+    },
+    "independent_interpretation.md": {
+      "sha256": "b42a8af744ced4d6854b3eb6c9272b25ac33b36307b35878e9a7b5ea55cf89c9",
+      "bytes": 9325
+    },
+    "PREPARED_SHA256SUMS.json": {
+      "sha256": "54cab0cbe7eb52ae33771fe1220e97733f12fa5a10ddf65a551ff4b2146b6704",
+      "bytes": 1145
+    }
+  }
+}

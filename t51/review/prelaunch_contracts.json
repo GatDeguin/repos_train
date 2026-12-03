@@ -1,0 +1,39 @@
+{
+  "checks": 137,
+  "cohorts": {
+    "cal": {
+      "clips": 144,
+      "ids_sorted_sha256": "f675476fddb62a97c966732224881092c7c61c2fe8bd4262657642555e252655",
+      "native_frame_max": 584,
+      "native_frame_min": 90,
+      "native_frames_under48": 0,
+      "receipt_sha256": "e3c9972cb44bfd9302b6c45484a5b261a6842f185e2d1c7fd231e465d3fc3e24",
+      "recordings": 6
+    },
+    "fit": {
+      "clips": 4150,
+      "ids_sorted_sha256": "fe89926f554c98e6176f8465cc513f4bb3ab58fcfa4a08529eff9941d5003368",
+      "native_frame_max": 599,
+      "native_frame_min": 39,
+      "native_frames_under48": 13,
+      "receipt_sha256": "1590c744cc90a3b880e13035ca58b76df5a4771cc708396fb4792bf9d07c75bd",
+      "recordings": 43
+    }
+  },
+  "disjoint_clip_ids": true,
+  "disjoint_recordings": true,
+  "feature_checks": 120,
+  "feature_source_sha256": "2787be1a790ad6708b0a2b9f7959120fd201af330feaa093b36940fe273790d7",
+  "limits": [
+    "This does not validate T51 main or workflow; those require separate source review.",
+    "No PyTorch inference or optimization was run locally.",
+    "CAL is historical and reused, not an untouched bank.",
+    "Recording separation does not certify signer separation."
+  ],
+  "new_corpus_data_acquired": false,
+  "scope": "prelaunch input and synthetic feature contracts only",
+  "status": "PASS",
+  "synthetic_native_frame_cases": 10,
+  "synthetic_schedule_updates_per_model": 1560,
+  "translation_metrics_measured": false
+}
