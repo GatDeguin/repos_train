@@ -7,7 +7,7 @@ exposed LSA-T FIT cohort. Its outputs cannot estimate generalization.
 from __future__ import annotations
 import argparse, collections, concurrent.futures, hashlib, json, pathlib, zipfile
 import train_data as data
-from t66_pose_cache import Cache, Spec
+from t66_pose_cache import Cache, Spec, atomic
 from t41_temporal_downloads import PacedDownloader
 
 REV = '2d50746aac2d6640a5d955e26264424b93401a28'
@@ -110,7 +110,8 @@ def acquire(manifest_path, expected_sha256, provenance_args, root, out, offline=
     out = pathlib.Path(out).resolve()
     if any((p/'.git').exists() for p in (out,*out.parents)):
         raise ValueError('private acquisition output must be outside Git')
-    out.mkdir(parents=True,exist_ok=True)
+    out.mkdir(parents=True,exist_ok=True,mode=0o700)
+    out.chmod(0o700)
     dl = PacedDownloader(requests_per_second=4,max_attempts=4,timeout=35,max_elapsed=180)
     def fetch(spec):
         if offline: raise RuntimeError('offline cache miss')
@@ -137,7 +138,7 @@ def acquire(manifest_path, expected_sha256, provenance_args, root, out, offline=
             results.append(r)
             if n%32 == 0 or n == len(specs):
                 print(json.dumps({'stage':'T73D_ACQUIRE','completed':n,'planned':len(specs),'offline':offline}),flush=True)
-    receipts = encoded(results); (out/'private_receipts.json').write_bytes(receipts)
+    receipts = encoded(results); atomic(out/'private_receipts.json',receipts)
     summary = {'stage':'T73D_original_TRAIN_acquisition','clips':len(results),
                'recordings':len({r['video_ref'] for r in results}),
                'native_frames':sum(r['frames'] for r in results),'bytes':sum(r['bytes'] for r in results),

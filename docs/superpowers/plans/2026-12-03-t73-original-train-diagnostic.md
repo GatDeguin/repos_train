@@ -24,6 +24,11 @@ Official TRAIN only; exact 352 IDs / 24 recordings; original pose bytes remain p
 - [x] Replay historical roles and verify six plan hashes; freeze the empty conservative manifest.
 - [x] Implement the strict cache interface and rejection tests for metadata, reservations, source URLs and empty admission.
 - [x] Implement and freeze the separate lineage-specific diagnostic manifest with parent and cohort authentication.
-- [ ] Acquire original FIT poses and replay the entire cache without network.
-- [ ] Implement and test causal adaptation, execute the fixed budget, reload all saved checkpoints and recalculate diagnostics.
-- [ ] Independently review outputs, publish code/aggregates and persist private evidence plus original-pose shards.
+- [x] Acquire original FIT poses and replay the entire cache without network: 352 clips, 118,998 native frames, 352 offline hits, zero requests.
+- [x] Implement and test causal adaptation, execute the fixed budget, reload all saved checkpoints and recalculate diagnostics: 8 models, 4,579 FIT windows, six fixed epochs, exact reload parity.
+- [x] Independently review outputs and prepare code/aggregates for publication: all 114 engineering tests pass; the public report contains no private clip/recording IDs.
+- [ ] Persist the verified private evidence archive and all four original-pose shards; record completed delivery.
+
+## Completed scientific result
+
+The adapter's mean coordinate-weighted FIT MAE is 0.094000979 versus 0.094633733 for the frozen source encoder (0.6686% reduction). Scratch reaches 0.089802934 and has more trainable parameters. These results establish neither a transfer advantage over scratch nor generalization or semantic improvement. An additional post-freeze, untuned constant-velocity reference loses to persistence on the same targets. See `research/T73D_RESULTADOS_20261203.md` and `research/T73D_FIT_RESULTS_20261203.json`.
