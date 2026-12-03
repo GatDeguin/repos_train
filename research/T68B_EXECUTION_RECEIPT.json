@@ -1,0 +1,91 @@
+{
+  "iteration": "T68B",
+  "original_T68": {
+    "run": 47144630002,
+    "job": 144389140992,
+    "commit": "cf00fd2064c277cff8daaac671785ba734a6e6a5",
+    "status": "completed",
+    "conclusion": "failure",
+    "smoke": "passed, exact local numerical reproduction",
+    "error": "AssertionError: insufficient fresh development pair support",
+    "stage": "metadata plan before pose acquisition",
+    "semantic_gate_preserved": true,
+    "actual_geometry_training": false
+  },
+  "new_experiment": {
+    "run": 47145529905,
+    "commit": "b1372dca6130d43fbd900f44255519c9d3e4d1f2",
+    "branch": "lsat-t68b-geometry-only",
+    "job": [
+      {
+        "id": 144392392881,
+        "status": "in_progress",
+        "conclusion": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install pinned research CPU dependencies",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "name": "Verify predictive and reciprocal comparison contracts",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Fixed-epoch geometry-only learning and recording-separated future evaluation",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Remove ephemeral research directories",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+            "status": "pending",
+            "conclusion": null
+          }
+        ]
+      }
+    ],
+    "scope": "Separate geometry-only experiment, same quarantined interval pool and fixed recording groups; CAL unused. Up to 800 FIT and 192 holdout clips, realized counts not yet verified. No caption supervision or head. Two seeds, three predictors, four fixed epochs; original, anchor-preserving static, shuffle, reverse, zero; compare persistence and constant velocity on identical observed future targets. Reciprocal future retrieval: one preselected anchor per clip, different clips same recording, common support >=20 coordinates, strict 4 cost preferences. Holdout acquisition only after predictors freeze. Source acquisition pace 2/s, standard public runner, no artifacts or raw data export."
+  },
+  "concurrent": {
+    "run": 47144652465,
+    "name": "T68 local recurrent cue association on LSA-T",
+    "decision": "Do not duplicate semantic task; geometry-only objectives and branch isolated, reduce acquisition rate."
+  },
+  "decision": "No translation or semantic improvement in this turn. No change to original T68 guard, V6.2, production, main, official TEST. If T68B improves over persistence and constant velocity and distinguishes true futures on held recordings across seeds, investigate downstream transfer when a sufficient new semantic cohort can be established."
+}
