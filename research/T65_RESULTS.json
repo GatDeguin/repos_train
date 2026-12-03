@@ -1,0 +1,281 @@
+{
+  "protocol_commit": "e0b92f4ac5202a70451e6f8985cbf84687897708",
+  "receipts_commits": [
+    "f57f30e2fd9956fe80591e0fe8a6ce00ff215ea2",
+    "fb49c099d6bfc7bab0ce978d6021d11ed9dfc752"
+  ],
+  "source_revision": "3d96957e4931dede612558a0712c47e7f507357a",
+  "catalog_gitsha": "4aca68834c65b1d3af953eaa575353e6ad5eca68",
+  "files": 32,
+  "verified_bytes": 4203496,
+  "aggregation_checks": 241,
+  "totals": {
+    "frames": 2333,
+    "edges": 2301,
+    "both_observed": 2181,
+    "any_compatible": 2181,
+    "without_common_support": 0,
+    "cross_only": 33,
+    "two_by_two_common_support": 724,
+    "prefer_cross": 0,
+    "prefer_direct": 724,
+    "exact_tie": 0,
+    "near_tie_5pct": 0,
+    "one_to_one": 1370,
+    "one_to_two_or_two_to_one": 87,
+    "two_to_two": 724
+  },
+  "by_class": {
+    "3": {
+      "frames": 312,
+      "edges": 308,
+      "both_observed": 305,
+      "any_compatible": 305,
+      "without_common_support": 0,
+      "cross_only": 2,
+      "two_by_two_common_support": 0,
+      "prefer_cross": 0,
+      "prefer_direct": 0,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 305,
+      "one_to_two_or_two_to_one": 0,
+      "two_to_two": 0
+    },
+    "11": {
+      "frames": 250,
+      "edges": 246,
+      "both_observed": 234,
+      "any_compatible": 234,
+      "without_common_support": 0,
+      "cross_only": 0,
+      "two_by_two_common_support": 90,
+      "prefer_cross": 0,
+      "prefer_direct": 90,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 126,
+      "one_to_two_or_two_to_one": 18,
+      "two_to_two": 90
+    },
+    "19": {
+      "frames": 229,
+      "edges": 225,
+      "both_observed": 223,
+      "any_compatible": 223,
+      "without_common_support": 0,
+      "cross_only": 0,
+      "two_by_two_common_support": 48,
+      "prefer_cross": 0,
+      "prefer_direct": 48,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 172,
+      "one_to_two_or_two_to_one": 3,
+      "two_to_two": 48
+    },
+    "27": {
+      "frames": 257,
+      "edges": 253,
+      "both_observed": 245,
+      "any_compatible": 245,
+      "without_common_support": 0,
+      "cross_only": 0,
+      "two_by_two_common_support": 0,
+      "prefer_cross": 0,
+      "prefer_direct": 0,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 245,
+      "one_to_two_or_two_to_one": 0,
+      "two_to_two": 0
+    },
+    "35": {
+      "frames": 334,
+      "edges": 330,
+      "both_observed": 283,
+      "any_compatible": 283,
+      "without_common_support": 0,
+      "cross_only": 26,
+      "two_by_two_common_support": 90,
+      "prefer_cross": 0,
+      "prefer_direct": 90,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 153,
+      "one_to_two_or_two_to_one": 40,
+      "two_to_two": 90
+    },
+    "43": {
+      "frames": 278,
+      "edges": 274,
+      "both_observed": 274,
+      "any_compatible": 274,
+      "without_common_support": 0,
+      "cross_only": 0,
+      "two_by_two_common_support": 253,
+      "prefer_cross": 0,
+      "prefer_direct": 253,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 17,
+      "one_to_two_or_two_to_one": 4,
+      "two_to_two": 253
+    },
+    "51": {
+      "frames": 377,
+      "edges": 373,
+      "both_observed": 373,
+      "any_compatible": 373,
+      "without_common_support": 0,
+      "cross_only": 1,
+      "two_by_two_common_support": 243,
+      "prefer_cross": 0,
+      "prefer_direct": 243,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 108,
+      "one_to_two_or_two_to_one": 22,
+      "two_to_two": 243
+    },
+    "59": {
+      "frames": 296,
+      "edges": 292,
+      "both_observed": 244,
+      "any_compatible": 244,
+      "without_common_support": 0,
+      "cross_only": 4,
+      "two_by_two_common_support": 0,
+      "prefer_cross": 0,
+      "prefer_direct": 0,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 244,
+      "one_to_two_or_two_to_one": 0,
+      "two_to_two": 0
+    }
+  },
+  "by_signer": {
+    "1": {
+      "frames": 579,
+      "edges": 571,
+      "both_observed": 553,
+      "any_compatible": 553,
+      "without_common_support": 0,
+      "cross_only": 23,
+      "two_by_two_common_support": 169,
+      "prefer_cross": 0,
+      "prefer_direct": 169,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 367,
+      "one_to_two_or_two_to_one": 17,
+      "two_to_two": 169
+    },
+    "2": {
+      "frames": 615,
+      "edges": 607,
+      "both_observed": 607,
+      "any_compatible": 607,
+      "without_common_support": 0,
+      "cross_only": 5,
+      "two_by_two_common_support": 144,
+      "prefer_cross": 0,
+      "prefer_direct": 144,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 438,
+      "one_to_two_or_two_to_one": 25,
+      "two_to_two": 144
+    },
+    "3": {
+      "frames": 563,
+      "edges": 555,
+      "both_observed": 471,
+      "any_compatible": 471,
+      "without_common_support": 0,
+      "cross_only": 2,
+      "two_by_two_common_support": 159,
+      "prefer_cross": 0,
+      "prefer_direct": 159,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 285,
+      "one_to_two_or_two_to_one": 27,
+      "two_to_two": 159
+    },
+    "4": {
+      "frames": 576,
+      "edges": 568,
+      "both_observed": 550,
+      "any_compatible": 550,
+      "without_common_support": 0,
+      "cross_only": 3,
+      "two_by_two_common_support": 252,
+      "prefer_cross": 0,
+      "prefer_direct": 252,
+      "exact_tie": 0,
+      "near_tie_5pct": 0,
+      "one_to_one": 280,
+      "one_to_two_or_two_to_one": 18,
+      "two_to_two": 252
+    }
+  },
+  "cross_only_clips": [
+    {
+      "id": "003_002_004",
+      "cross_only": 2,
+      "both_observed": 101
+    },
+    {
+      "id": "035_001_004",
+      "cross_only": 19,
+      "both_observed": 85
+    },
+    {
+      "id": "035_002_004",
+      "cross_only": 3,
+      "both_observed": 95
+    },
+    {
+      "id": "035_003_004",
+      "cross_only": 1,
+      "both_observed": 21
+    },
+    {
+      "id": "035_004_004",
+      "cross_only": 3,
+      "both_observed": 82
+    },
+    {
+      "id": "051_003_004",
+      "cross_only": 1,
+      "both_observed": 91
+    },
+    {
+      "id": "059_001_004",
+      "cross_only": 4,
+      "both_observed": 66
+    }
+  ],
+  "soft_match": {
+    "checks": 46,
+    "max_permutation_difference": 1.7881393432617188e-7,
+    "parameters": 244,
+    "median_ms_batch_9": 0.37598500011881697,
+    "p95_ms_batch_9": 0.829116999739199,
+    "torch": "2.10.0+cpu",
+    "threads": 1,
+    "seed": 651203,
+    "scope": "synthetic fixtures; no trained weights or physical identity/linguistic claim",
+    "sha256": {
+      "t65_soft_match.py": "00757b7195448fe5c2da6b5ec6d34494f0300cff9eedcfd91c65376ac90e4471",
+      "test_t65.py": "237b7b4bf7582eb794bd577304249a54759a40302bec81c8686d0ab82e77ac3a"
+    },
+    "git_blobs": {
+      "t65_soft_match.py": "4e87ac13321a4516f676e31dd61aa9b700176320",
+      "test_t65.py": "16c289cd5ec0c76d61f46691822524814c6da038"
+    }
+  },
+  "conclusion": "No widespread two-hand swaps or support gaps detected in this historical FIT panel. Cross-only admissibility is not physical identity. Keep T64 running unchanged; candidate partial matching remains untrained. No new recognition or translation gain."
+}
