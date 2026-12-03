@@ -1,0 +1,86 @@
+{
+  "stage": "T68",
+  "parent": "180e324d15b22de5e47425d605ef9ae592923aa1",
+  "T67_audit": {
+    "run": 47140527632,
+    "job": 144374440557,
+    "scope": "T64 FIT internal recording-disjoint diagnostic",
+    "result_rows_checked": 48,
+    "validation_cycles": 32,
+    "admitted": 16,
+    "fit_cycles": 96,
+    "fit_recordings": 9,
+    "val_recordings": 4,
+    "local_correct": [
+      5,
+      5
+    ],
+    "global_correct": [
+      7,
+      7
+    ],
+    "static_correct": [
+      9,
+      8
+    ],
+    "local_static_intersection": [
+      5,
+      5
+    ],
+    "local_shuffled_label_intersection": [
+      3,
+      4
+    ],
+    "local_exclusive_all_comparators": [
+      0,
+      0
+    ],
+    "local_both_seeds_correct": 4,
+    "exclusive_both": 0,
+    "decision": "no promotion; no exclusive temporal/semantic evidence"
+  },
+  "parallel_receipt": {
+    "source": "https://github.com/GatDeguin/repos_train/blob/lsat-t67-results-and-state/research/T67_RESULTS_AND_STATE.json",
+    "blob": "695915599b8433912192a2099a495f81646d1941",
+    "matched_pairs_admitted": "22/24",
+    "base_strict": [
+      9,
+      9
+    ],
+    "directed_strict": [
+      4,
+      6
+    ],
+    "not_comparable_to_T67_recurrence": true
+  },
+  "T68": {
+    "code_commit": "0cabfe311c95b9abed1a129563ceedf8c336a88f",
+    "workflow_commit": "8f99dd193e6dae7f489c82086f895b569d29fc28",
+    "code_blob": "908da764ab812d880518be911a5c74c8ddf12075",
+    "workflow_blob": "43b1605dea3adad087ab9fa9655cd9475eaf5854",
+    "run": 47143649945,
+    "job": 144385637554,
+    "observed_status": "in_progress, dependency installation; smoke, metadata support, geometry and training not yet observed",
+    "protocol": "Exclude T67 validation recordings. Expand eligible metadata inside T67 FIT recordings, separate internal FIT and VAL by recording and exact caption digest; no official TEST or historical evaluation geometry; not globally blind. Three recordings per weak cue, matched within-recording negatives, independently scored clips. Geometry: 16 Hz causal past index, observed palm scale without shoulders, body and face anchored only when observed, symmetric hand features, explicit feature masks, native-time differences after sampling. Five arms, two seeds, fixed four epochs; run only when minimum metadata and FIT support reached. No weights or corpus exported.",
+    "arms": [
+      "local",
+      "global",
+      "bodygate",
+      "nuisance",
+      "shuffled"
+    ],
+    "seeds": [
+      681203,
+      681204
+    ],
+    "promotion": false,
+    "limitations": [
+      "Weak caption recurrence cannot certify meaning or absence of meaning.",
+      "One fit triple per cue and limited recordings; feasibility only.",
+      "Hand support recovery hypothesis not yet measured on actual data; pose availability and confidence may be limiting.",
+      "No direct V6.2 or free translation comparison, no live camera, no new signer claim.",
+      "Original RGB ZIP and full 3200 RGB extraction remain unresolved."
+    ],
+    "next": "Read real T68_PLAN, T68_SUPPORT, T68_FROZEN and T68_RESULT before further experiment. Assess coverage and strict intersections on common support. If coverage does not improve, diagnose source pose visibility rather than changing model; if triple support fails, redesign metadata graph without opening historical test; if sufficient, require independent cue-level transfer and control superiority before any promotion."
+  }
+}
