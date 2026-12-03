@@ -1,0 +1,502 @@
+{
+  "source_run": 47120810833,
+  "code_commit": "b2027b15dcaf2861f50211337c6824c7365e93ed",
+  "checks": 16,
+  "result": [
+    {
+      "arm": "context",
+      "t": 0.000001,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 5,
+          "hard": 5,
+          "original_and_hard": 5,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 9,
+          "hard": 9,
+          "original_and_hard": 9,
+          "exclusive_original_vs_all_controls_and_nuisance": 2
+        }
+      ],
+      "strict_both_seeds": 2,
+      "hard_both_seeds": 2,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "context",
+      "t": 0.01,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 5,
+          "hard": 5,
+          "original_and_hard": 5,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 9,
+          "hard": 9,
+          "original_and_hard": 9,
+          "exclusive_original_vs_all_controls_and_nuisance": 2
+        }
+      ],
+      "strict_both_seeds": 2,
+      "hard_both_seeds": 2,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "context",
+      "t": 0.1,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 2,
+          "hard": 2,
+          "original_and_hard": 2,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 4,
+          "hard": 4,
+          "original_and_hard": 3,
+          "exclusive_original_vs_all_controls_and_nuisance": 1
+        }
+      ],
+      "strict_both_seeds": 0,
+      "hard_both_seeds": 0,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "units",
+      "t": 0.000001,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 2,
+          "hard": 3,
+          "original_and_hard": 2,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 6,
+          "hard": 7,
+          "original_and_hard": 6,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        }
+      ],
+      "strict_both_seeds": 1,
+      "hard_both_seeds": 1,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "units",
+      "t": 0.01,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 0,
+          "hard": 3,
+          "original_and_hard": 0,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 6,
+          "hard": 6,
+          "original_and_hard": 6,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        }
+      ],
+      "strict_both_seeds": 0,
+      "hard_both_seeds": 1,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "units",
+      "t": 0.1,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 0,
+          "hard": 0,
+          "original_and_hard": 0,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 0,
+          "hard": 1,
+          "original_and_hard": 0,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        }
+      ],
+      "strict_both_seeds": 0,
+      "hard_both_seeds": 0,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "hist",
+      "t": 0.000001,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 7,
+          "hard": 3,
+          "original_and_hard": 3,
+          "exclusive_original_vs_all_controls_and_nuisance": 1
+        },
+        {
+          "seed": 621204,
+          "original": 4,
+          "hard": 3,
+          "original_and_hard": 2,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        }
+      ],
+      "strict_both_seeds": 3,
+      "hard_both_seeds": 1,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "hist",
+      "t": 0.01,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 3,
+          "hard": 3,
+          "original_and_hard": 3,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 3,
+          "hard": 2,
+          "original_and_hard": 2,
+          "exclusive_original_vs_all_controls_and_nuisance": 1
+        }
+      ],
+      "strict_both_seeds": 2,
+      "hard_both_seeds": 1,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "hist",
+      "t": 0.1,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 0,
+          "hard": 0,
+          "original_and_hard": 0,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 0,
+          "hard": 0,
+          "original_and_hard": 0,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        }
+      ],
+      "strict_both_seeds": 0,
+      "hard_both_seeds": 0,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "units_raw",
+      "t": 0.000001,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 5,
+          "hard": 3,
+          "original_and_hard": 3,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 5,
+          "hard": 5,
+          "original_and_hard": 5,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        }
+      ],
+      "strict_both_seeds": 2,
+      "hard_both_seeds": 2,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "units_raw",
+      "t": 0.01,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 3,
+          "hard": 3,
+          "original_and_hard": 3,
+          "exclusive_original_vs_all_controls_and_nuisance": 1
+        },
+        {
+          "seed": 621204,
+          "original": 5,
+          "hard": 5,
+          "original_and_hard": 5,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        }
+      ],
+      "strict_both_seeds": 2,
+      "hard_both_seeds": 2,
+      "exclusive_both_seeds": 0
+    },
+    {
+      "arm": "units_raw",
+      "t": 0.1,
+      "by_seed": [
+        {
+          "seed": 621203,
+          "original": 0,
+          "hard": 1,
+          "original_and_hard": 0,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        },
+        {
+          "seed": 621204,
+          "original": 1,
+          "hard": 3,
+          "original_and_hard": 1,
+          "exclusive_original_vs_all_controls_and_nuisance": 0
+        }
+      ],
+      "strict_both_seeds": 0,
+      "hard_both_seeds": 0,
+      "exclusive_both_seeds": 0
+    }
+  ],
+  "ties": [
+    {
+      "arm": "units",
+      "seed": 621203,
+      "evidence": 0,
+      "strict": 0,
+      "admitted": 69,
+      "token_hits": {
+        "1": {
+          "all_clips": 72,
+          "clips_with_hit": 9,
+          "eligible_clips": 69,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 72,
+          "clips_with_hit": 31,
+          "eligible_clips": 69,
+          "hit_slots": 44
+        },
+        "5": {
+          "all_clips": 72,
+          "clips_with_hit": 45,
+          "eligible_clips": 69,
+          "hit_slots": 86
+        }
+      }
+    },
+    {
+      "arm": "units",
+      "seed": 621204,
+      "evidence": 0,
+      "strict": 0,
+      "admitted": 69,
+      "token_hits": {
+        "1": {
+          "all_clips": 72,
+          "clips_with_hit": 9,
+          "eligible_clips": 69,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 72,
+          "clips_with_hit": 31,
+          "eligible_clips": 69,
+          "hit_slots": 44
+        },
+        "5": {
+          "all_clips": 72,
+          "clips_with_hit": 45,
+          "eligible_clips": 69,
+          "hit_slots": 86
+        }
+      }
+    },
+    {
+      "arm": "hist",
+      "seed": 621203,
+      "evidence": 0,
+      "strict": 0,
+      "admitted": 69,
+      "token_hits": {
+        "1": {
+          "all_clips": 72,
+          "clips_with_hit": 9,
+          "eligible_clips": 69,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 72,
+          "clips_with_hit": 31,
+          "eligible_clips": 69,
+          "hit_slots": 44
+        },
+        "5": {
+          "all_clips": 72,
+          "clips_with_hit": 45,
+          "eligible_clips": 69,
+          "hit_slots": 86
+        }
+      }
+    },
+    {
+      "arm": "hist",
+      "seed": 621204,
+      "evidence": 0,
+      "strict": 0,
+      "admitted": 69,
+      "token_hits": {
+        "1": {
+          "all_clips": 72,
+          "clips_with_hit": 9,
+          "eligible_clips": 69,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 72,
+          "clips_with_hit": 31,
+          "eligible_clips": 69,
+          "hit_slots": 44
+        },
+        "5": {
+          "all_clips": 72,
+          "clips_with_hit": 45,
+          "eligible_clips": 69,
+          "hit_slots": 86
+        }
+      }
+    },
+    {
+      "arm": "units_raw",
+      "seed": 621203,
+      "evidence": 0,
+      "strict": 0,
+      "admitted": 69,
+      "token_hits": {
+        "1": {
+          "all_clips": 72,
+          "clips_with_hit": 9,
+          "eligible_clips": 69,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 72,
+          "clips_with_hit": 31,
+          "eligible_clips": 69,
+          "hit_slots": 44
+        },
+        "5": {
+          "all_clips": 72,
+          "clips_with_hit": 45,
+          "eligible_clips": 69,
+          "hit_slots": 86
+        }
+      }
+    },
+    {
+      "arm": "units_raw",
+      "seed": 621204,
+      "evidence": 0,
+      "strict": 0,
+      "admitted": 69,
+      "token_hits": {
+        "1": {
+          "all_clips": 72,
+          "clips_with_hit": 9,
+          "eligible_clips": 69,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 72,
+          "clips_with_hit": 31,
+          "eligible_clips": 69,
+          "hit_slots": 44
+        },
+        "5": {
+          "all_clips": 72,
+          "clips_with_hit": 45,
+          "eligible_clips": 69,
+          "hit_slots": 86
+        }
+      }
+    },
+    {
+      "arm": "nuisance",
+      "seed": 621203,
+      "evidence": 0,
+      "strict": 0,
+      "admitted": 69,
+      "token_hits": {
+        "1": {
+          "all_clips": 72,
+          "clips_with_hit": 9,
+          "eligible_clips": 69,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 72,
+          "clips_with_hit": 31,
+          "eligible_clips": 69,
+          "hit_slots": 44
+        },
+        "5": {
+          "all_clips": 72,
+          "clips_with_hit": 45,
+          "eligible_clips": 69,
+          "hit_slots": 86
+        }
+      }
+    },
+    {
+      "arm": "nuisance",
+      "seed": 621204,
+      "evidence": 0,
+      "strict": 0,
+      "admitted": 69,
+      "token_hits": {
+        "1": {
+          "all_clips": 72,
+          "clips_with_hit": 9,
+          "eligible_clips": 69,
+          "hit_slots": 9
+        },
+        "3": {
+          "all_clips": 72,
+          "clips_with_hit": 31,
+          "eligible_clips": 69,
+          "hit_slots": 44
+        },
+        "5": {
+          "all_clips": 72,
+          "clips_with_hit": 45,
+          "eligible_clips": 69,
+          "hit_slots": 86
+        }
+      }
+    }
+  ],
+  "scope": "Descriptive intersection of pair score decisions, not independent replications. A control can retain genuine information; original-exclusive is a conservative diagnostic only. Thresholds fixed by T63 auditor, not used for selection. Token ranks on centered signed evidence do not establish lexical prediction; tied zero evidence receives arbitrary top-k credit."
+}
