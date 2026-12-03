@@ -3,8 +3,10 @@
 ## Problema y decisión
 
 T48 verificó que el residual `prior + 2*tanh(delta)` de T46 impide
-alcanzar la referencia exacta en 938/1.023 ejemplos FIT y 139/144 CAL,
-incluso suponiendo correcciones ideales. Aumentar el tope sólo desplaza
+alcanzar la secuencia canónica de tokens de referencia en 938/1.023 ejemplos
+FIT y 139/144 CAL, incluso suponiendo correcciones ideales. Esto no prueba
+imposibilidad de producir el mismo texto con otra segmentación en tokens.
+Aumentar el tope sólo desplaza
 esa restricción. La decisión de esta continuación es eliminarlo mediante
 un nuevo cabezal entrenable, con un único peso no negativo del prior.
 El peso y el cabezal se aprenden en FIT; CAL sólo selecciona el checkpoint.
