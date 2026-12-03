@@ -1,0 +1,4349 @@
+{
+  "stage": "T68 frozen audit",
+  "run": 47144652465,
+  "producer": "ff31abec1970909fc04c98d4404900ee2d182d84",
+  "checks": 10792,
+  "matrices": 1920,
+  "protocol": {
+    "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+    "arms": [
+      "local",
+      "global",
+      "nuisance",
+      "permuted"
+    ],
+    "epochs": 6,
+    "excluded_recent_ids": 574,
+    "historical_train_only": true,
+    "local_code_sha256": "9dbd6f5463e4936577114509267be5f4013c10911cc4cca64d8af32a8b79b0b9",
+    "new_signer_claim": false,
+    "not_global_blind": true,
+    "pairs": {
+      "cal": 30,
+      "fit": 240,
+      "holdout": 30
+    },
+    "plan_sha256": "d8d49aadb09f7b2dd774e69769115adca0582681d2145fe8cc8aed945acb5f0c",
+    "prior_clip_overlap": 0,
+    "prior_pair_counts": {
+      "T63": {
+        "cal": 30,
+        "fit": 144,
+        "holdout": 30
+      },
+      "T64": {
+        "cal": 24,
+        "fit": 180,
+        "holdout": 24
+      },
+      "T67": {
+        "cal": 24,
+        "fit": 180,
+        "holdout": 24
+      }
+    },
+    "recordings": {
+      "cal": [
+        "65f7b9eba79f5dad",
+        "77bb26d8103a5207",
+        "ce67537e3a6759ae",
+        "d241ad24b3fc6a73"
+      ],
+      "fit": [
+        "1c023a3152d87dcf",
+        "278a19b4505df21b",
+        "31261be6b5173e9a",
+        "43201f546d03b012",
+        "4c4e2ae714c8ee63",
+        "7523914a206517e3",
+        "7c8e5c5f99c90e8a",
+        "7fd07b10c74c7659",
+        "8c8d3a6155be79e4",
+        "95ad71bf6a3f980b",
+        "bb584d173c627512",
+        "e28ca763a7fe24c3",
+        "f2fad6758ec9485e"
+      ],
+      "holdout": [
+        "ee95e46f7dc8bcb8",
+        "f5a1b41199f3dc14",
+        "f9e7021b07d1853a",
+        "fa47af0f446ad8ce"
+      ]
+    },
+    "seeds": [
+      681203,
+      681204
+    ],
+    "selection": "CAL strict, then CAL BCE+contrast, earliest epoch; original independent clips",
+    "source_code_sha256": "005360a974a0048e47d534c8a91a1b7e3fdc09634b4935d49005197f57e6fb98",
+    "source_revision": "2d50746aac2d6640a5d955e26264424b93401a28"
+  },
+  "text_support": {
+    "minimum_fit_count": 5,
+    "recurrent_in_at_least_fit_recordings": 3,
+    "support": {
+      "cal": 30,
+      "fit": 230,
+      "holdout": 29
+    },
+    "vocab": 176
+  },
+  "fit": {
+    "admitted_supported": 182,
+    "cal_view": {
+      "frames": 6936,
+      "modified_frames": 0,
+      "point_observations_after": 674406,
+      "point_observations_before": 674406
+    },
+    "fit_view": {
+      "frames": 62237,
+      "modified_frames": 0,
+      "point_observations_after": 5811373,
+      "point_observations_before": 5811373
+    },
+    "pairs": 240,
+    "parameters": 100544,
+    "support_only": 230
+  },
+  "selected": {
+    "local/681203": {
+      "arm": "local",
+      "epoch": 1,
+      "initial_sha256": "3430318542be0a8535803561464a3ff7b0b3b3ab0ceafc672faa0df26ea1e79f",
+      "permuted_fit_pairs": 0,
+      "seed": 681203,
+      "weight_sha256": "ebd6ce4737493bff035f9a26495da16111a1deaf260b09763bde00be4b0bb8e3"
+    },
+    "global/681203": {
+      "arm": "global",
+      "epoch": 1,
+      "initial_sha256": "3430318542be0a8535803561464a3ff7b0b3b3ab0ceafc672faa0df26ea1e79f",
+      "permuted_fit_pairs": 0,
+      "seed": 681203,
+      "weight_sha256": "2dc4910a3b7b97f3c5417ea32d690200cd335c176531be64d8adef095b3fbd46"
+    },
+    "nuisance/681203": {
+      "arm": "nuisance",
+      "epoch": 6,
+      "initial_sha256": "3430318542be0a8535803561464a3ff7b0b3b3ab0ceafc672faa0df26ea1e79f",
+      "permuted_fit_pairs": 0,
+      "seed": 681203,
+      "weight_sha256": "6639af18010d1bf5a0469af65735144f2cbd1402b2bff9f105f1511404ee157e"
+    },
+    "permuted/681203": {
+      "arm": "permuted",
+      "epoch": 1,
+      "initial_sha256": "3430318542be0a8535803561464a3ff7b0b3b3ab0ceafc672faa0df26ea1e79f",
+      "permuted_fit_pairs": 181,
+      "seed": 681203,
+      "weight_sha256": "1b4fede403f26555fdd8f280a18a3feeda93a69f11db2d56ce646b48a296ced7"
+    },
+    "local/681204": {
+      "arm": "local",
+      "epoch": 3,
+      "initial_sha256": "f705331f69dd53e28111cce6ea59ea53ba2fe3405cde1ea353097542e9892814",
+      "permuted_fit_pairs": 0,
+      "seed": 681204,
+      "weight_sha256": "41c9ae2096eaee8e0d3ba05ecfc60fead197a5abd49fbb345b01e4f81a4c9db8"
+    },
+    "global/681204": {
+      "arm": "global",
+      "epoch": 2,
+      "initial_sha256": "f705331f69dd53e28111cce6ea59ea53ba2fe3405cde1ea353097542e9892814",
+      "permuted_fit_pairs": 0,
+      "seed": 681204,
+      "weight_sha256": "5332f357750dde7d058f598fc1d2ff6e4856eb97490b4ebd5ab5d7a5b87f800c"
+    },
+    "nuisance/681204": {
+      "arm": "nuisance",
+      "epoch": 6,
+      "initial_sha256": "f705331f69dd53e28111cce6ea59ea53ba2fe3405cde1ea353097542e9892814",
+      "permuted_fit_pairs": 0,
+      "seed": 681204,
+      "weight_sha256": "38654f23d360aef624b708187ffb5e39bbd75ebd6491cb9fa248e2df0e11dfcf"
+    },
+    "permuted/681204": {
+      "arm": "permuted",
+      "epoch": 4,
+      "initial_sha256": "f705331f69dd53e28111cce6ea59ea53ba2fe3405cde1ea353097542e9892814",
+      "permuted_fit_pairs": 181,
+      "seed": 681204,
+      "weight_sha256": "f57117207b5d186682d4e9d80a88f8f27c468398a3b3497394588d413d99e4e3"
+    }
+  },
+  "metrics": {
+    "local/681203/original": {
+      "strict": 2,
+      "assigned": 12,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 141,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7480987310409546,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 28,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 45,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 36,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 32,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 0,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681203/original": {
+      "strict": 3,
+      "assigned": 12,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 143,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7479645013809204,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 29,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 34,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 34,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 0,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681203/original": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 149,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 120,
+      "eligible_clips": 57,
+      "loss": 0.876562237739563,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 0,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681203/original": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 124,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7450646758079529,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 27,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 42,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 22,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 0,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681203/static": {
+      "strict": 4,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 139,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7482575178146362,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 29,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 45,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 2,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 37,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 28,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681203/static": {
+      "strict": 3,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 142,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7483024001121521,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 30,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 36,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 30,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681203/static": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 149,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 120,
+      "eligible_clips": 57,
+      "loss": 0.876562237739563,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681203/static": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 128,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7446955442428589,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 27,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 40,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 23,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681203/reverse": {
+      "strict": 3,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 146,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7477279901504517,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 31,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 37,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 32,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8754,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681203/reverse": {
+      "strict": 3,
+      "assigned": 12,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 145,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7476335167884827,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 30,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 47,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 36,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 32,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8754,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681203/reverse": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 149,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 120,
+      "eligible_clips": 57,
+      "loss": 0.876562237739563,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8754,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681203/reverse": {
+      "strict": 2,
+      "assigned": 16,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 123,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7444571256637573,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 28,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 40,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 34,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 21,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8754,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681203/shuffle": {
+      "strict": 3,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 144,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.746863603591919,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 29,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 37,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 32,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8659,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681203/shuffle": {
+      "strict": 3,
+      "assigned": 12,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 143,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7468724846839905,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 30,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 45,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 36,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 32,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8659,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681203/shuffle": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 149,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 120,
+      "eligible_clips": 57,
+      "loss": 0.876562237739563,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8659,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681203/shuffle": {
+      "strict": 2,
+      "assigned": 16,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 127,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7439524531364441,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 29,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 42,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 21,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8659,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681203/track_shuffle": {
+      "strict": 2,
+      "assigned": 12,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 143,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7474903464317322,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 29,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 48,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 37,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 29,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681203/track_shuffle": {
+      "strict": 1,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 142,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7474002838134766,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 29,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 37,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 30,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681203/track_shuffle": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 149,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 120,
+      "eligible_clips": 57,
+      "loss": 0.876562237739563,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681203/track_shuffle": {
+      "strict": 1,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 129,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.74418044090271,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 30,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 36,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 24,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "admitted": 27,
+      "geometry_safe": 0,
+      "cue_total": 279,
+      "cue_wins": 0,
+      "cue_ties": 279,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7429430484771729,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 65,
+          "cue_wins": 0,
+          "cue_ties": 65
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "admitted": 27,
+      "geometry_safe": 0,
+      "cue_total": 279,
+      "cue_wins": 0,
+      "cue_ties": 279,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7429430484771729,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 65,
+          "cue_wins": 0,
+          "cue_ties": 65
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681203/zero": {
+      "strict": 2,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 0,
+      "cue_total": 279,
+      "cue_wins": 149,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 120,
+      "eligible_clips": 57,
+      "loss": 0.876562237739563,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681203/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "admitted": 27,
+      "geometry_safe": 0,
+      "cue_total": 279,
+      "cue_wins": 0,
+      "cue_ties": 279,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7429430484771729,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 65,
+          "cue_wins": 0,
+          "cue_ties": 65
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681203/matched_original": {
+      "strict": 3,
+      "assigned": 12,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 138,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 113,
+      "eligible_clips": 51,
+      "loss": 0.7488182187080383,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 22,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 48,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 30,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 0,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681203/matched_original": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 138,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 113,
+      "eligible_clips": 51,
+      "loss": 0.7488073110580444,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 22,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 47,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 31,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 0,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681203/matched_original": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 25,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 0,
+      "cue_ties": 259,
+      "top1": 29,
+      "top5": 110,
+      "eligible_clips": 51,
+      "loss": 0.903689980506897,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4,
+          "cue_total": 45,
+          "cue_wins": 0,
+          "cue_ties": 45
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 0,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681203/matched_original": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 1,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 127,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 113,
+      "eligible_clips": 51,
+      "loss": 0.7457340955734253,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 26,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 42,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 36,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 1,
+          "cue_total": 49,
+          "cue_wins": 23,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 0,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681203/matched_reverse": {
+      "strict": 3,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 139,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 113,
+      "eligible_clips": 51,
+      "loss": 0.7486699819564819,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 21,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 48,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 40,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 30,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 8624,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681203/matched_reverse": {
+      "strict": 4,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 138,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 113,
+      "eligible_clips": 51,
+      "loss": 0.7488631010055542,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 21,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 2,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 47,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 31,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 8624,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681203/matched_reverse": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 25,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 0,
+      "cue_ties": 259,
+      "top1": 29,
+      "top5": 110,
+      "eligible_clips": 51,
+      "loss": 0.903689980506897,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4,
+          "cue_total": 45,
+          "cue_wins": 0,
+          "cue_ties": 45
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 8624,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681203/matched_reverse": {
+      "strict": 3,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 128,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 113,
+      "eligible_clips": 51,
+      "loss": 0.7453523874282837,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 28,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 43,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 36,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 21,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 8624,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681204/original": {
+      "strict": 3,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 146,
+      "cue_ties": 0,
+      "top1": 33,
+      "top5": 125,
+      "eligible_clips": 57,
+      "loss": 0.7988783121109009,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 45,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 41,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 25,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 0,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681204/original": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 143,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.8067688345909119,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 32,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 0,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681204/original": {
+      "strict": 1,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 140,
+      "cue_ties": 0,
+      "top1": 28,
+      "top5": 123,
+      "eligible_clips": 57,
+      "loss": 0.7997187972068787,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 0,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681204/original": {
+      "strict": 0,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 150,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 120,
+      "eligible_clips": 57,
+      "loss": 0.8665278553962708,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 37,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 0,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681204/static": {
+      "strict": 3,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 148,
+      "cue_ties": 0,
+      "top1": 33,
+      "top5": 125,
+      "eligible_clips": 57,
+      "loss": 0.792299211025238,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 37,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 48,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 24,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681204/static": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 145,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.80533367395401,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 31,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 27,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681204/static": {
+      "strict": 1,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 140,
+      "cue_ties": 0,
+      "top1": 28,
+      "top5": 123,
+      "eligible_clips": 57,
+      "loss": 0.7997187972068787,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681204/static": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 149,
+      "cue_ties": 0,
+      "top1": 31,
+      "top5": 121,
+      "eligible_clips": 57,
+      "loss": 0.8705971240997314,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 37,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 51,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 28,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681204/reverse": {
+      "strict": 3,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 148,
+      "cue_ties": 0,
+      "top1": 33,
+      "top5": 125,
+      "eligible_clips": 57,
+      "loss": 0.7982195019721985,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 44,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 41,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 25,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8754,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681204/reverse": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 144,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.8066723942756653,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8754,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681204/reverse": {
+      "strict": 1,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 140,
+      "cue_ties": 0,
+      "top1": 28,
+      "top5": 123,
+      "eligible_clips": 57,
+      "loss": 0.7997187972068787,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8754,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681204/reverse": {
+      "strict": 0,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 149,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 120,
+      "eligible_clips": 57,
+      "loss": 0.8670361638069153,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 50,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 34,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 27,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8754,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681204/shuffle": {
+      "strict": 3,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 150,
+      "cue_ties": 0,
+      "top1": 33,
+      "top5": 125,
+      "eligible_clips": 57,
+      "loss": 0.7976933121681213,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 47,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 27,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8677,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681204/shuffle": {
+      "strict": 2,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 147,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.809283435344696,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8677,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681204/shuffle": {
+      "strict": 1,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 140,
+      "cue_ties": 0,
+      "top1": 28,
+      "top5": 123,
+      "eligible_clips": 57,
+      "loss": 0.7997187972068787,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8677,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681204/shuffle": {
+      "strict": 2,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 147,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 120,
+      "eligible_clips": 57,
+      "loss": 0.8716859817504883,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 36,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 51,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 25,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8677,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681204/track_shuffle": {
+      "strict": 3,
+      "assigned": 15,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 148,
+      "cue_ties": 0,
+      "top1": 35,
+      "top5": 125,
+      "eligible_clips": 57,
+      "loss": 0.7994210124015808,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 47,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 24,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681204/track_shuffle": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 143,
+      "cue_ties": 0,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.808778703212738,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 47,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 32,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 25,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681204/track_shuffle": {
+      "strict": 1,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 140,
+      "cue_ties": 0,
+      "top1": 28,
+      "top5": 123,
+      "eligible_clips": 57,
+      "loss": 0.7997187972068787,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681204/track_shuffle": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 27,
+      "cue_total": 279,
+      "cue_wins": 148,
+      "cue_ties": 0,
+      "top1": 31,
+      "top5": 121,
+      "eligible_clips": 57,
+      "loss": 0.8499400019645691,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 40,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 2,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 49,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 34,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 25,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "admitted": 27,
+      "geometry_safe": 0,
+      "cue_total": 279,
+      "cue_wins": 0,
+      "cue_ties": 279,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7429430484771729,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 65,
+          "cue_wins": 0,
+          "cue_ties": 65
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "admitted": 27,
+      "geometry_safe": 0,
+      "cue_total": 279,
+      "cue_wins": 0,
+      "cue_ties": 279,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7429430484771729,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 65,
+          "cue_wins": 0,
+          "cue_ties": 65
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681204/zero": {
+      "strict": 1,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 27,
+      "geometry_safe": 0,
+      "cue_total": 279,
+      "cue_wins": 140,
+      "cue_ties": 0,
+      "top1": 28,
+      "top5": 123,
+      "eligible_clips": 57,
+      "loss": 0.7997187972068787,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 1,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 65,
+          "cue_wins": 35,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 46,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681204/zero": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 27,
+      "admitted": 27,
+      "geometry_safe": 0,
+      "cue_total": 279,
+      "cue_wins": 0,
+      "cue_ties": 279,
+      "top1": 32,
+      "top5": 124,
+      "eligible_clips": 57,
+      "loss": 0.7429430484771729,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 65,
+          "cue_wins": 0,
+          "cue_ties": 65
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8866,
+        "modified_frames": 8855,
+        "point_observations_after": 841799,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681204/matched_original": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 138,
+      "cue_ties": 0,
+      "top1": 30,
+      "top5": 112,
+      "eligible_clips": 51,
+      "loss": 0.8127162456512451,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 27,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 44,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 38,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 29,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 0,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681204/matched_original": {
+      "strict": 1,
+      "assigned": 12,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 131,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 111,
+      "eligible_clips": 51,
+      "loss": 0.809320330619812,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 26,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 44,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 28,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 0,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681204/matched_original": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 25,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 0,
+      "cue_ties": 259,
+      "top1": 24,
+      "top5": 112,
+      "eligible_clips": 51,
+      "loss": 0.8206866979598999,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4,
+          "cue_total": 45,
+          "cue_wins": 0,
+          "cue_ties": 45
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 0,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681204/matched_original": {
+      "strict": 1,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 128,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 111,
+      "eligible_clips": 51,
+      "loss": 0.8181638121604919,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 29,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 34,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 26,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 0,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "local/681204/matched_reverse": {
+      "strict": 2,
+      "assigned": 14,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 136,
+      "cue_ties": 0,
+      "top1": 30,
+      "top5": 112,
+      "eligible_clips": 51,
+      "loss": 0.8135703206062317,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 27,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 42,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 39,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 5,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 28,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 8624,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "global/681204/matched_reverse": {
+      "strict": 1,
+      "assigned": 12,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 126,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 111,
+      "eligible_clips": 51,
+      "loss": 0.8101605772972107,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 1,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 24,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 42,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 33,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 27,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 8624,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "nuisance/681204/matched_reverse": {
+      "strict": 0,
+      "assigned": 0,
+      "ties": 25,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 0,
+      "cue_ties": 259,
+      "top1": 24,
+      "top5": 112,
+      "eligible_clips": 51,
+      "loss": 0.8206866979598999,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 4,
+          "cue_total": 45,
+          "cue_wins": 0,
+          "cue_ties": 45
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 8,
+          "cue_total": 91,
+          "cue_wins": 0,
+          "cue_ties": 91
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 7,
+          "cue_total": 74,
+          "cue_wins": 0,
+          "cue_ties": 74
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 0,
+          "ties": 6,
+          "cue_total": 49,
+          "cue_wins": 0,
+          "cue_ties": 49
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 8624,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    },
+    "permuted/681204/matched_reverse": {
+      "strict": 0,
+      "assigned": 13,
+      "ties": 0,
+      "admitted": 25,
+      "geometry_safe": 25,
+      "cue_total": 259,
+      "cue_wins": 128,
+      "cue_ties": 0,
+      "top1": 29,
+      "top5": 111,
+      "eligible_clips": 51,
+      "loss": 0.8210209608078003,
+      "by_recording": {
+        "ee95e46f7dc8bcb8": {
+          "pairs": 8,
+          "admitted": 4,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 45,
+          "cue_wins": 30,
+          "cue_ties": 0
+        },
+        "f9e7021b07d1853a": {
+          "pairs": 8,
+          "admitted": 8,
+          "strict": 0,
+          "assigned": 3,
+          "ties": 0,
+          "cue_total": 91,
+          "cue_wins": 40,
+          "cue_ties": 0
+        },
+        "f5a1b41199f3dc14": {
+          "pairs": 7,
+          "admitted": 7,
+          "strict": 0,
+          "assigned": 2,
+          "ties": 0,
+          "cue_total": 74,
+          "cue_wins": 34,
+          "cue_ties": 0
+        },
+        "fa47af0f446ad8ce": {
+          "pairs": 7,
+          "admitted": 6,
+          "strict": 0,
+          "assigned": 4,
+          "ties": 0,
+          "cue_total": 49,
+          "cue_wins": 24,
+          "cue_ties": 0
+        }
+      },
+      "intervention": {
+        "frames": 8760,
+        "modified_frames": 8624,
+        "point_observations_after": 789948,
+        "point_observations_before": 841799
+      }
+    }
+  },
+  "comparisons": {
+    "local/681203": {
+      "original": 2,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 4,
+        "reverse": 3,
+        "shuffle": 3,
+        "track_shuffle": 2,
+        "zero": 0
+      },
+      "matched": 3,
+      "matched_reverse": 3,
+      "common_admitted": 25,
+      "independent_on_common": 2,
+      "matched_on_common": 3
+    },
+    "local/681204": {
+      "original": 3,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 3,
+        "reverse": 3,
+        "shuffle": 3,
+        "track_shuffle": 3,
+        "zero": 0
+      },
+      "matched": 2,
+      "matched_reverse": 2,
+      "common_admitted": 25,
+      "independent_on_common": 3,
+      "matched_on_common": 2
+    },
+    "global/681203": {
+      "original": 3,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 3,
+        "reverse": 3,
+        "shuffle": 3,
+        "track_shuffle": 1,
+        "zero": 0
+      },
+      "matched": 3,
+      "matched_reverse": 4,
+      "common_admitted": 25,
+      "independent_on_common": 3,
+      "matched_on_common": 3
+    },
+    "global/681204": {
+      "original": 2,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 2,
+        "reverse": 2,
+        "shuffle": 2,
+        "track_shuffle": 2,
+        "zero": 0
+      },
+      "matched": 1,
+      "matched_reverse": 1,
+      "common_admitted": 25,
+      "independent_on_common": 2,
+      "matched_on_common": 1
+    },
+    "nuisance/681203": {
+      "original": 2,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 2,
+        "reverse": 2,
+        "shuffle": 2,
+        "track_shuffle": 2,
+        "zero": 2
+      },
+      "matched": 0,
+      "matched_reverse": 0,
+      "common_admitted": 25,
+      "independent_on_common": 2,
+      "matched_on_common": 0
+    },
+    "nuisance/681204": {
+      "original": 1,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 1,
+        "reverse": 1,
+        "shuffle": 1,
+        "track_shuffle": 1,
+        "zero": 1
+      },
+      "matched": 0,
+      "matched_reverse": 0,
+      "common_admitted": 25,
+      "independent_on_common": 1,
+      "matched_on_common": 0
+    },
+    "permuted/681203": {
+      "original": 2,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 2,
+        "reverse": 2,
+        "shuffle": 2,
+        "track_shuffle": 1,
+        "zero": 0
+      },
+      "matched": 3,
+      "matched_reverse": 3,
+      "common_admitted": 25,
+      "independent_on_common": 2,
+      "matched_on_common": 3
+    },
+    "permuted/681204": {
+      "original": 0,
+      "exclusive": 0,
+      "exclusive_indices": [],
+      "controls": {
+        "static": 2,
+        "reverse": 0,
+        "shuffle": 2,
+        "track_shuffle": 2,
+        "zero": 0
+      },
+      "matched": 1,
+      "matched_reverse": 0,
+      "common_admitted": 25,
+      "independent_on_common": 0,
+      "matched_on_common": 1
+    }
+  },
+  "both": {
+    "local": {
+      "exclusive_both": 0,
+      "strict_both": 0
+    },
+    "global": {
+      "exclusive_both": 0,
+      "strict_both": 0
+    },
+    "nuisance": {
+      "exclusive_both": 0,
+      "strict_both": 0
+    },
+    "permuted": {
+      "exclusive_both": 0,
+      "strict_both": 0
+    }
+  },
+  "cross": {
+    "681203": {
+      "global": {
+        "common": 27,
+        "local_only": 0,
+        "other_only": 1,
+        "both": 2
+      },
+      "permuted": {
+        "common": 27,
+        "local_only": 1,
+        "other_only": 1,
+        "both": 1
+      },
+      "nuisance": {
+        "common": 27,
+        "local_only": 2,
+        "other_only": 2,
+        "both": 0
+      }
+    },
+    "681204": {
+      "global": {
+        "common": 27,
+        "local_only": 1,
+        "other_only": 0,
+        "both": 2
+      },
+      "permuted": {
+        "common": 27,
+        "local_only": 3,
+        "other_only": 0,
+        "both": 0
+      },
+      "nuisance": {
+        "common": 27,
+        "local_only": 3,
+        "other_only": 1,
+        "both": 0
+      }
+    }
+  },
+  "limits": [
+    "Historical recording groups; exclusion of 574 recent IDs only, no global blindness.",
+    "Cue-level counts reconstructed from per-pair aggregates, not per-cue raw logits; top-k from producer only.",
+    "No original captions, poses, weights, factual certification or free translation."
+  ]
+}
