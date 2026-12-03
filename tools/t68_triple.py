@@ -16,7 +16,7 @@ EPOCHS=4
 EPS=1e-6
 FACE=(1,4,10,13,14,17,33,133,159,145,263,362,386,374,61,291,70,63,105,66,107,336,296,334,293,300,78,308,152)
 
-def choose(rows,groups,limit,allowed=None):
+def choose(rows,groups,limit,allowed=None,exclude_text=()):
     """Metadata only: positive/negative pairs in three different recordings.
     The recurring cue is a noisy caption proxy, not a sign label.
     """
@@ -24,7 +24,7 @@ def choose(rows,groups,limit,allowed=None):
     freq={g:collections.Counter(w for r in v for w in r["words"]) for g,v in by.items()}
     cues=collections.Counter(w for g in groups for w,n in freq[g].items() if 2<=n<=.5*len(by[g]))
     words=sorted([w for w,n in cues.items() if n>=3 and (allowed is None or w in allowed)],key=lambda w:(-cues[w],sha(("T68"+w).encode())))
-    occupied=collections.defaultdict(list);used=set();texts=set();out=[]
+    occupied=collections.defaultdict(list);used=set();texts=set(exclude_text);out=[]
     def free(r):
         return r["id"] not in used and r["text_hash"] not in texts and all(old.gap(r,s)>=1 for s in occupied[r["video_ref"]])
     for w in words:
@@ -73,8 +73,9 @@ def plans(raw):
     vg=set(remain[:3]);fg=set(remain[3:])
     rr=[q for r in data.read_t(raw) if r["split"]=="train" and r["video_ref"] in set(remain) and (q:=old.eligible(r)) is not None]
     train=choose(rr,sorted(fg),64)
-    val=choose(rr,sorted(vg),24,{w for w,_ in train})
+    val=choose(rr,sorted(vg),24,{w for w,_ in train},{r["text_hash"] for _,a in train for r in a})
     assert not fg&vg and not ({r["id"] for _,a in train for r in a}&{r["id"] for _,a in val for r in a})
+    assert not ({r["text_hash"] for _,a in train for r in a}&{r["text_hash"] for _,a in val for r in a})
     h=sha(repr([(w,[r["id"] for r in a]) for w,a in train+val]).encode())
     emit("T68_PLAN",{"eligible":len(rr),"fit_recordings":len(fg),"val_recordings":len(vg),"retired_T67_val_recordings":len(retired),"fit_triples":len(train),"val_triples":len(val),"fit_clips":6*len(train),"val_clips":6*len(val),"plan_sha256":h,"annotation_sha256":old.ANNOT_SHA,"script_sha256":sha(pathlib.Path(__file__).read_bytes()),"scope":"historical T67 FIT recordings only; new internal partition, not globally blind","weak_supervision":True})
     return train,val
@@ -214,7 +215,10 @@ def smoke():
     assert b[2].all() and not b[3].any() and not b[4].any()
     assert not b[0][~b[1]].any()
     # Same palm geometry under image-plane translation.
-    d["xy"]+=np.array([.05,.03]);c=features(d);assert np.allclose(b[0][:,124:],c[0][:,124:],atol=2e-5)==False or np.isfinite(c[0]).all()
+    d["xy"]+=np.array([.05,.03],np.float32);d["face_xy"]+=np.array([.05,.03],np.float32);c=features(d)
+    assert np.array_equal(b[1],c[1]) and np.allclose(b[0],c[0],atol=3e-5,rtol=1e-5)
+    # Independent clip admission: removing all hand observations forces abstention.
+    d["mask"][:,33:]=False;empty=features(d);assert not empty[2].any()
     bank=[a,b,a,b,a,b];net=Reader(a[0].shape[1],1,"local");g,ok=batch(net,bank,np.array([0]),np.array([0]));assert ok.all() and torch.isfinite(g).all()
     F.softplus(-g).mean().backward();assert net.frame.weight.grad is not None
     q,obs=net(*collate(intervene(bank,"zero"),False));assert obs.all() and torch.allclose(q,torch.zeros_like(q),atol=1e-6)
