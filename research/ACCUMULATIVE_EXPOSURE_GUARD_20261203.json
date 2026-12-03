@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-03",
+  "stage": "accumulative exposure guard",
+  "parent": "713df33520c56e7c38a514c1ada1eb3d53d41338",
+  "scope": "Historical TRAIN metadata only, no geometry or captions accessed, no training or selection",
+  "catalog_train": 6747,
+  "recordings": 51,
+  "known_source_receipts": 6143,
+  "source_receipt_recordings": 51,
+  "recordings_with_known_reserve": 34,
+  "recordings_with_fit_and_reserve": 31,
+  "clips_in_reserved_recordings": 4479,
+  "known_fit_clips_in_reserved_recordings": 2781,
+  "provisional_fit_clips": 2268,
+  "provisional_fit_recordings": 17,
+  "bridge_total": 196,
+  "bridge_t67_collision": 24,
+  "bridge_all_known_reservation_collision": 170,
+  "bridge_allowed_under_known_reservations": 26,
+  "t69_rows_outside_train_catalog": {
+    "dev": 57
+  },
+  "checks": 20699,
+  "manifest_tests": 9,
+  "replay_byte_identical": true,
+  "source_archive_hashes": {
+    "T50": "026426df1afdc0c108c67f5cb86ea68ebaf0562668adff1b001f789ba201ea21",
+    "T52D": "e22b88282da70e27405cec20a62a6d9ddd2ab7ebbe95481de171a58f19f8044a",
+    "T69": "7f32959cead35be66be4333893fbd8004d506fd7f55efebb14299670465741ad",
+    "bridge": "3cdff7f8be449a50e4628a97206ded62d48229b59fd38b0e24f2e46606968884"
+  },
+  "source_audit_blobs": [
+    "0829b88ed5828120181dbbe63f9873d6bc3fb3ec",
+    "1eece7a6025620ee1c35c83946ca85d5f00451e0",
+    "4cd4c70998a54c6fcb53be5f7d530a9b61fee994",
+    "68e3abca5271541af1f15abe5e671fb16dd78dd9"
+  ],
+  "source_jobs": [
+    144392392881,
+    144411696939
+  ],
+  "artifact": {
+    "name": "SLT_LSA_registro_exposicion_20261203.zip",
+    "bytes": 72972,
+    "sha256": "70cb38c62ca1e1e90f65eddba365b79ca25b2c6d4e76ae644bfb9ad19acad0f5",
+    "verified_payloads": 6,
+    "private": true,
+    "library_persistence_not_verified": true
+  },
+  "guard_sha256": "68741d6848091fb9c21ee5cf04922550a6db5ccfa698469bb20df3075db632ea",
+  "ledger_sha256": "f0416d7edc486ec4584f92e5aba7058c56a774f07e6abb18bd39b7b521c0c2b2",
+  "summary_sha256": "086e79da431c007caa6a9432021580e0b21670e89ce14d1bf4cc654d62fe8f89",
+  "limitations": [
+    "Partial historic union, missing precise T60 and other roles; group protocol assignments conservative not per-clip receipt evidence",
+    "All TRAIN recordings historically source-observed; no globally blind reserve certified",
+    "Guard checks declared parent exposure but does not authenticate lineage; not integrated into workflows",
+    "No improvement in translation, no new recognition scores, no production changes"
+  ],
+  "decision": "Keep bridge heads quarantined. Complete provenance and freeze a lineage-specific diagnostic manifest; require a genuinely reserved bank for promotion. Do not tune historical CAL/DEV. Preserve V6.2."
+}
