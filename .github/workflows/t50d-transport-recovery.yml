@@ -1,0 +1,32 @@
+name: T50D historical TRAIN transport recovery receipts
+on:
+  workflow_dispatch:
+  push:
+    branches: [lsat-t50d-transport-recovery]
+    paths:
+      - 'tools/t50d_transport_recovery.py'
+      - 'tools/t50d_recovery_plan.json'
+      - 'tools/test_t50d_transport_recovery.py'
+      - '.github/workflows/t50d-transport-recovery.yml'
+permissions:
+  contents: read
+concurrency:
+  group: lsat-t50d-transport-recovery
+  cancel-in-progress: false
+jobs:
+  receipts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - name: Install bounded research decoder runtime
+        run: python -m pip -q install --no-cache-dir numpy==2.3.5 pose-format==0.15.0
+      - name: Verify frozen cohort and network-free guards
+        run: |
+          python -m unittest discover -s tools -p test_t50d_transport_recovery.py -v
+          python tools/t50d_transport_recovery.py --dry-run
+      - name: Recover exact historical sources and emit receipts only
+        run: python tools/t50d_transport_recovery.py --out /tmp/t50d-audit --workers 2 --requests-per-second 2 --max-total-seconds 900

@@ -1,0 +1,2356 @@
+{
+  "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+  "audit_selection_sha256": "f0ff1c3cf6c33f0258c9419475cdc5a26e9c05cd3ff1571db2d9a67896c3068a",
+  "catalog_sha256": "7c31b6ad5ee653caed1a221e26af16782eae6b4526ef6dfda1b2b1c285d53adc",
+  "dataset_revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+  "expected_count": 233,
+  "historical_calibration_recordings": [
+    "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-23052021",
+    "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-24102021",
+    "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-25072021",
+    "noticias-en-lengua-de-senas-argentina-resumen-semanal-18042021",
+    "noticias-en-lsa-especial-aniversario-resumen-semanal-28112021",
+    "que-son-los-ecoladrillos-y-las-botellas-de-amor-episodio-7-en-lengua-de-senas-argentina-lsa"
+  ],
+  "name": "T50D transport recovery only",
+  "rows": [
+    {
+      "end": "596.75",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021_93",
+      "n_frames": "446",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021_93.pose",
+      "split": "train",
+      "start": "582.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021"
+    },
+    {
+      "end": "600.57",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021_96",
+      "n_frames": "117",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021_96.pose",
+      "split": "train",
+      "start": "596.81",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021"
+    },
+    {
+      "end": "614.24",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021_97",
+      "n_frames": "412",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021_97.pose",
+      "split": "train",
+      "start": "600.63",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021"
+    },
+    {
+      "end": "624.6",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021_99",
+      "n_frames": "326",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021_99.pose",
+      "split": "train",
+      "start": "614.3",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021"
+    },
+    {
+      "end": "73.81",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_10",
+      "n_frames": "336",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_10.pose",
+      "split": "train",
+      "start": "62.72",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "567.42",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_100",
+      "n_frames": "453",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_100.pose",
+      "split": "train",
+      "start": "552.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "605.63",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_108",
+      "n_frames": "256",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_108.pose",
+      "split": "train",
+      "start": "597.24",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "617.54",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_109",
+      "n_frames": "359",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_109.pose",
+      "split": "train",
+      "start": "605.69",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "631.18",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_114",
+      "n_frames": "124",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_114.pose",
+      "split": "train",
+      "start": "627.63",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "635.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_115",
+      "n_frames": "142",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_115.pose",
+      "split": "train",
+      "start": "631.24",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "642.03",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_116",
+      "n_frames": "191",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_116.pose",
+      "split": "train",
+      "start": "636.24",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "646.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_117",
+      "n_frames": "130",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_117.pose",
+      "split": "train",
+      "start": "642.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "649.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_118",
+      "n_frames": "103",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_118.pose",
+      "split": "train",
+      "start": "646.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "663.15",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_121",
+      "n_frames": "171",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_121.pose",
+      "split": "train",
+      "start": "657.57",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "670.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_124",
+      "n_frames": "141",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_124.pose",
+      "split": "train",
+      "start": "666.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "679.48",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_126",
+      "n_frames": "91",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_126.pose",
+      "split": "train",
+      "start": "676.57",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "684.18",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_127",
+      "n_frames": "143",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_127.pose",
+      "split": "train",
+      "start": "679.54",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "690.69",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_128",
+      "n_frames": "211",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_128.pose",
+      "split": "train",
+      "start": "684.24",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "694.57",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_129",
+      "n_frames": "93",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_129.pose",
+      "split": "train",
+      "start": "692.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "698.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_130",
+      "n_frames": "114",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_130.pose",
+      "split": "train",
+      "start": "694.63",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "702.15",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_131",
+      "n_frames": "118",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_131.pose",
+      "split": "train",
+      "start": "698.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "707.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_132",
+      "n_frames": "148",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_132.pose",
+      "split": "train",
+      "start": "702.21",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "708.78",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_133",
+      "n_frames": "56",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_133.pose",
+      "split": "train",
+      "start": "707.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "712.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_134",
+      "n_frames": "127",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_134.pose",
+      "split": "train",
+      "start": "708.84",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "721.81",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_136",
+      "n_frames": "142",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_136.pose",
+      "split": "train",
+      "start": "717.66",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "737.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_137",
+      "n_frames": "141",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_137.pose",
+      "split": "train",
+      "start": "732.87",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "740.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_138",
+      "n_frames": "120",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_138.pose",
+      "split": "train",
+      "start": "737.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "743.87",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_139",
+      "n_frames": "106",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_139.pose",
+      "split": "train",
+      "start": "741.0",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "751.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_140",
+      "n_frames": "163",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_140.pose",
+      "split": "train",
+      "start": "747.42",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "760.54",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_142",
+      "n_frames": "189",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_142.pose",
+      "split": "train",
+      "start": "754.81",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "773.72",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_144",
+      "n_frames": "211",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_144.pose",
+      "split": "train",
+      "start": "767.24",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "777.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_146",
+      "n_frames": "110",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_146.pose",
+      "split": "train",
+      "start": "773.78",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "778.78",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_147",
+      "n_frames": "47",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_147.pose",
+      "split": "train",
+      "start": "777.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "797.78",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_150",
+      "n_frames": "205",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_150.pose",
+      "split": "train",
+      "start": "791.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "815.81",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_155",
+      "n_frames": "135",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_155.pose",
+      "split": "train",
+      "start": "811.87",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "819.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_156",
+      "n_frames": "126",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_156.pose",
+      "split": "train",
+      "start": "815.87",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "822.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_158",
+      "n_frames": "92",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_158.pose",
+      "split": "train",
+      "start": "820.0",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "847.57",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_160",
+      "n_frames": "89",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_160.pose",
+      "split": "train",
+      "start": "845.63",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "860.09",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_163",
+      "n_frames": "75",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_163.pose",
+      "split": "train",
+      "start": "857.72",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "864.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_164",
+      "n_frames": "128",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_164.pose",
+      "split": "train",
+      "start": "860.15",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "868.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_165",
+      "n_frames": "134",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_165.pose",
+      "split": "train",
+      "start": "864.33",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "890.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_168",
+      "n_frames": "151",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_168.pose",
+      "split": "train",
+      "start": "885.81",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "896.57",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_169",
+      "n_frames": "204",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_169.pose",
+      "split": "train",
+      "start": "890.33",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "117.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_17",
+      "n_frames": "522",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_17.pose",
+      "split": "train",
+      "start": "101.27",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "904.63",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_171",
+      "n_frames": "224",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_171.pose",
+      "split": "train",
+      "start": "898.18",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "918.69",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_172",
+      "n_frames": "360",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_172.pose",
+      "split": "train",
+      "start": "907.24",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "928.09",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_176",
+      "n_frames": "57",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_176.pose",
+      "split": "train",
+      "start": "926.33",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "931.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_177",
+      "n_frames": "111",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_177.pose",
+      "split": "train",
+      "start": "928.15",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "945.57",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_179",
+      "n_frames": "310",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_179.pose",
+      "split": "train",
+      "start": "935.81",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "951.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_181",
+      "n_frames": "166",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_181.pose",
+      "split": "train",
+      "start": "946.33",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "969.45",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_182",
+      "n_frames": "552",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_182.pose",
+      "split": "train",
+      "start": "951.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "972.75",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_186",
+      "n_frames": "101",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_186.pose",
+      "split": "train",
+      "start": "969.69",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "995.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_190",
+      "n_frames": "201",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_190.pose",
+      "split": "train",
+      "start": "988.42",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1012.51",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_192",
+      "n_frames": "540",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_192.pose",
+      "split": "train",
+      "start": "995.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1070.15",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_203",
+      "n_frames": "500",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_203.pose",
+      "split": "train",
+      "start": "1053.6",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1076.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_206",
+      "n_frames": "178",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_206.pose",
+      "split": "train",
+      "start": "1070.21",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1079.09",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_208",
+      "n_frames": "95",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_208.pose",
+      "split": "train",
+      "start": "1076.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1083.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_209",
+      "n_frames": "139",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_209.pose",
+      "split": "train",
+      "start": "1079.15",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "125.18",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_21",
+      "n_frames": "202",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_21.pose",
+      "split": "train",
+      "start": "119.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1104.6",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_214",
+      "n_frames": "240",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_214.pose",
+      "split": "train",
+      "start": "1097.18",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1126.03",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_216",
+      "n_frames": "449",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_216.pose",
+      "split": "train",
+      "start": "1111.63",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1161.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_223",
+      "n_frames": "378",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_223.pose",
+      "split": "train",
+      "start": "1148.81",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1167.81",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_225",
+      "n_frames": "197",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_225.pose",
+      "split": "train",
+      "start": "1161.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1177.69",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_227",
+      "n_frames": "118",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_227.pose",
+      "split": "train",
+      "start": "1174.0",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1180.87",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_228",
+      "n_frames": "101",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_228.pose",
+      "split": "train",
+      "start": "1177.75",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1202.18",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_230",
+      "n_frames": "461",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_230.pose",
+      "split": "train",
+      "start": "1187.03",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1206.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_233",
+      "n_frames": "137",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_233.pose",
+      "split": "train",
+      "start": "1202.24",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1217.81",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_234",
+      "n_frames": "336",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_234.pose",
+      "split": "train",
+      "start": "1206.72",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1240.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_237",
+      "n_frames": "331",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_237.pose",
+      "split": "train",
+      "start": "1229.48",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1252.54",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_238",
+      "n_frames": "366",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_238.pose",
+      "split": "train",
+      "start": "1240.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1263.54",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_240",
+      "n_frames": "332",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_240.pose",
+      "split": "train",
+      "start": "1252.6",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1270.6",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_242",
+      "n_frames": "214",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_242.pose",
+      "split": "train",
+      "start": "1263.6",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1283.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_243",
+      "n_frames": "412",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_243.pose",
+      "split": "train",
+      "start": "1270.66",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1288.69",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_245",
+      "n_frames": "98",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_245.pose",
+      "split": "train",
+      "start": "1286.0",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1294.69",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_246",
+      "n_frames": "182",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_246.pose",
+      "split": "train",
+      "start": "1288.75",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1307.69",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_247",
+      "n_frames": "392",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_247.pose",
+      "split": "train",
+      "start": "1294.75",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1316.36",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_250",
+      "n_frames": "262",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_250.pose",
+      "split": "train",
+      "start": "1307.75",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "1321.51",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_253",
+      "n_frames": "75",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_253.pose",
+      "split": "train",
+      "start": "1319.6",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "184.12",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_27",
+      "n_frames": "481",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_27.pose",
+      "split": "train",
+      "start": "168.48",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "39.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_3",
+      "n_frames": "267",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_3.pose",
+      "split": "train",
+      "start": "31.6",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "210.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_33",
+      "n_frames": "193",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_33.pose",
+      "split": "train",
+      "start": "204.54",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "224.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_34",
+      "n_frames": "430",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_34.pose",
+      "split": "train",
+      "start": "210.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "229.6",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_37",
+      "n_frames": "150",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_37.pose",
+      "split": "train",
+      "start": "224.72",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "238.48",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_38",
+      "n_frames": "268",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_38.pose",
+      "split": "train",
+      "start": "229.66",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "251.06",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_39",
+      "n_frames": "379",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_39.pose",
+      "split": "train",
+      "start": "238.54",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "283.87",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_47",
+      "n_frames": "324",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_47.pose",
+      "split": "train",
+      "start": "273.75",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "288.75",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_49",
+      "n_frames": "149",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_49.pose",
+      "split": "train",
+      "start": "284.03",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "45.36",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_5",
+      "n_frames": "168",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_5.pose",
+      "split": "train",
+      "start": "40.0",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "295.54",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_51",
+      "n_frames": "206",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_51.pose",
+      "split": "train",
+      "start": "288.81",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "302.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_53",
+      "n_frames": "208",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_53.pose",
+      "split": "train",
+      "start": "295.6",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "306.69",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_54",
+      "n_frames": "131",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_54.pose",
+      "split": "train",
+      "start": "302.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "315.36",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_55",
+      "n_frames": "262",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_55.pose",
+      "split": "train",
+      "start": "306.75",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "321.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_56",
+      "n_frames": "180",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_56.pose",
+      "split": "train",
+      "start": "315.42",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "331.6",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_58",
+      "n_frames": "169",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_58.pose",
+      "split": "train",
+      "start": "326.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "339.33",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_59",
+      "n_frames": "247",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_59.pose",
+      "split": "train",
+      "start": "331.66",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "52.72",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_6",
+      "n_frames": "223",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_6.pose",
+      "split": "train",
+      "start": "45.42",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "347.21",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_61",
+      "n_frames": "220",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_61.pose",
+      "split": "train",
+      "start": "340.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "355.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_62",
+      "n_frames": "249",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_62.pose",
+      "split": "train",
+      "start": "347.27",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "361.33",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_64",
+      "n_frames": "152",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_64.pose",
+      "split": "train",
+      "start": "357.27",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "371.24",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_65",
+      "n_frames": "262",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_65.pose",
+      "split": "train",
+      "start": "363.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "379.24",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_66",
+      "n_frames": "242",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_66.pose",
+      "split": "train",
+      "start": "371.3",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "394.63",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_68",
+      "n_frames": "464",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_68.pose",
+      "split": "train",
+      "start": "379.3",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "397.72",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_72",
+      "n_frames": "95",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_72.pose",
+      "split": "train",
+      "start": "394.69",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "416.03",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_73",
+      "n_frames": "551",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_73.pose",
+      "split": "train",
+      "start": "397.78",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "432.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_77",
+      "n_frames": "493",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_77.pose",
+      "split": "train",
+      "start": "416.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "441.21",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_79",
+      "n_frames": "267",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_79.pose",
+      "split": "train",
+      "start": "432.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "62.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_8",
+      "n_frames": "300",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_8.pose",
+      "split": "train",
+      "start": "52.78",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "456.6",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_81",
+      "n_frames": "464",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_81.pose",
+      "split": "train",
+      "start": "441.27",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "464.69",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_83",
+      "n_frames": "245",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_83.pose",
+      "split": "train",
+      "start": "456.66",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "472.15",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_84",
+      "n_frames": "226",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_84.pose",
+      "split": "train",
+      "start": "464.75",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "483.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_85",
+      "n_frames": "356",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_85.pose",
+      "split": "train",
+      "start": "472.21",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "496.54",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_87",
+      "n_frames": "383",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_87.pose",
+      "split": "train",
+      "start": "484.0",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "501.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_90",
+      "n_frames": "144",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_90.pose",
+      "split": "train",
+      "start": "496.6",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "511.33",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_91",
+      "n_frames": "304",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_91.pose",
+      "split": "train",
+      "start": "501.33",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "521.87",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_93",
+      "n_frames": "321",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_93.pose",
+      "split": "train",
+      "start": "511.39",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "531.81",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_96",
+      "n_frames": "300",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_96.pose",
+      "split": "train",
+      "start": "522.03",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "536.6",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_97",
+      "n_frames": "159",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_97.pose",
+      "split": "train",
+      "start": "531.87",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "552.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_99",
+      "n_frames": "228",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021_99.pose",
+      "split": "train",
+      "start": "545.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021"
+    },
+    {
+      "end": "528.51",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_102",
+      "n_frames": "366",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_102.pose",
+      "split": "train",
+      "start": "517.3",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "532.81",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_104",
+      "n_frames": "83",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_104.pose",
+      "split": "train",
+      "start": "530.63",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "64.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_11",
+      "n_frames": "68",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_11.pose",
+      "split": "train",
+      "start": "62.27",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "559.18",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_110",
+      "n_frames": "133",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_110.pose",
+      "split": "train",
+      "start": "555.31",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "571.72",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_111",
+      "n_frames": "335",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_111.pose",
+      "split": "train",
+      "start": "561.12",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "575.78",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_114",
+      "n_frames": "124",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_114.pose",
+      "split": "train",
+      "start": "571.78",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "586.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_115",
+      "n_frames": "347",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_115.pose",
+      "split": "train",
+      "start": "575.84",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "595.21",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_118",
+      "n_frames": "248",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_118.pose",
+      "split": "train",
+      "start": "587.54",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "598.45",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_121",
+      "n_frames": "99",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_121.pose",
+      "split": "train",
+      "start": "595.31",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "605.51",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_122",
+      "n_frames": "227",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_122.pose",
+      "split": "train",
+      "start": "598.51",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "613.06",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_124",
+      "n_frames": "238",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_124.pose",
+      "split": "train",
+      "start": "606.12",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "621.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_125",
+      "n_frames": "189",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_125.pose",
+      "split": "train",
+      "start": "615.72",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "627.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_126",
+      "n_frames": "154",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_126.pose",
+      "split": "train",
+      "start": "623.15",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "647.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_129",
+      "n_frames": "404",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_129.pose",
+      "split": "train",
+      "start": "634.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "650.36",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_132",
+      "n_frames": "70",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_132.pose",
+      "split": "train",
+      "start": "649.03",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "655.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_133",
+      "n_frames": "104",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_133.pose",
+      "split": "train",
+      "start": "652.84",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "674.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_135",
+      "n_frames": "309",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_135.pose",
+      "split": "train",
+      "start": "664.54",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "678.15",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_136",
+      "n_frames": "94",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_136.pose",
+      "split": "train",
+      "start": "675.6",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "685.12",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_137",
+      "n_frames": "211",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_137.pose",
+      "split": "train",
+      "start": "678.21",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "694.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_139",
+      "n_frames": "277",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_139.pose",
+      "split": "train",
+      "start": "685.18",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "706.63",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_141",
+      "n_frames": "372",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_141.pose",
+      "split": "train",
+      "start": "694.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "716.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_144",
+      "n_frames": "305",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_144.pose",
+      "split": "train",
+      "start": "706.69",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "726.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_146",
+      "n_frames": "277",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_146.pose",
+      "split": "train",
+      "start": "718.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "746.78",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_148",
+      "n_frames": "570",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_148.pose",
+      "split": "train",
+      "start": "728.78",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "760.75",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_152",
+      "n_frames": "351",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_152.pose",
+      "split": "train",
+      "start": "750.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "767.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_154",
+      "n_frames": "202",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_154.pose",
+      "split": "train",
+      "start": "761.66",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "97.36",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_16",
+      "n_frames": "529",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_16.pose",
+      "split": "train",
+      "start": "80.3",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "799.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_161",
+      "n_frames": "137",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_161.pose",
+      "split": "train",
+      "start": "796.12",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "814.87",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_162",
+      "n_frames": "355",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_162.pose",
+      "split": "train",
+      "start": "804.03",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "829.06",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_165",
+      "n_frames": "225",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_165.pose",
+      "split": "train",
+      "start": "822.57",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "834.87",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_166",
+      "n_frames": "98",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_166.pose",
+      "split": "train",
+      "start": "832.27",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "841.75",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_167",
+      "n_frames": "222",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_167.pose",
+      "split": "train",
+      "start": "835.03",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "860.24",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_170",
+      "n_frames": "74",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_170.pose",
+      "split": "train",
+      "start": "858.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "862.42",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_171",
+      "n_frames": "81",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_171.pose",
+      "split": "train",
+      "start": "860.3",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "879.63",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_172",
+      "n_frames": "502",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_172.pose",
+      "split": "train",
+      "start": "863.81",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "890.6",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_175",
+      "n_frames": "331",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_175.pose",
+      "split": "train",
+      "start": "880.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "894.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_177",
+      "n_frames": "104",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_177.pose",
+      "split": "train",
+      "start": "890.66",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "898.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_178",
+      "n_frames": "142",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_178.pose",
+      "split": "train",
+      "start": "894.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "911.51",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_181",
+      "n_frames": "273",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_181.pose",
+      "split": "train",
+      "start": "902.54",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "932.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_186",
+      "n_frames": "291",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_186.pose",
+      "split": "train",
+      "start": "922.72",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "943.09",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_188",
+      "n_frames": "326",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_188.pose",
+      "split": "train",
+      "start": "932.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "946.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_191",
+      "n_frames": "90",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_191.pose",
+      "split": "train",
+      "start": "943.15",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "947.63",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_192",
+      "n_frames": "51",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_192.pose",
+      "split": "train",
+      "start": "946.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "978.51",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_196",
+      "n_frames": "598",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_196.pose",
+      "split": "train",
+      "start": "958.69",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "99.69",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_20",
+      "n_frames": "72",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_20.pose",
+      "split": "train",
+      "start": "97.42",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "981.63",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_200",
+      "n_frames": "96",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_200.pose",
+      "split": "train",
+      "start": "978.57",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "986.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_201",
+      "n_frames": "155",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_201.pose",
+      "split": "train",
+      "start": "981.69",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "992.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_202",
+      "n_frames": "55",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_202.pose",
+      "split": "train",
+      "start": "990.75",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1008.24",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_205",
+      "n_frames": "129",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_205.pose",
+      "split": "train",
+      "start": "1004.51",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1010.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_206",
+      "n_frames": "67",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_206.pose",
+      "split": "train",
+      "start": "1008.3",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1018.84",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_207",
+      "n_frames": "259",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_207.pose",
+      "split": "train",
+      "start": "1010.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1021.18",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_209",
+      "n_frames": "72",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_209.pose",
+      "split": "train",
+      "start": "1019.0",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "105.72",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_21",
+      "n_frames": "196",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_21.pose",
+      "split": "train",
+      "start": "99.75",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1038.21",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_212",
+      "n_frames": "232",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_212.pose",
+      "split": "train",
+      "start": "1031.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1054.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_216",
+      "n_frames": "111",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_216.pose",
+      "split": "train",
+      "start": "1050.87",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "112.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_22",
+      "n_frames": "130",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_22.pose",
+      "split": "train",
+      "start": "108.54",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1066.15",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_220",
+      "n_frames": "75",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_220.pose",
+      "split": "train",
+      "start": "1063.78",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1080.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_222",
+      "n_frames": "223",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_222.pose",
+      "split": "train",
+      "start": "1073.51",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1084.03",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_224",
+      "n_frames": "111",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_224.pose",
+      "split": "train",
+      "start": "1080.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1091.09",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_225",
+      "n_frames": "218",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_225.pose",
+      "split": "train",
+      "start": "1084.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1103.51",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_226",
+      "n_frames": "375",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_226.pose",
+      "split": "train",
+      "start": "1091.3",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1105.33",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_228",
+      "n_frames": "57",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_228.pose",
+      "split": "train",
+      "start": "1103.57",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1116.18",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_229",
+      "n_frames": "327",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_229.pose",
+      "split": "train",
+      "start": "1105.39",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1140.42",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_234",
+      "n_frames": "434",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_234.pose",
+      "split": "train",
+      "start": "1126.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1148.54",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_238",
+      "n_frames": "246",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_238.pose",
+      "split": "train",
+      "start": "1140.48",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1167.09",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_241",
+      "n_frames": "446",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_241.pose",
+      "split": "train",
+      "start": "1152.33",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1229.06",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_256",
+      "n_frames": "182",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_256.pose",
+      "split": "train",
+      "start": "1223.57",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1235.75",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_257",
+      "n_frames": "156",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_257.pose",
+      "split": "train",
+      "start": "1231.12",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1253.36",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_261",
+      "n_frames": "287",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_261.pose",
+      "split": "train",
+      "start": "1244.03",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1264.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_265",
+      "n_frames": "113",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_265.pose",
+      "split": "train",
+      "start": "1261.48",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1267.03",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_266",
+      "n_frames": "73",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_266.pose",
+      "split": "train",
+      "start": "1264.72",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1269.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_267",
+      "n_frames": "69",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_267.pose",
+      "split": "train",
+      "start": "1267.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1270.78",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_268",
+      "n_frames": "48",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_268.pose",
+      "split": "train",
+      "start": "1269.33",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "1273.03",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_269",
+      "n_frames": "83",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_269.pose",
+      "split": "train",
+      "start": "1270.84",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "131.03",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_27",
+      "n_frames": "166",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_27.pose",
+      "split": "train",
+      "start": "126.51",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "139.09",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_28",
+      "n_frames": "202",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_28.pose",
+      "split": "train",
+      "start": "133.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "40.15",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_3",
+      "n_frames": "246",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_3.pose",
+      "split": "train",
+      "start": "32.51",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "159.42000000000002",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_30",
+      "n_frames": "591",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_30.pose",
+      "split": "train",
+      "start": "140.72",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "165.45",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_34",
+      "n_frames": "176",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_34.pose",
+      "split": "train",
+      "start": "160.15",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "174.57",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_35",
+      "n_frames": "276",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_35.pose",
+      "split": "train",
+      "start": "165.51",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "189.15",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_37",
+      "n_frames": "452",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_37.pose",
+      "split": "train",
+      "start": "174.63",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "200.63",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_41",
+      "n_frames": "183",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_41.pose",
+      "split": "train",
+      "start": "195.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "205.33",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_42",
+      "n_frames": "134",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_42.pose",
+      "split": "train",
+      "start": "201.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "208.09",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_43",
+      "n_frames": "85",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_43.pose",
+      "split": "train",
+      "start": "205.39",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "213.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_44",
+      "n_frames": "149",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_44.pose",
+      "split": "train",
+      "start": "208.15",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "228.54",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_45",
+      "n_frames": "481",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_45.pose",
+      "split": "train",
+      "start": "213.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "247.0",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_47",
+      "n_frames": "494",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_47.pose",
+      "split": "train",
+      "start": "231.54",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "42.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_5",
+      "n_frames": "66",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_5.pose",
+      "split": "train",
+      "start": "40.21",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "255.33",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_50",
+      "n_frames": "154",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_50.pose",
+      "split": "train",
+      "start": "251.21",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "273.43",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_51",
+      "n_frames": "530",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_51.pose",
+      "split": "train",
+      "start": "256.33",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "288.09000000000003",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_53",
+      "n_frames": "455",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_53.pose",
+      "split": "train",
+      "start": "273.51",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "305.27",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_56",
+      "n_frames": "512",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_56.pose",
+      "split": "train",
+      "start": "289.21",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "310.72",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_59",
+      "n_frames": "121",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_59.pose",
+      "split": "train",
+      "start": "307.69",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "45.06",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_6",
+      "n_frames": "86",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_6.pose",
+      "split": "train",
+      "start": "42.33",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "330.51",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_60",
+      "n_frames": "464",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_60.pose",
+      "split": "train",
+      "start": "316.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "340.15",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_63",
+      "n_frames": "268",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_63.pose",
+      "split": "train",
+      "start": "332.24",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "346.81",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_65",
+      "n_frames": "156",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_65.pose",
+      "split": "train",
+      "start": "342.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "353.24",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_66",
+      "n_frames": "195",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_66.pose",
+      "split": "train",
+      "start": "347.15",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "360.6",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_68",
+      "n_frames": "223",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_68.pose",
+      "split": "train",
+      "start": "353.3",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "52.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_7",
+      "n_frames": "243",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_7.pose",
+      "split": "train",
+      "start": "45.12",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "365.12",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_70",
+      "n_frames": "138",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_70.pose",
+      "split": "train",
+      "start": "360.66",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "375.48",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_71",
+      "n_frames": "313",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_71.pose",
+      "split": "train",
+      "start": "365.18",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "394.3",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_77",
+      "n_frames": "309",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_77.pose",
+      "split": "train",
+      "start": "384.12",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "396.66",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_80",
+      "n_frames": "86",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_80.pose",
+      "split": "train",
+      "start": "394.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "419.82",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_81",
+      "n_frames": "412",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_81.pose",
+      "split": "train",
+      "start": "407.09",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "427.39",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_83",
+      "n_frames": "224",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_83.pose",
+      "split": "train",
+      "start": "420.48",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "441.78",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_85",
+      "n_frames": "447",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_85.pose",
+      "split": "train",
+      "start": "427.45",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "449.57",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_88",
+      "n_frames": "150",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_88.pose",
+      "split": "train",
+      "start": "445.15",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "462.45",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_89",
+      "n_frames": "401",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_89.pose",
+      "split": "train",
+      "start": "449.63",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "62.21",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_9",
+      "n_frames": "233",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_9.pose",
+      "split": "train",
+      "start": "55.0",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "467.21",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_91",
+      "n_frames": "143",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_91.pose",
+      "split": "train",
+      "start": "463.03",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "482.09",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_93",
+      "n_frames": "461",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_93.pose",
+      "split": "train",
+      "start": "467.27",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "485.42",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_95",
+      "n_frames": "85",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_95.pose",
+      "split": "train",
+      "start": "483.6",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "499.78",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_98",
+      "n_frames": "159",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_98.pose",
+      "split": "train",
+      "start": "495.06",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    },
+    {
+      "end": "516.78",
+      "fps": "29.97",
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_99",
+      "n_frames": "493",
+      "pose_file": "poses/0000/noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020_99.pose",
+      "split": "train",
+      "start": "501.36",
+      "video_ref": "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020"
+    }
+  ],
+  "schema": 1,
+  "selection": "Exactly 233 historical T31 HTTP429 FIT IDs without a source receipt in audited history; not certified unseen, no new signer claim, not an evaluation bank.",
+  "source_base": "https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/",
+  "source_helper_sha256": {
+    "lsat_pose_bridge.py": "02359c42dbc374d068d868ae0af9c412bb0625b0a7cf47b579d46c82c70a8228",
+    "t41_temporal_downloads.py": "18a91258a59c323d459eac32cfbee6ac54a283c5f3eed4de7a9863c6f78827bb",
+    "train_data.py": "567c8a4c23ee925a29240cbcaefac67a1d3b591535a70ff7f527497500bf1fbd"
+  }
+}
