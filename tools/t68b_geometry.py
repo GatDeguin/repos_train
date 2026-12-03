@@ -87,6 +87,8 @@ def smoke_b():
 
 def main():
     p.smoke_all();smoke_b();torch.set_num_threads(3);torch.use_deterministic_algorithms(True)
+    # Independent active semantic experiment shares the upstream host; pace below 4/s.
+    p.p.DL.rate=2.
     fitrows,holdrows=p.plan(p.p.DL.fetch(p.p.data.SOURCE["lsat"]["annotations"],24*1024*1024).body,geometry_only=True)
     fit=p.sampled(p.p.acquire([{"members":fitrows}],"T68B_fit"))
     fb,stats=p.forecast_bank(fit,fitrows);assert len(fb[0])>=256
