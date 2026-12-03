@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-03",
+  "stage": "accumulative encoder transfer, diagnostic quarantine",
+  "parent": "040d6160cfd199d41733c94ef3a4521546b280e8",
+  "scope": "196 natural KP79 clips, 15 recordings, intersection of legacy TRAIN, official GloSL TRAIN and T69 FIT; 1338 admitted windows; leave-one-recording-out with fixed ridge alpha 10; 1559 dependent within-recording contrast pairs; no official DEV/TEST geometry indexed; no independent semantic evaluation",
+  "metrics_order": [
+    "assigned",
+    "strict",
+    "top5_stem_hits"
+  ],
+  "references": {
+    "stable_mapped": [
+      838,
+      129,
+      364
+    ],
+    "candidate_mapped": [
+      898,
+      175,
+      344
+    ],
+    "nuisance": [
+      933,
+      48,
+      420
+    ],
+    "prior": [
+      0,
+      0,
+      427
+    ]
+  },
+  "transfer": {
+    "random": [
+      [
+        887,
+        215,
+        304
+      ],
+      [
+        838,
+        176,
+        273
+      ]
+    ],
+    "scratch": [
+      [
+        856,
+        168,
+        291
+      ],
+      [
+        946,
+        214,
+        277
+      ]
+    ],
+    "pretrained": [
+      [
+        826,
+        205,
+        272
+      ],
+      [
+        892,
+        193,
+        288
+      ]
+    ],
+    "preonly": [
+      [
+        870,
+        179,
+        293
+      ],
+      [
+        892,
+        176,
+        289
+      ]
+    ]
+  },
+  "residual": {
+    "random": [
+      [
+        830,
+        155,
+        281
+      ],
+      [
+        757,
+        178,
+        260
+      ]
+    ],
+    "scratch": [
+      [
+        723,
+        149,
+        267
+      ],
+      [
+        842,
+        184,
+        270
+      ]
+    ],
+    "pretrained": [
+      [
+        754,
+        170,
+        270
+      ],
+      [
+        837,
+        166,
+        264
+      ]
+    ],
+    "preonly": [
+      [
+        809,
+        196,
+        273
+      ],
+      [
+        889,
+        205,
+        289
+      ]
+    ]
+  },
+  "preonly_residual_controls": {
+    "original": [
+      [
+        809,
+        196
+      ],
+      [
+        889,
+        205
+      ]
+    ],
+    "static": [
+      [
+        808,
+        123
+      ],
+      [
+        871,
+        120
+      ]
+    ],
+    "reverse": [
+      [
+        718,
+        140
+      ],
+      [
+        840,
+        182
+      ]
+    ],
+    "shuffle": [
+      [
+        754,
+        138
+      ],
+      [
+        900,
+        176
+      ]
+    ],
+    "zero": [
+      [
+        772,
+        34
+      ],
+      [
+        850,
+        24
+      ]
+    ],
+    "empty": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "top5_slots": 980,
+  "checks": 4655,
+  "original_predictions_and_heads_identical_across_runs": true,
+  "known_cross_protocol_overlap": {
+    "T67_CAL": 18,
+    "T67_HOLDOUT": 6,
+    "recordings": 2
+  },
+  "limitations": [
+    "Cross-protocol holdout collision detected after fitting; all heads quarantined, no candidate selection or reuse.",
+    "Stable and prior candidate scores use one central window per clip due to CPU timeout, compared with multiventana encoder; descriptive only.",
+    "Residual nuisance projection can reintroduce nuisance signal in zero input.",
+    "Weak stem labels not sign-word alignment or factual supervision; no translation generation or live camera measurements."
+  ],
+  "artifact": {
+    "name": "SLT_LSA_transferencia_acumulativa_diagnostica_20261203.zip",
+    "sha256": "3cdff7f8be449a50e4628a97206ded62d48229b59fd38b0e24f2e46606968884",
+    "bytes": 68948277,
+    "verified_payloads": 16,
+    "private_only": true
+  },
+  "promotion": false,
+  "semantic_improvement": false,
+  "decision": "No model promotion. Require global cross-protocol exclusion ledger before further fitting; do not reuse quarantined heads; acquire original GloSL TRAIN geometry for permitted corpus-scale pretraining and preserve a truly independent reserve."
+}
