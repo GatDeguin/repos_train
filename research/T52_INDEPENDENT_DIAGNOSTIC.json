@@ -1,0 +1,530 @@
+{
+  "stage": "T52 independent diagnostic",
+  "source_commit": "f6ac4f77c818da69fb68bcd699393ca5be1e84cb",
+  "source_blob": "c2e7907448df89857e9d4ed3d2e2611bf6417ec6",
+  "actual_T51": {
+    "scope": "historical CAL, six recordings, descriptive sensitivity, not independent signers or new test",
+    "comparisons": [
+      {
+        "candidate": "511203_raw",
+        "baseline": "511203_nuisance",
+        "delta_edits": -7601,
+        "delta_wer_pp": -370.96144460712543,
+        "macro_delta_pp": -395.2829027960713,
+        "recordings_improved": 6,
+        "recordings_worse": 0,
+        "recordings_tied": 0,
+        "loo_min_pp": -418.9453125,
+        "loo_max_pp": -354.1358024691358,
+        "rows": [
+          {
+            "recording_index": 1,
+            "clips": 16,
+            "words": 171,
+            "candidate_edits": 219,
+            "baseline_edits": 1156,
+            "delta": -937
+          },
+          {
+            "recording_index": 2,
+            "clips": 34,
+            "words": 429,
+            "candidate_edits": 764,
+            "baseline_edits": 2628,
+            "delta": -1864
+          },
+          {
+            "recording_index": 3,
+            "clips": 30,
+            "words": 513,
+            "candidate_edits": 825,
+            "baseline_edits": 1991,
+            "delta": -1166
+          },
+          {
+            "recording_index": 4,
+            "clips": 20,
+            "words": 236,
+            "candidate_edits": 381,
+            "baseline_edits": 1420,
+            "delta": -1039
+          },
+          {
+            "recording_index": 5,
+            "clips": 32,
+            "words": 490,
+            "candidate_edits": 625,
+            "baseline_edits": 2514,
+            "delta": -1889
+          },
+          {
+            "recording_index": 6,
+            "clips": 12,
+            "words": 210,
+            "candidate_edits": 201,
+            "baseline_edits": 907,
+            "delta": -706
+          }
+        ]
+      },
+      {
+        "candidate": "511203_raw",
+        "baseline": "t42_visual",
+        "delta_edits": 982,
+        "delta_wer_pp": 47.92581747193753,
+        "macro_delta_pp": 42.83339993292842,
+        "recordings_improved": 1,
+        "recordings_worse": 5,
+        "recordings_tied": 0,
+        "loo_min_pp": 39.75308641975309,
+        "loo_max_pp": 53.944836433611286,
+        "rows": [
+          {
+            "recording_index": 1,
+            "clips": 16,
+            "words": 171,
+            "candidate_edits": 219,
+            "baseline_edits": 169,
+            "delta": 50
+          },
+          {
+            "recording_index": 2,
+            "clips": 34,
+            "words": 429,
+            "candidate_edits": 764,
+            "baseline_edits": 426,
+            "delta": 338
+          },
+          {
+            "recording_index": 3,
+            "clips": 30,
+            "words": 513,
+            "candidate_edits": 825,
+            "baseline_edits": 513,
+            "delta": 312
+          },
+          {
+            "recording_index": 4,
+            "clips": 20,
+            "words": 236,
+            "candidate_edits": 381,
+            "baseline_edits": 233,
+            "delta": 148
+          },
+          {
+            "recording_index": 5,
+            "clips": 32,
+            "words": 490,
+            "candidate_edits": 625,
+            "baseline_edits": 484,
+            "delta": 141
+          },
+          {
+            "recording_index": 6,
+            "clips": 12,
+            "words": 210,
+            "candidate_edits": 201,
+            "baseline_edits": 208,
+            "delta": -7
+          }
+        ]
+      },
+      {
+        "candidate": "511203_relation",
+        "baseline": "511203_nuisance",
+        "delta_edits": -6980,
+        "delta_wer_pp": -340.6539775500244,
+        "macro_delta_pp": -344.04163568929295,
+        "recordings_improved": 6,
+        "recordings_worse": 0,
+        "recordings_tied": 0,
+        "loo_min_pp": -366.86197916666663,
+        "loo_max_pp": -308.14814814814815,
+        "rows": [
+          {
+            "recording_index": 1,
+            "clips": 16,
+            "words": 171,
+            "candidate_edits": 528,
+            "baseline_edits": 1156,
+            "delta": -628
+          },
+          {
+            "recording_index": 2,
+            "clips": 34,
+            "words": 429,
+            "candidate_edits": 640,
+            "baseline_edits": 2628,
+            "delta": -1988
+          },
+          {
+            "recording_index": 3,
+            "clips": 30,
+            "words": 513,
+            "candidate_edits": 646,
+            "baseline_edits": 1991,
+            "delta": -1345
+          },
+          {
+            "recording_index": 4,
+            "clips": 20,
+            "words": 236,
+            "candidate_edits": 547,
+            "baseline_edits": 1420,
+            "delta": -873
+          },
+          {
+            "recording_index": 5,
+            "clips": 32,
+            "words": 490,
+            "candidate_edits": 969,
+            "baseline_edits": 2514,
+            "delta": -1545
+          },
+          {
+            "recording_index": 6,
+            "clips": 12,
+            "words": 210,
+            "candidate_edits": 306,
+            "baseline_edits": 907,
+            "delta": -601
+          }
+        ]
+      },
+      {
+        "candidate": "511203_relation",
+        "baseline": "t42_visual",
+        "delta_edits": 1603,
+        "delta_wer_pp": 78.23328452903856,
+        "macro_delta_pp": 94.07466703970675,
+        "recordings_improved": 0,
+        "recordings_worse": 6,
+        "recordings_tied": 0,
+        "loo_min_pp": 66.24068157614484,
+        "loo_max_pp": 95.703125,
+        "rows": [
+          {
+            "recording_index": 1,
+            "clips": 16,
+            "words": 171,
+            "candidate_edits": 528,
+            "baseline_edits": 169,
+            "delta": 359
+          },
+          {
+            "recording_index": 2,
+            "clips": 34,
+            "words": 429,
+            "candidate_edits": 640,
+            "baseline_edits": 426,
+            "delta": 214
+          },
+          {
+            "recording_index": 3,
+            "clips": 30,
+            "words": 513,
+            "candidate_edits": 646,
+            "baseline_edits": 513,
+            "delta": 133
+          },
+          {
+            "recording_index": 4,
+            "clips": 20,
+            "words": 236,
+            "candidate_edits": 547,
+            "baseline_edits": 233,
+            "delta": 314
+          },
+          {
+            "recording_index": 5,
+            "clips": 32,
+            "words": 490,
+            "candidate_edits": 969,
+            "baseline_edits": 484,
+            "delta": 485
+          },
+          {
+            "recording_index": 6,
+            "clips": 12,
+            "words": 210,
+            "candidate_edits": 306,
+            "baseline_edits": 208,
+            "delta": 98
+          }
+        ]
+      },
+      {
+        "candidate": "511204_raw",
+        "baseline": "511204_nuisance",
+        "delta_edits": -13,
+        "delta_wer_pp": -0.634455832113226,
+        "macro_delta_pp": -0.8286468112941074,
+        "recordings_improved": 3,
+        "recordings_worse": 3,
+        "recordings_tied": 0,
+        "loo_min_pp": -1.0904425914047466,
+        "loo_max_pp": -0.13020833333333331,
+        "rows": [
+          {
+            "recording_index": 1,
+            "clips": 16,
+            "words": 171,
+            "candidate_edits": 164,
+            "baseline_edits": 173,
+            "delta": -9
+          },
+          {
+            "recording_index": 2,
+            "clips": 34,
+            "words": 429,
+            "candidate_edits": 421,
+            "baseline_edits": 422,
+            "delta": -1
+          },
+          {
+            "recording_index": 3,
+            "clips": 30,
+            "words": 513,
+            "candidate_edits": 493,
+            "baseline_edits": 504,
+            "delta": -11
+          },
+          {
+            "recording_index": 4,
+            "clips": 20,
+            "words": 236,
+            "candidate_edits": 233,
+            "baseline_edits": 232,
+            "delta": 1
+          },
+          {
+            "recording_index": 5,
+            "clips": 32,
+            "words": 490,
+            "candidate_edits": 483,
+            "baseline_edits": 479,
+            "delta": 4
+          },
+          {
+            "recording_index": 6,
+            "clips": 12,
+            "words": 210,
+            "candidate_edits": 208,
+            "baseline_edits": 205,
+            "delta": 3
+          }
+        ]
+      },
+      {
+        "candidate": "511204_raw",
+        "baseline": "t42_visual",
+        "delta_edits": -31,
+        "delta_wer_pp": -1.5129331381161542,
+        "macro_delta_pp": -1.3653658139873677,
+        "recordings_improved": 4,
+        "recordings_worse": 0,
+        "recordings_tied": 2,
+        "loo_min_pp": -1.9243104554201411,
+        "loo_max_pp": -0.7161458333333333,
+        "rows": [
+          {
+            "recording_index": 1,
+            "clips": 16,
+            "words": 171,
+            "candidate_edits": 164,
+            "baseline_edits": 169,
+            "delta": -5
+          },
+          {
+            "recording_index": 2,
+            "clips": 34,
+            "words": 429,
+            "candidate_edits": 421,
+            "baseline_edits": 426,
+            "delta": -5
+          },
+          {
+            "recording_index": 3,
+            "clips": 30,
+            "words": 513,
+            "candidate_edits": 493,
+            "baseline_edits": 513,
+            "delta": -20
+          },
+          {
+            "recording_index": 4,
+            "clips": 20,
+            "words": 236,
+            "candidate_edits": 233,
+            "baseline_edits": 233,
+            "delta": 0
+          },
+          {
+            "recording_index": 5,
+            "clips": 32,
+            "words": 490,
+            "candidate_edits": 483,
+            "baseline_edits": 484,
+            "delta": -1
+          },
+          {
+            "recording_index": 6,
+            "clips": 12,
+            "words": 210,
+            "candidate_edits": 208,
+            "baseline_edits": 208,
+            "delta": 0
+          }
+        ]
+      },
+      {
+        "candidate": "511204_relation",
+        "baseline": "511204_nuisance",
+        "delta_edits": 504,
+        "delta_wer_pp": 24.597364568081993,
+        "macro_delta_pp": 31.691998399126387,
+        "recordings_improved": 0,
+        "recordings_worse": 6,
+        "recordings_tied": 0,
+        "loo_min_pp": 18.10436634717785,
+        "loo_max_pp": 28.190104166666668,
+        "rows": [
+          {
+            "recording_index": 1,
+            "clips": 16,
+            "words": 171,
+            "candidate_edits": 337,
+            "baseline_edits": 173,
+            "delta": 164
+          },
+          {
+            "recording_index": 2,
+            "clips": 34,
+            "words": 429,
+            "candidate_edits": 512,
+            "baseline_edits": 422,
+            "delta": 90
+          },
+          {
+            "recording_index": 3,
+            "clips": 30,
+            "words": 513,
+            "candidate_edits": 575,
+            "baseline_edits": 504,
+            "delta": 71
+          },
+          {
+            "recording_index": 4,
+            "clips": 20,
+            "words": 236,
+            "candidate_edits": 335,
+            "baseline_edits": 232,
+            "delta": 103
+          },
+          {
+            "recording_index": 5,
+            "clips": 32,
+            "words": 490,
+            "candidate_edits": 554,
+            "baseline_edits": 479,
+            "delta": 75
+          },
+          {
+            "recording_index": 6,
+            "clips": 12,
+            "words": 210,
+            "candidate_edits": 206,
+            "baseline_edits": 205,
+            "delta": 1
+          }
+        ]
+      },
+      {
+        "candidate": "511204_relation",
+        "baseline": "t42_visual",
+        "delta_edits": 486,
+        "delta_wer_pp": 23.718887262079065,
+        "macro_delta_pp": 31.155279396433126,
+        "recordings_improved": 1,
+        "recordings_worse": 5,
+        "recordings_tied": 0,
+        "loo_min_pp": 16.93290734824281,
+        "loo_max_pp": 27.604166666666668,
+        "rows": [
+          {
+            "recording_index": 1,
+            "clips": 16,
+            "words": 171,
+            "candidate_edits": 337,
+            "baseline_edits": 169,
+            "delta": 168
+          },
+          {
+            "recording_index": 2,
+            "clips": 34,
+            "words": 429,
+            "candidate_edits": 512,
+            "baseline_edits": 426,
+            "delta": 86
+          },
+          {
+            "recording_index": 3,
+            "clips": 30,
+            "words": 513,
+            "candidate_edits": 575,
+            "baseline_edits": 513,
+            "delta": 62
+          },
+          {
+            "recording_index": 4,
+            "clips": 20,
+            "words": 236,
+            "candidate_edits": 335,
+            "baseline_edits": 233,
+            "delta": 102
+          },
+          {
+            "recording_index": 5,
+            "clips": 32,
+            "words": 490,
+            "candidate_edits": 554,
+            "baseline_edits": 484,
+            "delta": 70
+          },
+          {
+            "recording_index": 6,
+            "clips": 12,
+            "words": 210,
+            "candidate_edits": 206,
+            "baseline_edits": 208,
+            "delta": -2
+          }
+        ]
+      }
+    ]
+  },
+  "synthetic_only": {
+    "checks": 5187,
+    "sourceOnly": {
+      "forward": 2,
+      "backward": -2,
+      "cross": 0,
+      "outcome": "tie",
+      "both_correct": false
+    },
+    "grounded": {
+      "forward": 2,
+      "backward": 2,
+      "cross": 2,
+      "outcome": "win",
+      "both_correct": true
+    },
+    "nuisance": {
+      "forward": 0,
+      "backward": 0,
+      "cross": 0,
+      "outcome": "tie",
+      "both_correct": false
+    }
+  }
+}
