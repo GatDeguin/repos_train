@@ -128,17 +128,18 @@ def train_ssl(bank,seed,arm):
     rng=np.random.default_rng(seed)
     mode="nuisance" if arm=="nuisance" else "visual"
     for epoch in range(1,EPOCHS+1):
-        net.train();losses=[]
+        net.train();losses=[];changed=0;observed=0
         for ix in np.array_split(rng.permutation(len(x)),math.ceil(len(x)/64)):
             q=x[ix].copy()
             if arm=="shuffled_context":
                 # Keep the current pose and timestamp fixed; shuffle only past context.
                 q[:,:-1]=input_view(q[:,:-1],m[ix,:-1],"shuffle",seed+epoch+int(ix[0]))
+            changed+=int(((q!=x[ix]).any(-1)&m[ix]).sum());observed+=int(m[ix].sum())
             a,b,c=[torch.from_numpy(v) for v in (q,m[ix],t[ix])]
             pred=net(a,b,c,mode);loss=masked_loss(pred,torch.from_numpy(y[ix]),torch.from_numpy(mask[ix]))
             assert torch.isfinite(loss);opt.zero_grad();loss.backward();torch.nn.utils.clip_grad_norm_(net.parameters(),1.);opt.step()
             losses.append(float(loss.detach()))
-        emit("SSL_EPOCH",{"seed":seed,"arm":arm,"epoch":epoch,"windows":len(x),"loss":float(np.mean(losses))})
+        emit("SSL_EPOCH",{"seed":seed,"arm":arm,"epoch":epoch,"windows":len(x),"loss":float(np.mean(losses)),"changed_observations":changed,"observed_input_points":observed,"effective_zero_input":arm=="nuisance"})
     emit("SSL_FROZEN",{"seed":seed,"arm":arm,"initial_sha256":init,"weights_sha256":p.digest_state(net)})
     return net
 
@@ -146,13 +147,14 @@ def train_ssl(bank,seed,arm):
 def forecast_eval(net,bank,arm,kind):
     x,m,t,y,mask,cv,rec=bank
     mode="nuisance" if arm=="nuisance" else "visual"
-    z=[];net.eval()
+    z=[];net.eval();changed=0;observed=0
     for start in range(0,len(x),64):
         sl=slice(start,start+64)
         q=x[sl].copy()
         if kind in ("shuffle","reverse"):
             q[:,:-1]=input_view(q[:,:-1],m[sl,:-1],kind,123+start)
         elif kind!="original":q=input_view(q,m[sl],kind,123+start)
+        changed+=int(((q!=x[sl]).any(-1)&m[sl]).sum());observed+=int(m[sl].sum())
         z.append(net(torch.from_numpy(q),torch.from_numpy(m[sl]),torch.from_numpy(t[sl]),mode).numpy())
     pred=np.concatenate(z);losses={}
     for name,val in (("model",pred),("persistence",np.zeros_like(y)),("constant_velocity",cv)):
@@ -162,7 +164,7 @@ def forecast_eval(net,bank,arm,kind):
             return {"absolute_error_sum":num.tolist(),"denominator":denom.tolist(),
                 "mae":[float(a/b) if b else None for a,b in zip(num,denom)]}
         losses[name]={"all":stat(np.ones(len(x),bool)),"by_recording":{r:stat(rec==r) for r in sorted(set(rec))}}
-    return losses
+    return {**losses,"intervention":{"changed_observations":changed,"observed_input_points":observed,"mask_clock_preserved":True,"effective_zero_input":arm=="nuisance"}}
 
 @torch.inference_mode()
 def clip_features(net,raw,pairs,arm,kind):
