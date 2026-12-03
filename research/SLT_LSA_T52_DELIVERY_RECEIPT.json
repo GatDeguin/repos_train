@@ -1,0 +1,94 @@
+{
+  "verified_utc": "2026-12-03 05:57:50 UTC",
+  "stages_completed": [
+    "T52",
+    "T52D"
+  ],
+  "model_producer": "0362510b6bc07471b1bec4161e3aef3bb889c45d",
+  "model_closure": "ed5b1d0ff38d0a33f1e13c66df04eb1c557995b7",
+  "data_producer": "ac2b5bd6bcd74d4e75cb393306bd99bd978fb938",
+  "data_closure": "1ff6deab5869b9561772f691933cde78bb8a4412",
+  "model_run": 47039823279,
+  "data_run": 47043853126,
+  "artifacts": [
+    {
+      "file_name": "SLT_LSA_T52_evidencia_reproducible.zip",
+      "bytes": 54704947,
+      "sha256": "ae21cd95427532a17b6b8c9a487af9d945ce4fb0f00d7cb47fc02cc5c4b559f1",
+      "retained_copy_verified": true
+    },
+    {
+      "file_name": "SLT_LSA_T52D_cobertura_FIT_evidencia.zip",
+      "bytes": 790736,
+      "sha256": "e22b88282da70e27405cec20a62a6d9ddd2ab7ebbe95481de171a58f19f8044a",
+      "retained_copy_verified": true
+    },
+    {
+      "file_name": "SLT_LSA_T52_CAL_pesos_evidencia_privada.zip",
+      "bytes": 14158067,
+      "sha256": "3907e9afd35005ff5a99e70a64bfa594e73a25f6a73671186d7383121b442590",
+      "retained_copy_verified": true
+    }
+  ],
+  "T52_audit_reproduced_from_delivered_archive_sha256": "7552bc1fb7df95bd1709c88a1d9b0df13a27c8d1845dc10baa9fb9e56257edf9",
+  "T52D_audit_reproduced_from_checkout_and_evidence_sha256": "5b0e2b83fb7523fd38fa2449156254dfd28054f31505afe72a6d7c8b1a1ddfce",
+  "report_readback_verified": [
+    {
+      "path": "research/T52_RESULTS_AND_STATE.md",
+      "git_blob_sha": "ddd88640ea389985102797709e333493c6f1c113",
+      "exact_readback": true,
+      "characters": 15611
+    },
+    {
+      "path": "research/SLT_LSA_CURRENT_STATE.json",
+      "git_blob_sha": "314789c7a28959ec1856831500e2a972a522df5b",
+      "exact_readback": true,
+      "characters": 16556
+    }
+  ],
+  "data_readback_verified": [
+    {
+      "path": "research/T52D_RESULTS_AND_STATE.md",
+      "exact_readback": true,
+      "git_blob_sha": "0eb8dae29acab282955db2a5ce1bde0617e2c8ef",
+      "characters": 2841
+    },
+    {
+      "path": "t52d/postrun_audit/replay_from_checkout.py",
+      "exact_readback": true,
+      "git_blob_sha": "334aebf9a30b49a30f52282b5252f573f272ea0d",
+      "characters": 7107
+    }
+  ],
+  "main_heads_verified": [
+    {
+      "repo": "GatDeguin/repos_train",
+      "main_sha": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+      "unchanged": true
+    },
+    {
+      "repo": "GatDeguin/SLT_v2",
+      "main_sha": "7be832659f0e9fe8241eb49c83bda5d8c32091e9",
+      "unchanged": true
+    }
+  ],
+  "active_runs_verified": [
+    {
+      "status": "in_progress",
+      "total_count": 0
+    },
+    {
+      "status": "queued",
+      "total_count": 0
+    }
+  ],
+  "promotion": false,
+  "robust_semantic_improvement": false,
+  "source_arrays_persisted_by_T52_or_T52D": false,
+  "known_FIT_receipts": 5949,
+  "FIT_denominator": 5949,
+  "known_TRAIN_receipts": 6143,
+  "TRAIN_denominator": 6747,
+  "next_experiment_executed": false,
+  "next_hypothesis": "Controlled 48-epoch optimization study; frozen FIT/CAL evaluation; TEST stays excluded."
+}
