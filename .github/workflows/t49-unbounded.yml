@@ -1,0 +1,57 @@
+name: T49 unbounded visual logits and anatomical proxy audit
+on:
+  push:
+    branches: [lsat-t49-unbounded-visual]
+    paths:
+      - tools/t49*.py
+      - tests/test_t49*.py
+      - .github/workflows/t49-unbounded.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: t49-unbounded-visual
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v7
+        with:
+          name: t42-reference-audit
+          run-id: 47009060797
+          github-token: ${{ github.token }}
+          path: t42_frozen
+      - uses: actions/download-artifact@v7
+        with:
+          name: t43c-native-audit
+          run-id: 47021826248
+          github-token: ${{ github.token }}
+          path: t43c_frozen
+      - name: Install pinned CPU runtime
+        run: |
+          pip -q install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip -q install numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging sentencepiece==0.2.1 sacrebleu==2.5.1
+      - name: Regression and actual network checks
+        run: |
+          python -m unittest discover -s tests -p 'test_t49*.py'
+          python tools/t49_visual_logits.py --smoke
+      - name: Train matched visual and nuisance CE heads
+        run: python tools/t49_visual_logits.py
+      - name: Audit homologous body proxies without retraining
+        run: python tools/t49c_proxy_audit.py
+      - name: Preserve only audit outputs and model heads
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: t49-unbounded-and-proxy-audit
+          path: |
+            audit_t49/
+            audit_t49c/
+          retention-days: 7
+          if-no-files-found: error
