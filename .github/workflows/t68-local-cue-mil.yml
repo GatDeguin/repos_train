@@ -1,0 +1,39 @@
+name: T68 local recurrent cue association on LSA-T
+on:
+  push:
+    branches: [lsat-t68-local-cue-mil]
+    paths: ['tools/t68_*.py','.github/workflows/t68-local-cue-mil.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t68-local-cue-mil
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: 31ff88edb754003c1e7ff771e3f138b12c41b51d
+          path: causal
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Install pinned CPU research dependencies
+        run: |
+          python -m pip -q install --no-cache-dir torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip -q install --no-cache-dir numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Verify software contracts before source acquisition
+        run: |
+          python -m py_compile tools/t68_local_cues.py tools/t68_train_local_cues.py
+          python tools/t68_train_local_cues.py --smoke
+      - name: Fit local and matched controls before held-out poses
+        run: python tools/t68_train_local_cues.py
+      - name: Remove temporary data
+        if: always()
+        run: rm -rf t60_local audit_t30
