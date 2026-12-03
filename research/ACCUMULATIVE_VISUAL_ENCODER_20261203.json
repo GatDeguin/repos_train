@@ -1,0 +1,213 @@
+{
+  "stage": "accumulative visual encoder 20261203",
+  "parent": "10c65582919e00f31560e065577dfcbb6225ed2e",
+  "scope": "LSA64 isolated sign classification on private recovered mixed extraction cache; historical 7–8 diagnostic, not blind test; no semantic or camera claim; no production promotion",
+  "source_sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+  "stable_zip_sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+  "candidate_zip_sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+  "internal": {
+    "fit_signers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fit": 1280,
+    "admitted_fit": 1244,
+    "val_signers": [
+      5,
+      6
+    ],
+    "val": 640,
+    "admitted_val": 606,
+    "epochs": 10,
+    "pre_epochs": 5,
+    "seed1": {
+      "scratch": 550,
+      "pretrained": 562,
+      "nuisance": 100
+    },
+    "seed2": {
+      "scratch": 549,
+      "pretrained": 558,
+      "nuisance": 87
+    },
+    "frozen_selected": "pretrained/202612031/epoch9",
+    "historical_original_scratch": [
+      537,
+      526
+    ],
+    "historical_original_pretrained": [
+      531,
+      515
+    ],
+    "historical_original_nuisance": [
+      68,
+      72
+    ]
+  },
+  "full": {
+    "train": 1920,
+    "admitted_train": 1850,
+    "train_signers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "historical_dev_signers": [
+      7,
+      8
+    ],
+    "dev": 640,
+    "admitted": 598,
+    "abstained": 42,
+    "test_reads": 0,
+    "selection": "both refit arms and seeds, fixed internal selected epoch counts; historical DEV already exposed, no DEV selection",
+    "parameters": 91610,
+    "metrics": [
+      {
+        "arm": "scratch",
+        "seed": 202612031,
+        "epoch": 9,
+        "top1": 566,
+        "top3": 592,
+        "top5": 595,
+        "macro_f1": 0.8973495022568965,
+        "precision_conditional": 0.9464882943143813,
+        "by_signer": [
+          283,
+          283
+        ],
+        "controls": {
+          "static": 318,
+          "reverse": 210,
+          "shuffle": 315,
+          "zero": 7,
+          "empty": 0
+        },
+        "vs_stable": {
+          "corrections": 46,
+          "regressions": 22
+        },
+        "vs_candidate": {
+          "corrections": 34,
+          "regressions": 26
+        },
+        "sha256": "9b957b1a59c7cb3a6d088e999e110f9d7e7c31127c1e65f255c375829ff0092a"
+      },
+      {
+        "arm": "scratch",
+        "seed": 202612032,
+        "epoch": 10,
+        "top1": 549,
+        "top3": 584,
+        "top5": 595,
+        "macro_f1": 0.8694223219544175,
+        "precision_conditional": 0.9180602006688964,
+        "by_signer": [
+          273,
+          276
+        ],
+        "controls": {
+          "static": 312,
+          "reverse": 193,
+          "shuffle": 292,
+          "zero": 5,
+          "empty": 0
+        },
+        "vs_candidate": {
+          "corrections": 29,
+          "regressions": 38
+        },
+        "sha256": "e202dc5d43f723841ffeb1cd77368e47f1894e5a148567f001ac96bca3474d1c"
+      },
+      {
+        "arm": "pretrained",
+        "seed": 202612031,
+        "epoch": 9,
+        "top1": 536,
+        "top3": 589,
+        "top5": 593,
+        "macro_f1": 0.8533793044829583,
+        "precision_conditional": 0.8963210702341137,
+        "by_signer": [
+          275,
+          261
+        ],
+        "controls": {
+          "static": 281,
+          "reverse": 188,
+          "shuffle": 278,
+          "zero": 5,
+          "empty": 0
+        },
+        "sha256": "5cd454c08bd98b71539792e4e9344666fd6aa1f365d010f58de08ed14bd86975",
+        "pre_sha256": "321696ddeae904abc55fb68cfb4637151c295b3005062b0627d626d3dc57a2a4"
+      },
+      {
+        "arm": "pretrained",
+        "seed": 202612032,
+        "epoch": 9,
+        "top1": 533,
+        "top3": 591,
+        "top5": 592,
+        "macro_f1": 0.8428507342702638,
+        "precision_conditional": 0.8913043478260869,
+        "by_signer": [
+          271,
+          262
+        ],
+        "controls": {
+          "static": 261,
+          "reverse": 191,
+          "shuffle": 239,
+          "zero": 6,
+          "empty": 0
+        },
+        "sha256": "1e3a2a74811fa00760926b12a4a2205b7cc5c1854cef714187d86067e5c98a9b",
+        "pre_sha256": "a288698c01cc47a3b26dca2614ef1c999c10a50d0364841fc75738648ed45033"
+      }
+    ],
+    "references": {
+      "stable": {
+        "top1": 542,
+        "top3": 583,
+        "top5": 591,
+        "admitted": 599
+      },
+      "candidate": {
+        "top1": 558,
+        "top3": 584,
+        "top5": 590,
+        "admitted": 599
+      }
+    }
+  },
+  "artifact": {
+    "name": "SLT_LSA_codificador_acumulativo_20261203.zip",
+    "sha256": "69390192060f3dfbb3493f3e9e3b143c49554066a19967470ffec3478fb08c99",
+    "bytes": 4991127,
+    "members": 50,
+    "checkpoint_files": 14,
+    "verified_payload_hashes": 49,
+    "public_upload": false,
+    "scope": "private conversation attachment, not claimed Library persistence"
+  },
+  "code": {
+    "train_sha256": "22d45e5fc1bc14f52a5770ca8fd6bbae6f155f6c1434ac2470ff3499d30dee9c",
+    "refit_sha256": "486d34d7751fdd4604e30b341d5255cfb44a040f01c3bc3630b5c2d2f2eeac8c",
+    "private_aggregate_sha256": "b8df9d2015af918c749d0374583903d718aeaeaa36de9b6887185c30bb396535",
+    "audit_checks": 172
+  },
+  "limitations": [
+    "new static is per-feature observed mean, not same as prior middle-frame static",
+    "geometry 2D pose cache without dense face or physical fps; offline batched CPU timing not live inference",
+    "historical DEV reused descriptively, only two signers; second seed fails to beat earlier candidate; 26 individual regressions in best descriptive scratch arm",
+    "no new continuous LSA-T or fact fidelity metrics",
+    "pretraining uses extra compute and has no robust recognition advantage"
+  ],
+  "decision": "No promotion; preserve all four full encoders, pretrained and scratch; next compare frozen local encoder transfer to LSA-T full TRAIN, against scratch, recording-disjoint validation, then optimize visual objective for semantic grounding; no historical DEV tuning."
+}
