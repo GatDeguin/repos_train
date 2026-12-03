@@ -1,0 +1,142 @@
+{
+  "stage": "T63/T63B local RGB unit decomposition",
+  "parent_T62_audit": "469eef6222fe67fba3cf4e323af3068bddd10395",
+  "scope": "historical isolated LSA64 TRAIN only; not translation, not new signers",
+  "cache_sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+  "fit": 1280,
+  "fit_neural_admitted": 1258,
+  "validation": 640,
+  "validation_emitted": 619,
+  "fit_signers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "validation_signers": [
+    5,
+    6
+  ],
+  "seeds": [
+    631203,
+    631204
+  ],
+  "epochs": 10,
+  "neural_models": 10,
+  "nominal_parameters": 77984,
+  "top1": {
+    "hist": [
+      158,
+      206
+    ],
+    "directed": [
+      323,
+      316
+    ],
+    "hard_directed": [
+      104,
+      149
+    ],
+    "nuisance": [
+      26,
+      21
+    ],
+    "symmetric_retrained": [
+      320,
+      325
+    ],
+    "ridge_joint_rgb": 516
+  },
+  "directed_top3": [
+    482,
+    487
+  ],
+  "directed_top5": [
+    553,
+    553
+  ],
+  "directed_macroF1": [
+    0.47301009137098615,
+    0.4716654276521038
+  ],
+  "ridge_macroF1": 0.8068172308246969,
+  "paired_hist_to_directed": [
+    {
+      "gain": 201,
+      "loss": 36,
+      "net": 165
+    },
+    {
+      "gain": 160,
+      "loss": 50,
+      "net": 110
+    }
+  ],
+  "frozen_directed_antisymmetric_ablation": [
+    {
+      "original": 323,
+      "symmetric": 319,
+      "anti_only": 276,
+      "no_trans": 269,
+      "direction_flip": 316,
+      "sym_logit_rms": 1.8911569020514611,
+      "anti_logit_rms": 0.010864298999901182
+    },
+    {
+      "original": 316,
+      "symmetric": 316,
+      "anti_only": 276,
+      "no_trans": 273,
+      "direction_flip": 315,
+      "sym_logit_rms": 1.9096142520630794,
+      "anti_logit_rms": 0.01063680254414183
+    }
+  ],
+  "original_mask_preserving_reversal": [
+    314,
+    319
+  ],
+  "original_mask_preserving_shuffle": [
+    283,
+    285
+  ],
+  "original_static": [
+    179,
+    214
+  ],
+  "original_zero": [
+    10,
+    10
+  ],
+  "empty": [
+    0,
+    0
+  ],
+  "audit": {
+    "checks": 8801,
+    "reports": 113,
+    "prediction_rows": 72320,
+    "weights_verified": 10,
+    "audit_sha256": "d21182d9c7faef9ee9e3ccb65bd7dac7979f2178e5912ccac4425f194de81dc3"
+  },
+  "private_evidence": {
+    "filename": "SLT_LSA_T63_T63B_unidades_locales_evidencia.zip",
+    "sha256": "52e4ab1599d2a2aaca7ea781167df26b64548a5fb303d46453644e0e60112ef5",
+    "bytes": 3273323,
+    "members_verified": 32,
+    "source_code_sha256": [
+      "ef1309b494472ed2d51aea020eb0520a7c356402a8fbeb167ab3669259545af4",
+      "ab10d14712683d6aa7c4412f0f94bc425282ab72b0fc103382004c7354469ff3"
+    ],
+    "public_upload": false,
+    "scope": "local private deliverable; no persistent storage guarantee beyond current delivered file"
+  },
+  "limitations": [
+    "Historical validation already exposed; T63B is posthoc, not a blind test.",
+    "Neural training uses 1258 admitted of 1280; ridge uses all 1280. T59 DPC uses another extractor, not a direct comparison. V6.2 not rerun.",
+    "Masks and valid-frame support only in nuisance; no explicit physical clock or camera.",
+    "Unit readouts have different active capacities despite same nominal layout. Uniform retains output bias, empty abstains.",
+    "No DEV/TEST geometry decoded; full cache hash reads archive bytes. No semantic translation measurement. No promotion."
+  ],
+  "decision": "Local learned adjacency readout improves isolated classification vs histogram but does not beat ridge. Almost all gain is consistent with symmetric cooccurrence, not robust direction. Next: explicit antisymmetric local transition channel with certified direction-sensitive pair supervision on natural LSA-T; no reuse of the historical 640 as a blind bank."
+}
