@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-03",
+  "scope": "historical LSA64 diagnostic; 1280 fit clips signers 1–4, 640 diagnostic clips signers 5–6 already exposed to parent selection and V6.2/RGB training. No dev/test read; no selection or promotion. Fractions are offline bins, not live segmentation.",
+  "source_sha256": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+  "stable_archive_sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+  "candidate_archive_sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+  "fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "admitted": [
+    45,
+    507,
+    589,
+    606
+  ],
+  "epochs": 5,
+  "lr": 0.0005,
+  "seeds": [
+    {
+      "seed": 202612031,
+      "parent": "d0ca00623223716eb1ace705442b35eecd46908006eed66cf19eeb5afd9a5ebf",
+      "adapted": "70c652c77fdc9d0145f513af570ce3a64037292e17b7dc9069e4b6b5ff6536d4",
+      "parent_top1": [
+        9,
+        142,
+        419,
+        562
+      ],
+      "adapted_top1": [
+        26,
+        298,
+        489,
+        537
+      ],
+      "adapted_top3": [
+        33,
+        412,
+        555,
+        596
+      ],
+      "adapted_top5": [
+        39,
+        458,
+        565,
+        602
+      ],
+      "half_macro_f1": 0.4788473830531644,
+      "half_paired": [
+        169,
+        13
+      ],
+      "full_paired": [
+        15,
+        40
+      ],
+      "half_controls": {
+        "static": 270,
+        "reverse": 226,
+        "shuffle": 283,
+        "zero": 9,
+        "empty": 0
+      },
+      "full_controls": {
+        "static": 294,
+        "reverse": 187,
+        "shuffle": 264,
+        "zero": 15,
+        "empty": 0
+      },
+      "half_signers": [
+        150,
+        148
+      ]
+    },
+    {
+      "seed": 202612032,
+      "parent": "2cf90e343c436d8a1f47e6c14d7d9dc62b9deb46643cdba7c1454851cd84a123",
+      "adapted": "42239d7208b0f720ab59c23155d34309eb0907877228a439a985a505c80e544d",
+      "parent_top1": [
+        10,
+        152,
+        427,
+        558
+      ],
+      "adapted_top1": [
+        27,
+        315,
+        495,
+        543
+      ],
+      "adapted_top3": [
+        35,
+        427,
+        569,
+        604
+      ],
+      "adapted_top5": [
+        37,
+        465,
+        580,
+        604
+      ],
+      "half_macro_f1": 0.4906206798072498,
+      "half_paired": [
+        184,
+        21
+      ],
+      "full_paired": [
+        20,
+        35
+      ],
+      "half_controls": {
+        "static": 291,
+        "reverse": 243,
+        "shuffle": 287,
+        "zero": 8,
+        "empty": 0
+      },
+      "full_controls": {
+        "static": 282,
+        "reverse": 173,
+        "shuffle": 243,
+        "zero": 18,
+        "empty": 0
+      },
+      "half_signers": [
+        157,
+        158
+      ]
+    }
+  ],
+  "reference_partial": {
+    "scope": "actual stdout through 50%; timeout before complete per-item persistence; V6.2/RGB trained on subjects 5–6",
+    "top1_quarter": {
+      "stable": 11,
+      "rgb": 8,
+      "nuisance": [
+        0,
+        0
+      ]
+    },
+    "top1_half": {
+      "stable": 198,
+      "rgb": 222,
+      "nuisance": [
+        29,
+        26
+      ]
+    },
+    "admitted_half_reference": 513
+  },
+  "runtime": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "wall_seconds": 12.889303,
+    "peak_rss_kib": 944872,
+    "parameters": 91610,
+    "suffix_invariance_fixtures": 10
+  },
+  "artifact": {
+    "name": "SLT_LSA_prefijos_20261203.zip",
+    "bytes": 860018,
+    "sha256": "bcab4bade1a5dd84cce4e9ac6382989dd0a23ad02e55883050148fa7231a4c52",
+    "verified_payloads": 12,
+    "library_upload": "AccessDeny"
+  },
+  "code_sha256": "8d87310b866295b428b4e200d51760cb38932435e3c3867a8adb2bd17c94e781",
+  "encoder_sha256": "22d45e5fc1bc14f52a5770ca8fd6bbae6f155f6c1434ac2470ff3499d30dee9c",
+  "decision": "Prefix adaptation improves early isolated classification on both seeds, but full clip regression and small half-clip gap over shuffle/static forbid promotion or temporal-semantic claims. Next attack: preserve full-clip head and learn an incremental emission head from prefix supervision with explicit order contrast; validate fixed-clock prefix and actual boundaries independently. No LSA-T semantic improvement."
+}
