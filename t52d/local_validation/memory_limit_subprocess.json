@@ -1,0 +1,1 @@
+{"address_space_limit_bytes": 2147483648, "limit_type": "Linux RLIMIT_AS", "previous_soft_limit": -1, "previous_hard_limit": -1, "threads_environment": {"OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}}

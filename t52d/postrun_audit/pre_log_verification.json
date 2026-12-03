@@ -1,0 +1,11 @@
+{
+  "metadata_inputs_verified": true,
+  "prior_known_TRAIN": 5531,
+  "FIT_catalog": 5949,
+  "pending_exact_complement": 612,
+  "synthetic_body_accounting_accepted": true,
+  "synthetic_mismatched_accounting_rejected": true,
+  "producer_log_opened": false,
+  "network_calls": 0,
+  "new_arrays_or_captions_opened": false
+}

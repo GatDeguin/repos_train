@@ -1,0 +1,30 @@
+test_612_successes_charge_actual_bytes_not_per_source_limit (test_t52d_body_budget.BodyBudgetTests.test_612_successes_charge_actual_bytes_not_per_source_limit) ... ok
+test_actual_paced_downloader_retry_keeps_partial_read_accounting (test_t52d_body_budget.BodyBudgetTests.test_actual_paced_downloader_retry_keeps_partial_read_accounting) ... ok
+test_exact_budget_body_and_small_chunks (test_t52d_body_budget.BodyBudgetTests.test_exact_budget_body_and_small_chunks) ... ok
+test_failed_read_keeps_reservation (test_t52d_body_budget.BodyBudgetTests.test_failed_read_keeps_reservation) ... ok
+test_no_new_opener_call_after_exhaustion (test_t52d_body_budget.BodyBudgetTests.test_no_new_opener_call_after_exhaustion) ... ok
+test_oversized_global_body_stops_before_read_beyond_budget (test_t52d_body_budget.BodyBudgetTests.test_oversized_global_body_stops_before_read_beyond_budget) ... ok
+test_short_read_refunds_unused_and_truncation_is_explicit (test_t52d_body_budget.BodyBudgetTests.test_short_read_refunds_unused_and_truncation_is_explicit) ... ok
+test_two_workers_share_the_same_bound (test_t52d_body_budget.BodyBudgetTests.test_two_workers_share_the_same_bound) ... ok
+test_unbounded_read_and_invalid_budget_refused (test_t52d_body_budget.BodyBudgetTests.test_unbounded_read_and_invalid_budget_refused) ... ok
+test_T51_FIT_and_CAL_ID_exclusion_precedes_transport (test_t52d_transport_recovery.PlanGuards.test_T51_FIT_and_CAL_ID_exclusion_precedes_transport) ... ok
+test_TEST_and_DEV_ids_refused (test_t52d_transport_recovery.PlanGuards.test_TEST_and_DEV_ids_refused) ... ok
+test_changed_exclusion_bytes_rejected (test_t52d_transport_recovery.PlanGuards.test_changed_exclusion_bytes_rejected) ... ok
+test_changed_plan_fails_before_transport (test_t52d_transport_recovery.PlanGuards.test_changed_plan_fails_before_transport) ... ok
+test_exact_frozen_denominator (test_t52d_transport_recovery.PlanGuards.test_exact_frozen_denominator) ... ok
+test_full_calibration_recording_refused (test_t52d_transport_recovery.PlanGuards.test_full_calibration_recording_refused) ... ok
+test_metadata_mismatch_and_duplicate_refused (test_t52d_transport_recovery.PlanGuards.test_metadata_mismatch_and_duplicate_refused) ... ok
+test_annotation_mismatch_has_real_observation_and_rejection (test_t52d_transport_recovery.ReceiptGuards.test_annotation_mismatch_has_real_observation_and_rejection) ... ok
+test_body_budget_failure_preserves_unobserved_fields (test_t52d_transport_recovery.ReceiptGuards.test_body_budget_failure_preserves_unobserved_fields) ... ok
+test_exhausted_global_budget_starts_no_download (test_t52d_transport_recovery.ReceiptGuards.test_exhausted_global_budget_starts_no_download) ... ok
+test_long_valid_source_is_not_rejected_by_duration (test_t52d_transport_recovery.ReceiptGuards.test_long_valid_source_is_not_rejected_by_duration) ... ok
+test_masked_nonzero_and_confidence_mask_inconsistency_refused (test_t52d_transport_recovery.ReceiptGuards.test_masked_nonzero_and_confidence_mask_inconsistency_refused) ... ok
+test_no_hands_is_diagnostic_not_quality_rejection (test_t52d_transport_recovery.ReceiptGuards.test_no_hands_is_diagnostic_not_quality_rejection) ... ok
+test_nonfinite_decoding_rejected_but_source_hash_retained (test_t52d_transport_recovery.ReceiptGuards.test_nonfinite_decoding_rejected_but_source_hash_retained) ... ok
+test_receipt_export_contains_no_geometry_values (test_t52d_transport_recovery.ReceiptGuards.test_receipt_export_contains_no_geometry_values) ... ok
+test_transport_failure_retains_null_observation_no_fake_zero (test_t52d_transport_recovery.ReceiptGuards.test_transport_failure_retains_null_observation_no_fake_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.084s
+
+OK

@@ -1,0 +1,11 @@
+{
+  "README_T52D_CLOSURE.md": "a155bb40216f2a86afa0faa29052c8e3e5a7cd9ef9cfe1ba1774182d9db97977",
+  "audit_report.json": "5b0e2b83fb7523fd38fa2449156254dfd28054f31505afe72a6d7c8b1a1ddfce",
+  "exposure_delta.json": "ad80163049d0bb5b8f6217457624e8a351fb4dd28e9874e79be48a5474825669",
+  "producer_SHA256SUMS.json": "fb23369008a6947afdc2e2e947228f3eaea26c2fef4d01aca0715c52ce061f23",
+  "protocol.json": "4ad9af8ff4ef96d612e9b3ec99d4893142615563a4dfa1414bd6f54f0c412f83",
+  "receipts.json": "73101b4f82695a93fab9eadd1c184bd84db8f8d49841a8d07b9ee4ba4d0f4e42",
+  "source_availability_diagnostics.json": "00f6e8ee1517c6e7e03eb80990d3fa42d7268de27e7637dc72f8c1bcaeb8614c",
+  "summary.json": "b18e63f32e43b1e6f3c67495676fee42fa9917b34054a467b26d06315ad1cd03",
+  "transport.json": "4c676403aae8fc0b838ffaf7f37dcc221affd70b14fb20eaaa90964e397e881a"
+}

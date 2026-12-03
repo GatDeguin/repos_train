@@ -1,0 +1,291 @@
+{
+  "array_validation_scope": "Real source arrays were decoded and validated inside the producer runner. This local replay verifies recorded contracts, metadata coherence and hashes, not the deleted arrays themselves.",
+  "body_read_accounting": {
+    "charged_bytes": 3688804836,
+    "failed_read_reservations_bytes": 0,
+    "final_body_bytes_returned": 3688804836,
+    "rate_scope": "configured original source-attempt starts, not redirected HTTP requests or packet timing",
+    "remaining_bytes": 4311195164,
+    "returned_body_bytes_not_in_complete_source_receipts": 0,
+    "source_response_bytes_received": 3688804836,
+    "total_network_traffic_bound_claimed": false
+  },
+  "cpu_seconds_producer_reported": 38.397173,
+  "duplicate_source_hash_groups": {},
+  "exact_plan_ids_order_and_metadata": true,
+  "frozen_audit_contract_sha256": "1c396008e6732523a025aaec071eb87c24cca902f8a4bc79c41838d64d83c1c5",
+  "frozen_auditor_manifest_sha256": "795d8d07a099ad1d2f2fa53283512c62b791c74b1eb386370b75b81e2d4d24ba",
+  "frozen_auditor_sha256": "77ab9ffd118ed6bb5e512fb5b39e5c15b48fb3fb05cbe7ca0968192970c911de",
+  "github_artifacts_found": 0,
+  "job_conclusion": "success",
+  "job_id": 144038613933,
+  "job_log_sha256": "a22d9bcc46213dde75badfce1dd82e0eb01efa3f3817069d0cc6af4799f02acc",
+  "job_log_utf8_bytes": 1529597,
+  "job_url": "https://github.com/GatDeguin/repos_train/actions/runs/47043853126/job/144038613933",
+  "log_representation": "Exact UTF-8 encoding of decoded text returned by the GitHub job-log connector, with no newline normalization or extra newline. Original wire encoding is not separately attested.",
+  "log_unicode_replacement_characters": 0,
+  "metadata_schema_contains_no_corpus_arrays_or_captions": true,
+  "model_semantic_improvement_measured": false,
+  "observed_sources_matching_prior_byte_projection": 612,
+  "peak_rss_bytes_producer_reported": 180858880,
+  "producer_commit": "ac2b5bd6bcd74d4e75cb393306bd99bd978fb938",
+  "producer_tree": "5414508d1a02b2647505f71b3577a6bf9e41903e",
+  "receipt_denominator": 612,
+  "receipt_latency_seconds": {
+    "max": 2.145909,
+    "mean": 1.057571660130719,
+    "median": 1.0198205,
+    "min": 0.629508
+  },
+  "recomputed_summary": {
+    "by_recording": {
+      "como-hacer-una-huerta-urbana-en-casa-episodio-8-en-lengua-de-senas-argentina-lsa": {
+        "decoded_validated": 16,
+        "planned": 16,
+        "source_bytes_received": 16
+      },
+      "como-reducir-el-consumo-de-productos-plasticos-episodio-5-en-lengua-de-senas-argentina-lsa": {
+        "decoded_validated": 4,
+        "planned": 4,
+        "source_bytes_received": 4
+      },
+      "guia-basica-de-consumo-responsable-episodio-2-en-lengua-de-senas-argentina-lsa": {
+        "decoded_validated": 3,
+        "planned": 3,
+        "source_bytes_received": 3
+      },
+      "la-importancia-del-reciclado-episodio-1-en-lengua-de-senas-argentina-lsa": {
+        "decoded_validated": 2,
+        "planned": 2,
+        "source_bytes_received": 2
+      },
+      "la-tierra-nuestro-planeta-acciones-para-cuidarlo-episodio-4-en-lengua-de-senas-argentina-lsa": {
+        "decoded_validated": 12,
+        "planned": 12,
+        "source_bytes_received": 12
+      },
+      "leyfederalsa-resumen-de-la-mesa-de-trabajo-region-patagonia": {
+        "decoded_validated": 3,
+        "planned": 3,
+        "source_bytes_received": 3
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-programa-especial-20062021": {
+        "decoded_validated": 6,
+        "planned": 6,
+        "source_bytes_received": 6
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-03102021": {
+        "decoded_validated": 16,
+        "planned": 16,
+        "source_bytes_received": 16
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-07062021": {
+        "decoded_validated": 27,
+        "planned": 27,
+        "source_bytes_received": 27
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-10102021": {
+        "decoded_validated": 15,
+        "planned": 15,
+        "source_bytes_received": 15
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-13062021": {
+        "decoded_validated": 13,
+        "planned": 13,
+        "source_bytes_received": 13
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-17102021": {
+        "decoded_validated": 9,
+        "planned": 9,
+        "source_bytes_received": 9
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-21112021": {
+        "decoded_validated": 13,
+        "planned": 13,
+        "source_bytes_received": 13
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-22082021": {
+        "decoded_validated": 9,
+        "planned": 9,
+        "source_bytes_received": 9
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-26092021": {
+        "decoded_validated": 17,
+        "planned": 17,
+        "source_bytes_received": 17
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-27062021": {
+        "decoded_validated": 15,
+        "planned": 15,
+        "source_bytes_received": 15
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-29082021": {
+        "decoded_validated": 9,
+        "planned": 9,
+        "source_bytes_received": 9
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-30052021": {
+        "decoded_validated": 17,
+        "planned": 17,
+        "source_bytes_received": 17
+      },
+      "lsa-noticias-en-lengua-de-senas-argentina-resumen-semanal-31102021": {
+        "decoded_validated": 11,
+        "planned": 11,
+        "source_bytes_received": 11
+      },
+      "mascotas-en-la-ciudad-episodio-9-en-lengua-de-senas-argentina-lsa": {
+        "decoded_validated": 7,
+        "planned": 7,
+        "source_bytes_received": 7
+      },
+      "noticias-en-lengua-de-senas-argentina-lsa-resumen-semanal-19122021": {
+        "decoded_validated": 12,
+        "planned": 12,
+        "source_bytes_received": 12
+      },
+      "noticias-en-lengua-de-senas-argentina-lsa-resumen-semanal-5122021": {
+        "decoded_validated": 22,
+        "planned": 22,
+        "source_bytes_received": 22
+      },
+      "noticias-en-lengua-de-senas-argentina-lsa-resumen-semanal-7112021": {
+        "decoded_validated": 20,
+        "planned": 20,
+        "source_bytes_received": 20
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-02052021": {
+        "decoded_validated": 16,
+        "planned": 16,
+        "source_bytes_received": 16
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-03012021": {
+        "decoded_validated": 9,
+        "planned": 9,
+        "source_bytes_received": 9
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-07032021": {
+        "decoded_validated": 40,
+        "planned": 40,
+        "source_bytes_received": 40
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-09052021": {
+        "decoded_validated": 23,
+        "planned": 23,
+        "source_bytes_received": 23
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-10012021": {
+        "decoded_validated": 9,
+        "planned": 9,
+        "source_bytes_received": 9
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-13122020": {
+        "decoded_validated": 5,
+        "planned": 5,
+        "source_bytes_received": 5
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-14022021": {
+        "decoded_validated": 24,
+        "planned": 24,
+        "source_bytes_received": 24
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-14032021": {
+        "decoded_validated": 14,
+        "planned": 14,
+        "source_bytes_received": 14
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-16052021": {
+        "decoded_validated": 24,
+        "planned": 24,
+        "source_bytes_received": 24
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-17012021": {
+        "decoded_validated": 16,
+        "planned": 16,
+        "source_bytes_received": 16
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-20122020": {
+        "decoded_validated": 8,
+        "planned": 8,
+        "source_bytes_received": 8
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-21022021": {
+        "decoded_validated": 21,
+        "planned": 21,
+        "source_bytes_received": 21
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-21032021": {
+        "decoded_validated": 19,
+        "planned": 19,
+        "source_bytes_received": 19
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-24012021": {
+        "decoded_validated": 27,
+        "planned": 27,
+        "source_bytes_received": 27
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-25042021": {
+        "decoded_validated": 18,
+        "planned": 18,
+        "source_bytes_received": 18
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-27122020": {
+        "decoded_validated": 25,
+        "planned": 25,
+        "source_bytes_received": 25
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-28022021": {
+        "decoded_validated": 6,
+        "planned": 6,
+        "source_bytes_received": 6
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-28032021": {
+        "decoded_validated": 14,
+        "planned": 14,
+        "source_bytes_received": 14
+      },
+      "noticias-en-lengua-de-senas-argentina-resumen-semanal-7022021": {
+        "decoded_validated": 14,
+        "planned": 14,
+        "source_bytes_received": 14
+      },
+      "ultimo-momento-temporal-filomena-tormenta-de-nieve-en-espana-corresponsal-sordo-desde-madrid": {
+        "decoded_validated": 2,
+        "planned": 2,
+        "source_bytes_received": 2
+      }
+    },
+    "decoded": 612,
+    "decoded_and_annotation_validated": 612,
+    "frames_decoded": 423585,
+    "no_hand_observed_among_decoded": 11,
+    "not_fully_validated": 0,
+    "planned": 612,
+    "receipts": 612,
+    "source_bytes_received": 612,
+    "source_bytes_total": 3688804836,
+    "statuses": {
+      "decoded_validated": 612
+    }
+  },
+  "reconstructed_producer_hashes_verified": {
+    "protocol.json": "4ad9af8ff4ef96d612e9b3ec99d4893142615563a4dfa1414bd6f54f0c412f83",
+    "receipts.json": "73101b4f82695a93fab9eadd1c184bd84db8f8d49841a8d07b9ee4ba4d0f4e42",
+    "summary.json": "b18e63f32e43b1e6f3c67495676fee42fa9917b34054a467b26d06315ad1cd03",
+    "transport.json": "4c676403aae8fc0b838ffaf7f37dcc221affd70b14fb20eaaa90964e397e881a"
+  },
+  "recording_CAL_DEV_TEST_overlap": 0,
+  "run_conclusion": "success",
+  "run_id": 47043853126,
+  "run_status": "completed",
+  "run_url": "https://github.com/GatDeguin/repos_train/actions/runs/47043853126",
+  "source_byte_projection_scope": "This comparison is diagnostic; producer acceptance was based on actual binary/decoder/clock contracts, not the projected byte formula",
+  "source_data_persisted": false,
+  "source_fps_counts": {
+    "24.0": 7,
+    "29.969999313354492": 552,
+    "30.0": 53
+  },
+  "unique_source_hashes": 612,
+  "wall_seconds_producer_reported": 344.2207
+}

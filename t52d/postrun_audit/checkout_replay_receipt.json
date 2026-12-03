@@ -1,0 +1,120 @@
+{
+  "adapter_sha256": "c1572a6807bbc0aba56605fbf617e5de8d1db4a859eb5fa16af1dcce39b35645",
+  "audit_report_sha256": "5b0e2b83fb7523fd38fa2449156254dfd28054f31505afe72a6d7c8b1a1ddfce",
+  "auditor_exit_code": 0,
+  "byte_identical_audit_report": true,
+  "captions_opened": false,
+  "checkout_identity_scope": "Explicit published inputs matched frozen content hashes; a .git directory is not required",
+  "copied_inputs": [
+    {
+      "bytes": 8067,
+      "role": "public_checkout",
+      "sha256": "02359c42dbc374d068d868ae0af9c412bb0625b0a7cf47b579d46c82c70a8228",
+      "source": "tools/lsat_pose_bridge.py",
+      "workspace_target": "t50/active_t49/source/tools/lsat_pose_bridge.py"
+    },
+    {
+      "bytes": 9240,
+      "role": "public_checkout",
+      "sha256": "18a91258a59c323d459eac32cfbee6ac54a283c5f3eed4de7a9863c6f78827bb",
+      "source": "tools/t41_temporal_downloads.py",
+      "workspace_target": "t50/active_t49/source/tools/t41_temporal_downloads.py"
+    },
+    {
+      "bytes": 14921,
+      "role": "public_checkout",
+      "sha256": "567c8a4c23ee925a29240cbcaefac67a1d3b591535a70ff7f527497500bf1fbd",
+      "source": "tools/train_data.py",
+      "workspace_target": "t50/active_t49/source/tools/train_data.py"
+    },
+    {
+      "bytes": 3826702,
+      "role": "public_checkout",
+      "sha256": "7c31b6ad5ee653caed1a221e26af16782eae6b4526ef6dfda1b2b1c285d53adc",
+      "source": "docs/catalog/lsat.json",
+      "workspace_target": "t50/cohort_audit/input/catalog_lsat.json"
+    },
+    {
+      "bytes": 8213,
+      "role": "public_checkout",
+      "sha256": "93bf4fde8e2089c29b8691b4b32638eca2497354895188978d5d7b260bcea8f5",
+      "source": "t51/data_closure/T50D_DATA_STATE.json",
+      "workspace_target": "t51/data_closure/T50D_DATA_STATE.json"
+    },
+    {
+      "bytes": 1301,
+      "role": "public_checkout",
+      "sha256": "2790a4833f3ca2c4d73d900f38eec30677cab8f2b3d3d3b83e7e625e8af3bd4e",
+      "source": ".github/workflows/t52d-fit-coverage.yml",
+      "workspace_target": "t52d/repo_files/.github/workflows/t52d-fit-coverage.yml"
+    },
+    {
+      "bytes": 4565,
+      "role": "public_checkout",
+      "sha256": "34b6b150bb9f6d88d0071801608e51a1666f23a37a85b6d89bfae392a26dbbe2",
+      "source": "tools/t52d_body_budget.py",
+      "workspace_target": "t52d/repo_files/tools/t52d_body_budget.py"
+    },
+    {
+      "bytes": 330248,
+      "role": "public_checkout",
+      "sha256": "0f343b60014e4530c1cd0a82c30ef47f4954e6b11ef8c7821a9f3f7d2f6ba66d",
+      "source": "tools/t52d_excluded_t51_selection.json",
+      "workspace_target": "t52d/repo_files/tools/t52d_excluded_t51_selection.json"
+    },
+    {
+      "bytes": 316047,
+      "role": "public_checkout",
+      "sha256": "498fa20d562e224e24e9449dfc0e029d13914428e1e7e6b74e202e113cd957fb",
+      "source": "tools/t52d_pending_fit_manifest.json",
+      "workspace_target": "t52d/repo_files/tools/t52d_pending_fit_manifest.json"
+    },
+    {
+      "bytes": 2600,
+      "role": "public_checkout",
+      "sha256": "f760e3e1847326c1a1e0bbbd6ba1b70f45c943dc5141305d3fe5f817924879bb",
+      "source": "tools/t52d_recovery_plan.json",
+      "workspace_target": "t52d/repo_files/tools/t52d_recovery_plan.json"
+    },
+    {
+      "bytes": 25983,
+      "role": "public_checkout",
+      "sha256": "f31f6a0c211092689d83d813924e8d066ca93568898605271303645dcc66d5ea",
+      "source": "tools/t52d_transport_recovery.py",
+      "workspace_target": "t52d/repo_files/tools/t52d_transport_recovery.py"
+    },
+    {
+      "bytes": 3010366,
+      "role": "private_evidence",
+      "sha256": "723a6636755900527a5eb57ab7f4e11964255a1fed4ee979b89762e3d16af194",
+      "source": "private_inputs/clip_exposure_ledger.json",
+      "workspace_target": "t50/cohort_audit/clip_exposure_ledger.json"
+    },
+    {
+      "bytes": 524104,
+      "role": "private_evidence",
+      "sha256": "3225ead5736e15031751f1fc024f4baa498dad4918cc5cd919ecf40157242825",
+      "source": "private_inputs/t50d_receipts.json",
+      "workspace_target": "t50/transport_recovery/completed/receipts.json"
+    }
+  ],
+  "corpus_or_arrays_opened": false,
+  "frozen_auditor_manifest_sha256": "795d8d07a099ad1d2f2fa53283512c62b791c74b1eb386370b75b81e2d4d24ba",
+  "frozen_auditor_sha256": "77ab9ffd118ed6bb5e512fb5b39e5c15b48fb3fb05cbe7ca0968192970c911de",
+  "frozen_contract_sha256": "1c396008e6732523a025aaec071eb87c24cca902f8a4bc79c41838d64d83c1c5",
+  "network_calls": 0,
+  "normalized_evidence_sha256": {
+    "artifact_listing.json": "fb09a9699b26ad536855bb4263ff01baa31a107d9af48b348e96cb4a9eb2b8d9",
+    "job.log": "a22d9bcc46213dde75badfce1dd82e0eb01efa3f3817069d0cc6af4799f02acc",
+    "job_final.json": "61191892f63db347d814a04b02d748d53eea2adc2b5b0685fb133252736b6728",
+    "run_final.json": "73a38ce6da59f172ca0ab69bdd9c9145918c3ca5a48bec7d04fe03b18104fa7a"
+  },
+  "original_audit_report_sha256": "5b0e2b83fb7523fd38fa2449156254dfd28054f31505afe72a6d7c8b1a1ddfce",
+  "private_input_count": 2,
+  "producer_commit": "ac2b5bd6bcd74d4e75cb393306bd99bd978fb938",
+  "producer_tree": "5414508d1a02b2647505f71b3577a6bf9e41903e",
+  "public_input_count": 11,
+  "stage": "T52D_checkout_replay",
+  "temporary_workspace_removed": true,
+  "training_or_inference": false
+}

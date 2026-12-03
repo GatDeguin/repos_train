@@ -1,0 +1,395 @@
+{
+  "any_hand_frame_coverage": 0.9155305310622425,
+  "components": {
+    "body": {
+      "frame_any_point_coverage": 0.9979201340935113,
+      "frames_all_points": 422704,
+      "frames_any_point": 422704,
+      "point_coverage": 0.9979201340935113,
+      "total_points": 13978305,
+      "valid_points": 13949232
+    },
+    "face": {
+      "frame_any_point_coverage": 0.989499156013551,
+      "frames_all_points": 419137,
+      "frames_any_point": 419137,
+      "point_coverage": 0.989499156013551,
+      "total_points": 198237780,
+      "valid_points": 196156116
+    },
+    "left_hand": {
+      "frame_any_point_coverage": 0.862653304531558,
+      "frames_all_points": 365407,
+      "frames_any_point": 365407,
+      "point_coverage": 0.862653304531558,
+      "total_points": 8895285,
+      "valid_points": 7673547
+    },
+    "right_hand": {
+      "frame_any_point_coverage": 0.8739426561374931,
+      "frames_all_points": 370189,
+      "frames_any_point": 370189,
+      "point_coverage": 0.8739426561374931,
+      "total_points": 8895285,
+      "valid_points": 7773969
+    }
+  },
+  "frames_any_hand": 387805,
+  "frames_both_hands": 347791,
+  "interpretation": "Source-decoder availability diagnostics only, not class accuracy or semantic fidelity. No quality threshold was used to remove receipts.",
+  "no_hand_clips": [
+    {
+      "frames": 584,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-03012021_173",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 584,
+          "frames_any_point": 584,
+          "total_points": 19272,
+          "valid_points": 19272
+        },
+        "face": {
+          "frames_all_points": 584,
+          "frames_any_point": 584,
+          "total_points": 273312,
+          "valid_points": 273312
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 12264,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 12264,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "376bc701daed544d9216754ced8045dc76612cdad38bd2119c95764eebdad0a8"
+    },
+    {
+      "frames": 795,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-07032021_243",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 795,
+          "frames_any_point": 795,
+          "total_points": 26235,
+          "valid_points": 26235
+        },
+        "face": {
+          "frames_all_points": 795,
+          "frames_any_point": 795,
+          "total_points": 372060,
+          "valid_points": 372060
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 16695,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 16695,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "f2f18f2bcf40d1e4694b2e03e4c609376bb5a783fb21b75f8a1eb05f4a50655a"
+    },
+    {
+      "frames": 843,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-07032021_251",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 843,
+          "frames_any_point": 843,
+          "total_points": 27819,
+          "valid_points": 27819
+        },
+        "face": {
+          "frames_all_points": 843,
+          "frames_any_point": 843,
+          "total_points": 394524,
+          "valid_points": 394524
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 17703,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 17703,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "66c81f45da992086eeb3222b60c49dadccb635e1758ddbd8b6be494aa24ac102"
+    },
+    {
+      "frames": 58,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-16052021_245",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 58,
+          "frames_any_point": 58,
+          "total_points": 1914,
+          "valid_points": 1914
+        },
+        "face": {
+          "frames_all_points": 58,
+          "frames_any_point": 58,
+          "total_points": 27144,
+          "valid_points": 27144
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 1218,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 1218,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "723e1eb44bf1674cc484f18f5709b2ccc620efe0a4528a9507d6740228b06cc4"
+    },
+    {
+      "frames": 609,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-16052021_296",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 609,
+          "frames_any_point": 609,
+          "total_points": 20097,
+          "valid_points": 20097
+        },
+        "face": {
+          "frames_all_points": 609,
+          "frames_any_point": 609,
+          "total_points": 285012,
+          "valid_points": 285012
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 12789,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 12789,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "b4434de329a839dec1191ff37bb0ca17f5e4c544585de6be14a928b313e97992"
+    },
+    {
+      "frames": 915,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-16052021_303",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 915,
+          "frames_any_point": 915,
+          "total_points": 30195,
+          "valid_points": 30195
+        },
+        "face": {
+          "frames_all_points": 915,
+          "frames_any_point": 915,
+          "total_points": 428220,
+          "valid_points": 428220
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 19215,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 19215,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "92941bc716a88598e5d053b9438bc325eac48ac53476cea09673dc26982adab2"
+    },
+    {
+      "frames": 737,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-16052021_322",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 737,
+          "frames_any_point": 737,
+          "total_points": 24321,
+          "valid_points": 24321
+        },
+        "face": {
+          "frames_all_points": 737,
+          "frames_any_point": 737,
+          "total_points": 344916,
+          "valid_points": 344916
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 15477,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 15477,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "3f0a8176b466b1b0a99fb37a19fca041b4c5c4ad45c0d003ba0ad80b52dd6fd8"
+    },
+    {
+      "frames": 632,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-17012021_110",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 628,
+          "frames_any_point": 628,
+          "total_points": 20856,
+          "valid_points": 20724
+        },
+        "face": {
+          "frames_all_points": 628,
+          "frames_any_point": 628,
+          "total_points": 295776,
+          "valid_points": 293904
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 13272,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 13272,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "2a1c8e356c6717292d5c05c65177ec4506df54494728997edf6ec18ab81f9cb2"
+    },
+    {
+      "frames": 82,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-17012021_194",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 62,
+          "frames_any_point": 62,
+          "total_points": 2706,
+          "valid_points": 2046
+        },
+        "face": {
+          "frames_all_points": 62,
+          "frames_any_point": 62,
+          "total_points": 38376,
+          "valid_points": 29016
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 1722,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 1722,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "6d54a14b63fb891303e6dcbb9778e3b28c94a5f7ae6e9e3b534df6f649a771ca"
+    },
+    {
+      "frames": 49,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-20122020_261",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 49,
+          "frames_any_point": 49,
+          "total_points": 1617,
+          "valid_points": 1617
+        },
+        "face": {
+          "frames_all_points": 49,
+          "frames_any_point": 49,
+          "total_points": 22932,
+          "valid_points": 22932
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 1029,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 1029,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "d984ac4261cdf7b6ed298fcf5a5f5303da7863ab683af55a86dedcab3e52805a"
+    },
+    {
+      "frames": 600,
+      "id": "noticias-en-lengua-de-senas-argentina-resumen-semanal-27122020_180",
+      "mask_statistics": {
+        "body": {
+          "frames_all_points": 600,
+          "frames_any_point": 600,
+          "total_points": 19800,
+          "valid_points": 19800
+        },
+        "face": {
+          "frames_all_points": 600,
+          "frames_any_point": 600,
+          "total_points": 280800,
+          "valid_points": 280800
+        },
+        "left_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 12600,
+          "valid_points": 0
+        },
+        "right_hand": {
+          "frames_all_points": 0,
+          "frames_any_point": 0,
+          "total_points": 12600,
+          "valid_points": 0
+        }
+      },
+      "no_geometry_observed": false,
+      "source_sha256": "24d7e7b0c1bc0ba616df0f37f2da68d8025e3cad1bb7dc212a6e1dc5a802d2f6"
+    }
+  ],
+  "source_frames": 423585
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "T52D_local_validation",
+  "unittest_passed": 25,
+  "unittest_exit": 0,
+  "unittest_log_sha256": "b2b85f46362a8e1f41156cc0f2984d669ec97a2da66434ea119d91e5251492ff",
+  "real_PacedDownloader_with_synthetic_retry_test": true,
+  "612_synthetic_successes_charge_actual_returned_bytes_test": true,
+  "numpy_array_diagnostics_AST_identical_to_T50D": true,
+  "dry_run_denominator": 612,
+  "catalog_frames": 423585,
+  "zero_overlap_T51_FIT_CAL_verified": true,
+  "actual_Linux_RLIMIT_AS_2GiB_set_in_short_lived_subprocess": true,
+  "workflow_yaml_parsed": true,
+  "network_calls": 0,
+  "new_source_decode": false,
+  "training": false,
+  "scope": "software fixtures and metadata only"
+}

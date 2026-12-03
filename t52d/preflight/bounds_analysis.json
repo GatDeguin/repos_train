@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "stage": "T52D_preflight_metadata_bounds",
+  "network_calls": 0,
+  "source_bytes_or_arrays_opened": false,
+  "caption_opened": false,
+  "input_sha256": {
+    "t51/data_closure/NEXT_FIT_612_METADATA_MANIFEST.json": "498fa20d562e224e24e9449dfc0e029d13914428e1e7e6b74e202e113cd957fb",
+    "t50/cohort_audit/input/catalog_lsat.json": "7c31b6ad5ee653caed1a221e26af16782eae6b4526ef6dfda1b2b1c285d53adc",
+    "t50/transport_recovery/completed/receipts.json": "3225ead5736e15031751f1fc024f4baa498dad4918cc5cd919ecf40157242825",
+    "t50/transport_recovery/completed/summary.json": "a93e9a65edad9d2383f24a840697ff694e9e53c0276b4daba7bdf11fd5e1861b"
+  },
+  "inspected_code_sha256": {
+    "t50/active_t49/source/tools/lsat_pose_bridge.py": "02359c42dbc374d068d868ae0af9c412bb0625b0a7cf47b579d46c82c70a8228",
+    "t50/active_t49/source/tools/t41_temporal_downloads.py": "18a91258a59c323d459eac32cfbee6ac54a283c5f3eed4de7a9863c6f78827bb",
+    "t50/active_t49/source/tools/train_data.py": "567c8a4c23ee925a29240cbcaefac67a1d3b591535a70ff7f527497500bf1fbd"
+  },
+  "manifest": {
+    "count": 612,
+    "official_TRAIN": 612,
+    "recordings": 43,
+    "duration_strata": {
+      "1.3_to_20_seconds": 96,
+      "above_20_seconds": 510,
+      "below_1.3_seconds": 6
+    },
+    "fps_counts": {
+      "30": 53,
+      "29.97": 552,
+      "24": 7
+    },
+    "native_frames": {
+      "count": 612,
+      "sum": 423585,
+      "minimum": 30,
+      "p50": 712.5,
+      "p90": 1023.0,
+      "p95": 1151.4999999999993,
+      "p99": 1678.67,
+      "maximum": 2695,
+      "quantile_method": "numpy linear"
+    },
+    "native_seconds": {
+      "count": 612,
+      "sum": 14170.39030697364,
+      "minimum": 1.001001001001001,
+      "p50": 23.80714047380714,
+      "p90": 34.28428428428428,
+      "p95": 38.6353019686353,
+      "p99": 56.00552686019353,
+      "maximum": 89.83333333333333,
+      "quantile_method": "numpy linear"
+    },
+    "metadata_equal_to_catalog": true,
+    "overlap_with_T50D_233": 0,
+    "catalog_has_source_size_field": false,
+    "manifest_reports_T51_FIT_CAL_overlap": 0,
+    "manifest_reports_CAL_recording_overlap": 0,
+    "manifest_reports_DEV_TEST_overlap": 0,
+    "history_complete": false,
+    "new_signer_or_blind_bank_claim": false
+  },
+  "measured_T50D_calibration": {
+    "sources": 233,
+    "recordings": 3,
+    "bytes_per_frame": 8688,
+    "constant_header_bytes": 14213,
+    "exact_formula_matches": 233,
+    "maximum_absolute_residual_bytes": 0,
+    "observed_frames": {
+      "count": 233,
+      "sum": 54420,
+      "minimum": 47,
+      "p50": 202.0,
+      "p90": 452.8,
+      "p95": 496.39999999999986,
+      "p99": 564.2400000000001,
+      "maximum": 598,
+      "quantile_method": "numpy linear"
+    },
+    "observed_source_bytes": {
+      "count": 233,
+      "sum": 476112589,
+      "minimum": 422549,
+      "p50": 1769189.0,
+      "p90": 3948139.4,
+      "p95": 4326936.199999999,
+      "p99": 4916330.120000001,
+      "maximum": 5209637,
+      "quantile_method": "numpy linear"
+    },
+    "wall_seconds": 116.237118,
+    "cpu_seconds": 4.944486,
+    "peak_rss_bytes": 96735232,
+    "retries": 0
+  },
+  "projection_not_measurement_of_612": {
+    "formula": "14213 + 8688 * catalog_n_frames",
+    "scope": "Exact on the 233 observed T50D files from three recordings; extrapolated to 612 unrequested files in 43 recordings. No Content-Length is present in the catalog.",
+    "source_bytes": {
+      "count": 612,
+      "sum": 3688804836,
+      "minimum": 274853,
+      "p50": 6204413.0,
+      "p90": 8902037.0,
+      "p95": 10018444.999999994,
+      "p99": 14598497.959999999,
+      "maximum": 23428373,
+      "quantile_method": "numpy linear"
+    },
+    "source_GiB_total": 3.435467217117548,
+    "maximum_source_MiB": 22.343037605285645,
+    "linear_CPU_seconds_from_T50D_not_a_guarantee": 38.486036426130106
+  },
+  "recommended_bounds": {
+    "workers": 2,
+    "maximum_request_starts_per_second": 2.0,
+    "max_attempts_per_source": 4,
+    "per_response_hard_ceiling_bytes": 33554432,
+    "hard_ceiling_margin_over_largest_projection": 0.43221349600332903,
+    "optional_per_row_limit": "max(1MiB, ceil(1.25*predicted_bytes/64KiB)*64KiB), never above32MiB",
+    "optional_limits": {
+      "count": 612,
+      "sum": 4651089920,
+      "minimum": 1048576,
+      "p50": 7798784.0,
+      "p90": 11141120.0,
+      "p95": 12546867.199999996,
+      "p99": 18284544.0,
+      "maximum": 29294592,
+      "quantile_method": "numpy linear"
+    },
+    "all_response_body_reads_4_attempts_per_row_upper_bytes": 18604362128,
+    "all_response_body_reads_fixed32MiB_4_attempts_upper_bytes": 82141251984,
+    "smaller_total_budget_requires_per_read_retry_aware_meter": true,
+    "selected_total_body_budget_bytes_by_parent": 8000000000,
+    "selected_meter_contract": "Injectable PacedDownloader opener wrapper meters reads of final source response bodies, including partial reads and retries. Reserve bytes before each read of at most 1 MiB; successful reads reconcile the reservation to bytes actually returned, while read errors retain their reservation. Successful sources are not charged 32 MiB each. Redirect/error response bodies managed internally by urllib are outside this meter.",
+    "budget_semantics": "The 8,000,000,000-byte budget bounds metered final-source response body reads/reservations, including partial reads and retries; it is not a bound on total network traffic. It excludes redirect/error response bodies handled internally by urllib, HTTP headers and TLS overhead. Aggregate successful receipt bytes alone would not account for failed or partial metered reads.",
+    "nominal_request_spacing_floor_seconds": 305.5,
+    "suggested_new_task_scheduling_budget_seconds": 1200,
+    "suggested_workflow_timeout_minutes": 30,
+    "wall_limit_semantics": "Existing tasks may consume their remaining180s retry window plus decoder/cleanup overhead; timeout is a final runner bound, not a completion promise."
+  },
+  "memory_and_disk": {
+    "logical_output_array_bytes_per_frame": 9774,
+    "logical_output_array_max_bytes_one_source": 26340938,
+    "decoder_output_backing_estimate_bytes_per_frame": 11124,
+    "decoder_output_backing_estimate_max_two_workers_bytes": 59958376,
+    "two_workers_raw_body_ceiling_bytes": 67108866,
+    "memory_not_RSS": "These are logical/buffer calculations from decoder source, not measured T52D peak RSS. Pose.read data/masks, intermediate NumPy expressions, hashing copies, Python/runtime and allocator retention add memory.",
+    "conservative_working_memory_reservation_bytes": 2147483648,
+    "selected_process_limit_by_parent": "Linux RLIMIT_AS 2GiB, OMP/BLAS1; this limits virtual address space, not RSS. Parent implementation pending review.",
+    "limit_not_measured_or_executed_in_this_audit": true,
+    "recommendation": "Two workers; no stacked cross-source arrays; release decoded/raw per source; delete each transient .pose in finally instead of accumulating the whole cohort.",
+    "temporary_pose_disk_ceiling_if_deleted_per_source_bytes": 67108864,
+    "source_arrays_persisted": false,
+    "parser_limit": "A byte bound alone does not prove an allocation bound for malformed internal frame counts. Validate declared layout/frame metadata before large allocation or use an OS process memory limit if a hard memory guarantee is required."
+  },
+  "no_duration_or_quality_filter": true,
+  "next_step": "Parent reviews limits and implements acquisition; this audit neither requests a source nor authorizes promotion."
+}
