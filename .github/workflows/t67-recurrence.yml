@@ -1,0 +1,49 @@
+name: T67 FIT-only cross-recording local recurrence
+on:
+  push:
+    branches: [lsat-t67-crossrecording-local-recurrence]
+    paths:
+      - .github/workflows/t67-recurrence.yml
+      - tools/t67_recurrence.py
+permissions:
+  contents: read
+concurrency:
+  group: t67-crossrecording-local-recurrence
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: 31ff88edb754003c1e7ff771e3f138b12c41b51d
+          path: causal
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: 79ca7bb17503dea130bfcf13e9b50c4f852845ed
+          path: isolated
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Install pinned CPU research dependencies
+        run: |
+          python -m pip -q install --no-cache-dir torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip -q install --no-cache-dir numpy==2.3.5 pose-format==0.15.0 safetensors==0.7.0 packaging
+      - name: Check code and smoke test
+        run: |
+          git rev-parse HEAD
+          git -C causal rev-parse HEAD
+          git -C isolated rev-parse HEAD
+          python -m py_compile tools/t67_recurrence.py
+          python tools/t67_recurrence.py --smoke
+      - name: Run fixed-epoch FIT-only cross-recording feasibility
+        run: python tools/t67_recurrence.py
+      - name: Remove ephemeral research data
+        if: always()
+        run: rm -rf t60_local audit_t30
