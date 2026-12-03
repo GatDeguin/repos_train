@@ -35,7 +35,7 @@ def select(rr,groups,limits,seed):
         seen.update(r["text_hash"] for pair in out[stage] for r in pair["members"])
     return out
 
-def plan(raw):
+def plan(raw,geometry_only=False):
     assert p.sha(raw)==p.old.ANNOT_SHA
     rr=[q for r in p.data.read_t(raw) if r["split"]=="train" and (q:=p.old.eligible(r)) is not None]
     counts=collections.Counter(r["video_ref"] for r in rr)
@@ -73,6 +73,32 @@ def plan(raw):
     gs={"holdout":set(groups[:3]),"cal":set(groups[3:6]),"fit":set(groups[6:])}
     assert sum(map(len,gs.values()))==len(set.union(*gs.values()))
     pp=select(eligible,gs,(("holdout",24),("cal",24),("fit",160)),681200)
+    emit("PAIR_FEASIBILITY",{"planned":{s:len(v) for s,v in pp.items()},
+       "required":{"holdout":16,"cal":16,"fit":80},
+       "eligible_rows_by_split":{s:sum(counts2[k] for k in v) for s,v in gs.items()},
+       "recordings_by_split":{s:len(v) for s,v in gs.items()},
+       "remaining_after_quarantine":len(eligible),
+       "quarantined_rows":sum(len(v) for v in quarantine.values())})
+    if geometry_only:
+        def balanced(group,cap):
+            buckets={k:collections.deque(sorted((r for r in eligible if r["video_ref"]==k),key=lambda r:h("T68B"+r["id"]))) for k in group}
+            ordered=sorted(buckets,key=lambda k:h("T68B-REC"+k));out=[]
+            while len(out)<cap:
+                progress=0
+                for k in ordered:
+                    if buckets[k] and len(out)<cap:out.append(buckets[k].popleft());progress+=1
+                if not progress:break
+            return out
+        fitrows=balanced(gs["fit"],CAP);holdrows=balanced(gs["holdout"],192)
+        assert len(fitrows)>=80 and len(holdrows)>=48 and all(clear(r) for r in fitrows+holdrows)
+        assert not {r["video_ref"] for r in fitrows}&{r["video_ref"] for r in holdrows}
+        emit("GEOMETRY_PROTOCOL",{"fit_clips":len(fitrows),"holdout_clips":len(holdrows),"cal_unused":True,
+          "recordings":{"fit":sorted({h(r["video_ref"])[:16] for r in fitrows}),"holdout":sorted({h(r["video_ref"])[:16] for r in holdrows})},
+          "plan_sha256":p.sha(json.dumps([[r["id"] for r in fitrows],[r["id"] for r in holdrows]]).encode()),
+          "old_replayed_plan_sha256":OLD_HASHES,"same_quarantine":True,"clearance_seconds":1,
+          "historical_train_only":True,"not_global_blind":True,"seed":SEEDS,"epochs":EPOCHS,
+          "scope":"geometry-only; no caption heads, no language claims; fixed epochs before holdout acquisition"})
+        return fitrows,holdrows
     assert len(pp["holdout"])>=16 and len(pp["cal"])>=16 and len(pp["fit"])>=80,"insufficient fresh development pair support"
     headfit={r["id"]:r for pair in pp["fit"] for r in pair["members"]}
     candidates=sorted((r for r in eligible if r["video_ref"] in gs["fit"] and r["id"] not in headfit),key=lambda r:h("T68-FIT"+r["id"]))
@@ -100,8 +126,8 @@ def sampled(raw):
         out[ident]=sample(x,m,fps)
     return out
 
-def forecast_bank(raw,rows):
-    pieces=[];frames=0;short=0
+def forecast_bank(raw,rows,with_ids=False):
+    pieces=[];frames=0;short=0;clip_keys=[];anchors=[]
     for r in rows:
         x,m,t=raw[r["id"]];frames+=len(x)
         a=np.arange(L-1,len(x)-max(H),8,dtype=int)
@@ -117,9 +143,14 @@ def forecast_bank(raw,rows):
         if good.any():
             rec=np.array([h(r["video_ref"])[:16]]*int(good.sum()))
             pieces.append((xx[good],mm[good],tt[good],y[good],ym[good],cv[good],rec))
+            if with_ids:clip_keys.extend([h(r["id"])[:16]]*int(good.sum()));anchors.extend(a[good].tolist())
     assert pieces,"no forecast support"
     bank=tuple(np.concatenate([q[k] for q in pieces],0) for k in range(7))
-    return bank,{"clips":len(rows),"sampled_frames":frames,"short_clips":short,"windows":len(bank[0]),"targets_by_horizon":(2*bank[4].sum((0,2))).tolist(),"recordings":len(set(bank[6]))}
+    stats={"clips":len(rows),"sampled_frames":frames,"short_clips":short,"windows":len(bank[0]),"targets_by_horizon":(2*bank[4].sum((0,2))).tolist(),"recordings":len(set(bank[6]))}
+    if with_ids:
+        assert len(clip_keys)==len(anchors)==len(bank[0])
+        stats["window_clip_keys"]=clip_keys;stats["window_anchors"]=anchors
+    return bank,stats
 
 def train_ssl(bank,seed,arm):
     torch.manual_seed(seed);net=Predictor();init=p.digest_state(net)
