@@ -1,0 +1,137 @@
+{
+  "iteration": "T77",
+  "parent": "3a420d037f19fe95e4ff23b3257efbdb8bc25c65",
+  "scope": "historically exposed official TRAIN only; four recording-disjoint folds; no selection, no production change",
+  "clips": 352,
+  "recordings": 24,
+  "native_frames": 118998,
+  "windows": 31148,
+  "seeds": [
+    753,
+    754
+  ],
+  "pairs_per_seed": 3034,
+  "matched_pairs_per_seed": 254,
+  "matched_recordings": 20,
+  "matching": "duration ratio <=1.1, mean absolute visibility difference <=0.05",
+  "intervention": "freeze T76 local_hist atlas, subtract identical-mask zero-geometry pooled features, refit ridge without duration; separate within-recording residualization and duration/mask-only baseline",
+  "new_head_fits": 16,
+  "additional_nuisance_and_projection_fits": 24,
+  "results": {
+    "reference": {
+      "reciprocal": [
+        1920,
+        1987
+      ],
+      "directed": [
+        3437,
+        3487
+      ],
+      "topk": [
+        [
+          10,
+          20,
+          29
+        ],
+        [
+          10,
+          23,
+          30
+        ]
+      ]
+    },
+    "delta": {
+      "reciprocal": [
+        1724,
+        1783
+      ],
+      "directed": [
+        3317,
+        3336
+      ],
+      "matched": [
+        142,
+        146
+      ],
+      "reverse_reciprocal": [
+        1710,
+        1776
+      ],
+      "strict": [
+        122,
+        109
+      ],
+      "strict_matched": [
+        8,
+        9
+      ],
+      "topk": [
+        [
+          12,
+          16,
+          25
+        ],
+        [
+          11,
+          21,
+          28
+        ]
+      ],
+      "zero_and_empty_reciprocal": 0.5,
+      "macro_recording_original_minus_reverse": [
+        -0.029247721225165675,
+        -0.01470124179728726
+      ]
+    },
+    "conditional": {
+      "reciprocal": [
+        1637,
+        1740
+      ],
+      "strict": [
+        74,
+        60
+      ],
+      "strict_matched": [
+        3,
+        4
+      ],
+      "topk": [
+        [
+          6,
+          14,
+          20
+        ],
+        [
+          7,
+          13,
+          22
+        ]
+      ]
+    },
+    "nuisance": {
+      "reciprocal": [
+        1915,
+        1915
+      ],
+      "matched": [
+        131,
+        131
+      ]
+    }
+  },
+  "decision": "No robust semantic improvement; null control exactly chance with delta but reciprocal aggregate regresses, reverse remains comparable and beats original macro-recording. No promotion. Next expand eligible TRAIN clips with new recording reservations, then order-sensitive local alignment and factual contrasts instead of caption retrieval.",
+  "limitations": "Pairs dependent; no new signers; strict excludes applied visual controls only, not independently trained nuisance. Reference empty numerical variation; mathematically 0.5, strict reference counts not comparable. Two timeouts, optimized batch rerun and resumed final fold, completed 32 evaluation rows. No physical latency or translation metrics. Stable and RGB archive SHA256 match prior; no main change.",
+  "artifact": {
+    "name": "SLT_LSA_T77_evidencia.zip",
+    "sha256": "bda29b044bb8063165371ebad766a7e462d3146c3ab9a0de2816a9eedeb13dc5",
+    "bytes": 525213,
+    "aggregate_sha256": "a081cc72acdde358f981b13b8431a810c27b74e49fc8632f7d8ffa38eee2991a",
+    "code_sha256": "251b862d1ce598117ab574c93dbbbf5419fb45868cffd8d07ebb762654f75ec6",
+    "resume_sha256": "567d623b02f02ee3ad57f4febed5ac3a209b3e84b5c3531c661a7afd773873d7"
+  },
+  "reference_sha256": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  }
+}
