@@ -1,0 +1,58 @@
+{
+  "iteration": "T88",
+  "date": "2026-12-04",
+  "parent": "T87",
+  "source_repo": "GatDeguin/SLT_v2",
+  "source_commit": "7be832659f0e9fe8241eb49c83bda5d8c32091e9",
+  "source_blobs": {
+    "slt/utils/visual_adapter.py": "37a7b8248d1687b3c4827d6e5981dfc9cd52b94e",
+    "slt/data/lsa_t_multistream.py": "392503653f97b9287c15a3c5bdda1beea3071de4",
+    "tools_finetune_sonar_slt.py": "a6ee6a61933ff2dc5f94a133f22cacaf4edfa43c",
+    "tools_infer_sonar_slt.py": "bf9995bea7f7577406b74c49f1cebadbc7cdd338"
+  },
+  "fixture_only": true,
+  "optimizer_steps": 0,
+  "real_lsa_inferences": 0,
+  "torch": "2.10.0+cpu",
+  "tests_passed": 19,
+  "tests_total": 19,
+  "seeds": 8,
+  "clips_per_seed": 6,
+  "baseline_reverse_max": 6.661338147750939e-16,
+  "baseline_shuffle_max": 8.881784197001252e-16,
+  "corrected_reverse_distinct": 48,
+  "corrected_shuffle_distinct": 48,
+  "baseline_padding_max": 0.4827201533102592,
+  "corrected_padding_max": 0,
+  "baseline_invalid_confidence_max": 1.6461980289315148,
+  "corrected_invalid_confidence_max": 0,
+  "baseline_blank_max": 1.5246580174696749,
+  "corrected_blank_max": 0,
+  "conditional_h553_layout": {
+    "legacy_hand_l": [
+      501,
+      521
+    ],
+    "declared_hand_l": [
+      511,
+      531
+    ],
+    "legacy_hand_r": [
+      522,
+      542
+    ],
+    "declared_hand_r": [
+      532,
+      552
+    ],
+    "wrong_hand_slots": 42,
+    "omitted_points": 10
+  },
+  "notes": "Keypoint-only source is permutation invariant in eval for any weights because there is no temporal position and it mean pools. Candidate adds sinusoidal positions and explicit masks, is not causal or production compatible. Layout issue conditional on declared 33+478+21+21 ordering; source extractor uses 468 face points. Small functional transcription, not full original repo execution. No semantic gain. No changes to production, no corpus exposure, no quota usage initiated.",
+  "local_code_sha256": "9f8fca3f342625c2e47e468944bd7eaa59bafcca9cc6a761cabdff584fd26dd1",
+  "local_results_sha256": "f4e25bbb8e0c64195819b6d986ab26f3749733f14b0fbada7ea0aea691a1a6de",
+  "parent_zip_sha256": "48d5d95bec5295f4399e98c04fa976511ea06318342914960dd4c77c58c5a0c0",
+  "strict_training_admission": 0,
+  "checkpoint_acquired": false,
+  "reference_archives_recovered": false
+}
