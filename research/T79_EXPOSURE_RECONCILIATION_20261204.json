@@ -1,0 +1,61 @@
+{
+  "iteration": "T79",
+  "parent": "6dbd9c1cf8b5c43558b481903fb6d600cd506718",
+  "revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+  "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+  "scope": "Metadata-only monotone reconciliation of T50, T52D and T73D archives; no training, selection, promotion or new acquisition",
+  "catalog_train": 6747,
+  "observed_counts": [
+    5298,
+    5531,
+    6143,
+    6184
+  ],
+  "new_receipt_counts": [
+    233,
+    612,
+    41
+  ],
+  "unknown_observation": 563,
+  "known_admitted_or_diagnostic_fit": 4334,
+  "recordings_observed": 51,
+  "recordings_reserved": 51,
+  "recordings_fit_and_reserved": 48,
+  "strict_admissible": 0,
+  "signer_ids_nonempty": 0,
+  "pins": 1133,
+  "overlap_pins": 64,
+  "pin_conflicts": 0,
+  "extra_same_recordings": 2687,
+  "extra_observed": 2445,
+  "extra_known_fit": 1610,
+  "extra_pinned": 429,
+  "current_352_prior_known_fit": 227,
+  "current_352_new_fit_recorded": 125,
+  "lineage_reservations_train": 4,
+  "lineage_reservations_nontrain": 13,
+  "source_receipt_hashes": [
+    "3225ead5736e15031751f1fc024f4baa498dad4918cc5cd919ecf40157242825",
+    "73101b4f82695a93fab9eadd1c184bd84db8f8d49841a8d07b9ee4ba4d0f4e42",
+    "276ae5e6a9a5005b3c0d65c92510818ecfd67bdf327a4d0ef6a00c86d3cbe604"
+  ],
+  "source_archive_hashes": {
+    "T50": "026426df1afdc0c108c67f5cb86ea68ebaf0562668adff1b001f789ba201ea21",
+    "T52D": "e22b88282da70e27405cec20a62a6d9ddd2ab7ebbe95481de171a58f19f8044a",
+    "T73D": "7cc1b6bc63f99f37ce978fff202d81ab7e4d14e7c0ef1cf08f4ad9b015df4395"
+  },
+  "reference_hashes": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "evidence": {
+    "archive": "SLT_LSA_T79_reconciliacion_privada.zip",
+    "sha256": "b2f6eabc6794960abe74fc804f4c3940784caac53da56bc4b40c8bd0e43a8080",
+    "bytes": 137808,
+    "summary_sha256": "2806c4384ac94ab4683c135cc11fdf0c4616b6548029b285562bf3ac0b9baaf8",
+    "code_sha256": "3e48e710342d319675321fbe55e322e6d1a8e3a30b08f42c89fe53563cc1c6fd",
+    "replay": "byte-identical summary and queue"
+  },
+  "decision": "Keep all global reservations. Source receipts are not persisted geometry or unseen certification. No model improvement measured. Prioritize external disjoint source provenance and eligibility; no automatic release.",
+  "limitations": "Receipt-level checks, not underlying pose bytes; history incomplete; T78 head push had no runs, not a repository-wide status check; no new test poses or videos; no training, camera latency or translation metrics; private package not published."
+}
