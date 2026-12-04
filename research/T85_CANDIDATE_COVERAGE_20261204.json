@@ -1,0 +1,56 @@
+{
+  "iteration": "T85",
+  "date": "2026-12-04",
+  "parent": "d83356f66688cf7413ca80b8ec13dff4d73709b7",
+  "scope": "Historical diagnostic only; no training, selection, or promotion. 41 clips, two recordings excluded from T52 FIT/CAL, previously exposed elsewhere. CAL retrospective oracle 144 clips, six recordings.",
+  "reproduction": "204/204",
+  "candidate_pool": {
+    "unique": 597,
+    "per_clip_min": 8,
+    "per_clip_max": 16,
+    "exact_reference_present": 0
+  },
+  "scoring_passes": 102080,
+  "oracle": {
+    "wer": 0.9175257731958762,
+    "cer": 0.8089492207139266,
+    "exact": 0,
+    "n": 41
+  },
+  "cal_oracle": {
+    "unique": 962,
+    "n": 144,
+    "exact": 1,
+    "wer": 0.920448999511957
+  },
+  "best_fixed_T83_geometry_wer": 0.9705449189985272,
+  "rerank_wer": {
+    "original": 0.9749631811487481,
+    "static": 0.9734904270986745,
+    "reverse": 1,
+    "shuffle": 1.2047128129602356,
+    "mask_shuffle": 1.0706921944035346,
+    "zero": 0.9779086892488954,
+    "wrong_source": 1.0073637702503682,
+    "blank": 1.101620029455081,
+    "differential_original": 2.007363770250368,
+    "nuisance_original": 1.0103092783505154
+  },
+  "reference_inserted": {
+    "top5_original_likelihood": 0,
+    "top5_original_differential": 0,
+    "n": 41
+  },
+  "null_residual_max": 0,
+  "reference_sha256": {
+    "LSA64_V6_2_Windows_UTF8.zip": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "LSA64_V6_2_experimento_RGB_128.zip": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "t42_language_sha256": "680f517f57c48cb70fdfa7a6e224da371051ee1b5dbb1ab072bf0b9a182ace4a",
+  "artifact_sha256": {
+    "SLT_LSA_T85_evidencia.zip": "313ba2ad11f9b416d7e9b39f6d25e157c6a4fda5876798a57173c538041c1131",
+    "SLT_LSA_T85_scores_privados.zip": "8c598e6a1e343c3f6943d4ab0a642c728ffb5847f9125d57ace7381d8a937aa0"
+  },
+  "limitations": "Controls share candidate pool derived from original visual generations; not end-to-end negative baselines. Oracle uses true text; not deployable. EOS appended for scoring unfinished outputs; no factual evaluation. T79 reserves remain blocked; T42 language is pose-to-text, not independent language pretraining. No new model or camera validation.",
+  "decision": "No promotion. Candidate support and scoring both fail; stop inference-only tuning of T52. Seek independently pretrained Spanish decoder and new non-overlapping LSA training/validation without lifting historical reservations."
+}
