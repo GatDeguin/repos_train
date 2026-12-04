@@ -1,0 +1,107 @@
+{
+  "iteration": "T80",
+  "parent": "30b0281945f1e2c91a82fd20d237679e250b3bb2",
+  "external_revision": "10a99529c9d3e0cb4b356897f39fb54b94ff0fbf",
+  "source_git_blobs": {
+    "videos": "a5a8c00dcece87119f9ba3c92c43a4e0b1050c1d",
+    "channels": "b3744463fd61c1571890d8b296261561bfc0df46",
+    "lsat": "1c7217a58ac67d1c3a58f120d5be73e08ed21ecd"
+  },
+  "result": {
+    "catalog_rows": 8459,
+    "known_recordings": 64,
+    "known_recordings_by_split": {
+      "train": 51,
+      "dev": 8,
+      "test": 5
+    },
+    "catalog_has_youtube_video_ids": false,
+    "tub_rows": 306,
+    "tub_unique_ids": 306,
+    "missing_youtube_id": 0,
+    "duplicate_id_groups": 0,
+    "cross_channel_id_groups": 0,
+    "duplicate_title_groups": 4,
+    "cross_channel_title_groups": 0,
+    "groups": [
+      {
+        "channel": "819",
+        "name": "Aprender entre rios",
+        "license_catalog": "CC",
+        "creator_correspondence": "yes",
+        "reported_videos": 121,
+        "actual_rows": 121,
+        "unique_youtube_ids": 121,
+        "seconds": 21353,
+        "caption_positive": 116,
+        "caption_zero": 5,
+        "caption_unknown": 0,
+        "caption_entries": 6316,
+        "auto": 121,
+        "external_caption_url": 0,
+        "direct_video_url": 0,
+        "cropped": 0,
+        "uncropped": 121,
+        "exact_title_overlap": 0,
+        "near_title_overlap": 0
+      },
+      {
+        "channel": "829",
+        "name": "Universidad Nacional de Entre Ríos - Canal 20",
+        "license_catalog": "CC",
+        "creator_correspondence": "",
+        "reported_videos": 69,
+        "actual_rows": 69,
+        "unique_youtube_ids": 69,
+        "seconds": 20042,
+        "caption_positive": 0,
+        "caption_zero": 0,
+        "caption_unknown": 69,
+        "caption_entries": 0,
+        "auto": 69,
+        "external_caption_url": 0,
+        "direct_video_url": 0,
+        "cropped": 0,
+        "uncropped": 69,
+        "exact_title_overlap": 0,
+        "near_title_overlap": 0
+      },
+      {
+        "channel": "831",
+        "name": "Casa Rosada - República Argentina",
+        "license_catalog": "Public domain",
+        "creator_correspondence": "yes",
+        "reported_videos": 116,
+        "actual_rows": 116,
+        "unique_youtube_ids": 116,
+        "seconds": 242676,
+        "caption_positive": 105,
+        "caption_zero": 11,
+        "caption_unknown": 0,
+        "caption_entries": 74164,
+        "auto": 116,
+        "external_caption_url": 0,
+        "direct_video_url": 0,
+        "cropped": 0,
+        "uncropped": 116,
+        "exact_title_overlap": 0,
+        "near_title_overlap": 0
+      }
+    ],
+    "strict_semantic_admission": 0,
+    "reason": "Metadata only; title screening does not certify recording or signer independence; automatic captions are not verified LSA translations."
+  },
+  "repeat_identical": true,
+  "decision": "Keep prior reservations. Quarantine TUB channels 819 and 829 jointly from training/selection pending rights, visual and reference checks; no admission of new blind bank. Channel 831 also not admitted, noisy ASR is not reference translation. No private data, video, subtitles, or weights redistributed.",
+  "limits": "All data here are metadata. No actual video or caption acquisition, no signer identification, no exact source ID comparison against LSA-T, no training or model metrics. No release or library match for original reference bundles on this run. Exact and Jaccard title screening only.",
+  "actions": {
+    "repos_train": {
+      "queued": 0,
+      "in_progress": 0
+    },
+    "SLT_v2": {
+      "queued": 0,
+      "in_progress": 0
+    }
+  }
+}
