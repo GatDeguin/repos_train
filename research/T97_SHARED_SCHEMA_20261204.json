@@ -1,0 +1,189 @@
+{
+  "iteration": "T97",
+  "date": "2026-12-04",
+  "parent": "571ec6b07b4ef42516c2c2d05d14a7681446773f",
+  "scope": "Causal common-schema model trained on real historical LSA64 coordinates, not actual DWPose extraction, target-domain transfer or semantic translation.",
+  "protocol_sha256": "3e234e3032d3569cbaeeae7e7168250c8fa143df455499fa669962687713b895",
+  "executed_script_sha256": "be5063f2efe8efbb81fba0a3385e2a43da91688dd7687e35a28b70688565dc7c",
+  "adapter_sha256": "2033630f58c21f98daf5a02c1f7d2fcdd2b374fe288b309a34ebe943ac7f5e25",
+  "reference_sha256": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+    "corpus": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+    "parent_zip": "628e1aa45f651b2319b2bd8b727c059b7a183fe1467ad60995f86a4f5cb58819",
+    "t94_private": "f3ad5c1bfbbbf724e283024d13f93526d0acbc0b68666a46d138e4ce0e9c5680",
+    "t91_private": "aeecef6799860dc0050ab66a51c6e165d1ce1207ecb8444754b21dae55c218b2"
+  },
+  "evidence_zip_sha256": "b0a7804ec9ebb74f65431c98ef92801b8a410039ad1ffb8d63d80f9e41929d4d",
+  "private_weights_zip_sha256": "7540efd426295c1ae8efd3999e6d3b5e37a0ef9507bdcd044b575edc0d48ccbb",
+  "fit": 1600,
+  "validation": 320,
+  "dev": 640,
+  "seed": 9401,
+  "epochs": 12,
+  "steps": 600,
+  "verified_members": 3220,
+  "test_arrays_opened": 0,
+  "new_signers": 0,
+  "shared_points": 59,
+  "roundtrip_clips": 320,
+  "roundtrip_max_abs": 5.960464477539063e-8,
+  "unit_tests": 9,
+  "selection": {
+    "visual_epoch": 11,
+    "visual_val_top1": 269,
+    "aux_epoch": 12,
+    "aux_val_top1": 34
+  },
+  "models": {
+    "stable": {
+      "top1": 542,
+      "top3": 583,
+      "top5": 591,
+      "covered": 599,
+      "macro_f1": 0.8590397266857629
+    },
+    "rgb": {
+      "top1": 558,
+      "top3": 584,
+      "top5": 590,
+      "covered": 599,
+      "macro_f1": 0.8877685243508028
+    },
+    "t91": {
+      "top1": 549,
+      "top3": 591,
+      "top5": 594,
+      "covered": 600,
+      "macro_f1": 0.8688799647863578
+    },
+    "t94_full": {
+      "top1": 498,
+      "top3": 582,
+      "top5": 584,
+      "covered": 601,
+      "macro_f1": 0.7770422366416002
+    },
+    "t94_projected": {
+      "top1": 461,
+      "top3": 546,
+      "top5": 575,
+      "covered": 601,
+      "macro_f1": 0.7181502923506049
+    },
+    "t97": {
+      "top1": 518,
+      "top3": 581,
+      "top5": 588,
+      "covered": 601,
+      "macro_f1": 0.8125706901221881,
+      "by_signer": [
+        265,
+        253
+      ]
+    },
+    "raw_aux": {
+      "top1": 62,
+      "top3": 160,
+      "top5": 225,
+      "covered": 640,
+      "macro_f1": 0.07063481645097087
+    }
+  },
+  "common_n": 599,
+  "common_top1": {
+    "stable": 542,
+    "rgb": 558,
+    "t91": 548,
+    "t94_full": 496,
+    "t94_projected": 459,
+    "t97": 517,
+    "aux": 54
+  },
+  "paired_t97_vs_t94_full": {
+    "gain": 41,
+    "loss": 21
+  },
+  "paired_t97_vs_t94_projected": {
+    "gain": 85,
+    "loss": 28
+  },
+  "paired_t97_vs_rgb": {
+    "gain": 24,
+    "loss": 64
+  },
+  "controls_n": 128,
+  "controls_order": [
+    "original",
+    "reverse",
+    "shuffle",
+    "static",
+    "blank",
+    "zero_geometry_same_aux"
+  ],
+  "controls": {
+    "t97": [
+      102,
+      39,
+      36,
+      20,
+      0,
+      0
+    ],
+    "t94_full": [
+      101,
+      38,
+      35,
+      21,
+      0,
+      0
+    ],
+    "t94_projected": [
+      91,
+      30,
+      35,
+      19,
+      0,
+      0
+    ],
+    "aux": [
+      14,
+      7,
+      10,
+      5,
+      2,
+      14
+    ]
+  },
+  "aux_invariant_rankings": 128,
+  "t94_exact_replayed_rankings": 640,
+  "benchmark": {
+    "median_step_ms": 0.254756,
+    "p95_step_ms": 0.4002418,
+    "incremental_batch_max_abs": 0.000003814697265625,
+    "clips": 32
+  },
+  "runtime": {
+    "elapsed_s": 18.149161892,
+    "max_rss_kib": 1286448,
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "threads": 2
+  },
+  "source_metadata": {
+    "url": "https://huggingface.co/datasets/SignerX/SignVerse-2M/blob/main/metadata.json",
+    "primary_person_selection": "largest box per frame; not signer continuity",
+    "license": "CC BY-NC 4.0 derived data only; source rights not granted"
+  },
+  "limitations": [
+    "Subset and aspect-ratio correction changed together; causal attribution is confounded.",
+    "OpenPose ordering is provisional for actual SignVerse payload; no face or depth fabricated.",
+    "15/24Hz cadence not harmonized.",
+    "All LSA64 signers historical; single seed.",
+    "No new independent semantic samples or new test opened."
+  ],
+  "new_semantic_samples": 0,
+  "semantic_improvement": false,
+  "production_modified": false,
+  "decision": "No promotion. Retain candidate for eventual real cross-source validation; certify source schema, temporal clock, supervision, rights and independence before training. T79 reservations unchanged."
+}
