@@ -1,0 +1,127 @@
+{
+  "iteration": "T83/T83B",
+  "date": "2026-12-04",
+  "parent": "2b82b6b074f97c7d8d9cba3e938c7720a674b472",
+  "producer_T52": "0362510b6bc07471b1bec4161e3aef3bb889c45d",
+  "scope": "T83 frozen historical CAL prediction replay; T83B new actual frozen-model inference on historical T73D TRAIN clips, recordings excluded from T52 FIT and CAL, not a blind bank or new signer test; no training, selection or promotion",
+  "t52": {
+    "fit_clips": 4150,
+    "fit_recordings": 43,
+    "cal_clips": 144,
+    "cal_recordings": 6,
+    "artifact_sha256": "3907e9afd35005ff5a99e70a64bfa594e73a25f6a73671186d7383121b442590",
+    "models": 12
+  },
+  "t73d_overlap": {
+    "fit_recording": 251,
+    "cal_recording": 60,
+    "neither_recording": 41,
+    "exact_fit_ids": 222,
+    "exact_cal_ids": 17
+  },
+  "inference": {
+    "anchor_tokens_and_eos_exact": 204,
+    "anchor_total": 204,
+    "anchor_clips": 17,
+    "target_clips": 41,
+    "target_recordings": 2,
+    "conditions": 8,
+    "outputs": 3936,
+    "original_exact_each_model": "0/41",
+    "original_wer_pct_two_seed_mean": {
+      "ce_relation": 153.39,
+      "contrast_relation": 127.17,
+      "ce_raw": 113.11,
+      "contrast_raw": 113.77,
+      "ce_nuisance": 287.04,
+      "contrast_nuisance": 287.04
+    },
+    "original_cer_pct_two_seed_mean": {
+      "ce_relation": 122.78,
+      "contrast_relation": 107.21,
+      "ce_raw": 99.18,
+      "contrast_raw": 96.03,
+      "ce_nuisance": 266.88
+    },
+    "negative_wer_pct": {
+      "ce_relation_shuffle": 110.16,
+      "contrast_relation_reverse": 106.92,
+      "ce_raw_zero": 102.8,
+      "contrast_raw_mask_shuffle": 97.35
+    },
+    "local_chrfpp_two_seed_mean": {
+      "ce_relation": 7.164,
+      "contrast_relation": 5.138,
+      "ce_raw": 5.23,
+      "contrast_raw": 5.353,
+      "ce_nuisance": 5.627
+    },
+    "bleu4_whitespace_unsmoothed": 0,
+    "strict_guard_emissions_0_exact": {
+      "ce_relation": 3,
+      "ce_raw": 1,
+      "contrast_relation": 0,
+      "contrast_raw": 0,
+      "ce_nuisance": 0,
+      "contrast_nuisance": 0
+    },
+    "decoder_cpu_ms_per_clip_batch_mean_range": [
+      1.32,
+      2.66
+    ],
+    "threads": 2,
+    "peak_rss_kib": 529268
+  },
+  "cal_replay": {
+    "consensus_emitted": {
+      "ce_relation": 12,
+      "contrast_relation": 7,
+      "ce_raw": 3,
+      "contrast_raw": 3,
+      "ce_nuisance": 0,
+      "contrast_nuisance": 0
+    },
+    "strict_emitted": {
+      "ce_relation": 1,
+      "contrast_relation": 2,
+      "ce_raw": 0,
+      "contrast_raw": 0,
+      "ce_nuisance": 0,
+      "contrast_nuisance": 0
+    },
+    "exact_all_guards": 0
+  },
+  "protocol_sha256": "a90cd0851a8f13814b88b8ff31412180221f3e1ca5add7469a1c885afd0a5b50",
+  "inference_protocol_sha256": "33fa149abf4d9211b374e790e9b9cd4739a6f864ba3265387edc773053a8f4f5",
+  "inference_code_sha256": "2c8420a36d4e34ff57ec888995e16b6bd5787d91ea7688d104b954954a31d514",
+  "inference_results_sha256": "98ca7e0e2a2210ab470e8ded2119b201e8c7f3d2d7ff39475c65e63cbbf118db",
+  "evidence_zip": {
+    "name": "SLT_LSA_T83_evidencia.zip",
+    "sha256": "c188b2aece421726a8ffc6d7de1d2fa0253810a38a95a4394b1f268623b6c470"
+  },
+  "private_predictions_zip": {
+    "name": "SLT_LSA_T83_predicciones_privadas.zip",
+    "sha256": "201c3cafb55bdf2d3a0e1c699d9d3a3bd682130d958721629aafd580a752af5f"
+  },
+  "reference_zip_sha256": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "reference_crc_ok": true,
+  "checkpoint_lsapp": {
+    "downloaded": false,
+    "connector_blob_error": "UnicodeDecodeError",
+    "connector_base64_error": "decoded message length 81713860 exceeds limit 67108864"
+  },
+  "limits": [
+    "No semantic improvement, no new training or independent signer validation; no BERTScore or independent fact grading",
+    "Manual pose decode empirically reproduces anchors but not tested with pose_format; fixed48 offline, not real time",
+    "Local chrF++ and whitespace BLEU not independently cross-checked with sacrebleu",
+    "Marker mismatch is not factual judgement",
+    "New target from historical TRAIN in 2 recordings only; no independent statistical inference",
+    "No new paid workflows; overall workflow status unavailable; parent T82 push returned zero runs",
+    "Library upload failed AccessDeny; evidence available as conversation artifacts, not persistent library",
+    "No private data or predictions published; only aggregates; main unchanged"
+  ],
+  "decision": "Preserve V6.2 and RGB; no promotion. Stop adapting global full-clip decoder or consensus thresholds to historical banks. Prioritize authorized checkpoint access and a new independent semantically aligned bank; pretrained/local visual-text alignment rather than training random decoder on same data."
+}
