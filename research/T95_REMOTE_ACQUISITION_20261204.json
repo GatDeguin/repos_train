@@ -1,0 +1,78 @@
+{
+  "iteration": "T95",
+  "date": "2026-12-04",
+  "parent": "T94",
+  "parent_sha256": "272b3bc7e198f3c390fbbe3ac2107a194b65fcff41f30d07084323852135535a",
+  "evidence_zip_sha256": "3d91e8917ba0b4ce8c7b9c8385c2bba4a552a66504a1408d3bf545a4902dcb6b",
+  "reference_sha256": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "remote_runs": [
+    {
+      "id": 47405189615,
+      "commit": "c7ba26aed23ee135faad849150595a3f7ddb7cb6",
+      "conclusion": "success"
+    },
+    {
+      "id": 47405519702,
+      "commit": "bf1c5c006bd567010c4c50af7110de41fbc9061c",
+      "conclusion": "failure: initial tokenizer filename assumption; header job succeeded"
+    },
+    {
+      "id": 47405867296,
+      "commit": "a7bd26259b4be23bb43aa6bf7d548315b80887dc",
+      "conclusion": "success"
+    },
+    {
+      "id": 47406070871,
+      "commit": "c05ea39ce6632c1bb5f6d80e1a0fe6e18b2cdf33",
+      "conclusion": "success"
+    }
+  ],
+  "lm": {
+    "model": "flax-community/spanish-t5-small",
+    "revision": "37a7d1ce23d20605a705b098e9ef705d8a3e9b2a",
+    "sha256": "c695f77dda13d7cb1dd1a87ae94d877d7b5fd3e34ff3370828bb9730de571921",
+    "bytes": 241990694,
+    "parameters": 60493824,
+    "tokenizer_vocab": 32003,
+    "d_model": 512,
+    "gradient_norm": 2.570117235183716,
+    "frozen_lm_grads": 0,
+    "optimizer_steps": 0,
+    "scope": "synthetic projection interface only; no corpus training; weights ephemeral"
+  },
+  "dataset": {
+    "revision": "0c7e956a8471acad3a9cebaeb66bb23bf5deaafa",
+    "aed_manifest_rows": 160,
+    "manifest_sha256": "b75cfcdd80b1191ba061bb1be38728165db2e0cf408763ab9357ca7f48fea8d3",
+    "shard8_bytes": 41461760,
+    "header_scan_requests": 38,
+    "header_scan_response_bytes": 13637,
+    "ordinary_payload_bytes": 0,
+    "actual_regular_member_depth": 3,
+    "candidate_headers_matched_by_layout_diagnostic": 2,
+    "caption_filename_unverified": true,
+    "new_admitted": 0
+  },
+  "local_format": {
+    "tests": 10,
+    "synthetic_frames": 512
+  },
+  "historical_diagnostic": {
+    "n": 640,
+    "stable": 542,
+    "rgb": 558,
+    "t91": 549,
+    "t94": 498,
+    "oracle_rgb_t91": 588,
+    "oracle_all": 592,
+    "scope": "label-dependent upper bound; no selection or new inference"
+  },
+  "new_training_steps": 0,
+  "semantic_improvement": false,
+  "main_modified": false,
+  "artifact_uploads": 0,
+  "decision": "Preserve stable; correct actual archive layout and certify independent visual-text data with permission before training."
+}
