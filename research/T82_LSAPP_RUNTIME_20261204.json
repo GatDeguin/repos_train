@@ -1,0 +1,86 @@
+{
+  "iteration": "T82",
+  "parent": "80cc7c4bb402de438f870c4b7e613f13c62aedac",
+  "source": "https://github.com/midusi/lsapp/tree/88c0c49908a953fc359d03eb8ad1e26a274a62f1",
+  "source_license": "Repository LICENSE AGPL-3.0; weight/data rights not independently established",
+  "checkpoint": {
+    "git_blob": "908efb91a03f89315bbaee3a4b5e00a06a6e2608",
+    "size_bytes": 59308227,
+    "downloaded": false,
+    "reason": "DNS failure, raw URL inaccessible, connector attempt timed out"
+  },
+  "scope": "Historical TRAIN real poses, seeded untrained arithmetic fixture, no semantic evaluation, no model fit",
+  "archive_sha256": "889b311704ca3c4900dcb682716d02bcc16761586c0929a51264f41e6868594b",
+  "clips": 88,
+  "recordings": 9,
+  "native_frames": 35851,
+  "output_values": 399872,
+  "tolerance": {
+    "atol": 0.001,
+    "rtol": 0.0001
+  },
+  "max_abs_error": 0.0000762939453125,
+  "max_scaled_error": 0.054173100739717484,
+  "control_max_abs_errors": {
+    "original": 0.0000762939453125,
+    "static": 0.0000762939453125,
+    "reverse": 0.000091552734375,
+    "shuffle": 0.000091552734375,
+    "empty": 0,
+    "mask_only_confidence_fixture": 1.043081283569336e-7
+  },
+  "cache_max_abs_error": 0.000152587890625,
+  "suffix_invariance_exact_checks": 88,
+  "stride_rewrites": 438,
+  "prefix_transitions": 35763,
+  "clips_with_stride_rewrites": 88,
+  "clips_omitting_last_frame": 71,
+  "max_last_frame_omission": 14,
+  "max_last_frame_omission_ms": 467.13381116968077,
+  "timings_cpu_single_thread_median_ms": {
+    "batch1": {
+      "loop": 0.704123,
+      "vectorized": 0.155514
+    },
+    "batch8": {
+      "loop": 5.017023,
+      "vectorized": 0.797805
+    },
+    "batch88": {
+      "loop": 55.21059,
+      "vectorized": 7.781776
+    }
+  },
+  "repeats_per_timing": 11,
+  "runtime": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5"
+  },
+  "reference_zip_crc_ok": true,
+  "reference_zip_sha256": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "evidence_zip": "SLT_LSA_T82_evidencia_runtime.zip",
+  "evidence_sha256": "ec8ba0968ddd6ee9266c1040b38e1360738eff8282a0462603a0ed40438dff8e",
+  "code_sha256": "2034e8efff0dc12169b690e7b5d1195fc643d6dbd2221ad7f2b464184f106a23",
+  "results_sha256": "37eb613c584b4dded3145107ae03fdd5bcf5a92f7d4b92f8dbc48ce1c4649fe5",
+  "actions": {
+    "repos_train": {
+      "queued": 0,
+      "in_progress": 0
+    },
+    "SLT_v2": {
+      "queued": 0,
+      "in_progress": 0
+    }
+  },
+  "limits": [
+    "No original checkpoint inference, no translation metrics or independent signer bank",
+    "Source pose decoding inherited from T81, not certified against pose_format",
+    "Only front-end convolution is append-only; full Transformer is bidirectional",
+    "Timing excludes extraction, decoder and camera",
+    "No main change or test opening; no paid workflows"
+  ]
+}
