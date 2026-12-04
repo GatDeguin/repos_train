@@ -1,0 +1,111 @@
+name: T97 published pose schema audit
+on:
+  push:
+    branches: [t97-signverse-pose-schema-20261204]
+    paths: ['.github/workflows/t97_pose_schema.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t97-pose-schema
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Bounded noncommercial derived pose format audit
+        run: |
+          python - <<'PY'
+          import ast, collections, hashlib, io, json, pickletools, struct, tarfile, urllib.request, zipfile
+          REV='0c7e956a8471acad3a9cebaeb66bb23bf5deaafa'
+          URL=f'https://huggingface.co/datasets/SignerX/SignVerse-2M/resolve/{REV}/dataset/Sign_DWPose_NPZ_000008.tar'
+          TOTAL=41461760
+          WANTED={'a7f8e28f64374e6d86edabfce72381999e647b1ec57adce7148980bd3c6c421a','1c3029a372a067a9203366cd9422c466171a4c9779a586d05ef7383656e1d770'}
+          H=lambda x: hashlib.sha256(x).hexdigest()
+          etag=None; received=0; requests=0
+          def read(off,n):
+              global etag,received,requests
+              assert 0<=off and 0<n and off+n<=TOTAL and received+n<=42000000 and requests<100
+              headers={'Range':f'bytes={off}-{off+n-1}','Accept-Encoding':'identity'}
+              if etag:headers['If-Match']=etag
+              requests+=1
+              with urllib.request.urlopen(urllib.request.Request(URL,headers=headers),timeout=25) as r:
+                  assert r.status==206 and r.headers.get('Content-Range')==f'bytes {off}-{off+n-1}/{TOTAL}' and r.headers.get('Content-Length')==str(n) and r.headers.get('Content-Encoding','identity')=='identity'
+                  tag=r.headers.get('ETag');assert tag and not tag.startswith('W/') and (etag is None or etag==tag)
+                  etag=tag
+                  b=r.read(n+1);assert len(b)==n;received+=n;return b
+          def pax(b):
+              i=0;out={}
+              while i<len(b):
+                  j=b.index(b' ',i);k=i+int(b[i:j]);assert j+2<k<=len(b) and b[k-1:k]==b'\n'
+                  a,s,v=b[j+1:k-1].partition(b'=');assert s and a not in out and not a.startswith(b'GNU.sparse') and a not in (b'linkpath',b'SCHILY.realsize')
+                  out[a]=v;i=k
+              return out
+          off=0;ext={};found={};done=False
+          while off+512<=TOTAL:
+              b=read(off,512)
+              if b==bytes(512):
+                  assert not ext and read(off+512,512)==bytes(512);done=True;break
+              m=tarfile.TarInfo.frombuf(b,'utf-8','strict');start=off+512;n=m.size;assert n>=0
+              if m.type==tarfile.XHDTYPE:
+                  assert not ext and 0<n<=65536;ext=pax(read(start,n))
+              else:
+                  assert m.type in (tarfile.REGTYPE,tarfile.AREGTYPE,tarfile.DIRTYPE)
+                  name=ext.get(b'path',m.name.encode()).decode();n=int(ext.get(b'size',str(n).encode()));ext={}
+                  if name.startswith('./'):name=name[2:]
+                  parts=name.rstrip('/').split('/');assert all(x not in ('','.','..') for x in parts) and chr(92) not in name and 0<=n and start+((n+511)//512)*512<=TOTAL
+                  if m.type!=tarfile.DIRTYPE and len(parts)==3 and parts[1:]==['npz','poses.npz']:
+                      key=H(parts[0].encode())
+                      if key in WANTED:
+                          assert key not in found;found[key]=(start,n)
+              off=start+((n+511)//512)*512
+          assert done and set(found)==WANTED
+          print('T97_INDEX '+json.dumps({'candidates':len(found),'header_bytes':received,'requests':requests,'pose_sizes':sorted(n for _,n in found.values()),'caption_payload_bytes':0}),flush=True)
+          # Research-format audit only: published derived keypoints CC BY-NC 4.0.
+          # No original video, no VTT, no coordinate values logged, no training, no saved files.
+          KNOWN={'frames.npy','frame_ids.npy','fps.npy','num_frames.npy','width.npy','height.npy','video_id.npy'}
+          def npy_header(z,i):
+              with z.open(i) as f:
+                  assert f.read(6)==b'\x93NUMPY'
+                  ver=tuple(f.read(2));assert ver in ((1,0),(2,0),(3,0))
+                  k=2 if ver==(1,0) else 4
+                  n=int.from_bytes(f.read(k),'little');assert 0<n<=4096
+                  h=ast.literal_eval(f.read(n).decode('utf-8' if ver==(3,0) else 'latin1'))
+                  assert type(h) is dict and set(h)=={'descr','fortran_order','shape'}
+                  shape=h['shape'];assert type(shape) is tuple and len(shape)<=4 and all(type(x) is int and 0<=x<=1000000 for x in shape)
+                  desc=h['descr'];assert type(desc) is str and len(desc)<=16 and type(h['fortran_order']) is bool
+                  return h,f.tell()
+          for key,(start,n) in sorted(found.items()):
+              raw=read(start,n);out={'candidate_sha256':key,'pose_sha256':H(raw),'archive_bytes':len(raw),'training_admitted':False,'members':[]}
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  entries=z.infolist();assert 0<len(entries)<=32 and len(set(i.filename for i in entries))==len(entries)
+                  assert sum(i.file_size for i in entries)<=200*1024*1024
+                  for i in entries:
+                      h,offset=npy_header(z,i)
+                      name=i.filename if i.filename in KNOWN else 'unknown:'+H(i.filename.encode())[:12]
+                      row={'name':name,'shape':list(h['shape']),'dtype':h['descr'],'expanded_bytes':i.file_size,'fortran_order':h['fortran_order']}
+                      if i.filename in ('fps.npy','num_frames.npy','width.npy','height.npy') and h['shape']==():
+                          formats={'<i8':'<q','<i4':'<i','<f8':'<d','<f4':'<f','<u8':'<Q','<u4':'<I'}
+                          if h['descr'] in formats:
+                              with z.open(i) as f:
+                                  f.read(offset);value=struct.unpack(formats[h['descr']],f.read())[0]
+                              row['metadata_scalar']=value
+                      if i.filename=='frame_ids.npy' and len(h['shape'])==1 and h['descr'] in ('<i8','<i4'):
+                          fmt='<q' if h['descr']=='<i8' else '<i'
+                          with z.open(i) as f:
+                              f.read(offset);ids=[v[0] for v in struct.iter_unpack(fmt,f.read())]
+                          assert len(ids)==h['shape'][0]
+                          row['clock_summary']={'count':len(ids),'first':ids[0] if ids else None,'last':ids[-1] if ids else None,'strictly_increasing':all(b>a for a,b in zip(ids,ids[1:])),'nonunit_gaps':sum(b-a!=1 for a,b in zip(ids,ids[1:]))}
+                      if h['descr'].endswith('O') or 'O' in h['descr']:
+                          # Disassemble only, never execute object payload.
+                          with z.open(i) as f:
+                              f.read(offset);counter=collections.Counter();stop=False
+                              for op,arg,pos in pickletools.genops(f):
+                                  counter[op.name]+=1
+                                  if sum(counter.values())>5000000:raise ValueError('opcode budget')
+                                  if op.name=='STOP':stop=True
+                              row['opcode_count']=sum(counter.values());row['opcode_names']=sorted(counter);row['stop_seen']=stop
+                      out['members'].append(row)
+              print('T97_POSE '+json.dumps(out,sort_keys=True),flush=True)
+          print('T97_DONE '+json.dumps({'poses_audited':len(found),'bytes_received':received,'requests':requests,'caption_payload_bytes':0,'new_training_samples':0,'test_opened':0,'pickle_executed':False}),flush=True)
+          PY
