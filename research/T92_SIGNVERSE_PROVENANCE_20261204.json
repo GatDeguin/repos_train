@@ -1,0 +1,50 @@
+{
+  "iteration": "T92",
+  "date": "2026-12-04",
+  "parent": "023255523f9a020e5f2018baad783b1d145e08c6",
+  "scope": "metadata-only partial provenance audit; no data admitted or model changes",
+  "sources": {
+    "split_commit": "f42df4650957d1cf92e3df051d1e9b52116657a9",
+    "processed_commit": "0a367f6691e0c7eb2e5048131186fd210f7b798c",
+    "mirror_blob": "fb1c0718cc6ec15d31ffdca01949daf09522f49b",
+    "ordered_ids_fnv64": "d763400a8e5c2f9d",
+    "lsat_catalog_blob": "1c7217a58ac67d1c3a58f120d5be73e08ed21ecd"
+  },
+  "results": {
+    "aed_video_ids": 160,
+    "train": 144,
+    "val": 8,
+    "test": 8,
+    "reported_uploaded": 160,
+    "distinct_shards": 20,
+    "known_overlap_recordings": 4,
+    "known_overlap_lsat_clips": 496,
+    "known_overlap_lsat_dev_clips": 166,
+    "blocked_overlap": 4,
+    "pending_provenance": 140,
+    "reserved": 16,
+    "admitted": 0,
+    "geometry_downloaded": 0,
+    "signer_independence_verified": 0,
+    "unit_tests_passed": 8,
+    "unit_tests_total": 8,
+    "replay_identical": true
+  },
+  "reference_hashes": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "historical_top1": {
+    "denominator": 640,
+    "stable": 542,
+    "rgb": 558,
+    "t91": 549
+  },
+  "evidence": {
+    "archive": "SLT_LSA_T92_evidencia.zip",
+    "sha256": "d74478a117b63b50371163f4f958d6e1442b1f4c94e32157eb6d965714c0aedd",
+    "bytes": 10697
+  },
+  "decision": "Preserve all reservations, no training or promotion. Complete crosswalk before any admission.",
+  "limitations": "Manual transcription of official metadata; mirror verifies ordered IDs only. Recording overlap inferred by public title/date, not video hashes. No binary archives downloaded, caption alignment/rights not verified; no semantic or latency measurement."
+}
