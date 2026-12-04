@@ -1,0 +1,107 @@
+{
+  "iteration": "T86",
+  "date": "2026-12-04",
+  "parent": "c5fe8144e736a9e96bf372df1b587df17893088f",
+  "scope": "Historical diagnostic using archived free generations only; no new neural inference or real fit, no official test, no selection or promotion.",
+  "data": {
+    "clips": 41,
+    "recording_sizes": [
+      23,
+      18
+    ],
+    "pairs_per_model": 406,
+    "archived_generations": 7872,
+    "models": 12,
+    "stages": [
+      83,
+      84
+    ],
+    "training_authorized": false
+  },
+  "lexical_assignment_macro_geometry": {
+    "conditions": [
+      "original",
+      "zero",
+      "static",
+      "reverse",
+      "shuffle",
+      "mask_shuffle",
+      "wrong_source",
+      "blank"
+    ],
+    "T83": [
+      0.5051,
+      0.4901,
+      0.4831,
+      0.5729,
+      0.5356,
+      0.5414,
+      0.5528,
+      0.5249
+    ],
+    "T84": [
+      0.5188,
+      0.4901,
+      0.547,
+      0.5544,
+      0.5075,
+      0.4955,
+      0.4899,
+      0.5249
+    ]
+  },
+  "original_length_only_macro": {
+    "T83": 0.5625,
+    "T84": 0.5643
+  },
+  "original_mean_matched_f1": {
+    "T83": 0.0461,
+    "T84": 0.022
+  },
+  "original_nuisance_lexical_macro": 0.48314345501046274,
+  "permutation": {
+    "n": 2000,
+    "restricted_to_recording": true,
+    "original_ensemble_macro": {
+      "T83": 0.5292,
+      "T84": 0.5246
+    },
+    "original_ensemble_conditional_p": {
+      "T83": 0.3278360819590205,
+      "T84": 0.3498250874562719
+    }
+  },
+  "bridge": {
+    "structural_tests_passed": 16,
+    "structural_tests_total": 16,
+    "fixture_only": true,
+    "trainable_fixture_parameters": 1868,
+    "optimizer_steps": 0,
+    "repeat": "byte-identical",
+    "design": "Causal frame encoder, learned fixed query slots over current prefix, geometry-null subtraction, frozen seq2seq backbone, cross-paired reciprocal contrast for externally certified contradictory facts. Null subtraction cancels in reciprocal delta; not proof against mask leakage."
+  },
+  "language_model": {
+    "repo": "flax-community/spanish-t5-small",
+    "revision": "37a7d1ce23d20605a705b098e9ef705d8a3e9b2a",
+    "license_listed": "MIT",
+    "parameters_approx": 60500000,
+    "safetensors_sha256_published": "c695f77dda13d7cb1dd1a87ae94d877d7b5fd3e34ff3370828bb9730de571921",
+    "status": "metadata only, no weights acquired"
+  },
+  "inputs_sha256": {
+    "T83_private": "201c3cafb55bdf2d3a0e1c699d9d3a3bd682130d958721629aafd580a752af5f",
+    "T84_private": "2528bcc41522c5348afb6bc0738f8f19efe1d6e8c246705ef2684824dbc8c720",
+    "T85_evidence": "313ba2ad11f9b416d7e9b39f6d25e157c6a4fda5876798a57173c538041c1131",
+    "T85_scores": "8c598e6a1e343c3f6943d4ab0a642c728ffb5847f9125d57ace7381d8a937aa0",
+    "T79_evidence": "b2f6eabc6794960abe74fc804f4c3940784caac53da56bc4b40c8bd0e43a8080"
+  },
+  "historical_reference_sha256": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "RGB": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "artifact_sha256": {
+    "SLT_LSA_T86_evidencia.zip": "6a5419c627cec561db2afd55572d1a733c6bc34599f2552181fa2cecfab273b1"
+  },
+  "limitations": "IDF lexical bag metric, not semantics. Two historical recordings, no novel signers certified. Synthetic interface fixture, real HF integration untested. Fixed-slot pooling may revise past prefix representation. Local DNS failed, reference model ZIPs not recovered, no new FIT admission. No global workflow status verification. No intentional external workflow launched or paid compute.",
+  "decision": "No promotion or model tuning. Prioritize acquiring pinned language checkpoint plus fresh authorized visual train/validation; execute actual adapter training only after admission."
+}
