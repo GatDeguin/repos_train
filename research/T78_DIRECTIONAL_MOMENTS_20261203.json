@@ -1,0 +1,79 @@
+{
+  "iteration": "T78",
+  "parent": "e53ee11f31c75f45a7936e65d97d7cb256487c37",
+  "scope": "Retrospective diagnostic on the same 352 historically exposed official TRAIN clips, 24 recordings (23 with pairs); no selection, no promotion, no test poses",
+  "intervention": "Train-only PCA 16 dimensions, symmetric and antisymmetric local lagged moments at lags 2,4,8,16 at 16Hz, within-recording centered ridge alpha 10, separate duration/mask control, 4 recording-disjoint folds x 2 PCA seeds x 4 heads",
+  "results": {
+    "reciprocal_count_per_seed": {
+      "even": 1758,
+      "full": 1691,
+      "odd": 1557,
+      "nuisance": 1917
+    },
+    "denominator_per_seed": 3034,
+    "matched_denominator": 254,
+    "matched_count": {
+      "even": 154,
+      "full": 146,
+      "odd": 129,
+      "nuisance": 131
+    },
+    "topk_per_seed": {
+      "even": [
+        3,
+        17,
+        22
+      ],
+      "full": [
+        5,
+        17,
+        25
+      ],
+      "odd": [
+        10,
+        18,
+        28
+      ],
+      "nuisance": [
+        4,
+        11,
+        20
+      ]
+    },
+    "full_original_macro": 0.5607,
+    "full_shuffle_macro": 0.5879,
+    "full_reverse_full_macro": 0.5058,
+    "full_minus_even_macro": -0.033269847915976196,
+    "full_minus_nuisance_macro": -0.09767440177659821,
+    "full_minus_shuffle_macro": -0.027204392093282268,
+    "full_strict": 206,
+    "full_strict_matched": 18,
+    "zero_and_empty_reciprocal": 0.5
+  },
+  "admission": {
+    "train_clips": 6747,
+    "train_recordings": 51,
+    "global_reserved_recordings": 51,
+    "strict_admissible_recordings": 0,
+    "strict_admissible_clips": 0,
+    "current_historical_fit_recordings": 24,
+    "current_historical_fit_clips": 352,
+    "additional_catalog_clips_same_recordings": 2687,
+    "signer_metadata_missing": 352,
+    "dev_test_poses_opened": 0
+  },
+  "evidence": {
+    "archive": "SLT_LSA_T78_evidencia.zip",
+    "sha256": "9a331f05f9594f6e2300a8ba390dfdbede21e135d1cbb6832ce8f51112642194",
+    "bytes": 28241,
+    "private_weights_archive": "SLT_LSA_T78_pesos_privados.zip",
+    "private_weights_sha256": "0b2010aa6467cb8945ac49bbfbd3c18ebb43e4c2f6ba49c6f2a2259797accad0",
+    "private_weights_bytes": 131814947,
+    "aggregate_sha256": "e13f8c56fc5b428747e97c74e941cf29bbb1cc147045f69a36aa77cea69862f8",
+    "code_sha256": "d0b62088eb6ddb7c2224cd7ca8a63349cb46eb0db4b2e8a3be646e282b31e2dc",
+    "stable_sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb_candidate_sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "decision": "No robust semantic gain. Full arm regresses relative to T77 delta and even-only ablation; macro shuffle and independently fit nuisance outperform original. Do not tune on this bank again; reconcile exposure and reserve independent recording bank before further model selection. No main modification or Actions launched.",
+  "limitations": "The two seeds are effectively identical, not independent replications. No new signers certified. Signed reversal algebra is structural, not linguistic. Strict count does not include independently trained nuisance and is not comparable with T77. No physical latency, translation or factual metrics. Only the T77 head push workflow status was checked, not all repo runs. Private ZIPs verified in working environment; not verified persisted in Library."
+}
