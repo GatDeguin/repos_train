@@ -1,0 +1,174 @@
+{
+  "iteration": "T84",
+  "date": "2026-12-04",
+  "parent": "1127637986edd8902334a6be37168214e87ac745",
+  "scope": "Frozen T52, historical T83B TRAIN diagnostic, 41 clips from 2 recordings excluded from T52 FIT/CAL; not blind or signer-disjoint; no training, selection, or promotion",
+  "protocol": "Greedy log p(token|visual,prefix) minus log p(token|zero geometry,same masks/time,prefix), plausibility cutoff relative to maximum 0.1, coefficient 1, same token cap 123; 12 models x 41 clips x 8 conditions; all generation before reference scoring",
+  "new_generations": 3936,
+  "reproduction_exact_tokens_eos": [
+    204,
+    204
+  ],
+  "zero_exact_tokens_eos": [
+    492,
+    492
+  ],
+  "nuisance_exact_tokens_eos": [
+    1312,
+    1312
+  ],
+  "original_exact_new": [
+    0,
+    492
+  ],
+  "reference_zip_sha256": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "source_and_weight_hashes_match_T83": true,
+  "original_two_seed_mean": {
+    "ce_raw": {
+      "wer_pct": [
+        113.11,
+        172.02
+      ],
+      "cer_pct": [
+        99.18,
+        145.68
+      ],
+      "chrfpp": [
+        5.23,
+        6.29
+      ],
+      "eos_of_82": [
+        79,
+        61
+      ]
+    },
+    "contrast_raw": {
+      "wer_pct": [
+        113.77,
+        221.35
+      ],
+      "cer_pct": [
+        96.03,
+        183.97
+      ],
+      "chrfpp": [
+        5.35,
+        7.02
+      ],
+      "eos_of_82": [
+        72,
+        44
+      ]
+    },
+    "ce_relation": {
+      "wer_pct": [
+        153.39,
+        187.26
+      ],
+      "cer_pct": [
+        122.78,
+        173.49
+      ],
+      "chrfpp": [
+        7.16,
+        6.68
+      ],
+      "eos_of_82": [
+        66,
+        56
+      ]
+    },
+    "contrast_relation": {
+      "wer_pct": [
+        127.17,
+        201.25
+      ],
+      "cer_pct": [
+        107.21,
+        169.24
+      ],
+      "chrfpp": [
+        5.14,
+        7.78
+      ],
+      "eos_of_82": [
+        71,
+        50
+      ]
+    },
+    "nuisance": {
+      "wer_pct": [
+        287.04,
+        287.04
+      ]
+    }
+  },
+  "teacher_forced": {
+    "groups": [
+      23,
+      18
+    ],
+    "pairs_per_model": 406,
+    "raw_reciprocal_pct_order_original_zero_reverse_shuffle": {
+      "ce_raw": [
+        59.85,
+        54.31,
+        44.95,
+        57.02
+      ],
+      "contrast_raw": [
+        53.94,
+        53.82,
+        42.24,
+        52.09
+      ],
+      "ce_relation": [
+        62.07,
+        52.09,
+        51.48,
+        53.57
+      ],
+      "contrast_relation": [
+        61.33,
+        53.33,
+        46.18,
+        55.79
+      ]
+    },
+    "original_matched_zero_subtracted_reciprocal_pct": {
+      "ce_raw": 58.74,
+      "contrast_raw": 55.3,
+      "ce_relation": 61.33,
+      "contrast_relation": 59.48,
+      "nuisance": 50
+    },
+    "ce_relation_correct_pairs_per_seed": [
+      236,
+      262
+    ],
+    "mean_aligned_logp_delta_original_minus_zero": {
+      "ce_raw": -0.025,
+      "contrast_raw": 0.004,
+      "ce_relation": -0.0183,
+      "contrast_relation": -0.0025
+    }
+  },
+  "evidence": {
+    "results_sha256": "81aeb561005652b9e6667d3176c02e18133dfdc3b3b897586a9f0ab67564ab88",
+    "code_sha256": "daa1f4ef153be1f6801ae91b32515ab92dc4c5e150cca8fcac6624a6ac555748",
+    "protocol_sha256": "6b072723e59b7318e161fad81c57bf5b3b49b7a6aa1f479957a777f67796d888",
+    "zip_sha256": "7bb6b456794d9640d22331ae7c4b58882400688e356fe38c2a1f71dd1cbbe266",
+    "private_predictions_zip_sha256": "2528bcc41522c5348afb6bc0738f8f19efe1d6e8c246705ef2684824dbc8c720"
+  },
+  "limitations": [
+    "Historical diagnostic only; two recordings, correlated pairwise comparisons; no independently graded facts or BERTScore.",
+    "Teacher-forcing sees reference prefix, not free translation; zero subtraction isolates direct null at same masks/time but does not establish semantic attribution.",
+    "Reciprocal matrices only original/zero/reverse/shuffle; shared original zero subtraction is not a matched control for transformed masks; raw control rates reported here.",
+    "Generation persisted and resumed after execution limits; timing not preserved. Local chrF++ and whitespace BLEU not cross-checked with SacreBLEU.",
+    "No new model training, no test opened, no dispatch, no private data published, main untouched."
+  ],
+  "decision": "No promotion. All 8 geometry models regress in WER. Frozen conditional likelihood retains limited source-specific signal in pairing; test new supervised source-discriminative alignment with independent validation and pretrained text decoder, not another inference-only adjustment on same bank."
+}
