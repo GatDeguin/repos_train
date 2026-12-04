@@ -1,0 +1,74 @@
+name: T95 corrected tokenizer and manifest reconciliation
+on:
+  push:
+    branches: [t95-remote-probe-20261204]
+    paths: ['.github/workflows/t95_corrected.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t95-corrected
+  cancel-in-progress: false
+jobs:
+  manifest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Reconcile processed CSV against pending shard 8 hashes
+        run: |
+          python - <<'PY'
+          import csv,io,hashlib,json,re,urllib.request,collections
+          want={'a7f8e28f64374e6d86edabfce72381999e647b1ec57adce7148980bd3c6c421a','1c3029a372a067a9203366cd9422c466171a4c9779a586d05ef7383656e1d770'}
+          for rev in ['0a367f6691e0c7eb2e5048131186fd210f7b798c','0c7e956a8471acad3a9cebaeb66bb23bf5deaafa']:
+              url=f'https://huggingface.co/datasets/SignerX/SignVerse-2M/resolve/{rev}/runtime_state/SignVerse-2M-metadata_processed.csv'
+              with urllib.request.urlopen(url,timeout=30) as r:
+                  raw=r.read(32000001);assert len(raw)<=32000000
+              rows=csv.DictReader(io.StringIO(raw.decode('utf-8-sig')))
+              columns=rows.fieldnames;matched=[];counts=collections.Counter();n=0
+              for row in rows:
+                  values=[v.strip() for v in row.values() if isinstance(v,str)]
+                  shards=[int(x) for v in values for x in re.findall(r'Sign_DWPose_NPZ_(\d+)\.tar',v)]
+                  if 'aed' in values:
+                      n+=1;counts.update(shards)
+                  if any(hashlib.sha256(v.encode()).hexdigest() in want for v in values):matched.append(shards)
+              print(json.dumps({'revision':rev,'columns':columns,'aed_rows':n,'aed_shard_counts':dict(counts),'matched_candidate_rows':len(matched),'assigned_shards':matched,'manifest_sha256':hashlib.sha256(raw).hexdigest()}))
+          PY
+  lm:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - name: Install pinned CPU dependencies
+        run: |
+          python -m pip install --quiet --disable-pip-version-check torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --quiet --disable-pip-version-check transformers==4.52.4 sentencepiece==0.2.0 safetensors==0.5.3
+      - name: Actual frozen T5 with repository tokenizer.json
+        run: |
+          python - <<'PY'
+          import hashlib,json,tempfile,urllib.request,pathlib
+          import torch
+          from transformers import AutoModelForSeq2SeqLM,PreTrainedTokenizerFast
+          torch.set_num_threads(2);torch.manual_seed(9501)
+          base='https://huggingface.co/flax-community/spanish-t5-small/resolve/37a7d1ce23d20605a705b098e9ef705d8a3e9b2a/'
+          with tempfile.TemporaryDirectory() as d:
+              p=pathlib.Path(d);receipts={}
+              for name,limit in [('model.safetensors',250000000),('config.json',100000),('tokenizer.json',4000000)]:
+                  h=hashlib.sha256();total=0
+                  with urllib.request.urlopen(base+name,timeout=45) as r,open(p/name,'wb') as f:
+                      while b:=r.read(1024*1024):
+                          total+=len(b);assert total<=limit;f.write(b);h.update(b)
+                  receipts[name]={'sha256':h.hexdigest(),'bytes':total}
+              assert receipts['model.safetensors']['sha256']=='c695f77dda13d7cb1dd1a87ae94d877d7b5fd3e34ff3370828bb9730de571921'
+              lm=AutoModelForSeq2SeqLM.from_pretrained(p,local_files_only=True,trust_remote_code=False,use_safetensors=True).eval().requires_grad_(False)
+              tok=PreTrainedTokenizerFast(tokenizer_file=str(p/'tokenizer.json'),pad_token='<pad>',eos_token='</s>',unk_token='<unk>')
+              assert tok.pad_token_id==lm.config.pad_token_id and tok.eos_token_id==lm.config.eos_token_id and len(tok)<=lm.config.vocab_size
+              seq=[tok.encode(s,add_special_tokens=False)+[tok.eos_token_id] for s in ['El agua está fría.','No hay agua.']]
+              labels=torch.full((2,max(map(len,seq))),-100,dtype=torch.long)
+              for i,ids in enumerate(seq):labels[i,:len(ids)]=torch.tensor(ids)
+              visual=torch.nn.Linear(8,lm.config.d_model,bias=False)
+              x=torch.randn(2,6,8);emb=visual(x)-visual(torch.zeros_like(x))
+              out=lm(inputs_embeds=emb,attention_mask=torch.ones(2,6,dtype=torch.long),labels=labels)
+              out.loss.backward()
+              g=visual.weight.grad
+              assert torch.isfinite(g).all() and g.abs().sum()>0 and all(a.grad is None for a in lm.parameters())
+              assert torch.equal(visual(torch.zeros_like(x))-visual(torch.zeros_like(x)),torch.zeros_like(emb))
+              print(json.dumps({'actual_pretrained_checkpoint_loaded':True,'parameters':sum(a.numel() for a in lm.parameters()),'d_model':lm.config.d_model,'tokenizer_vocab':len(tok),'loss_finite':bool(torch.isfinite(out.loss)),'bridge_grad_norm':float(g.norm()),'lm_grads':0,'optimizer_steps':0,'receipts':receipts}))
+          PY
