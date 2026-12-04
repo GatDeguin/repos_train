@@ -1,0 +1,193 @@
+{
+  "iteration": "T96",
+  "date": "2026-12-04",
+  "parent": "3423debf4d12834d3aee3eaa9b7095772e1d28b1",
+  "scope": "Header-only remote discovery, public provenance diagnostic and isolated recognition causal memory ablation; no semantic translation result",
+  "reference_sha256": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+    "corpus": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+    "parent_zip": "3d91e8917ba0b4ce8c7b9c8385c2bba4a552a66504a1408d3bf545a4902dcb6b"
+  },
+  "corpus_members_verified": 3220,
+  "protocol_sha256": "b7097c215f2dce8af012592fe83597adef39240854e1b1e0450545a4c09bafb7",
+  "fit": 1600,
+  "internal_validation": 320,
+  "historical_dev": 640,
+  "test_arrays_opened": 0,
+  "new_independent_signers": 0,
+  "training_steps": 600,
+  "seed": 9401,
+  "epochs": 12,
+  "visual_checkpoint_epoch": 12,
+  "visual_val_top1": 246,
+  "aux_checkpoint_epoch": 10,
+  "aux_val_top1": 42,
+  "models": {
+    "stable": {
+      "top1": 542,
+      "top3": 583,
+      "top5": 591,
+      "covered": 599,
+      "macro_f1": 0.8590397266857629
+    },
+    "rgb": {
+      "top1": 558,
+      "top3": 584,
+      "top5": 590,
+      "covered": 599,
+      "macro_f1": 0.8877685243508028
+    },
+    "t91": {
+      "top1": 549,
+      "top3": 591,
+      "top5": 594,
+      "covered": 600,
+      "macro_f1": 0.8688799647863578
+    },
+    "t94": {
+      "top1": 498,
+      "top3": 582,
+      "top5": 584,
+      "covered": 601,
+      "macro_f1": 0.7770422366416002
+    },
+    "t96": {
+      "top1": 459,
+      "top3": 547,
+      "top5": 565,
+      "covered": 601,
+      "macro_f1": 0.7114745646577063
+    },
+    "raw_aux": {
+      "top1": 79,
+      "top3": 152,
+      "top5": 241,
+      "covered": 640,
+      "macro_f1": 0.07965030715388463
+    }
+  },
+  "controls_n": 128,
+  "controls_order": [
+    "original",
+    "reverse",
+    "shuffle",
+    "static",
+    "blank",
+    "zero_geometry_same_aux"
+  ],
+  "t96_control_counts": [
+    91,
+    32,
+    36,
+    16,
+    0,
+    0
+  ],
+  "t94_control_counts": [
+    101,
+    38,
+    35,
+    21,
+    0,
+    0
+  ],
+  "raw_aux_control_counts": [
+    17,
+    8,
+    10,
+    2,
+    2,
+    17
+  ],
+  "raw_aux_identical_null_geometry": 128,
+  "ungated_zero_geometry_top1": {
+    "t96": 3,
+    "t94": 3
+  },
+  "common_n": 599,
+  "common_top1": {
+    "stable": 542,
+    "rgb": 558,
+    "t91": 548,
+    "t94": 496,
+    "t96": 458
+  },
+  "prefix_n": 437,
+  "prefix_frames": [
+    "8",
+    "16",
+    "24",
+    "full"
+  ],
+  "prefix_t96": [
+    120,
+    91,
+    247,
+    327
+  ],
+  "prefix_t94": [
+    169,
+    146,
+    283,
+    344
+  ],
+  "bench_median_ms": {
+    "t96": 0.3260195,
+    "t94": 0.2650975
+  },
+  "incremental_max_abs": 0.000003337860107421875,
+  "causal_prefix_max_abs": 0.00000286102294921875,
+  "remote": {
+    "dataset_revision": "0c7e956a8471acad3a9cebaeb66bb23bf5deaafa",
+    "shard": 8,
+    "run1": 47415406338,
+    "job1": 145329663665,
+    "run2": 47416187138,
+    "job2": 145332402882,
+    "commits": [
+      "afea4a486db1e553f8089650152fc5471eeaa64c",
+      "d4ea61f08416cbae2dc9fad084a91c92a76dc669"
+    ],
+    "requests_per_run": 38,
+    "response_bytes_per_run": 13637,
+    "ordinary_payload_bytes": 0,
+    "occurrence_index_sha256": "8b82bc63beab1ba2db54e6ffae7766ccb066c13cdfa1105d175b482a5b48760a",
+    "candidate_groups": 2,
+    "actual_layout": [
+      "ID/npz/poses.npz",
+      "ID/npz/ID.complete",
+      "ID/captions/ID.es-419.vtt"
+    ],
+    "vtt_bytes": [
+      4985,
+      3328
+    ],
+    "pose_bytes": [
+      27249809,
+      14181395
+    ],
+    "catalog_rows": 8459,
+    "catalog_groups": 64,
+    "catalog_sha256": "7c31b6ad5ee653caed1a221e26af16782eae6b4526ef6dfda1b2b1c285d53adc",
+    "oembed_success": 2,
+    "author_name_cn_sordos_substring_matches": 0,
+    "exact_normalized_title_matches": 0,
+    "independence_certified": 0
+  },
+  "fixture_tests_passed": 10,
+  "new_admitted_semantic_samples": 0,
+  "semantic_improvement": false,
+  "promotion": false,
+  "production_modified": false,
+  "evidence": {
+    "zip": "SLT_LSA_T96_evidencia.zip",
+    "sha256": "628e1aa45f651b2319b2bd8b727c059b7a183fe1467ad60995f86a4f5cb58819",
+    "bytes": 84075,
+    "private_zip_sha256": "a998d16386c3b68f6ee5d36a271c9afb093e28da333ac1f8d919ddf5bf37764b",
+    "private_zip_bytes": 744549,
+    "private_data_published": false
+  },
+  "decision": "GRU memory regressed under fixed budget. Do not promote. Prioritize externally certified Spanish supervision; no automatic admission based on filename or source metadata. Preserve T79 reservations. No further isolated recognition tuning on historical DEV.",
+  "limitations": "One seed, historical participants and panels. Stable/RGB/T91 archived rankings, T94 fresh matched archived. No proof of actual language, caption fidelity, source rights or signer independence. VTT parser locally tested on synthetic fixtures, not actual VTT. No end-to-end camera or translation metrics."
+}
