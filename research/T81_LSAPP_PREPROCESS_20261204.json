@@ -1,0 +1,77 @@
+{
+  "iteration": "T81",
+  "parent": "8f881acfe68ce11333fcb62a8be69d40aecf32ce",
+  "source_repo": "midusi/lsapp",
+  "source_commit": "88c0c49908a953fc359d03eb8ad1e26a274a62f1",
+  "source_files": [
+    "sign-language-api-src/app.py",
+    "sign-language-api-src/data/transforms.py",
+    "sign-language-api-src/helpers/get_keypoints_centers.py",
+    "sign-language-api-src/test.py",
+    "sign-language-app-src/static/js/AppLSA.js"
+  ],
+  "checkpoint": {
+    "path": "sign-language-api-src/checkpoints/checkpoint_22_epochs.tar",
+    "git_blob": "908efb91a03f89315bbaee3a4b5e00a06a6e2608",
+    "bytes": 59308227,
+    "downloaded": false
+  },
+  "vocab": {
+    "path": "sign-language-api-src/checkpoints/vocab.pth",
+    "git_blob": "63db5456e9c0c4e4011724985ed461ef1d85d30e",
+    "bytes": 193775,
+    "downloaded": false
+  },
+  "reference_zip_sha256": {
+    "LSA64_V6_2_Windows_UTF8.zip": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "LSA64_V6_2_experimento_RGB_128.zip": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "reference_zip_crc_ok": true,
+  "results": {
+    "scope": "historically exposed TRAIN preprocessing only; no text or model inference",
+    "manifest_sha256": "9f08a8a236a874a0a13d9e65547aeae315ce819798767a01fd54c1a86661de72",
+    "input_archive_sha256": "712ddba1aa1221f20591218779dd1ebb58f0973661a9bb2bec4558d4bfdcca64",
+    "clips": 88,
+    "recordings": 6,
+    "frames": 21556,
+    "padded_clips": 74,
+    "changed_clips": 74,
+    "changed_observed_clips": 74,
+    "fixed_matches_training_order": 88,
+    "max_abs_error_px": 48498.82263183594,
+    "median_clip_max_abs_error_px": 10834.3232421875,
+    "max_observed_error_px": 48498.82263183594,
+    "median_clip_observed_max_error_px": 10834.3232421875,
+    "missing_nose_frames_after_resampling": 21,
+    "total_resampled_frames": 6600,
+    "synthetic_lengths_checked": 1000
+  },
+  "repeated_byte_identical": true,
+  "code_sha256": "6e054bd598fe188dcab74da6a8a3a4d6bb92e9027f818bec81c7d6d90ef58f42",
+  "results_sha256": "4900d2dbca06b283f716e55526f96037a7ff97793ca2226a785ed12c62a2de9a",
+  "evidence_zip": "SLT_LSA_T81_auditoria_preprocesamiento.zip",
+  "evidence_zip_sha256": "1495cfe057e95603739b137c697e5230258b0b7e32c0f50c43a604a28866d5db",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5"
+  },
+  "source_playlist_ids": [
+    "PLhysX0rYXWV2xM3T4KAqaAEg-GEhDXwai",
+    "PLhysX0rYXWV2DioiHvMjzJs_4UWifmPo9",
+    "PLhysX0rYXWV2wQnK2nxU4gvcmq5yrHli3",
+    "PLhysX0rYXWV2WNLgIyBiyn3wizILOTuP6"
+  ],
+  "playlist_video_ids_recovered": 0,
+  "actions": {
+    "repos_train": {
+      "queued": 0,
+      "in_progress": 0
+    },
+    "SLT_v2": {
+      "queued": 0,
+      "in_progress": 0
+    }
+  },
+  "decision": "No promotion, no release of reservations. Evaluate LSApp as separate offline candidate only after safe checkpoint retrieval, license and lineage verification; no blind status from historical TRAIN.",
+  "limits": "Reimplementation of preprocessing, not original runtime or weights. GloSL pose slice and zero confidence mimic browser, not certified AlphaPose training distribution. No pose_format independent decoder. No semantic labels or models fit. No new signer identity certification. No semantic gain measured. No private corpus or weights redistributed."
+}
