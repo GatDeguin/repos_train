@@ -1,0 +1,82 @@
+{
+  "parent": "d896cb500f8ac05e390931501dd78f028ac67a39",
+  "scope": "352 official TRAIN clips, 24 historically exposed recordings, 118998 native frames, 31148 windows, 4 recording folds identical to T75B, 2 seeds, 24 fitted heads. No DEV/TEST, no new signer claims, no promotion.",
+  "method": "16 Hz from native fps; 5-frame windows stride 2, 107 landmarks, relative geometry and signed/absolute differences, 48 learned kmeans motifs; ridge text retrieval with train-only char ngram TFIDF SVD64; local histogram, early/late difference, nuisance masks/duration",
+  "denominator": "6068 directed within-recording pairs, 3034 reciprocal pairs per seed; 23 recordings with pairs",
+  "t75b_pair_auc": [
+    0.507910349373764,
+    0.5120303230059328
+  ],
+  "t76_hist": {
+    "original": [
+      0.56641,
+      0.57465
+    ],
+    "reverse": [
+      0.55883,
+      0.57383
+    ],
+    "static": [
+      0.50758,
+      0.52324
+    ],
+    "shuffle": [
+      0.51022,
+      0.51351
+    ],
+    "zero": [
+      0.52192,
+      0.5178
+    ],
+    "empty": [
+      0.5,
+      0.5
+    ],
+    "trained_nuisance": [
+      0.53065,
+      0.54005
+    ],
+    "top1": [
+      10,
+      10
+    ],
+    "top3": [
+      20,
+      23
+    ],
+    "top5": [
+      29,
+      30
+    ]
+  },
+  "t76_order": {
+    "original": [
+      0.55059,
+      0.5468
+    ],
+    "reverse": [
+      0.55521,
+      0.56889
+    ]
+  },
+  "audit": {
+    "macro_recording_original_minus_reverse": [
+      -0.005778279685909592,
+      -0.008247714889986366
+    ],
+    "duration_only_reciprocal": [
+      0.7102834541858932,
+      0.7109426499670403
+    ],
+    "empty_reciprocal_exact": 0.5,
+    "limitations": "floating point cancellation in reported raw reciprocal blank; audit corrects analytically; historical cohort, no free translation, duration confound, inversion does not consistently lose; decoder not independently verified with pose_format; no runtime camera latency."
+  },
+  "artifact_sha256": {
+    "evidence": "6665c254d699f5da900c59159c059da37624693aab5b8d3f36a9eb38db8068b4",
+    "private_weights": "cd24cdf92b17ae4bf40765a608fce69175979f072909e9261e4e2b08fd8399e7",
+    "code": "3c0452f24faa3ef027f0130d1eb59636114afac4f2fd805ed534768c45de6969",
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb_candidate": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "decision": "No semantic improvement certified. Next intervention: remove duration from score, within-duration matched contrast and align recurrent local units against weak text contrasts; reserve independent recording groups before selection. No corpus or weights uploaded."
+}
