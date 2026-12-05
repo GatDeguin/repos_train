@@ -1,0 +1,27 @@
+name: T102 acceso audiovisual Educ.ar
+on:
+  push:
+    branches: [t102-narracion-bilingue-20261205]
+    paths:
+      - .github/workflows/t102-educ.yml
+      - research/t102_pipeline.py
+permissions:
+  contents: read
+concurrency:
+  group: t102-educ-pilot
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Auditar ficha de desarrollo
+        run: python3 research/t102_fuentes.py
+      - name: Analizar la obra de desarrollo
+        run: |
+          if test -f research/t102_pipeline.py; then
+            python3 research/t102_pipeline.py
+          fi
