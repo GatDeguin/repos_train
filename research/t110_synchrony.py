@@ -169,6 +169,14 @@ def main():
     for mode in n.MODES:
         st=time.perf_counter();a,w=n.pad(n.bank_features(dv,bb,mode,proj));o,_,_=n.forward(a,w,P,C);ss[mode]=np.sum((o[::2]-o[1::2])*yd,1);lat[mode]=1000*(time.perf_counter()-st)
     report("T108_native",ss,lat,int(P.size+C.size),old.digest(np.r_[P.ravel(),C.ravel()]))
+    # Strongest T109 original-score reference, same new bank, no source pretraining.
+    import t109_transfer as transfer
+    z=transfer.bankz(tr,bb,"original",True);sp0=n.init_projection(z)
+    P,C=transfer.finetune([n.encode_local(q,sp0) for q in z],y,transfer.initP())
+    ss={};lat={}
+    for mode in n.MODES:
+        st=time.perf_counter();a,w=n.pad([n.encode_local(q,sp0) for q in transfer.bankz(dv,bb,mode,True)]);o,_,_=n.forward(a,w,P,C);ss[mode]=np.sum((o[::2]-o[1::2])*yd,1);lat[mode]=1000*(time.perf_counter()-st)
+    report("T109_shared_scratch",ss,lat,int(P.size+C.size),old.digest(np.r_[P.ravel(),C.ravel()]))
     zz=clips(tr,bank,"original");sp=tuple(fit_projection([q[i] for q in zz]) for i in range(2))
     banks={};featms={}
     for mode in MODES:
@@ -179,7 +187,7 @@ def main():
         for mode in MODES:
             st=time.perf_counter();v=pairs(banks[mode],sp,kind);ss[mode]=old.scores(v,yd,sc,w);lat[mode]=1000*(time.perf_counter()-st)
         report(kind,ss,lat,int(w.size),old.digest(w))
-    for ref in ("additive","manual","face","T108_native","temporal","nuisance"):
+    for ref in ("additive","manual","face","T108_native","T109_shared_scratch","temporal","nuisance"):
         d=(allres["interaction"]["original"]>1e-8).astype(int)-(allres[ref]["original"]>1e-8).astype(int)
         ds=np.array([d[gg==g].sum() for g in sorted(set(gg))])
         emit("contrast",reference=ref,delta=int(ds.sum()),group_deltas=ds.tolist(),one_sided_signflip=float(np.mean([np.dot(ds,s)>=ds.sum() for s in itertools.product((-1,1),repeat=len(ds))])))
