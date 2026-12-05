@@ -1,0 +1,90 @@
+name: T101 APN public media feasibility
+on:
+  push:
+    branches: [t101-apn-source-inventory-20261204]
+    paths: ['.github/workflows/t101-apn-probe.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Test a single public download without publishing media
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse, re, json, hashlib, pathlib, tempfile, subprocess, shutil, math, array, statistics
+          from html.parser import HTMLParser
+          folder='18I2imahWZfwjE07OxK2zgHtb7myD-g5l'
+          audio='https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnlg_0_bienvenida.mp3'
+          class Entries(HTMLParser):
+              def __init__(self): super().__init__(); self.stack=[]; self.items={}
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs); i=a.get('data-id')
+                  if i and re.fullmatch(r'[A-Za-z0-9_-]{20,100}',i): self.items.setdefault(i,set())
+                  else: i=None
+                  if tag not in ('area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'): self.stack.append((tag,i))
+                  for k in ('aria-label','data-tooltip','title'):
+                      v=a.get(k,'') or ''
+                      if re.search(r'\.mp4\b',v,re.I):
+                          for _,j in reversed(self.stack):
+                              if j: self.items[j].add(v); break
+              def handle_endtag(self,tag):
+                  for n in range(len(self.stack)-1,-1,-1):
+                      if self.stack[n][0]==tag: self.stack=self.stack[:n]; break
+          def request(url): return urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=20)
+          def get(url,path,cap):
+              with request(url) as r:
+                  typ=r.headers.get_content_type(); size=r.headers.get('Content-Length')
+                  if size and int(size)>cap: raise ValueError('declared size exceeds cap')
+                  if typ in ('text/html','application/xhtml+xml','application/json'): raise ValueError('not media: '+typ)
+                  h=hashlib.sha256(); n=0
+                  with open(path,'wb') as f:
+                      while True:
+                          b=r.read(65536)
+                          if not b: break
+                          n+=len(b)
+                          if n>cap: raise ValueError('byte cap')
+                          h.update(b);f.write(b)
+                  return {'bytes':n,'sha256':h.hexdigest(),'type':typ}
+          def probe(p):
+              d=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration:stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate,channels','-of','json',str(p)]))
+              return d
+          def envelope(p):
+              raw=subprocess.check_output(['ffmpeg','-v','error','-i',str(p),'-vn','-ac','1','-ar','8000','-t','180','-f','s16le','-'])
+              v=array.array('h',raw); return [math.sqrt(sum(float(x)*x for x in v[i:i+160])/160) for i in range(0,len(v)-159,160)]
+          def corr(a,b):
+              results=[]
+              for lag in range(-250,251):
+                  i=max(0,lag);j=max(0,-lag);n=min(len(a)-i,len(b)-j)
+                  if n<250: continue
+                  x=a[i:i+n];y=b[j:j+n];mx=statistics.mean(x);my=statistics.mean(y)
+                  sx=sum((z-mx)**2 for z in x);sy=sum((z-my)**2 for z in y)
+                  if sx and sy: results.append((sum((u-mx)*(v-my) for u,v in zip(x,y))/math.sqrt(sx*sy),lag,n))
+              if not results: return None
+              r,l,n=max(results); return {'max_envelope_correlation':r,'lag_seconds':l*.02,'overlap_seconds':n*.02}
+          result={'scope':'public APN feasibility; no training, no semantic admission, no media export'}
+          try:
+              with request('https://drive.google.com/drive/folders/'+folder) as r:
+                  b=r.read(3000001)
+                  if len(b)>3000000: raise ValueError('metadata cap')
+              p=Entries();p.feed(b.decode('utf-8','replace'))
+              entries={i:sorted(v) for i,v in p.items.items() if v}
+              result['named_mp4_ids']=len(entries)
+              candidates=[(i,v) for i,v in entries.items() if any('bienvenida' in s.casefold() or 'bienvenid' in s.casefold() for s in v)]
+              result['welcome_candidates']=len(candidates)
+              if len(candidates)!=1: raise ValueError('welcome asset not uniquely matched')
+              i,v=candidates[0]
+              result['public_file_id']=i; result['public_labels']=v
+              if not shutil.which('ffprobe') or not shutil.which('ffmpeg'): raise ValueError('ffmpeg missing')
+              with tempfile.TemporaryDirectory() as td:
+                  vp=pathlib.Path(td)/'video.mp4';ap=pathlib.Path(td)/'audio.mp3'
+                  result['audio_download']=get(audio,ap,12*1024*1024);result['audio_probe']=probe(ap)
+                  result['video_download']=get('https://drive.usercontent.google.com/download?id='+i+'&export=download&confirm=t',vp,96*1024*1024);result['video_probe']=probe(vp)
+                  if any(s['codec_type']=='audio' for s in result['video_probe']['streams']):
+                      result['audio_comparison']=corr(envelope(vp),envelope(ap))
+                  else: result['audio_comparison']='no audio stream in video'
+          except Exception as e: result['error']=type(e).__name__+': '+str(e)[:240]
+          print('T101PROBE '+json.dumps(result,ensure_ascii=False,sort_keys=True),flush=True)
+          PY
