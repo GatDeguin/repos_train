@@ -1,0 +1,28 @@
+name: T105 pair-difference grounding
+on:
+  push:
+    branches: [t105-pair-difference-grounding]
+    paths: ['.github/workflows/t105-pair.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t105-pair-grounding
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '105'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary research environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t105"
+          "$RUNNER_TEMP/t105/bin/pip" install --disable-pip-version-check numpy==1.26.4 pose-format==0.10.0
+      - name: Fit and evaluate on predeclared train and dev pairs only
+        run: |
+          "$RUNNER_TEMP/t105/bin/python" research/t105_pair_grounding.py
