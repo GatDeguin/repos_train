@@ -1,0 +1,12 @@
+{
+  "protocol": "UNCo reduplicación nominal, intervención piloto",
+  "version": 1,
+  "source_doi": "10.5281/zenodo.7956672",
+  "author_labels": "Apareamiento literal del nombre en singular y su forma plural en el anexo de Moretti, Sapei y Ferreyra.",
+  "split_unit": "sustantivo; ambas realizaciones siempre juntas",
+  "fit": ["libro", "mes", "persona", "médico"],
+  "development": ["moneda", "niñx"],
+  "test_sealed": ["bicicleta"],
+  "selection": "Medir si un clasificador común utiliza la forma de plural en sustantivos excluidos de ajuste. Elegir por validación. El test de dos emisiones no basta para promoción.",
+  "continuous_diagnostic": "Ejemplos 4, 5, 10 y 16 del artículo que coinciden con el video del 28/03/2021. Ventanas y número gramatical fijados por autoría. Evaluar por separado de los pares léxicos. Todas atestiguan plural, por lo que un acierto con prior constante no identifica pluralidad visual. Comprobar acceso, personas registradas y separación del corpus. No usar como test."
+}

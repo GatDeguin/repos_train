@@ -1,0 +1,6 @@
+[
+ {"example":4,"suffix":3,"start":34,"end":39,"lemma":"persona sorda","pl":"personas sordas","sg":"una persona sorda"},
+ {"example":5,"suffix":5,"start":44,"end":48,"lemma":"persona sorda","pl":"personas sordas","sg":"una persona sorda"},
+ {"example":10,"suffix":125,"start":704,"end":707,"lemma":"variante","pl":"las variantes del coronavirus","sg":"la variante del coronavirus"},
+ {"example":16,"suffix":159,"start":911,"end":912,"lemma":"empresa","pl":"las empresas","sg":"la empresa"}
+]

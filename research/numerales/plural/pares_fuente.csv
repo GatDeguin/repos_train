@@ -1,0 +1,15 @@
+lema,numero,rotulo_anexo,particion,url_obra,fuente_etiqueta,estado_video
+bicicleta,singular,BICICLETA,test_sealed,https://youtu.be/v_zHtJrwar0,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+bicicleta,plural,BICICLETAS,test_sealed,https://youtu.be/10HR4Ua0uGw,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+libro,singular,LIBRO,fit,https://youtu.be/p_kZIuzQUZo,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+libro,plural,LIBROS,fit,https://youtu.be/ABoNFQS0AGc,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+médico,singular,MEDICO,fit,https://www.youtube.com/watch?v=7eAxwY0Xl3k,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+médico,plural,MEDICOS,fit,https://youtu.be/zykxXotYKRU,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+mes,singular,MES,fit,https://youtu.be/TTXwnAVwEzE,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+mes,plural,MESES,fit,https://youtu.be/ZgNXhzRmgdY,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+moneda,singular,MONEDA,development,https://youtu.be/ZgueIBPESMo,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+moneda,plural,MONEDAS,development,https://youtu.be/rb-fxZ4oOqY,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+niñx,singular,NIÑX,development,https://youtu.be/R_3mhPL8G3I,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+niñx,plural,NIÑXS,development,https://www.youtube.com/watch?v=ZrTaFCddUvI,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+persona,singular,PERSONA,fit,https://youtu.be/aQ3wcBK-yWU,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación
+persona,plural,PERSONAS,fit,https://youtu.be/G6RtEorXORQ,"Moretti et al., 2023, anexo p. 24, DOI 10.5281/zenodo.7956672",No abierto para aprendizaje ni puntuación

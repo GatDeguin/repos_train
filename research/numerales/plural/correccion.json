@@ -1,0 +1,44 @@
+{
+  "example": 4,
+  "rgb_sha256": "a839eb05eda9d6964ff4ba1c98365ab002c81404bf0f427aec00c862f7535402",
+  "reference": "The right person signs at the visually registered paper still. The catalogue pose follows the left person at that frame.",
+  "frames": [
+    72,
+    222
+  ],
+  "extractor": "MediaPipe Holistic 0.10.21, model_complexity 1; 400px wide; shoulder units; confidence > .2",
+  "t116_weights_sha256": "103b30f14157bb1479ff56925a5e8b6128650120ddb4a57001f531bc9766f133",
+  "catalog_original_margin": -2.0684828758239746,
+  "roi": {
+    "izquierda": {
+      "frames": 150,
+      "any_hand": 150,
+      "both_hands": 149,
+      "shoulders": 150,
+      "margins": {
+        "original": -2.004225015640259,
+        "static": -1.9079381227493286,
+        "shuffle": -2.4774608612060547,
+        "reverse": -1.9813296794891357,
+        "blank": -0.10823305696249008,
+        "mask_only": -0.10823305696249008
+      },
+      "seconds": 3.723550830000022
+    },
+    "derecha": {
+      "frames": 150,
+      "any_hand": 150,
+      "both_hands": 130,
+      "shoulders": 150,
+      "margins": {
+        "original": -2.1051011085510254,
+        "static": -2.437434196472168,
+        "shuffle": -2.2635297775268555,
+        "reverse": -2.2167205810546875,
+        "blank": -0.10823305696249008,
+        "mask_only": -0.10823305696249008
+      },
+      "seconds": 3.439185886999894
+    }
+  }
+}

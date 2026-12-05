@@ -1,0 +1,35 @@
+{
+  "method": "Compare independently inspected horizontal third of signer in full registered RGB frame to the tracked nose horizontal region (left below 0.4, center until 0.6, right above 0.6); one frame per window. No biometric identification.",
+  "agrees": 3,
+  "checked": 4,
+  "rows": [
+    {
+      "example": 4,
+      "matched_source_frame": 179,
+      "observed_signer_region": "derecha",
+      "catalog_track_region": "izquierda",
+      "agrees_at_still": false
+    },
+    {
+      "example": 5,
+      "matched_source_frame": 198,
+      "observed_signer_region": "izquierda",
+      "catalog_track_region": "izquierda",
+      "agrees_at_still": true
+    },
+    {
+      "example": 10,
+      "matched_source_frame": 64,
+      "observed_signer_region": "centro",
+      "catalog_track_region": "centro",
+      "agrees_at_still": true
+    },
+    {
+      "example": 16,
+      "matched_source_frame": 226,
+      "observed_signer_region": "derecha",
+      "catalog_track_region": "derecha",
+      "agrees_at_still": true
+    }
+  ]
+}

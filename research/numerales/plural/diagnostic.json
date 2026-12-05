@@ -1,0 +1,451 @@
+{
+  "dataset_revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+  "paper_doi": "10.5281/zenodo.7956672",
+  "input_checksums": {
+    "protocol": "6bf19e415bc4e4f5b369b38b036e818d5ee521f68859cdb9043e64998f7db301",
+    "rows": "356a1c85a9b5319e3a494788f9f0336bcd7c5aa0288335ce4eba257264ebd1a6",
+    "weights": "103b30f14157bb1479ff56925a5e8b6128650120ddb4a57001f531bc9766f133",
+    "annotations": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+    "source_metadata": "8944ff9338828e592201e6a0649c77f3fc12d9bbd1fbc626f7570c37e2eb1287"
+  },
+  "wrong_source": "next admitted window in fixed article order; same original recording",
+  "score": "raw T116 replica logits dotted with (plural target - singular target); every reference is plural",
+  "samples": [
+    {
+      "example": 4,
+      "clip": "noticias-en-lengua-de-senas-argentina-resumen-semanal-28032021_3",
+      "source_seconds": [
+        34,
+        39
+      ],
+      "changed_factors": 3,
+      "plural_factors": 2,
+      "singular_factors": 1,
+      "dataset_detected_people": 2,
+      "inferred_signer": "signer_0",
+      "changed_with_determiners_removed": 2,
+      "differential_factors": [
+        [
+          "una",
+          -1
+        ],
+        [
+          "personas",
+          1
+        ],
+        [
+          "personas sordas",
+          1
+        ]
+      ],
+      "pose_sha256": "4f6b5247d641568071c77571541f9be719283d2fa9daa5ce9a8b92ab0632e7fc",
+      "pose_bytes": 2611925,
+      "read_frames": 299,
+      "fps": 29.969999313354492,
+      "window_frames": [
+        72,
+        222
+      ],
+      "duration_residual_seconds": 0.02664353855246482,
+      "observed_hand_frame_fraction": 1.0,
+      "admission": "valid_pose",
+      "controls": {
+        "original": -2.0684828758239746,
+        "static": -1.8887927532196045,
+        "reverse": -1.9844985008239746,
+        "shuffle": -2.4886550903320312,
+        "blank": -0.10823305696249008,
+        "mask_only": -0.10823305696249008,
+        "wrong_video": -2.5588550567626953
+      },
+      "bare_controls": {
+        "original": -3.5529890060424805,
+        "static": -3.310028314590454,
+        "reverse": -3.456669330596924,
+        "shuffle": -4.1324543952941895,
+        "blank": -0.17508117854595184,
+        "mask_only": -0.17508117854595184,
+        "wrong_video": -4.059061050415039
+      },
+      "alignment_sensitivity": {
+        "left_250ms": {
+          "frames": [
+            65,
+            215
+          ],
+          "margin": -2.0611703395843506,
+          "bare_margin": -3.5418190956115723
+        },
+        "right_250ms": {
+          "frames": [
+            79,
+            229
+          ],
+          "margin": -2.0838608741760254,
+          "bare_margin": -3.577312469482422
+        },
+        "expand_250ms": {
+          "frames": [
+            65,
+            229
+          ],
+          "margin": -2.0857372283935547,
+          "bare_margin": -3.5788841247558594
+        },
+        "trim_250ms": {
+          "frames": [
+            79,
+            215
+          ],
+          "margin": -2.0756101608276367,
+          "bare_margin": -3.560880661010742
+        },
+        "whole_catalog_clip": {
+          "frames": [
+            0,
+            299
+          ],
+          "margin": -2.0828921794891357,
+          "bare_margin": -3.581315517425537
+        }
+      }
+    },
+    {
+      "example": 5,
+      "clip": "noticias-en-lengua-de-senas-argentina-resumen-semanal-28032021_5",
+      "source_seconds": [
+        44,
+        48
+      ],
+      "changed_factors": 3,
+      "plural_factors": 2,
+      "singular_factors": 1,
+      "dataset_detected_people": 3,
+      "inferred_signer": "signer_1",
+      "changed_with_determiners_removed": 2,
+      "differential_factors": [
+        [
+          "una",
+          -1
+        ],
+        [
+          "personas",
+          1
+        ],
+        [
+          "personas sordas",
+          1
+        ]
+      ],
+      "pose_sha256": "9aed27b5985501eb825b347f098134445a5907a0c3efbfff021c37da89e940e8",
+      "pose_bytes": 3550229,
+      "read_frames": 407,
+      "fps": 29.969999313354492,
+      "window_frames": [
+        75,
+        195
+      ],
+      "duration_residual_seconds": 0.0002472247185707488,
+      "observed_hand_frame_fraction": 1.0,
+      "admission": "valid_pose",
+      "controls": {
+        "original": -2.5588550567626953,
+        "static": -1.6821027994155884,
+        "reverse": -2.638829231262207,
+        "shuffle": -2.433842658996582,
+        "blank": -0.10823305696249008,
+        "mask_only": -0.10823305696249008,
+        "wrong_video": -2.6598339080810547
+      },
+      "bare_controls": {
+        "original": -4.059061050415039,
+        "static": -2.8542704582214355,
+        "reverse": -4.16161584854126,
+        "shuffle": -3.602097749710083,
+        "blank": -0.17508117854595184,
+        "mask_only": -0.17508117854595184,
+        "wrong_video": -4.164314270019531
+      },
+      "alignment_sensitivity": {
+        "left_250ms": {
+          "frames": [
+            68,
+            188
+          ],
+          "margin": -2.6264734268188477,
+          "bare_margin": -4.113559722900391
+        },
+        "right_250ms": {
+          "frames": [
+            82,
+            202
+          ],
+          "margin": -2.5228614807128906,
+          "bare_margin": -4.0650529861450195
+        },
+        "expand_250ms": {
+          "frames": [
+            68,
+            202
+          ],
+          "margin": -2.577655792236328,
+          "bare_margin": -4.049239158630371
+        },
+        "trim_250ms": {
+          "frames": [
+            82,
+            188
+          ],
+          "margin": -2.518533706665039,
+          "bare_margin": -4.075009822845459
+        },
+        "whole_catalog_clip": {
+          "frames": [
+            0,
+            407
+          ],
+          "margin": -2.591562271118164,
+          "bare_margin": -4.006359100341797
+        }
+      }
+    },
+    {
+      "example": 10,
+      "clip": "noticias-en-lengua-de-senas-argentina-resumen-semanal-28032021_125",
+      "source_seconds": [
+        704,
+        707
+      ],
+      "changed_factors": 2,
+      "plural_factors": 2,
+      "singular_factors": 2,
+      "dataset_detected_people": 0,
+      "inferred_signer": "",
+      "changed_with_determiners_removed": 0,
+      "differential_factors": [
+        [
+          "la",
+          -1
+        ],
+        [
+          "las",
+          1
+        ]
+      ],
+      "pose_sha256": "b4e71a7e23f21a9ab5b962da38d7d28b6cf6724b405f464d7fed0574446a40f0",
+      "pose_bytes": 1360853,
+      "read_frames": 155,
+      "fps": 29.969999313354492,
+      "window_frames": [
+        32,
+        122
+      ],
+      "duration_residual_seconds": 0.021838623664345747,
+      "observed_hand_frame_fraction": 1.0,
+      "admission": "valid_pose",
+      "controls": {
+        "original": -0.6675106287002563,
+        "static": -0.06970733404159546,
+        "reverse": -0.48586273193359375,
+        "shuffle": -1.1781573295593262,
+        "blank": -0.010482043027877808,
+        "mask_only": -0.010482043027877808,
+        "wrong_video": -1.7047245502471924
+      },
+      "bare_controls": {
+        "original": 0.0,
+        "static": 0.0,
+        "reverse": 0.0,
+        "shuffle": 0.0,
+        "blank": 0.0,
+        "mask_only": 0.0,
+        "wrong_video": 0.0
+      },
+      "alignment_sensitivity": {
+        "left_250ms": {
+          "frames": [
+            25,
+            115
+          ],
+          "margin": -0.5129543542861938,
+          "bare_margin": 0.0
+        },
+        "right_250ms": {
+          "frames": [
+            39,
+            129
+          ],
+          "margin": -0.7488380074501038,
+          "bare_margin": 0.0
+        },
+        "expand_250ms": {
+          "frames": [
+            25,
+            129
+          ],
+          "margin": -0.6196679472923279,
+          "bare_margin": 0.0
+        },
+        "trim_250ms": {
+          "frames": [
+            39,
+            115
+          ],
+          "margin": -0.7347146272659302,
+          "bare_margin": 0.0
+        },
+        "whole_catalog_clip": {
+          "frames": [
+            0,
+            155
+          ],
+          "margin": -0.4491400122642517,
+          "bare_margin": 0.0
+        }
+      }
+    },
+    {
+      "example": 16,
+      "clip": "noticias-en-lengua-de-senas-argentina-resumen-semanal-28032021_159",
+      "source_seconds": [
+        911,
+        912
+      ],
+      "changed_factors": 2,
+      "plural_factors": 1,
+      "singular_factors": 1,
+      "dataset_detected_people": 2,
+      "inferred_signer": "signer_0",
+      "changed_with_determiners_removed": 0,
+      "differential_factors": [
+        [
+          "la",
+          -1
+        ],
+        [
+          "las",
+          1
+        ]
+      ],
+      "pose_sha256": "a2f6b8576df9fdc493e0b83e517bbc95dbac4e8b1c3ac32cd940a95be02c713e",
+      "pose_bytes": 3298277,
+      "read_frames": 378,
+      "fps": 29.969999313354492,
+      "window_frames": [
+        191,
+        221
+      ],
+      "duration_residual_seconds": 0.0026129015813669554,
+      "observed_hand_frame_fraction": 1.0,
+      "admission": "valid_pose",
+      "controls": {
+        "original": -1.7047245502471924,
+        "static": -1.1353970766067505,
+        "reverse": -1.563855528831482,
+        "shuffle": -1.6612651348114014,
+        "blank": -0.010482043027877808,
+        "mask_only": -0.010482043027877808,
+        "wrong_video": 0.5790191888809204
+      },
+      "bare_controls": {
+        "original": 0.0,
+        "static": 0.0,
+        "reverse": 0.0,
+        "shuffle": 0.0,
+        "blank": 0.0,
+        "mask_only": 0.0,
+        "wrong_video": 0.0
+      },
+      "alignment_sensitivity": {
+        "left_250ms": {
+          "frames": [
+            184,
+            214
+          ],
+          "margin": -1.7994818687438965,
+          "bare_margin": 0.0
+        },
+        "right_250ms": {
+          "frames": [
+            198,
+            228
+          ],
+          "margin": -1.5366837978363037,
+          "bare_margin": 0.0
+        },
+        "expand_250ms": {
+          "frames": [
+            184,
+            228
+          ],
+          "margin": -1.7490538358688354,
+          "bare_margin": 0.0
+        },
+        "trim_250ms": {
+          "frames": [
+            198,
+            214
+          ],
+          "margin": -1.5289878845214844,
+          "bare_margin": 0.0
+        },
+        "whole_catalog_clip": {
+          "frames": [
+            0,
+            378
+          ],
+          "margin": -1.2029268741607666,
+          "bare_margin": 0.0
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "original": {
+      "n": 4,
+      "plural": 0,
+      "ties": 0,
+      "singular": 4
+    },
+    "static": {
+      "n": 4,
+      "plural": 0,
+      "ties": 0,
+      "singular": 4
+    },
+    "reverse": {
+      "n": 4,
+      "plural": 0,
+      "ties": 0,
+      "singular": 4
+    },
+    "shuffle": {
+      "n": 4,
+      "plural": 0,
+      "ties": 0,
+      "singular": 4
+    },
+    "blank": {
+      "n": 4,
+      "plural": 0,
+      "ties": 0,
+      "singular": 4
+    },
+    "mask_only": {
+      "n": 4,
+      "plural": 0,
+      "ties": 0,
+      "singular": 4
+    },
+    "wrong_video": {
+      "n": 4,
+      "plural": 1,
+      "ties": 0,
+      "singular": 3
+    }
+  },
+  "lexical_test_opened": false,
+  "download_and_setup_seconds": 11.859642269999767,
+  "inference_and_subsequence_preparation_seconds": 0.07138396900018051,
+  "peak_rss_kib": 75768
+}

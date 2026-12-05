@@ -1,0 +1,11 @@
+{
+  "fit_before_pose_filter": {
+    "matched_exact_ids": [],
+    "clip_count_same_recording": 0
+  },
+  "historical_before_pose_filter": {
+    "matched_exact_ids": [],
+    "clip_count_same_recording": 16
+  },
+  "selection_sha256": "fd33aafe260331681900949607cf13729a11576d2c595a8239ad980f3dfd6b7f"
+}

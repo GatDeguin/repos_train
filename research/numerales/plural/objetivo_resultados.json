@@ -1,0 +1,41 @@
+{
+  "tarea": "sensibilidad de una representación del español; sin aprendizaje ni video",
+  "alphabet_size": 259,
+  "checkpoints_fit": 0,
+  "images_opened": 0,
+  "source_annotation_lexical_pairs": 7,
+  "lexical_test_opened_for_visual_evaluation": false,
+  "tables": {
+    "siete_sustantivos_del_anexo_sin_articulos": {
+      "total": 7,
+      "distinguidos_T116": 1,
+      "distinguidos_bytes_ordenados": 7
+    },
+    "cuatro_ocurrencias_atestiguadas_sin_determinantes": {
+      "total": 4,
+      "distinguidos_T116": 2,
+      "distinguidos_bytes_ordenados": 4
+    },
+    "pares_numeros_en_letras_1_a_10": {
+      "total": 45,
+      "distinguidos_T116": 0,
+      "distinguidos_bytes_ordenados": 45
+    },
+    "pares_numeros_en_digitos_1_a_10": {
+      "total": 45,
+      "distinguidos_T116": 0,
+      "distinguidos_bytes_ordenados": 45
+    },
+    "formas_y_construcciones_de_control": {
+      "total": 10,
+      "distinguidos_T116": 2,
+      "distinguidos_bytes_ordenados": 10
+    }
+  },
+  "text_normalization_invariance_checks": 177,
+  "unique_strings_roundtripped": 59,
+  "malformed_sequences_rejected": 4,
+  "numero_palabra_y_digito_equivalentes_por_el_codec": false,
+  "corpus_target_fingerprint_sha256": "875804ac0e70d25623bf93639522fc66f38ddf4f75e7a5db61f1cd8f4f13f3ba",
+  "private_checkpoint_sha256": "103b30f14157bb1479ff56925a5e8b6128650120ddb4a57001f531bc9766f133"
+}

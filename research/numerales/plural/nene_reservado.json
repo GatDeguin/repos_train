@@ -1,0 +1,25 @@
+{
+  "fuente": "Sueñaletras, CEDETi UC, Argentina",
+  "consulta": "tablas word, letter y language y directorio central del ZIP",
+  "institucion": "https://www.cedeti.cl/tecnologias-inclusivas/software-educativo/suenaletras/",
+  "editorial_database_sha256": "80b255f161c9ac12f85a0732e326a1e90b10a607ff6ff2a946fc7eed81f849f5",
+  "media_contents_opened": false,
+  "frames_read": 0,
+  "use": "reserva posterior a selección; dos realizaciones de un solo sustantivo, sin identidad comparativa de señante",
+  "rows": [
+    {
+      "word_id": 323,
+      "spanish": "nene",
+      "member": "media/languages/ar/letras/n/nene/sign.avi",
+      "declared_media_bytes": 145408,
+      "directory_crc32": "70142eae"
+    },
+    {
+      "word_id": 324,
+      "spanish": "nenes",
+      "member": "media/languages/ar/letras/n/nenes/sign.avi",
+      "declared_media_bytes": 272384,
+      "directory_crc32": "92660ea3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "key": "60ba452cf6667743c3d0771b40ef48f9b3e9cf201d7cdcbfeeb724b3e5e129fb.npz",
+    "bytes": 12976709,
+    "sha256": "7cc3f645453d4ed5642c82577f64d9719f450fd3d4fa332c47145a7f9a8fb778",
+    "native_limit": 12000000,
+    "shape": [
+      1492,
+      1,
+      543,
+      3
+    ],
+    "fps": 29.969999313354492,
+    "participated_in_fit": false
+  }
+]

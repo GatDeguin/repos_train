@@ -1,0 +1,1397 @@
+{
+  "fit_pairs": 37,
+  "admitted_dev_pairs": 12,
+  "models": {
+    "motion": {
+      "parameters": {
+        "weight_sha256": "26adfc8884fc42f70bc7d755711f2b65ceafbe7b820ec751ef7d85ec221a9014",
+        "dimensions": 48
+      },
+      "original": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 4,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.927001953125,
+        "clips": 24,
+        "top1": 8,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.3333333333333333,
+        "macro_f1": 0.32867132867132864,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 3,
+            "predicted": 10
+          },
+          "1": {
+            "n": 12,
+            "correct": 5,
+            "predicted": 14
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            0,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            1,
+            3
+          ],
+          "9fae07cf1bd7": [
+            2,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            0,
+            1
+          ]
+        }
+      },
+      "static": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 0,
+        "pair_ties": 12,
+        "binomial_p_one_sided_descriptive": null,
+        "clips": 24,
+        "top1": 12,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5,
+        "macro_f1": 0.3333333333333333,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 12,
+            "predicted": 24
+          },
+          "1": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            2,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            2,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "shuffle": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 7,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.38720703125,
+        "clips": 24,
+        "top1": 12,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5,
+        "macro_f1": 0.39495798319327735,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 11,
+            "predicted": 22
+          },
+          "1": {
+            "n": 12,
+            "correct": 1,
+            "predicted": 2
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            2,
+            2
+          ],
+          "25a46e575629": [
+            3,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            1,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "reverse": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 4,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.927001953125,
+        "clips": 24,
+        "top1": 8,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.3333333333333333,
+        "macro_f1": 0.32867132867132864,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 3,
+            "predicted": 10
+          },
+          "1": {
+            "n": 12,
+            "correct": 5,
+            "predicted": 14
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            0,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            1,
+            3
+          ],
+          "9fae07cf1bd7": [
+            2,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            0,
+            1
+          ]
+        }
+      },
+      "blank": {
+        "pairs": 12,
+        "pairs_scored": 0,
+        "plural_above_singular": 0,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": null,
+        "clips": 24,
+        "top1": 0,
+        "coverage": 0.0,
+        "abstentions": 24,
+        "conditional_accuracy": null,
+        "macro_f1": 0.0,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          },
+          "1": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          }
+        },
+        "by_recording_hash": {}
+      },
+      "mask_only": {
+        "pairs": 12,
+        "pairs_scored": 0,
+        "plural_above_singular": 0,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": null,
+        "clips": 24,
+        "top1": 0,
+        "coverage": 0.0,
+        "abstentions": 24,
+        "conditional_accuracy": null,
+        "macro_f1": 0.0,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          },
+          "1": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          }
+        },
+        "by_recording_hash": {}
+      }
+    },
+    "posture": {
+      "parameters": {
+        "weight_sha256": "5274aea13acfb565106abbde7e0a20d4e4d1e3d2817f2248e90863c6e99a1f35",
+        "dimensions": 72
+      },
+      "original": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 8,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.19384765625,
+        "clips": 24,
+        "top1": 17,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.7083333333333334,
+        "macro_f1": 0.7037037037037037,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 10,
+            "predicted": 15
+          },
+          "1": {
+            "n": 12,
+            "correct": 7,
+            "predicted": 9
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            2,
+            2
+          ],
+          "25a46e575629": [
+            3,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            5,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            2,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "static": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 8,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.19384765625,
+        "clips": 24,
+        "top1": 16,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.6666666666666666,
+        "macro_f1": 0.6571428571428571,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 6,
+            "predicted": 8
+          },
+          "1": {
+            "n": 12,
+            "correct": 10,
+            "predicted": 16
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            6,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            1,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "shuffle": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 8,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.19384765625,
+        "clips": 24,
+        "top1": 17,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.7083333333333334,
+        "macro_f1": 0.7037037037037037,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 10,
+            "predicted": 15
+          },
+          "1": {
+            "n": 12,
+            "correct": 7,
+            "predicted": 9
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            2,
+            2
+          ],
+          "25a46e575629": [
+            3,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            5,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            2,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "reverse": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 8,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.19384765625,
+        "clips": 24,
+        "top1": 17,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.7083333333333334,
+        "macro_f1": 0.7037037037037037,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 10,
+            "predicted": 15
+          },
+          "1": {
+            "n": 12,
+            "correct": 7,
+            "predicted": 9
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            2,
+            2
+          ],
+          "25a46e575629": [
+            3,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            5,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            2,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "blank": {
+        "pairs": 12,
+        "pairs_scored": 0,
+        "plural_above_singular": 0,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": null,
+        "clips": 24,
+        "top1": 0,
+        "coverage": 0.0,
+        "abstentions": 24,
+        "conditional_accuracy": null,
+        "macro_f1": 0.0,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          },
+          "1": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          }
+        },
+        "by_recording_hash": {}
+      },
+      "mask_only": {
+        "pairs": 12,
+        "pairs_scored": 0,
+        "plural_above_singular": 0,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": null,
+        "clips": 24,
+        "top1": 0,
+        "coverage": 0.0,
+        "abstentions": 24,
+        "conditional_accuracy": null,
+        "macro_f1": 0.0,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          },
+          "1": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          }
+        },
+        "by_recording_hash": {}
+      }
+    },
+    "duration_visibility": {
+      "parameters": {
+        "weight_sha256": "feacc0e6aaadb7677c7f026e6a18dd95bf3ac103c62d4438b1c50a721f324fa6",
+        "dimensions": 4
+      },
+      "original": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 4,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.927001953125,
+        "clips": 24,
+        "top1": 11,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.4583333333333333,
+        "macro_f1": 0.45739130434782604,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 6,
+            "predicted": 13
+          },
+          "1": {
+            "n": 12,
+            "correct": 5,
+            "predicted": 11
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            4,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            1,
+            1
+          ],
+          "d241ad24b3fc": [
+            0,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            0,
+            1
+          ]
+        }
+      },
+      "static": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 4,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.927001953125,
+        "clips": 24,
+        "top1": 12,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5,
+        "macro_f1": 0.4375,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 2,
+            "predicted": 4
+          },
+          "1": {
+            "n": 12,
+            "correct": 10,
+            "predicted": 20
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            1,
+            3
+          ],
+          "9fae07cf1bd7": [
+            5,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            1,
+            1
+          ],
+          "d241ad24b3fc": [
+            0,
+            2
+          ],
+          "b527deeb6e8f": [
+            1,
+            1
+          ],
+          "4a453f9faa4c": [
+            0,
+            1
+          ]
+        }
+      },
+      "shuffle": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 4,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.927001953125,
+        "clips": 24,
+        "top1": 11,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.4583333333333333,
+        "macro_f1": 0.45739130434782604,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 6,
+            "predicted": 13
+          },
+          "1": {
+            "n": 12,
+            "correct": 5,
+            "predicted": 11
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            4,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            1,
+            1
+          ],
+          "d241ad24b3fc": [
+            0,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            0,
+            1
+          ]
+        }
+      },
+      "reverse": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 4,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.927001953125,
+        "clips": 24,
+        "top1": 11,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.4583333333333333,
+        "macro_f1": 0.45739130434782604,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 6,
+            "predicted": 13
+          },
+          "1": {
+            "n": 12,
+            "correct": 5,
+            "predicted": 11
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            4,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            1,
+            1
+          ],
+          "d241ad24b3fc": [
+            0,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            0,
+            1
+          ]
+        }
+      },
+      "blank": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 4,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.927001953125,
+        "clips": 24,
+        "top1": 12,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5,
+        "macro_f1": 0.3333333333333333,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 12,
+            "predicted": 24
+          },
+          "1": {
+            "n": 12,
+            "correct": 0,
+            "predicted": 0
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            2,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            2,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "mask_only": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 4,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.927001953125,
+        "clips": 24,
+        "top1": 11,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.4583333333333333,
+        "macro_f1": 0.45739130434782604,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 6,
+            "predicted": 13
+          },
+          "1": {
+            "n": 12,
+            "correct": 5,
+            "predicted": 11
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            4,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            1,
+            1
+          ],
+          "d241ad24b3fc": [
+            0,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "T116_oracle_noun": {
+      "original": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 6,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.61279296875,
+        "clips": 24,
+        "top1": 13,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5416666666666666,
+        "macro_f1": 0.4666666666666667,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 11,
+            "predicted": 21
+          },
+          "1": {
+            "n": 12,
+            "correct": 2,
+            "predicted": 3
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            2,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            4,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            1,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "static": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 6,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.61279296875,
+        "clips": 24,
+        "top1": 12,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5,
+        "macro_f1": 0.39495798319327735,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 11,
+            "predicted": 22
+          },
+          "1": {
+            "n": 12,
+            "correct": 1,
+            "predicted": 2
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            2,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            2,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            2,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "shuffle": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 5,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.80615234375,
+        "clips": 24,
+        "top1": 12,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5,
+        "macro_f1": 0.4375,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 10,
+            "predicted": 20
+          },
+          "1": {
+            "n": 12,
+            "correct": 2,
+            "predicted": 4
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            4,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            1,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "reverse": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 4,
+        "pair_ties": 0,
+        "binomial_p_one_sided_descriptive": 0.927001953125,
+        "clips": 24,
+        "top1": 12,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5,
+        "macro_f1": 0.4375,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 10,
+            "predicted": 20
+          },
+          "1": {
+            "n": 12,
+            "correct": 2,
+            "predicted": 4
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            2,
+            3
+          ],
+          "9fae07cf1bd7": [
+            4,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            0,
+            1
+          ],
+          "d241ad24b3fc": [
+            1,
+            2
+          ],
+          "b527deeb6e8f": [
+            0,
+            1
+          ],
+          "4a453f9faa4c": [
+            1,
+            1
+          ]
+        }
+      },
+      "blank": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 0,
+        "pair_ties": 12,
+        "binomial_p_one_sided_descriptive": null,
+        "clips": 24,
+        "top1": 12,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5,
+        "macro_f1": 0.4375,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 2,
+            "predicted": 4
+          },
+          "1": {
+            "n": 12,
+            "correct": 10,
+            "predicted": 20
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            1,
+            3
+          ],
+          "9fae07cf1bd7": [
+            5,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            1,
+            1
+          ],
+          "d241ad24b3fc": [
+            0,
+            2
+          ],
+          "b527deeb6e8f": [
+            1,
+            1
+          ],
+          "4a453f9faa4c": [
+            0,
+            1
+          ]
+        }
+      },
+      "mask_only": {
+        "pairs": 12,
+        "pairs_scored": 12,
+        "plural_above_singular": 0,
+        "pair_ties": 12,
+        "binomial_p_one_sided_descriptive": null,
+        "clips": 24,
+        "top1": 12,
+        "coverage": 1.0,
+        "abstentions": 0,
+        "conditional_accuracy": 0.5,
+        "macro_f1": 0.4375,
+        "by_label": {
+          "0": {
+            "n": 12,
+            "correct": 2,
+            "predicted": 4
+          },
+          "1": {
+            "n": 12,
+            "correct": 10,
+            "predicted": 20
+          }
+        },
+        "by_recording_hash": {
+          "a362e083fd29": [
+            1,
+            2
+          ],
+          "25a46e575629": [
+            2,
+            5
+          ],
+          "5badfb16c55c": [
+            1,
+            3
+          ],
+          "9fae07cf1bd7": [
+            5,
+            7
+          ],
+          "a8ae6fcf45dc": [
+            1,
+            2
+          ],
+          "65e2910b7250": [
+            1,
+            1
+          ],
+          "d241ad24b3fc": [
+            0,
+            2
+          ],
+          "b527deeb6e8f": [
+            1,
+            1
+          ],
+          "4a453f9faa4c": [
+            0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "admitted_recordings": {
+    "fit": 23,
+    "development": 9
+  },
+  "dev_lemmas": 9,
+  "peak_rss_KiB_linux": 98832,
+  "seconds": 0.7471918269998241
+}
