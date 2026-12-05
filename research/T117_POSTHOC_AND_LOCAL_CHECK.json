@@ -1,0 +1,113 @@
+{
+  "source_run": 47534012591,
+  "comparison": "scratch versus controls; post-hoc, not confirmatory; sign flips by six recordings; no multiple-test adjustment",
+  "contrasts": {
+    "nuisance": {
+      "delta": 10,
+      "group_deltas": [
+        1,
+        2,
+        2,
+        3,
+        -1,
+        3
+      ],
+      "p": 0.046875
+    },
+    "mask": {
+      "delta": 12,
+      "group_deltas": [
+        2,
+        5,
+        4,
+        3,
+        -2,
+        0
+      ],
+      "p": 0.09375
+    },
+    "static": {
+      "delta": 7,
+      "group_deltas": [
+        1,
+        1,
+        1,
+        3,
+        -2,
+        3
+      ],
+      "p": 0.125
+    },
+    "shuffle": {
+      "delta": 9,
+      "group_deltas": [
+        0,
+        2,
+        2,
+        5,
+        -1,
+        1
+      ],
+      "p": 0.09375
+    },
+    "reverse": {
+      "delta": 12,
+      "group_deltas": [
+        1,
+        2,
+        4,
+        4,
+        0,
+        1
+      ],
+      "p": 0.03125
+    },
+    "wrong": {
+      "delta": 14,
+      "group_deltas": [
+        1,
+        3,
+        3,
+        4,
+        0,
+        3
+      ],
+      "p": 0.03125
+    },
+    "temporal": {
+      "delta": 8,
+      "group_deltas": [
+        0,
+        6,
+        1,
+        1,
+        -2,
+        2
+      ],
+      "p": 0.1875
+    },
+    "T108": {
+      "delta": 14,
+      "group_deltas": [
+        2,
+        4,
+        2,
+        4,
+        -2,
+        4
+      ],
+      "p": 0.0625
+    }
+  },
+  "local_core_fixture": {
+    "seed": 117,
+    "synthetic": true,
+    "parameters_checked": 56,
+    "max_gradient_error": 4.420388499681849e-10,
+    "mask_only_exact_bias": true,
+    "blank_exact_bias": true,
+    "mask_interaction_remaining_norm": 0.050377346472086464,
+    "method": "Independent local recreation of T117 forward and analytic backward; central difference step 1e-5; random normal a=(2,7,3,6), w=(2,7,2), P=(6,3)*.1, C=(18,2)*.1, B=[.13,-.22], g=(2,2), in this order from NumPy default_rng(117); changed masks zeroed while geometry fixed.",
+    "limitation": "Counterfactual cancellation removes direct mask-only response but does not prove invariance to masks in the presence of geometry; fixture is not language evidence."
+  }
+}
