@@ -1,0 +1,596 @@
+[
+  {
+    "id": "sign_561",
+    "label": "encontrar",
+    "A": "media/languages/ar/letras/e/encontrar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/verbos_cotidianos/encontrar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "a020a4396e367d5ae98f054247d51961f15fe24c",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_119",
+    "label": "queso",
+    "A": "media/languages/ar/letras/q/queso/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/queso.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "25c0ee9f2e079b564e3f7f862aa4f3bc5e1a422c",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_440",
+    "label": "medias",
+    "A": "media/languages/ar/letras/m/medias/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/ropa/medias.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "8884c1976c6f4b7d8ede0d9b2ef57cb146126eb2",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_171",
+    "label": "gris",
+    "A": "media/languages/ar/letras/g/gris/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/colores/gris.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "36e81132c1a2f09be36d68ca2693f99bdfb3d79e",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_255",
+    "label": "mujer",
+    "A": "media/languages/ar/letras/m/mujer/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/familia/mujer.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "a01cf5f76cec4761e44b0f22c2a544e75f3b2b2c",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_548",
+    "label": "aceptar",
+    "A": "media/languages/ar/letras/a/aceptar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/verbos_cotidianos/aceptar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "e1f181690f2908cdf16e05a69113e6f806d912a3",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_087",
+    "label": "leche",
+    "A": "media/languages/ar/letras/l/leche/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/leche.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "321d0c231d47058324af684a072ad848d1d2f133",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_538",
+    "label": "semana",
+    "A": "media/languages/ar/letras/s/semana/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/tiempo/semana.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "ca9a84f0758abe18a2edb1b8fe3bf827b0a553e4",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_551",
+    "label": "aprender",
+    "A": "media/languages/ar/letras/a/aprender/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/primeras_frases/aprender.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "e48ac4a5f7b054a1ea7ae61647fc1854139dee6e",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_549",
+    "label": "apagar",
+    "A": "media/languages/ar/letras/a/apagar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/verbos_cotidianos/apagar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "533afce239705e30f2f2c05d64052d65f14954f3",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_107",
+    "label": "papa",
+    "A": "media/languages/ar/letras/p/papa/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/papa.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "e331135ecf9bd2aaa8747673e5e9390f0c0aa9fc",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_558",
+    "label": "correr",
+    "A": "media/languages/ar/letras/c/correr/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/verbos_cotidianos/correr.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "db3abffcfa950f757a25f6cf80762fbec28bafdf",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_515",
+    "label": "martes",
+    "A": "media/languages/ar/letras/m/martes/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/tiempo/martes.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "5977a8dc6bf4081502a87950c4055d1dfd72fb32",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_150",
+    "label": "trampa",
+    "A": "media/languages/ar/letras/t/trampa/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/avanzado/trampa.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "48228abb12f50326d077948e169af06d469b2492",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_048",
+    "label": "carne",
+    "A": "media/languages/ar/letras/c/carne/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/carne.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "ab5f3fe89451736d7cec578e174127faeb0e0236",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_178",
+    "label": "violeta",
+    "A": "media/languages/ar/letras/v/violeta/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/colores/violeta.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "2753d8560f243be7040398d9a03a0098cba0e090",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_175",
+    "label": "rojo",
+    "A": "media/languages/ar/letras/r/rojo/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/colores/rojo.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "02a0048cd9b89a91919b9fae2b0e241b3b692a4b",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_246",
+    "label": "familia",
+    "A": "media/languages/ar/letras/f/familia/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/familia/familia.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "101e18cfb2cc25c42b0e88334852d3ebfed9e690",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_050",
+    "label": "cebolla",
+    "A": "media/languages/ar/letras/c/cebolla/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/cebolla.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "b83e40e68c92d85b5c71612c35e85fef302e6818",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_032",
+    "label": "agua",
+    "A": "media/languages/ar/letras/a/agua/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/agua.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "3575bf7ca00138cd0b5bde1feae94702ae1008dc",
+    "split": "alignment"
+  },
+  {
+    "id": "sign_508",
+    "label": "jueves",
+    "A": "media/languages/ar/letras/j/jueves/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/tiempo/jueves.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "c8ae5c815c9c5b689201b85f6348d8ee1d42cb90",
+    "split": "development"
+  },
+  {
+    "id": "sign_550",
+    "label": "aparecer",
+    "A": "media/languages/ar/letras/a/aparecer/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/verbos_cotidianos/aparecer.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "77fedcc988fb84bfcb8aa08c336cd93b0b24d729",
+    "split": "development"
+  },
+  {
+    "id": "sign_559",
+    "label": "dar",
+    "A": "media/languages/ar/letras/d/dar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/acciones_tiempo/dar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "dcb9c0f0958ba1009778991fe05508aa58ea075b",
+    "split": "development"
+  },
+  {
+    "id": "sign_034",
+    "label": "amargo",
+    "A": "media/languages/ar/letras/a/amargo/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/amargo.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "9a0ce7fba3a0212868352a8805fc7ba2de38aa60",
+    "split": "development"
+  },
+  {
+    "id": "sign_093",
+    "label": "manzana",
+    "A": "media/languages/ar/letras/m/manzana/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/manzana.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "ca23e4ff5a80ee20f7d50e435b2fdece9f859dae",
+    "split": "development"
+  },
+  {
+    "id": "sign_464",
+    "label": "gracias",
+    "A": "media/languages/ar/letras/g/gracias/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/saludos/gracias.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "ac1bcb2273852a65e79d1697ae27f45e0aad4c5f",
+    "split": "development"
+  },
+  {
+    "id": "sign_547",
+    "label": "barco",
+    "A": "media/languages/ar/letras/b/barco/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/transporte/barco.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "cdeecdbaa41a79bd2b1cff496894cdb819d9c068",
+    "split": "development"
+  },
+  {
+    "id": "sign_133",
+    "label": "tomate",
+    "A": "media/languages/ar/letras/t/tomate/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/tomate.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "17c61ea91ca6768c821aa0822aa95c7fd056c74c",
+    "split": "development"
+  },
+  {
+    "id": "sign_251",
+    "label": "hombre",
+    "A": "media/languages/ar/letras/h/hombre/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/familia/hombre.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "f4a7d5d813a807545a1c8166b38d9c7ffbc92eec",
+    "split": "development"
+  },
+  {
+    "id": "sign_294",
+    "label": "foto",
+    "A": "media/languages/ar/letras/f/foto/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/medios_comunicacion/foto.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "93d2da1458eebd9882669faa14e3b5df1cdb81be",
+    "split": "development"
+  },
+  {
+    "id": "sign_557",
+    "label": "copiar",
+    "A": "media/languages/ar/letras/c/copiar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/verbos_cotidianos/copiar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "1261df8d1d993951513236fe5c71141d3ca578cb",
+    "split": "development"
+  },
+  {
+    "id": "sign_104",
+    "label": "pan",
+    "A": "media/languages/ar/letras/p/pan/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/pan.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "6fbc5243c749a37b64700a18a848d6a86998a7ec",
+    "split": "development"
+  },
+  {
+    "id": "sign_166",
+    "label": "amarillo",
+    "A": "media/languages/ar/letras/a/amarillo/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/colores/amarillo.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "b61cd3e34f76e292cfe77ed7e45d8560f9c66359",
+    "split": "development"
+  },
+  {
+    "id": "sign_285",
+    "label": "lejos",
+    "A": "media/languages/ar/letras/l/lejos/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/lugares/lejos.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "92d28a281716946292981a712e1902a248d79a12",
+    "split": "development"
+  },
+  {
+    "id": "sign_147",
+    "label": "moneda",
+    "A": "media/languages/ar/letras/m/moneda/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/avanzado/moneda.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "d61de2b692830260e023c81e1936484b83ba3578",
+    "split": "development"
+  },
+  {
+    "id": "sign_445",
+    "label": "perfume",
+    "A": "media/languages/ar/letras/p/perfume/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/ropa/perfume.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "562ad9b99df5f116d71604c1e818723d2da3e544",
+    "split": "development"
+  },
+  {
+    "id": "sign_511",
+    "label": "lunes",
+    "A": "media/languages/ar/letras/l/lunes/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/tiempo/lunes.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "03f79e916505d5ee0d1730435ecdeb3218138343",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_249",
+    "label": "hijo",
+    "A": "media/languages/ar/letras/h/hijo/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/familia/hijo.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "072d938c50012d1c0d80973e4a948e92201a8a6f",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_455",
+    "label": "vestido",
+    "A": "media/languages/ar/letras/v/vestido/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/ropa/vestido.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "9eb3970746e69adf727b5aaa215c7ddfa47aedc0",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_545",
+    "label": "viernes",
+    "A": "media/languages/ar/letras/v/viernes/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/tiempo/viernes.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "68fd47276e03770c27e0f232f1679f02f3f89b82",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_546",
+    "label": "aterrizar",
+    "A": "media/languages/ar/letras/a/aterrizar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/transporte/aterrizar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "30cc644d3750e200b828e2b423a498e89a9ad88b",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_553",
+    "label": "ayudar",
+    "A": "media/languages/ar/letras/a/ayudar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/acciones_tiempo/ayudar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "35e34b60ce6ff98c729d128f371b540cef87fdd7",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_196",
+    "label": "paciencia",
+    "A": "media/languages/ar/letras/p/paciencia/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/emociones/paciencia.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "b56b82b0f2a2c491988b47bb3996d73fd28291a3",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_554",
+    "label": "bailar",
+    "A": "media/languages/ar/letras/b/bailar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/verbos_cotidianos/bailar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "4cf06178d88b3737ec8322f2a0d960ac6809faa7",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_465",
+    "label": "hola",
+    "A": "media/languages/ar/letras/h/hola/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/saludos/hola.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "23e9bf09cbf395a97fd24ece67d43095801ce3c3",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_222",
+    "label": "libro",
+    "A": "media/languages/ar/letras/l/libro/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/escuela/libro.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "f17a68c00dc4f37c75b6c5e69e78440b71ac7815",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_173",
+    "label": "naranja",
+    "A": "media/languages/ar/letras/n/naranja/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/colores/naranja.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "46b7c3bd3c6bac3e0c777bbe6b4e632631a4b142",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_042",
+    "label": "banana",
+    "A": "media/languages/ar/letras/b/banana/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/banana.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "2bdfd892279a94cf105093dfd95fc4547c2c1c80",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_115",
+    "label": "pollo",
+    "A": "media/languages/ar/letras/p/pollo/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/pollo.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "1466dc1b9a7c014fcaef94046784b265c9bd9375",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_527",
+    "label": "noche",
+    "A": "media/languages/ar/letras/n/noche/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/tiempo/noche.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "2ec3765833dffa657e45e53aa9c9b2d08630157c",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_563",
+    "label": "nacer",
+    "A": "media/languages/ar/letras/n/nacer/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/verbos_cotidianos/nacer.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "c41f020c5b2d349586d99f4d222a212e6a7f0cf3",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_174",
+    "label": "negro",
+    "A": "media/languages/ar/letras/n/negro/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/colores/negro.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "759a150b0260f58fc1dd504287ed9a028b23e5b8",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_268",
+    "label": "ninguno",
+    "A": "media/languages/ar/letras/n/ninguno/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/frases_comunes/ninguno.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "a57b9bd042315d9efc65d22b607b79874b53fc66",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_472",
+    "label": "sordo",
+    "A": "media/languages/ar/letras/s/sordo/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/saludos/sordo.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "e3cc68c8ff573cf00878d2d71669d25b27de7d64",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_167",
+    "label": "azul",
+    "A": "media/languages/ar/letras/a/azul/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/colores/azul.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "64cfa69c664c45c5c576d9869e9faf291dd56972",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_177",
+    "label": "verde",
+    "A": "media/languages/ar/letras/v/verde/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/colores/verde.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "0d92ab0793f020ba3a329962cfcfb63d34c81626",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_506",
+    "label": "hoy",
+    "A": "media/languages/ar/letras/h/hoy/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/acciones_tiempo/hoy.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "cb3089f65a39ee22782557dc7072741694bdcb30",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_195",
+    "label": "hambre",
+    "A": "media/languages/ar/letras/h/hambre/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/acciones_tiempo/hambre.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "2b587f365a4c1efd817ba7b49a9ca3724e480c59",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_552",
+    "label": "atrapar",
+    "A": "media/languages/ar/letras/a/atrapar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/verbos_cotidianos/atrapar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "a15a8eb9e9663145b54866816ec0dee9c15e4fc1",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_124",
+    "label": "sal",
+    "A": "media/languages/ar/letras/s/sal/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/sal.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "bd7584774ba04ed7a6228fb2bdc5d6a2ead62f19",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_205",
+    "label": "cuaderno",
+    "A": "media/languages/ar/letras/c/cuaderno/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/escuela/cuaderno.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "e09700d6955fc65ae7d8126db3104ef9cbf56015",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_063",
+    "label": "comer",
+    "A": "media/languages/ar/letras/c/comer/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/comer.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "102d50a859a5711eb21a1c0f05ba167c3874e5a0",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_168",
+    "label": "blanco",
+    "A": "media/languages/ar/letras/b/blanco/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/colores/blanco.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "94822c310982c52c8d26c8ef9ab6839794838919",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_484",
+    "label": "ayer",
+    "A": "media/languages/ar/letras/a/ayer/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/acciones_tiempo/ayer.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "7954a2d5ea8af4d4e27331bd07ff7e350803b703",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_556",
+    "label": "comprar",
+    "A": "media/languages/ar/letras/c/comprar/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/acciones_tiempo/comprar.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "24255ea19ca2a09cde26addf72da8f8e5bdab1d5",
+    "split": "reserved"
+  },
+  {
+    "id": "sign_495",
+    "label": "domingo",
+    "A": "media/languages/ar/letras/d/domingo/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/tiempo/domingo.mp4",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+    "oid": "e1a0007c28a610cf13e337e453f890ef85c63121",
+    "split": "reserved"
+  }
+]
