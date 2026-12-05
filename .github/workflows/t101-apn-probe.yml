@@ -42,7 +42,7 @@ jobs:
           def get(url,path,cap):
               with request(url) as r:
                   typ=r.headers.get_content_type(); size=r.headers.get('Content-Length')
-                  if size and int(size)>cap: raise ValueError('declared size exceeds cap')
+                  if size and int(size)>cap: raise ValueError('declared size '+size+' exceeds cap '+str(cap))
                   if typ in ('text/html','application/xhtml+xml','application/json'): raise ValueError('not media: '+typ)
                   h=hashlib.sha256(); n=0
                   with open(path,'wb') as f:
@@ -86,7 +86,7 @@ jobs:
               with tempfile.TemporaryDirectory() as td:
                   vp=pathlib.Path(td)/'video.mp4';ap=pathlib.Path(td)/'audio.mp3'
                   result['audio_download']=get(audio,ap,12*1024*1024);result['audio_probe']=probe(ap)
-                  result['video_download']=get('https://drive.usercontent.google.com/download?id='+i+'&export=download&confirm=t',vp,96*1024*1024);result['video_probe']=probe(vp)
+                  result['video_download']=get('https://drive.usercontent.google.com/download?id='+i+'&export=download&confirm=t',vp,256*1024*1024);result['video_probe']=probe(vp)
                   if any(s['codec_type']=='audio' for s in result['video_probe']['streams']):
                       result['audio_comparison']=corr(envelope(vp),envelope(ap))
                   else: result['audio_comparison']='no audio stream in video'
