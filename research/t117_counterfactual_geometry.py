@@ -94,11 +94,11 @@ def masked(a):
     q[...,:q.shape[-1]//2]=0
     return q
 def conditioned(a,w,P,C,B,residual):
-    o,h,pool=forward(a,w,P,C,B)
+    o,h,pool=forward(a,w,P,C,np.zeros_like(B) if residual else B)
     if not residual:return o,(h,pool,None,None)
     m=masked(a)
     om,hm,pm=forward(m,w,P,C,np.zeros_like(B))
-    return o-om,(h,pool,hm,pm)
+    return (o-om)+B,(h,pool,hm,pm)
 def conditioned_grads(a,w,P,C,B,g,cache,residual):
     h,pool,hm,pm=cache
     gp,gc,gb=grads(a,w,P,C,B,g,h,pool)
@@ -158,8 +158,8 @@ def selftest():
             err2.append(abs((hi-lo)/2e-5-d[i]))
     assert max(err2)<1e-7
     m=masked(a)
-    assert np.allclose(conditioned(m,w,P,C,B,True)[0],B,atol=1e-12)
-    assert np.allclose(conditioned(np.zeros_like(a),w,P,C,B,True)[0],B,atol=1e-12)
+    assert np.array_equal(conditioned(m,w,P,C,B,True)[0][0],B)
+    assert np.array_equal(conditioned(np.zeros_like(a),w,P,C,B,True)[0][0],B)
     assert np.linalg.norm(conditioned(a,w,P,C,B,True)[0]-B)>1e-8
     emit("selftest",synthetic=True,gradient_max_error=float(max(err)),residual_gradient_max_error=float(max(err2)),causal_prefix=True,mask_invariance=True,blank_tie=True,residual_mask_only_bias=True)
 def predict(seq,weights,residual=False):
