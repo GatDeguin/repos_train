@@ -1,0 +1,29 @@
+name: T113 Direct Factor Learning
+on:
+  push:
+    branches: [t113-cross-recording-factor-learning]
+    paths: ['.github/workflows/t113-factor-learning.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t113-factor-learning
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '113'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t113"
+          "$RUNNER_TEMP/t113/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Expanded train-only factor evaluation
+        run: |
+          "$RUNNER_TEMP/t113/bin/python" -m py_compile research/t113_factor_learning.py
+          "$RUNNER_TEMP/t113/bin/python" research/t113_factor_learning.py
