@@ -1,0 +1,29 @@
+name: T120 LSA64 Visibility
+on:
+  push:
+    branches: [t120-lsa64-visibility]
+    paths: ['.github/workflows/t120-lsa64-visibility.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t120-lsa64-visibility
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '120'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t120"
+          "$RUNNER_TEMP/t120/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: LSA64 TRAIN-only signer-isolated diagnostic
+        run: |
+          "$RUNNER_TEMP/t120/bin/python" -m py_compile research/t120_lsa64_visibility.py
+          "$RUNNER_TEMP/t120/bin/python" research/t120_lsa64_visibility.py
