@@ -1,0 +1,21 @@
+{
+  "fit": {
+    "n_pairs": 48,
+    "recordings": 24,
+    "lemmas": 40,
+    "manifest_sha256": "b3f36acf74f95a52726390b52856cfec548a7db5d1e6f3dc26b2e609f676833a"
+  },
+  "development": {
+    "n_pairs": 16,
+    "recordings": 9,
+    "lemmas": 12,
+    "manifest_sha256": "4772428d4716e15409e7ad178a4066b372bf288e0294bfe73d4904ca64e67f77"
+  },
+  "reserve": {
+    "n_pairs": 9,
+    "recordings": 8,
+    "lemmas": 8,
+    "manifest_sha256": "9491a66ec0065b01df615df223289b3baa928f6a2c36f4e6ce6c0497e46f2b37"
+  },
+  "excluded_historical_recordings": 6
+}
