@@ -1,0 +1,77 @@
+{
+  "source_run": 47569009756,
+  "source_job": 145827268921,
+  "source_commit": "b925fc2a8cea4a2561bd27e20351e33645923031",
+  "method": "Each pair consumes two distinct clips and one compatibility edge; temporal conflicts can only reduce the bound.",
+  "eligible_clips": 287,
+  "groups": [
+    {
+      "group": "03e70fe15b0558e5",
+      "eligible": 2,
+      "edges": 1,
+      "selected_pairs": 1,
+      "pair_upper_bound": 1,
+      "qualifies_at_most": false
+    },
+    {
+      "group": "47d5445758493b4e",
+      "eligible": 2,
+      "edges": 0,
+      "selected_pairs": 0,
+      "pair_upper_bound": 0,
+      "qualifies_at_most": false
+    },
+    {
+      "group": "da2670c7db711fde",
+      "eligible": 11,
+      "edges": 29,
+      "selected_pairs": 5,
+      "pair_upper_bound": 5,
+      "qualifies_at_most": true
+    },
+    {
+      "group": "a92c63f992c8f522",
+      "eligible": 1,
+      "edges": 0,
+      "selected_pairs": 0,
+      "pair_upper_bound": 0,
+      "qualifies_at_most": false
+    },
+    {
+      "group": "06ec9ec9f51b106f",
+      "eligible": 2,
+      "edges": 0,
+      "selected_pairs": 0,
+      "pair_upper_bound": 0,
+      "qualifies_at_most": false
+    },
+    {
+      "group": "8028db55e2e4f327",
+      "eligible": 72,
+      "edges": 661,
+      "selected_pairs": 12,
+      "pair_upper_bound": 12,
+      "qualifies_at_most": true
+    },
+    {
+      "group": "ea788b5357786588",
+      "eligible": 195,
+      "edges": 4380,
+      "selected_pairs": 12,
+      "pair_upper_bound": 12,
+      "qualifies_at_most": true
+    },
+    {
+      "group": "704b0f756618917e",
+      "eligible": 2,
+      "edges": 0,
+      "selected_pairs": 0,
+      "pair_upper_bound": 0,
+      "qualifies_at_most": false
+    }
+  ],
+  "max_groups_with_two_pairs": 3,
+  "required_groups": 4,
+  "selected_pairs": 29,
+  "conclusion": "No pairing algorithm can meet the four-recording criterion on these reconstructed eligible intervals. This is a cardinality upper bound, not a model performance result."
+}
