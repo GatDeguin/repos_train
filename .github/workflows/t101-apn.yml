@@ -1,0 +1,52 @@
+name: T101 public APN metadata
+on:
+  push:
+    branches: [t101-apn-source-inventory-20261204]
+    paths: ['.github/workflows/t101-apn.yml']
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Inspect public directory metadata only
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse, hashlib, json, re, html
+          from html.parser import HTMLParser
+          folders={'iguazu':'1Lrgn4Qu0WNe8ADiPNn_RjPXMeCj2Q8_g','los-glaciares':'18I2imahWZfwjE07OxK2zgHtb7myD-g5l','nahuel-huapi':'1w2qXC1BUtLnAs-uSV1XomUGm7LHdP5_3','tierra-del-fuego':'1DbK9vyppkmjBT4wnvF_Ejmc2kldGGJmX'}
+          class Links(HTMLParser):
+              def __init__(self): super().__init__(); self.links=[]; self.rows=set(); self.ids=set()
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='a' and a.get('href'): self.links.append(a['href'])
+                  if a.get('data-id') and re.fullmatch(r'[A-Za-z0-9_-]{20,100}',a['data-id']): self.ids.add(a['data-id'])
+                  for k in ('data-tooltip','aria-label','title'):
+                      v=a.get(k,'') or ''
+                      for ext in re.findall(r'\.(mp4|mov|webm|m4v|mp3|wav|vtt|srt|pdf|zip)\b',v,re.I): self.rows.add((a.get('data-id',''),v,ext.lower()))
+          def fetch(url):
+              req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 research metadata check'})
+              with urllib.request.urlopen(req,timeout=12) as r:
+                  typ=r.headers.get_content_type()
+                  if typ not in ('text/html','application/xhtml+xml'): raise ValueError('non-HTML: '+typ)
+                  b=r.read(3000001)
+                  if len(b)>3000000: raise ValueError('metadata cap')
+                  return b,r.status,r.geturl()
+          for park,folder in folders.items():
+              row={'park':park}
+              for kind,url in [('official','https://www.argentina.gob.ar/parquesnacionales/audioguias-y-signoguias/parque-nacional-'+park),('folder','https://drive.google.com/drive/folders/'+folder)]:
+                  try:
+                      b,status,final=fetch(url); p=Links(); p.feed(b.decode('utf-8','replace'))
+                      q={'http_status':status,'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest(),'host':urllib.parse.urlparse(final).hostname}
+                      if kind=='folder':
+                          from collections import Counter
+                          q.update({'data_id_count':len(p.ids),'file_extension_labels':dict(Counter(e for i,v,e in p.rows)),'contains_folder_id':folder in b.decode('utf-8','replace')})
+                      else:
+                          audio=sorted(set(urllib.parse.urljoin(final,h) for h in p.links if re.search(r'\.(mp3|wav|m4a)(?:$|\?)',h,re.I)))
+                          q.update({'direct_audio_links':audio,'folder_id_present':folder in b.decode('utf-8','replace')})
+                      row[kind]=q
+                  except Exception as exc: row[kind]={'error':type(exc).__name__+': '+str(exc)[:180]}
+              print('T101 '+json.dumps(row,ensure_ascii=False,sort_keys=True),flush=True)
+          PY
