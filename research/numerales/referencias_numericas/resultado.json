@@ -1,0 +1,211 @@
+{
+  "scope": "Numbers 1\u201310, isolated. Default stock model search space 0\u201310. Negative clips carry one different labeled lexical concept. One clip per class in the positive development set. Signer identities unknown.",
+  "fit_integration": {
+    "conditions": {
+      "clean": {
+        "n": 10,
+        "top1": 4,
+        "top3": 5,
+        "top5": 6,
+        "macro_f1": 0.36666666666666664,
+        "accepted": 6,
+        "abstentions": 4,
+        "conditional_accuracy": 0.6666666666666666,
+        "strict_one_correct_distinct": 4,
+        "models_ms": 46.265383000000014,
+        "frames": 412
+      },
+      "empty": {
+        "n": 10,
+        "top1": 0,
+        "top3": 0,
+        "top5": 0,
+        "macro_f1": 0,
+        "accepted": 0,
+        "abstentions": 10,
+        "conditional_accuracy": null,
+        "strict_one_correct_distinct": 0,
+        "models_ms": 0.06815200000002619,
+        "frames": 412
+      },
+      "static": {
+        "n": 10,
+        "top1": 5,
+        "top3": 7,
+        "top5": 7,
+        "macro_f1": 0.4333333333333333,
+        "accepted": 8,
+        "abstentions": 2,
+        "conditional_accuracy": 0.625,
+        "strict_one_correct_distinct": 5,
+        "models_ms": 45.509629000000004,
+        "frames": 412
+      },
+      "shuffle": {
+        "n": 10,
+        "top1": 0,
+        "top3": 0,
+        "top5": 0,
+        "macro_f1": 0,
+        "accepted": 0,
+        "abstentions": 10,
+        "conditional_accuracy": null,
+        "strict_one_correct_distinct": 0,
+        "models_ms": 33.84985100000003,
+        "frames": 412
+      },
+      "reverse": {
+        "n": 10,
+        "top1": 5,
+        "top3": 7,
+        "top5": 7,
+        "macro_f1": 0.4666666666666666,
+        "accepted": 7,
+        "abstentions": 3,
+        "conditional_accuracy": 0.7142857142857143,
+        "strict_one_correct_distinct": 5,
+        "models_ms": 29.04440700000002,
+        "frames": 412
+      },
+      "mask_only": {
+        "n": 10,
+        "top1": 0,
+        "top3": 0,
+        "top5": 0,
+        "macro_f1": 0,
+        "accepted": 0,
+        "abstentions": 10,
+        "conditional_accuracy": null,
+        "strict_one_correct_distinct": 0,
+        "models_ms": 35.403596999999934,
+        "frames": 412
+      }
+    },
+    "extraction_seconds_including_per_file_startup": 9.927256753999245,
+    "median_first_event_s_among_emissions": 2.0186833333333336,
+    "node_max_rss_kib": 61252,
+    "node": "v24.22.3",
+    "sha256_motor": "da4d6746d455bfb047718d559e8dcf997cd4ff8374d3671019ff8d25b12b5e93",
+    "sha256_weights": "1bd62c9fce2ece57119b07738375a61a6efc333380a0a4be9a403db8b3a01a06"
+  },
+  "development": {
+    "conditions": {
+      "clean": {
+        "n": 10,
+        "top1": 6,
+        "top3": 7,
+        "top5": 8,
+        "macro_f1": 0.5333333333333333,
+        "accepted": 8,
+        "abstentions": 2,
+        "conditional_accuracy": 0.75,
+        "strict_one_correct_distinct": 6,
+        "models_ms": 25.43165599999996,
+        "frames": 579
+      },
+      "empty": {
+        "n": 10,
+        "top1": 0,
+        "top3": 0,
+        "top5": 0,
+        "macro_f1": 0,
+        "accepted": 0,
+        "abstentions": 10,
+        "conditional_accuracy": null,
+        "strict_one_correct_distinct": 0,
+        "models_ms": 0.08837199999992862,
+        "frames": 579
+      },
+      "static": {
+        "n": 10,
+        "top1": 6,
+        "top3": 8,
+        "top5": 8,
+        "macro_f1": 0.5333333333333333,
+        "accepted": 8,
+        "abstentions": 2,
+        "conditional_accuracy": 0.75,
+        "strict_one_correct_distinct": 6,
+        "models_ms": 27.46862699999997,
+        "frames": 579
+      },
+      "shuffle": {
+        "n": 10,
+        "top1": 0,
+        "top3": 0,
+        "top5": 0,
+        "macro_f1": 0,
+        "accepted": 0,
+        "abstentions": 10,
+        "conditional_accuracy": null,
+        "strict_one_correct_distinct": 0,
+        "models_ms": 19.24861200000001,
+        "frames": 579
+      },
+      "reverse": {
+        "n": 10,
+        "top1": 6,
+        "top3": 8,
+        "top5": 8,
+        "macro_f1": 0.5333333333333333,
+        "accepted": 8,
+        "abstentions": 2,
+        "conditional_accuracy": 0.75,
+        "strict_one_correct_distinct": 6,
+        "models_ms": 19.520503000000005,
+        "frames": 579
+      },
+      "mask_only": {
+        "n": 10,
+        "top1": 0,
+        "top3": 0,
+        "top5": 0,
+        "macro_f1": 0,
+        "accepted": 0,
+        "abstentions": 10,
+        "conditional_accuracy": null,
+        "strict_one_correct_distinct": 0,
+        "models_ms": 28.00666299999999,
+        "frames": 579
+      }
+    },
+    "extraction_seconds_including_per_file_startup": 13.59216703500124,
+    "median_first_event_s_among_emissions": 2.3857166666666667,
+    "node_max_rss_kib": 71008,
+    "node": "v24.22.3",
+    "sha256_motor": "da4d6746d455bfb047718d559e8dcf997cd4ff8374d3671019ff8d25b12b5e93",
+    "sha256_weights": "1bd62c9fce2ece57119b07738375a61a6efc333380a0a4be9a403db8b3a01a06"
+  },
+  "lexical_negatives": {
+    "n_frames": 381,
+    "extraction_seconds_including_per_file_startup": 12.556215900000552,
+    "conditions": {
+      "all": {
+        "n": 14,
+        "clips_with_any": 4,
+        "abstained_entire_clip": 10,
+        "clips_with_final_display": 3,
+        "events": 4
+      },
+      "single_ungloved": {
+        "n": 4,
+        "clips_with_any": 2,
+        "abstained_entire_clip": 2,
+        "clips_with_final_display": 1,
+        "events": 2
+      },
+      "historical_gloves_unverified": {
+        "n": 10,
+        "clips_with_any": 2,
+        "abstained_entire_clip": 8,
+        "clips_with_final_display": 2,
+        "events": 2
+      }
+    },
+    "confidence_range_of_false_emissions": [
+      0.7796139121055603,
+      0.9781651496887207
+    ],
+    "stratum_label_note": "The OOD scorer retained its prespecified stratum name historical_gloves_unverified; full SHA-256 comparison later verified all ten development clips in that stratum are from LSA64 CUT."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "opencv": "4.10.0",
+  "mediapipe": "0.10.21",
+  "numpy": "1.26.4",
+  "platform": "Linux x86_64",
+  "assets": {
+    "SOURCE_A_archive": "b94a64f4bce158fef47895302bba3a7b65dbb59d062cb1d9f8f2985e0f0124ec",
+    "signal_app_context": "e750c3b5ebe87209b3bf0ef5dc2f3011e601b48ae406f261332915dbe4badb98",
+    "signal_weights": "1bd62c9fce2ece57119b07738375a61a6efc333380a0a4be9a403db8b3a01a06",
+    "signal_motor": "da4d6746d455bfb047718d559e8dcf997cd4ff8374d3671019ff8d25b12b5e93",
+    "signal_pose": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+    "signal_hands": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1"
+  },
+  "source_code": "https://github.com/MateoRo2003/LDS/tree/e6a783e19db35205046c67c9b48411b31a2c7b4b",
+  "scope": "Offline single-signer clips; original stock tracker and weights in Node, both official Tasks models executed by Python on CPU; up to 12 actual frames/second. Native upstream UI not used; no physical camera.",
+  "dev_extractor_peak_rss_kib_original": 852160,
+  "original_peak_rss_measurement": "getrusage(RUSAGE_SELF).ru_maxrss during development extraction, Linux KiB. Peak reported per scoring subprocess in resultado.json.",
+  "replication_private_inputs_except_wall_time": {
+    "fit": {
+      "equal_clips": 10,
+      "n_clips": 10
+    },
+    "val": {
+      "equal_clips": 10,
+      "n_clips": 10
+    },
+    "ood": {
+      "equal_clips": 14,
+      "n_clips": 14
+    }
+  },
+  "replication_identical_native_events_rankings_and_timestamps": {
+    "fit": true,
+    "val": true,
+    "ood": true
+  },
+  "second_execution_process_seconds_including_startup": {
+    "acquire_public_clips": 57.46240596000007,
+    "verify_or_fetch_public_models": 0.08412081400001625,
+    "extract_fit": 9.991845301000012,
+    "score_fit": 0.14057204500022635,
+    "extract_val": 13.027998354999909,
+    "score_val": 0.1878389349999452,
+    "extract_ood": 10.952940554000179,
+    "score_ood": 0.07283478399995147,
+    "aggregate": 0.035460773000068
+  },
+  "timing_note": "The original trial and reproduction were measured on a shared CPU. Full process seconds include startup and disk I/O. Original OOD per-file extraction totals appear in resultado.json; OOD scoring runtime measured separately during replication."
+}

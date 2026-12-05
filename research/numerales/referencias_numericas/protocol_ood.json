@@ -1,0 +1,5 @@
+{
+  "hypothesis": "When the supplied isolated clip is a non-numeral lexeme, an always-on number recognizer should abstain. Ground truth is the publisher's lexical entry, one non-numeral per clip; this is a lexical false-emission audit, not a full linguistic assessment of every handshape.",
+  "clips": "All 14 already-open HandUp development entries with a single view; exclude sign_166 and sign_464 multi-panel. Never access reserved. Evaluate separately for the four clear ungloved views and ten glove-setting candidates. No training, tuning or threshold changes.",
+  "metrics": "Any newly accepted number at any timestamp, last emitted number even if expired, and live display state on the final decoded frame. Count individual events, false-emitting clips, abstention clips, time to first emission, confidence and immediate inferences at default 0.6. Clip data never published."
+}

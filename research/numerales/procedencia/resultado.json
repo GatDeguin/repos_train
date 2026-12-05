@@ -1,0 +1,31 @@
+{
+  "domain_counts": {
+    "alignment": {
+      "single_view_ungloved": 8,
+      "colored_gloves": 8,
+      "simultaneous_three_panes": 4
+    },
+    "development": {
+      "colored_gloves": 10,
+      "single_view_ungloved": 4,
+      "simultaneous_three_panes": 2
+    }
+  },
+  "unique_source_files": 72,
+  "pairwise_equal_bytes": 0,
+  "same_take_after_visual_review": 0,
+  "range_nearest_median_dct_hamming": [
+    12.0,
+    28.0
+  ],
+  "opened_reserved_media": 0,
+  "official_cut_train_matches": 18,
+  "official_raw_crc_size_matches": 0,
+  "source_notes": "Three simultaneous depictions count as multipanel, whether or not the person in multiple panels is the same. Colored pink/green gloves and characteristic clothing/background flag possible LSA64 reuse, not an identity match. Historical lexical overlap and signer identity not ruled out by distinct composition.",
+  "sources": [
+    "https://github.com/Avril2304/HandUp/blob/f6baaae16df94e8a58b0efeef378de09ac221ce3/README.md",
+    "https://github.com/Avril2304/HandUp/blob/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/signs_database.json",
+    "https://www.cedeti.cl/recursos-gratuitos/tecnologias-inclusivas/suenaletras/",
+    "https://facundoq.github.io/datasets/lsa64/"
+  ]
+}
