@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-05",
+  "scope": "Metadata-only external-source suitability; no training, no model scoring, no test access, no corpus redistribution.",
+  "source": {
+    "repo": "DFKI-SignLanguage/TUB-Sign-Language-Corpus-Collection",
+    "ref": "10a99529c9d3e0cb4b356897f39fb54b94ff0fbf",
+    "path": "catalogue/videos.csv",
+    "git_blob_sha": "a5a8c00dcece87119f9ba3c92c43a4e0b1050c1d",
+    "url": "https://github.com/DFKI-SignLanguage/TUB-Sign-Language-Corpus-Collection/blob/10a99529c9d3e0cb4b356897f39fb54b94ff0fbf/catalogue/videos.csv",
+    "parsed_rows": 3803,
+    "malformed_rows": 0
+  },
+  "groups": {
+    "819": {
+      "n": 121,
+      "seconds": 21353,
+      "subtitles": 6316,
+      "with_subtitles": 116,
+      "auto": 116,
+      "manual": 0,
+      "cropped": 0,
+      "external_subtitle_url": 0,
+      "direct_video_url": 0
+    },
+    "829": {
+      "n": 69,
+      "seconds": 20042,
+      "subtitles": 0,
+      "with_subtitles": 0,
+      "auto": 0,
+      "manual": 0,
+      "cropped": 0,
+      "external_subtitle_url": 0,
+      "direct_video_url": 0
+    },
+    "831": {
+      "n": 116,
+      "seconds": 242676,
+      "subtitles": 74164,
+      "with_subtitles": 105,
+      "auto": 105,
+      "manual": 0,
+      "cropped": 0,
+      "external_subtitle_url": 0,
+      "direct_video_url": 0
+    }
+  },
+  "totals": {
+    "n": 306,
+    "seconds": 284071,
+    "subtitles": 80480,
+    "with_subtitles": 221,
+    "auto": 221,
+    "manual": 0,
+    "cropped": 0,
+    "external_subtitle_url": 0,
+    "direct_video_url": 0
+  },
+  "channel_names": {
+    "819": "Aprender entre rios",
+    "829": "Universidad Nacional de Entre Ríos - Canal 20",
+    "831": "Casa Rosada - República Argentina"
+  },
+  "method": "Parse RFC-style CSV, filter Sign Language == LSA, group by Channel ID. Sum Video Length (seconds), Subtitles; count positive Subtitles and Subtitles Type, Cropped yes, nonempty direct media and external subtitle URL fields.",
+  "decision": "Not a confirmatory semantic test: all nonempty subtitle tracks tagged auto; no direct media/subtitle URL or cropped videos in catalog. Possible weak supervision only after alignment, single-signer and permission checks. Do not infer new signer identities or use automatic Spanish audio captions as verified translation.",
+  "external_human_reference_candidates": {
+    "institution": "Museo Etnográfico UBA",
+    "institution_url": "https://museoetnografico.filo.uba.ar/videogu%C3%ADas-en-lengua-de-se%C3%B1as-argentina-lsa",
+    "items": [
+      {
+        "url": "https://www.youtube.com/watch?v=ahzbsFl1AZU",
+        "reference_type": "publisher-provided Spanish written translation",
+        "candidate_contrasts": [
+          "founding year versus transfer year",
+          "initial collection size versus transferred collection size"
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2K8XDv5J8_4",
+        "reference_type": "publisher-provided Spanish written translation",
+        "candidate_contrasts": [
+          "agents versus affected parties",
+          "different roles in narrated events"
+        ]
+      }
+    ],
+    "admitted": 0,
+    "limitations": "No time alignment, video inspection, provenance overlap audit or reuse permission verified. Illustrative cutaways explicitly indicated in description; do not score whole video as single signer. Keep candidates out of training pending review."
+  },
+  "active_run": {
+    "id": 47580640498,
+    "sha": "c2d78f5c9d9a22e100259b181d433558008c63a3",
+    "not_duplicated": true
+  },
+  "metric_audit": {
+    "historical_T116_joint_wins": 34,
+    "pairs": 47,
+    "reciprocal_lower_bound": 0,
+    "reciprocal_upper_bound": 34,
+    "example_individual_margins": [
+      2,
+      -1
+    ],
+    "joint_correct": true,
+    "reciprocal_correct": false,
+    "scope": "mathematical implication of aggregate, not measured individual results"
+  }
+}
