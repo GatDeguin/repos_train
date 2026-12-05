@@ -1,0 +1,66 @@
+{
+  "iteration": "T100",
+  "date": "2026-12-04",
+  "parent": "c8520e14aa5c15ca9561509e30e57668dd475e60",
+  "scope": "T73D historical FIT-only geometry diagnostic; no new model fitting, inference, semantic certification or promotion",
+  "source": {
+    "evidence_sha256": "7cc1b6bc63f99f37ce978fff202d81ab7e4d14e7c0ef1cf08f4ad9b015df4395",
+    "clips": 352,
+    "recordings": 24,
+    "native_frames": 118998,
+    "ticks_16hz": 63516,
+    "shards_verified": 4,
+    "source_observation_counts_verified": 352
+  },
+  "pairs": {
+    "same_recording_nonoverlap_distinct_text": {
+      "edges": 3033,
+      "max_disjoint": 168,
+      "recordings": 23
+    },
+    "same_native_fps_frames": {
+      "edges": 12,
+      "max_disjoint": 10,
+      "recordings": 6
+    },
+    "same_fps_tick_grid": {
+      "edges": 16,
+      "max_disjoint": 14,
+      "recordings": 7
+    },
+    "original_equal_masks": 0,
+    "shared_equal_masks": 16,
+    "geometric_gate_pass": 16,
+    "median_hand_retention": 0.9364526346098474,
+    "median_face_retention": 1
+  },
+  "controls": {
+    "all_shared_support": {
+      "edges_pass": 7,
+      "empty_support": 2
+    },
+    "condition_specific": {
+      "reverse": 10,
+      "shuffle": 10,
+      "static": 11,
+      "geometry_zero": 16
+    },
+    "coordinate_invariants": 64
+  },
+  "integrity": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+    "lsa64_cache": "27cb2e8033f61816a41f110967808b1418a594516895e60932b0e6bafd7dc3b2",
+    "lsa64_payload_hashes": 3220,
+    "result_sha256": "d0edf066e40cc346ad71a657516750a53e90f97bdb151933a115d84b6ada11de",
+    "code_sha256": "b2599ca00c85ad9e345170d2080fc6d67a0480b3cf1d7cc08f39d51b63ed8fca",
+    "evidence_zip_sha256": "d82064e3108b8f3b738e0982768ffb6d185be1d4d14fa908d33efd8670ced09b",
+    "replay_byte_identical": true,
+    "library_upload": "AccessDeny"
+  },
+  "semantic_admitted": 0,
+  "robust_semantic_improvement": false,
+  "promotion": false,
+  "decision": "Compare every perturbation to its own original under identical observation support. Do not treat different supports as a common absolute score. No new semantic claims, no release of T79 reservations. Seek independent verified bilingual sources.",
+  "limitations": "Nominal FPS, no physical camera, no certified meaning contrasts or signer identity, geometry gate not linguistic validity; source masks may erase meaningful features. Historical FIT-only, no test inference; no costs incurred by local computation."
+}
