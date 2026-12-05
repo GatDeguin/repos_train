@@ -1,0 +1,29 @@
+name: T114 Predictive Motion
+on:
+  push:
+    branches: [t114-predictive-motion]
+    paths: ['.github/workflows/t114-predictive-motion.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t114-predictive-motion
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '114'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t114"
+          "$RUNNER_TEMP/t114/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Predictive transfer experiment
+        run: |
+          "$RUNNER_TEMP/t114/bin/python" -m py_compile research/t114_predictive_motion.py
+          "$RUNNER_TEMP/t114/bin/python" research/t114_predictive_motion.py
