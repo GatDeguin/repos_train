@@ -1,0 +1,28 @@
+name: T112 Train-only Text Structure
+on:
+  push:
+    branches: [t112-text-structure-inner-validation]
+    paths: ['.github/workflows/t112-text-structure.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t112-text-structure
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '112'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t112"
+          "$RUNNER_TEMP/t112/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Grouped inner validation
+        run: |
+          "$RUNNER_TEMP/t112/bin/python" research/t112_text_structure.py
