@@ -1,0 +1,115 @@
+{
+  "mediapipe": "0.10.32",
+  "opencv": "4.13.0",
+  "numpy": "2.3.5",
+  "rows": [
+    {
+      "id": "sign_508",
+      "label": "jueves",
+      "sha256": "1400a58702c10242cffea03fa2b4278699352c512bd7b7948c467262d1c5e64b",
+      "source_frames_resampled": 70,
+      "hand_ticks": 69,
+      "wall_seconds": 2.0688320909998765
+    },
+    {
+      "id": "sign_550",
+      "label": "aparecer",
+      "sha256": "884f34d68d7c17ddb6b5b5dd6f1006818327443357dd2cc88bb62a854d7fae9e",
+      "source_frames_resampled": 17,
+      "hand_ticks": 15,
+      "wall_seconds": 0.7841816350000954
+    },
+    {
+      "id": "sign_559",
+      "label": "dar",
+      "sha256": "8e2f4feb26c643e113f6843c1833366f2417932ef98523011ab7752d19014e86",
+      "source_frames_resampled": 27,
+      "hand_ticks": 26,
+      "wall_seconds": 1.0960118380003223
+    },
+    {
+      "id": "sign_034",
+      "label": "amargo",
+      "sha256": "d97c812a474cd5490885a728aa4befb69f6abcd584cb51d4a15dd1c6e20f70c5",
+      "source_frames_resampled": 13,
+      "hand_ticks": 12,
+      "wall_seconds": 0.6639474799999334
+    },
+    {
+      "id": "sign_093",
+      "label": "manzana",
+      "sha256": "9f079c480558828321728912a0a42236652dce1490e42d7d092b039885dd609c",
+      "source_frames_resampled": 68,
+      "hand_ticks": 68,
+      "wall_seconds": 1.682399563999752
+    },
+    {
+      "id": "sign_547",
+      "label": "barco",
+      "sha256": "2011a48509336f8b640ee17961ef7bdc5fb7a1e5208845fade4c66deb4346d66",
+      "source_frames_resampled": 18,
+      "hand_ticks": 14,
+      "wall_seconds": 0.7915472560002854
+    },
+    {
+      "id": "sign_133",
+      "label": "tomate",
+      "sha256": "895428cccb1df7a9efdb36484162a3fc0fac461d332e08cd508d7e53733656cb",
+      "source_frames_resampled": 70,
+      "hand_ticks": 70,
+      "wall_seconds": 1.7108424130001367
+    },
+    {
+      "id": "sign_251",
+      "abstain_reason": "fewer_than_12_frames"
+    },
+    {
+      "id": "sign_294",
+      "label": "foto",
+      "sha256": "8256024eb10906b60dc273c3090d85988c2afffb6512d741fa507d08719f3478",
+      "source_frames_resampled": 23,
+      "hand_ticks": 22,
+      "wall_seconds": 0.8473355739997714
+    },
+    {
+      "id": "sign_557",
+      "label": "copiar",
+      "sha256": "af5437588fb6412cc12020943222bc8f829817ce3c9badfaed757498f191d959",
+      "source_frames_resampled": 25,
+      "hand_ticks": 24,
+      "wall_seconds": 0.9135361919998104
+    },
+    {
+      "id": "sign_104",
+      "label": "pan",
+      "sha256": "44a1321ebb90bcb563250a0b464ea13127eb68719b5b8b5988eacaf2ac306021",
+      "source_frames_resampled": 66,
+      "hand_ticks": 64,
+      "wall_seconds": 1.5739805769999293
+    },
+    {
+      "id": "sign_285",
+      "label": "lejos",
+      "sha256": "2448448d35134fee28130780518d943978e94e73940a9746e05685a263a8c9a5",
+      "source_frames_resampled": 25,
+      "hand_ticks": 25,
+      "wall_seconds": 0.8043493099999068
+    },
+    {
+      "id": "sign_147",
+      "label": "moneda",
+      "sha256": "6ac33446bfa0742da1e3aed00b2a541f7b45c9322e85ff7d9a2a5526c7d865ef",
+      "source_frames_resampled": 22,
+      "hand_ticks": 11,
+      "wall_seconds": 0.775512363999951
+    },
+    {
+      "id": "sign_445",
+      "label": "perfume",
+      "sha256": "1b04b5ce5b2da58f5d8e0ac9a13a9c2d2a89ef79c5f67cf53d672bed32ae8819",
+      "source_frames_resampled": 21,
+      "hand_ticks": 4,
+      "wall_seconds": 0.6552951619996747
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "model_weights_sha256": {
+    "511203_ce_raw": "40da40553e89d60fda839d2f7920be2db8a39e98cf3193b50cd2c1b2e87ddf63",
+    "511204_ce_raw": "f92907074a62c0143d83f6397aac209e13ab807a8c08580fba538339a76efa95"
+  },
+  "vocabulary_sha256": "26954d6572be6e40737603f5607464243fc85751764705de7659c050ea9538af",
+  "source_manifest_sha256": "911e6d4b60f3f9ebb09e5f0b5ffcf7ecf5cd25e004226c102620083309bc5dea",
+  "predictions_sha256": "d25bd6888cb27973e90837e37871d93f73128367fa66ba23ef31f9cefb49e9b4",
+  "roi_xyxy_fraction": [
+    0.16,
+    0,
+    0.62,
+    1
+  ],
+  "mediapipe": "0.10.21",
+  "opencv": "4.10.0",
+  "steps": 48,
+  "qc": {
+    "1": {
+      "hand_ticks": 47,
+      "face_ticks": 47,
+      "pose_ticks": 47,
+      "samples": 48,
+      "source_sha256": "9ac2f43f7d1fee9af44070b01983efcd6a9108a5a74093c4b573d49a336ed81c",
+      "pose_npz_sha256": "79b99ecdaa267f9553b6ba4669dadb53e5de36fca3e6aa22e69c0b34e6e5f034",
+      "seconds": 1.201492514000165
+    },
+    "2": {
+      "hand_ticks": 47,
+      "face_ticks": 47,
+      "pose_ticks": 47,
+      "samples": 48,
+      "source_sha256": "3cd9d57f5ca74e3ed2f81766bc2366d3333b2559ea5a2890fd7f2a6f891742a1",
+      "pose_npz_sha256": "c11b7414e6951bda4e073344c9fba5e94f16e855dcd168205f4d4978cc6496da",
+      "seconds": 1.043774551000297
+    },
+    "3": {
+      "hand_ticks": 47,
+      "face_ticks": 47,
+      "pose_ticks": 47,
+      "samples": 48,
+      "source_sha256": "0c66e9d49ff1380d61cac3ba396d5d13736eec9c2c97a999974e1685ffd60e03",
+      "pose_npz_sha256": "d8e316d7a6bdff194d64e029693ea91f501a2e23c02102f7d027e0126aa38f8c",
+      "seconds": 1.0630757219996667
+    },
+    "4": {
+      "hand_ticks": 47,
+      "face_ticks": 47,
+      "pose_ticks": 47,
+      "samples": 48,
+      "source_sha256": "fae8337761496df89563e7dacd2152ddca6199b1b3f57e636790b3d075a69759",
+      "pose_npz_sha256": "d73f9b473a5988c10afcc1b474be6e2e7d0a254d944303d602cb887b74aa3f42",
+      "seconds": 1.2960209400002896
+    },
+    "5": {
+      "hand_ticks": 48,
+      "face_ticks": 48,
+      "pose_ticks": 48,
+      "samples": 48,
+      "source_sha256": "58e361c7701c6c447133dbdda24817b8d0d2efcbfab609b0a4f565f6117b053f",
+      "pose_npz_sha256": "3cc543995cbf1b3329abf47698d271b94a01f7b429dc0bb8938a14335c6833be",
+      "seconds": 1.0016581939999014
+    },
+    "6": {
+      "hand_ticks": 47,
+      "face_ticks": 47,
+      "pose_ticks": 47,
+      "samples": 48,
+      "source_sha256": "121afbc0539e0ebbfd56db26f90116e57cdf8bced2ec2eeff1c6d3e30c4c3d9d",
+      "pose_npz_sha256": "f9917821a782cb42a8bfa56acbb333bfd1540a44ebe162aff68304510d05dc64",
+      "seconds": 0.9114649749999444
+    },
+    "7": {
+      "hand_ticks": 48,
+      "face_ticks": 48,
+      "pose_ticks": 48,
+      "samples": 48,
+      "source_sha256": "f7458c381e0a439780434a47bad7a25f20f804a2b2dad00111a9a7d417b0d266",
+      "pose_npz_sha256": "4de2a4b43b45bf05bc1a511af36fc048ded32e01bf8cc4daf154cdd03ff2339a",
+      "seconds": 0.9597581169996374
+    },
+    "8": {
+      "hand_ticks": 47,
+      "face_ticks": 47,
+      "pose_ticks": 47,
+      "samples": 48,
+      "source_sha256": "826f51e7de1b72ccb52b3ed9f74607279c929aa68819753906441b6a2484b36a",
+      "pose_npz_sha256": "fd2cf4590f74692f3d737682d60ab1b34228fd5e727ffd59f7f865ea628b8d87",
+      "seconds": 0.9835157980000986
+    },
+    "9": {
+      "hand_ticks": 47,
+      "face_ticks": 47,
+      "pose_ticks": 47,
+      "samples": 48,
+      "source_sha256": "da73bd4fba9ff70fce9d6392b02b523a98de5e96cf91d33eeda733ad28816ef2",
+      "pose_npz_sha256": "a7aaaaad054519e399796fa3412bb2fd95737ea029cbbc51538fe85bada2aecb",
+      "seconds": 1.0744159359996956
+    },
+    "10": {
+      "hand_ticks": 47,
+      "face_ticks": 47,
+      "pose_ticks": 47,
+      "samples": 48,
+      "source_sha256": "74135a3dd00be5f2efecf4b56cd717231cd82df405885f8f5f885e218b490a02",
+      "pose_npz_sha256": "4bef03338c74e6e18c32dbf0fbd8b1fad2d9cb963c0f3c74c4f87c329d7731a6",
+      "seconds": 0.9260151729999961
+    }
+  },
+  "wall_seconds": 10.633075162000296,
+  "maxrss_kib": 1149976,
+  "id_parent_hashing": "seed=sha256(HandUp- + decimal ID) then legacy change()",
+  "feature_protocol": "frozen visual.features vT83, compatibility reproduction",
+  "pitch": "legacy t52 model input; not direct stable V6.2 classifier"
+}

@@ -1,0 +1,1765 @@
+{
+  "source_role": "HandUp B, compatible rows overlap historical LSA64 fit IDs",
+  "interface": "V6.2 camera.video at 15 Hz; fewer than 12 frames abstain; original V6.2 top5 independently checked against per-clip predict; candidate selected with frozen 25% baseline and fallback as archived",
+  "version": {
+    "torch": "2.10.0+cpu",
+    "safetensors": "0.7.0",
+    "numpy": "2.3.5"
+  },
+  "source_manifest_sha256": "860e063cc2b73bfbcdc841166ac588cbd715f7cd85bd6e57233f9c9ddfaa191a",
+  "candidate_selection_sha256": "8cae1af03c0c5e09db7253709df4c477858ce4326bd05bbf0a19a3af2f278dda",
+  "archives": {
+    "LSA64_V6_2_Windows_UTF8.zip": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "LSA64_V6_2_experimento_RGB_128.zip": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "results": {
+    "original": {
+      "stable": {
+        "compatible": {
+          "n": 10,
+          "top1": 7,
+          "top3": 8,
+          "top5": 8,
+          "correct_top1_vs_emitted": 0.7777777777777778,
+          "emitted": 9,
+          "abstentions": 1,
+          "coverage": 0.9,
+          "macro_f1_over_reference_labels": 0.7
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 7,
+          "top3": 8,
+          "top5": 8,
+          "correct_top1_vs_emitted": 0.5384615384615384,
+          "emitted": 13,
+          "abstentions": 1,
+          "coverage": 0.9285714285714286,
+          "macro_f1_over_reference_labels": 0.5
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": [
+              35,
+              45,
+              58,
+              61,
+              57
+            ]
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": [
+              53,
+              23,
+              37,
+              27,
+              50
+            ]
+          },
+          "dar": {
+            "expected": 63,
+            "top5": [
+              63,
+              61,
+              50,
+              32,
+              57
+            ]
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": [
+              19,
+              12,
+              1,
+              41,
+              9
+            ]
+          },
+          "manzana": {
+            "expected": null,
+            "top5": [
+              58,
+              31,
+              50,
+              35,
+              45
+            ]
+          },
+          "barco": {
+            "expected": 37,
+            "top5": [
+              37,
+              30,
+              48,
+              39,
+              42
+            ]
+          },
+          "tomate": {
+            "expected": null,
+            "top5": [
+              31,
+              23,
+              45,
+              58,
+              55
+            ]
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": [
+              32,
+              45,
+              35,
+              61,
+              31
+            ]
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": [
+              60,
+              32,
+              31,
+              36,
+              61
+            ]
+          },
+          "pan": {
+            "expected": null,
+            "top5": [
+              45,
+              61,
+              35,
+              55,
+              23
+            ]
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": [
+              13,
+              1,
+              16,
+              47,
+              7
+            ]
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": [
+              23,
+              50,
+              35,
+              61,
+              27
+            ]
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": [
+              28,
+              29,
+              46,
+              43,
+              53
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 10,
+          "top1": 7,
+          "top3": 8,
+          "top5": 9,
+          "correct_top1_vs_emitted": 0.7777777777777778,
+          "emitted": 9,
+          "abstentions": 1,
+          "coverage": 0.9,
+          "macro_f1_over_reference_labels": 0.7
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 7,
+          "top3": 8,
+          "top5": 9,
+          "correct_top1_vs_emitted": 0.5384615384615384,
+          "emitted": 13,
+          "abstentions": 1,
+          "coverage": 0.9285714285714286,
+          "macro_f1_over_reference_labels": 0.5
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": [
+              58,
+              35,
+              50,
+              57,
+              61
+            ]
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": [
+              53,
+              50,
+              58,
+              35,
+              49
+            ]
+          },
+          "dar": {
+            "expected": 63,
+            "top5": [
+              63,
+              61,
+              50,
+              51,
+              36
+            ]
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": [
+              19,
+              9,
+              41,
+              12,
+              42
+            ]
+          },
+          "manzana": {
+            "expected": null,
+            "top5": [
+              58,
+              50,
+              35,
+              57,
+              53
+            ]
+          },
+          "barco": {
+            "expected": 37,
+            "top5": [
+              37,
+              27,
+              39,
+              42,
+              12
+            ]
+          },
+          "tomate": {
+            "expected": null,
+            "top5": [
+              45,
+              23,
+              35,
+              50,
+              61
+            ]
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": [
+              32,
+              45,
+              35,
+              61,
+              53
+            ]
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": [
+              60,
+              36,
+              55,
+              61,
+              31
+            ]
+          },
+          "pan": {
+            "expected": null,
+            "top5": [
+              35,
+              45,
+              61,
+              23,
+              55
+            ]
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": [
+              13,
+              16,
+              1,
+              21,
+              20
+            ]
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": [
+              50,
+              27,
+              35,
+              23,
+              61
+            ]
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": [
+              28,
+              29,
+              46,
+              41,
+              43
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.6225126809999892
+    },
+    "blank": {
+      "stable": {
+        "compatible": {
+          "n": 10,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 10,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 14,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": []
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": []
+          },
+          "dar": {
+            "expected": 63,
+            "top5": []
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": []
+          },
+          "manzana": {
+            "expected": null,
+            "top5": []
+          },
+          "barco": {
+            "expected": 37,
+            "top5": []
+          },
+          "tomate": {
+            "expected": null,
+            "top5": []
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": []
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": []
+          },
+          "pan": {
+            "expected": null,
+            "top5": []
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": []
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": []
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 10,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 10,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 14,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": []
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": []
+          },
+          "dar": {
+            "expected": 63,
+            "top5": []
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": []
+          },
+          "manzana": {
+            "expected": null,
+            "top5": []
+          },
+          "barco": {
+            "expected": 37,
+            "top5": []
+          },
+          "tomate": {
+            "expected": null,
+            "top5": []
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": []
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": []
+          },
+          "pan": {
+            "expected": null,
+            "top5": []
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": []
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": []
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.0007193520000328135
+    },
+    "zero": {
+      "stable": {
+        "compatible": {
+          "n": 10,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 10,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 14,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": []
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": []
+          },
+          "dar": {
+            "expected": 63,
+            "top5": []
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": []
+          },
+          "manzana": {
+            "expected": null,
+            "top5": []
+          },
+          "barco": {
+            "expected": 37,
+            "top5": []
+          },
+          "tomate": {
+            "expected": null,
+            "top5": []
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": []
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": []
+          },
+          "pan": {
+            "expected": null,
+            "top5": []
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": []
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": []
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 10,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 10,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 14,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": []
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": []
+          },
+          "dar": {
+            "expected": 63,
+            "top5": []
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": []
+          },
+          "manzana": {
+            "expected": null,
+            "top5": []
+          },
+          "barco": {
+            "expected": 37,
+            "top5": []
+          },
+          "tomate": {
+            "expected": null,
+            "top5": []
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": []
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": []
+          },
+          "pan": {
+            "expected": null,
+            "top5": []
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": []
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": []
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.0012327969998295885
+    },
+    "static": {
+      "stable": {
+        "compatible": {
+          "n": 10,
+          "top1": 3,
+          "top3": 4,
+          "top5": 4,
+          "correct_top1_vs_emitted": 0.375,
+          "emitted": 8,
+          "abstentions": 2,
+          "coverage": 0.8,
+          "macro_f1_over_reference_labels": 0.3
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 3,
+          "top3": 4,
+          "top5": 4,
+          "correct_top1_vs_emitted": 0.25,
+          "emitted": 12,
+          "abstentions": 2,
+          "coverage": 0.8571428571428571,
+          "macro_f1_over_reference_labels": 0.21428571428571427
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": [
+              50,
+              57,
+              58,
+              53,
+              11
+            ]
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": [
+              53,
+              6,
+              43,
+              12,
+              9
+            ]
+          },
+          "dar": {
+            "expected": 63,
+            "top5": [
+              61,
+              50,
+              63,
+              53,
+              60
+            ]
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": [
+              6,
+              12,
+              62,
+              41,
+              9
+            ]
+          },
+          "manzana": {
+            "expected": null,
+            "top5": [
+              58,
+              1,
+              49,
+              29,
+              43
+            ]
+          },
+          "barco": {
+            "expected": 37,
+            "top5": [
+              44,
+              46,
+              30,
+              42,
+              60
+            ]
+          },
+          "tomate": {
+            "expected": null,
+            "top5": [
+              1,
+              12,
+              49,
+              23,
+              43
+            ]
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": [
+              57,
+              50,
+              35,
+              58,
+              63
+            ]
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": [
+              60,
+              52,
+              44,
+              46,
+              32
+            ]
+          },
+          "pan": {
+            "expected": null,
+            "top5": [
+              12,
+              53,
+              46,
+              29,
+              50
+            ]
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": [
+              13,
+              1,
+              16,
+              52,
+              46
+            ]
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": [
+              50,
+              22,
+              28,
+              44,
+              57
+            ]
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 10,
+          "top1": 3,
+          "top3": 3,
+          "top5": 3,
+          "correct_top1_vs_emitted": 0.375,
+          "emitted": 8,
+          "abstentions": 2,
+          "coverage": 0.8,
+          "macro_f1_over_reference_labels": 0.3
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 3,
+          "top3": 3,
+          "top5": 3,
+          "correct_top1_vs_emitted": 0.25,
+          "emitted": 12,
+          "abstentions": 2,
+          "coverage": 0.8571428571428571,
+          "macro_f1_over_reference_labels": 0.19047619047619047
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": [
+              53,
+              11,
+              35,
+              58,
+              50
+            ]
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": [
+              53,
+              6,
+              11,
+              43,
+              35
+            ]
+          },
+          "dar": {
+            "expected": 63,
+            "top5": [
+              61,
+              36,
+              49,
+              29,
+              53
+            ]
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": [
+              12,
+              6,
+              9,
+              62,
+              42
+            ]
+          },
+          "manzana": {
+            "expected": null,
+            "top5": [
+              58,
+              50,
+              49,
+              57,
+              35
+            ]
+          },
+          "barco": {
+            "expected": 37,
+            "top5": [
+              46,
+              42,
+              39,
+              29,
+              28
+            ]
+          },
+          "tomate": {
+            "expected": null,
+            "top5": [
+              1,
+              23,
+              11,
+              21,
+              12
+            ]
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": [
+              58,
+              57,
+              61,
+              35,
+              50
+            ]
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": [
+              60,
+              52,
+              46,
+              42,
+              61
+            ]
+          },
+          "pan": {
+            "expected": null,
+            "top5": [
+              29,
+              12,
+              11,
+              53,
+              55
+            ]
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": [
+              13,
+              16,
+              1,
+              18,
+              46
+            ]
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": [
+              50,
+              28,
+              44,
+              39,
+              29
+            ]
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.33369523800001843
+    },
+    "reverse": {
+      "stable": {
+        "compatible": {
+          "n": 10,
+          "top1": 2,
+          "top3": 5,
+          "top5": 5,
+          "correct_top1_vs_emitted": 0.2222222222222222,
+          "emitted": 9,
+          "abstentions": 1,
+          "coverage": 0.9,
+          "macro_f1_over_reference_labels": 0.2
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 2,
+          "top3": 5,
+          "top5": 5,
+          "correct_top1_vs_emitted": 0.15384615384615385,
+          "emitted": 13,
+          "abstentions": 1,
+          "coverage": 0.9285714285714286,
+          "macro_f1_over_reference_labels": 0.14285714285714285
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": [
+              35,
+              57,
+              61,
+              50,
+              45
+            ]
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": [
+              23,
+              53,
+              61,
+              50,
+              43
+            ]
+          },
+          "dar": {
+            "expected": 63,
+            "top5": [
+              61,
+              50,
+              63,
+              57,
+              55
+            ]
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": [
+              9,
+              12,
+              6,
+              11,
+              62
+            ]
+          },
+          "manzana": {
+            "expected": null,
+            "top5": [
+              58,
+              31,
+              50,
+              35,
+              57
+            ]
+          },
+          "barco": {
+            "expected": 37,
+            "top5": [
+              40,
+              26,
+              28,
+              14,
+              22
+            ]
+          },
+          "tomate": {
+            "expected": null,
+            "top5": [
+              31,
+              23,
+              45,
+              55,
+              58
+            ]
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": [
+              55,
+              61,
+              51,
+              35,
+              31
+            ]
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": [
+              60,
+              34,
+              32,
+              36,
+              55
+            ]
+          },
+          "pan": {
+            "expected": null,
+            "top5": [
+              45,
+              61,
+              35,
+              23,
+              55
+            ]
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": [
+              13,
+              1,
+              52,
+              16,
+              18
+            ]
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": [
+              61,
+              35,
+              50,
+              58,
+              23
+            ]
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": [
+              28,
+              29,
+              46,
+              11,
+              9
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 10,
+          "top1": 2,
+          "top3": 5,
+          "top5": 6,
+          "correct_top1_vs_emitted": 0.2222222222222222,
+          "emitted": 9,
+          "abstentions": 1,
+          "coverage": 0.9,
+          "macro_f1_over_reference_labels": 0.2
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 2,
+          "top3": 5,
+          "top5": 6,
+          "correct_top1_vs_emitted": 0.15384615384615385,
+          "emitted": 13,
+          "abstentions": 1,
+          "coverage": 0.9285714285714286,
+          "macro_f1_over_reference_labels": 0.14285714285714285
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": [
+              57,
+              50,
+              58,
+              35,
+              61
+            ]
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": [
+              23,
+              53,
+              45,
+              50,
+              43
+            ]
+          },
+          "dar": {
+            "expected": 63,
+            "top5": [
+              61,
+              63,
+              50,
+              31,
+              36
+            ]
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": [
+              9,
+              11,
+              12,
+              62,
+              19
+            ]
+          },
+          "manzana": {
+            "expected": null,
+            "top5": [
+              58,
+              50,
+              35,
+              57,
+              31
+            ]
+          },
+          "barco": {
+            "expected": 37,
+            "top5": [
+              14,
+              40,
+              26,
+              12,
+              9
+            ]
+          },
+          "tomate": {
+            "expected": null,
+            "top5": [
+              45,
+              23,
+              35,
+              53,
+              61
+            ]
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": [
+              55,
+              61,
+              35,
+              45,
+              51
+            ]
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": [
+              60,
+              36,
+              55,
+              61,
+              35
+            ]
+          },
+          "pan": {
+            "expected": null,
+            "top5": [
+              45,
+              35,
+              61,
+              23,
+              50
+            ]
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": [
+              13,
+              1,
+              18,
+              16,
+              52
+            ]
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": [
+              50,
+              35,
+              55,
+              61,
+              57
+            ]
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": [
+              28,
+              29,
+              46,
+              9,
+              11
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.29855757000041194
+    },
+    "shuffle": {
+      "stable": {
+        "compatible": {
+          "n": 10,
+          "top1": 2,
+          "top3": 6,
+          "top5": 7,
+          "correct_top1_vs_emitted": 0.2222222222222222,
+          "emitted": 9,
+          "abstentions": 1,
+          "coverage": 0.9,
+          "macro_f1_over_reference_labels": 0.2
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 2,
+          "top3": 6,
+          "top5": 7,
+          "correct_top1_vs_emitted": 0.15384615384615385,
+          "emitted": 13,
+          "abstentions": 1,
+          "coverage": 0.9285714285714286,
+          "macro_f1_over_reference_labels": 0.14285714285714285
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": [
+              57,
+              35,
+              58,
+              45,
+              61
+            ]
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": [
+              23,
+              53,
+              57,
+              61,
+              45
+            ]
+          },
+          "dar": {
+            "expected": 63,
+            "top5": [
+              50,
+              63,
+              61,
+              57,
+              31
+            ]
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": [
+              12,
+              9,
+              6,
+              19,
+              62
+            ]
+          },
+          "manzana": {
+            "expected": null,
+            "top5": [
+              58,
+              50,
+              57,
+              35,
+              31
+            ]
+          },
+          "barco": {
+            "expected": 37,
+            "top5": [
+              40,
+              37,
+              12,
+              28,
+              9
+            ]
+          },
+          "tomate": {
+            "expected": null,
+            "top5": [
+              35,
+              57,
+              45,
+              55,
+              58
+            ]
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": [
+              35,
+              61,
+              45,
+              55,
+              36
+            ]
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": [
+              60,
+              32,
+              31,
+              36,
+              61
+            ]
+          },
+          "pan": {
+            "expected": null,
+            "top5": [
+              45,
+              35,
+              61,
+              23,
+              57
+            ]
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": [
+              13,
+              1,
+              16,
+              52,
+              46
+            ]
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": [
+              23,
+              35,
+              61,
+              45,
+              50
+            ]
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": [
+              46,
+              28,
+              29,
+              43,
+              11
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 10,
+          "top1": 6,
+          "top3": 7,
+          "top5": 7,
+          "correct_top1_vs_emitted": 0.6666666666666666,
+          "emitted": 9,
+          "abstentions": 1,
+          "coverage": 0.9,
+          "macro_f1_over_reference_labels": 0.6
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 14,
+          "top1": 6,
+          "top3": 7,
+          "top5": 7,
+          "correct_top1_vs_emitted": 0.46153846153846156,
+          "emitted": 13,
+          "abstentions": 1,
+          "coverage": 0.9285714285714286,
+          "macro_f1_over_reference_labels": 0.42857142857142855
+        },
+        "per_label": {
+          "jueves": {
+            "expected": null,
+            "top5": [
+              58,
+              57,
+              35,
+              50,
+              61
+            ]
+          },
+          "aparecer": {
+            "expected": 53,
+            "top5": [
+              53,
+              45,
+              35,
+              58,
+              23
+            ]
+          },
+          "dar": {
+            "expected": 63,
+            "top5": [
+              63,
+              61,
+              50,
+              57,
+              31
+            ]
+          },
+          "amargo": {
+            "expected": 19,
+            "top5": [
+              19,
+              9,
+              12,
+              6,
+              62
+            ]
+          },
+          "manzana": {
+            "expected": null,
+            "top5": [
+              58,
+              50,
+              57,
+              35,
+              48
+            ]
+          },
+          "barco": {
+            "expected": 37,
+            "top5": [
+              37,
+              12,
+              27,
+              40,
+              28
+            ]
+          },
+          "tomate": {
+            "expected": null,
+            "top5": [
+              35,
+              55,
+              45,
+              50,
+              23
+            ]
+          },
+          "hombre": {
+            "expected": 12,
+            "top5": []
+          },
+          "foto": {
+            "expected": 32,
+            "top5": [
+              35,
+              45,
+              61,
+              53,
+              23
+            ]
+          },
+          "copiar": {
+            "expected": 60,
+            "top5": [
+              60,
+              36,
+              55,
+              61,
+              31
+            ]
+          },
+          "pan": {
+            "expected": null,
+            "top5": [
+              35,
+              61,
+              45,
+              57,
+              58
+            ]
+          },
+          "lejos": {
+            "expected": 13,
+            "top5": [
+              13,
+              16,
+              1,
+              18,
+              46
+            ]
+          },
+          "moneda": {
+            "expected": 35,
+            "top5": [
+              50,
+              61,
+              35,
+              27,
+              57
+            ]
+          },
+          "perfume": {
+            "expected": 41,
+            "top5": [
+              46,
+              28,
+              29,
+              9,
+              12
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.3276805020000211
+    }
+  },
+  "wall_seconds": 2.183462600999974,
+  "peak_rss_kib": 495688
+}

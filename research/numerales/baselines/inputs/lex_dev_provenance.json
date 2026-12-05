@@ -1,0 +1,326 @@
+{
+  "pairs": [
+    {
+      "split": "development",
+      "id": "sign_034",
+      "exact": false,
+      "digest_a": "2210a301053416fb186b428aff25d1027439efd5ee9adbb06869b19383098b64",
+      "digest_b": "d97c812a474cd5490885a728aa4befb69f6abcd584cb51d4a15dd1c6e20f70c5",
+      "seconds_a": 4.471133333333333,
+      "seconds_b": 0.8675342008675342,
+      "frame_count_a": 268,
+      "frame_count_b": 52,
+      "phash_median_nearest": 22.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/019_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/019_001_001.mp4"
+      ]
+    },
+    {
+      "split": "development",
+      "id": "sign_093",
+      "exact": false,
+      "digest_a": "53661ae0548407a9a60d6945a79ebe7f044e7d3201067fbe2f9cddac43b2f543",
+      "digest_b": "9f079c480558828321728912a0a42236652dce1490e42d7d092b039885dd609c",
+      "seconds_a": 2.35235,
+      "seconds_b": 4.52,
+      "frame_count_a": 141,
+      "frame_count_b": 113,
+      "phash_median_nearest": 20.0,
+      "visual_scope": "single_view_ungloved",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "unverified",
+      "cut_archive_size_crc32_match": []
+    },
+    {
+      "split": "development",
+      "id": "sign_104",
+      "exact": false,
+      "digest_a": "8bbb37493625ba6a8f7386aaf3d4d36662e8c78a4245424f8305aa76ec689fcc",
+      "digest_b": "44a1321ebb90bcb563250a0b464ea13127eb68719b5b8b5988eacaf2ac306021",
+      "seconds_a": 2.9696333333333333,
+      "seconds_b": 4.4,
+      "frame_count_a": 178,
+      "frame_count_b": 110,
+      "phash_median_nearest": 22.0,
+      "visual_scope": "single_view_ungloved",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "unverified",
+      "cut_archive_size_crc32_match": []
+    },
+    {
+      "split": "development",
+      "id": "sign_133",
+      "exact": false,
+      "digest_a": "1476f2bb6976a1dc9632afebd7299af137f90b2751dd85507a61e4f9e385ae70",
+      "digest_b": "895428cccb1df7a9efdb36484162a3fc0fac461d332e08cd508d7e53733656cb",
+      "seconds_a": 2.5358666666666667,
+      "seconds_b": 4.64,
+      "frame_count_a": 152,
+      "frame_count_b": 116,
+      "phash_median_nearest": 19.0,
+      "visual_scope": "single_view_ungloved",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "unverified",
+      "cut_archive_size_crc32_match": []
+    },
+    {
+      "split": "development",
+      "id": "sign_147",
+      "exact": false,
+      "digest_a": "810f8dabccea164ca78725e3057079008da37ca422635c48cf89981fd552f299",
+      "digest_b": "6ac33446bfa0742da1e3aed00b2a541f7b45c9322e85ff7d9a2a5526c7d865ef",
+      "seconds_a": 2.5191833333333333,
+      "seconds_b": 1.4180847514180848,
+      "frame_count_a": 151,
+      "frame_count_b": 85,
+      "phash_median_nearest": 12.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/035_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/035_001_001.mp4"
+      ]
+    },
+    {
+      "split": "development",
+      "id": "sign_166",
+      "exact": false,
+      "digest_a": "8c020de39801286ad63a0059d9fd6ecfb9d27847d669e72c083589a6d9478370",
+      "digest_b": "a302cb9213ef79919bc474371b4487264bb562e3414199685257d13fd3ba4da0",
+      "seconds_a": 3.4367666666666667,
+      "seconds_b": 4.4044,
+      "frame_count_a": 206,
+      "frame_count_b": 132,
+      "phash_median_nearest": 22.0,
+      "visual_scope": "simultaneous_three_panes",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "unverified",
+      "cut_archive_size_crc32_match": []
+    },
+    {
+      "split": "development",
+      "id": "sign_251",
+      "exact": false,
+      "digest_a": "a6e634037e4072fe0fc085425f773fa1491340bf7c77c8964ada6b73534d685b",
+      "digest_b": "8b4b0baa0cf865e49884e252e751ca83b6e3365b29b45dc74baed74464ffcda9",
+      "seconds_a": 2.8695333333333335,
+      "seconds_b": 0.6339673006339673,
+      "frame_count_a": 172,
+      "frame_count_b": 38,
+      "phash_median_nearest": 20.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/012_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/012_001_001.mp4"
+      ]
+    },
+    {
+      "split": "development",
+      "id": "sign_285",
+      "exact": false,
+      "digest_a": "9c8bc81cf2a2aeba25a5d90d3a0b330d9156aef54552b7d73ecb6bccd438a456",
+      "digest_b": "2448448d35134fee28130780518d943978e94e73940a9746e05685a263a8c9a5",
+      "seconds_a": 3.9039,
+      "seconds_b": 1.6516516516516517,
+      "frame_count_a": 234,
+      "frame_count_b": 99,
+      "phash_median_nearest": 22.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/013_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/013_001_001.mp4"
+      ]
+    },
+    {
+      "split": "development",
+      "id": "sign_294",
+      "exact": false,
+      "digest_a": "7f6a802917ebbc811fcab1a64e58bef6fd393452b43327a1af6d6b0ce5387873",
+      "digest_b": "8256024eb10906b60dc273c3090d85988c2afffb6512d741fa507d08719f3478",
+      "seconds_a": 3.520183333333333,
+      "seconds_b": 1.5181848515181848,
+      "frame_count_a": 211,
+      "frame_count_b": 91,
+      "phash_median_nearest": 16.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/032_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/032_001_001.mp4"
+      ]
+    },
+    {
+      "split": "development",
+      "id": "sign_445",
+      "exact": false,
+      "digest_a": "797f08d1a79ed9ab1b5b1d85ac54ba838b4f7d3cf35e7de533076fa8af65daf8",
+      "digest_b": "1b04b5ce5b2da58f5d8e0ac9a13a9c2d2a89ef79c5f67cf53d672bed32ae8819",
+      "seconds_a": 2.3690333333333333,
+      "seconds_b": 1.3847180513847182,
+      "frame_count_a": 142,
+      "frame_count_b": 83,
+      "phash_median_nearest": 24.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/041_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/041_001_001.mp4"
+      ]
+    },
+    {
+      "split": "development",
+      "id": "sign_464",
+      "exact": false,
+      "digest_a": "4c8696fa284f47b20edea95e4a6d4ee1d571d8b865aff15ca7831723b27a2ba8",
+      "digest_b": "0ca5d0dbcc2ed31a6afa980059fcfe39f7a5cecacdc0616b61d67e6ba58d5649",
+      "seconds_a": 2.6026000000000002,
+      "seconds_b": 2.6359666666666666,
+      "frame_count_a": 156,
+      "frame_count_b": 79,
+      "phash_median_nearest": 24.0,
+      "visual_scope": "simultaneous_three_panes",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "unverified",
+      "cut_archive_size_crc32_match": []
+    },
+    {
+      "split": "development",
+      "id": "sign_508",
+      "exact": false,
+      "digest_a": "b7337d70d21baf6e66c19555dc2c064d6feb89fa7ac0e2abdbc6d698714cfb3f",
+      "digest_b": "1400a58702c10242cffea03fa2b4278699352c512bd7b7948c467262d1c5e64b",
+      "seconds_a": 2.7861166666666666,
+      "seconds_b": 4.68,
+      "frame_count_a": 167,
+      "frame_count_b": 117,
+      "phash_median_nearest": 20.0,
+      "visual_scope": "single_view_ungloved",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "unverified",
+      "cut_archive_size_crc32_match": []
+    },
+    {
+      "split": "development",
+      "id": "sign_547",
+      "exact": false,
+      "digest_a": "55e4281330c2c0bd35b0d98b68a8575b290908fbe84b7dfa6575bc1dfc2370d6",
+      "digest_b": "2011a48509336f8b640ee17961ef7bdc5fb7a1e5208845fade4c66deb4346d66",
+      "seconds_a": 4.7047,
+      "seconds_b": 1.1511511511511512,
+      "frame_count_a": 141,
+      "frame_count_b": 69,
+      "phash_median_nearest": 14.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/037_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/037_001_001.mp4"
+      ]
+    },
+    {
+      "split": "development",
+      "id": "sign_550",
+      "exact": false,
+      "digest_a": "303cd8247b29a943db9623559d4282e62f57a43cca383c14bf3c7bb9eb2766d6",
+      "digest_b": "884f34d68d7c17ddb6b5b5dd6f1006818327443357dd2cc88bb62a854d7fae9e",
+      "seconds_a": 2.585916666666667,
+      "seconds_b": 1.1177844511177846,
+      "frame_count_a": 155,
+      "frame_count_b": 67,
+      "phash_median_nearest": 18.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/053_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/053_001_001.mp4"
+      ]
+    },
+    {
+      "split": "development",
+      "id": "sign_557",
+      "exact": false,
+      "digest_a": "16f78be4818c41f324d71ce9c8500ccfcda1d50e481d338e8dc36716dc93d0f4",
+      "digest_b": "af5437588fb6412cc12020943222bc8f829817ce3c9badfaed757498f191d959",
+      "seconds_a": 3.7203833333333334,
+      "seconds_b": 1.6683350016683351,
+      "frame_count_a": 223,
+      "frame_count_b": 100,
+      "phash_median_nearest": 22.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/060_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/060_001_001.mp4"
+      ]
+    },
+    {
+      "split": "development",
+      "id": "sign_559",
+      "exact": false,
+      "digest_a": "3b4027081990e68ef1f2eac863cee89fb356e07040693cc013afda2251dff002",
+      "digest_b": "8e2f4feb26c643e113f6843c1833366f2417932ef98523011ab7752d19014e86",
+      "seconds_a": 5.12,
+      "seconds_b": 1.8018018018018018,
+      "frame_count_a": 128,
+      "frame_count_b": 108,
+      "phash_median_nearest": 22.0,
+      "visual_scope": "colored_gloves",
+      "pair_same_take_visual": false,
+      "publisher_source": "LSA Database (broad; publisher identifies reuse of LSA64 in part of collection)",
+      "historical_independence": "byte-identical SHA-256 in official LSA64 CUT",
+      "official_members": [
+        "all_cut/063_001_001.mp4"
+      ],
+      "cut_archive_size_crc32_match": [
+        "all_cut/063_001_001.mp4"
+      ]
+    }
+  ]
+}
