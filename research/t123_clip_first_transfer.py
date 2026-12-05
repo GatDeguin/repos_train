@@ -1,5 +1,6 @@
 """T123: independent clip ranking, frozen unscored T122 pairs as diagnostic. No TEST; exploratory only."""
 import collections, concurrent.futures, json, math, time, itertools
+from pathlib import Path
 import t121_visibility_transfer as p
 import t122_pair_first_transfer as pairsel
 RESERVED=pairsel.RESERVED
@@ -14,8 +15,10 @@ def emit(stage,**kw):
     print("T123 "+json.dumps(dict(stage=stage,**kw),sort_keys=True,allow_nan=False),flush=True)
 def choose(rows):
     # Retain the exact T121 training set. T121 stopped before fitting or scoring.
+    protocol_file = Path(__file__).with_name("T123_T122_BLOCKED_PREREG.json")
+    frozen = json.loads(protocol_file.read_text(encoding="utf-8"))["protocol"]
     tr,old_val=p.choose(rows)
-    assert b.H("\n".join(r["id"] for r in tr)) == "3c9029b90bb7e0a77982cdae421e8f7a4534e71b8d5f6c33578e13aac8"
+    assert b.H("\n".join(r["id"] for r in tr)) == frozen["train_hash"]
     ex=set(); hist=collections.defaultdict(list)
     for seed in (105,106,108,109,110):
         b.SEED=seed
@@ -49,7 +52,7 @@ def choose(rows):
          pair_hash=b.H("\n".join(a["id"]+"|"+c["id"] for _,pp in RESERVED for a,c in pp)),
          train_hash=b.H("\n".join(q["id"] for q in tr)),test_used=False)
     # Pair diagnostic is fixed, but it no longer gates independent clip training.
-    assert b.H("\n".join(a["id"]+"|"+c["id"] for _,pp in RESERVED for a,c in pp)) == "9e3d333b83353672f062cffd957752b1817f847235c327e82f07bb6deca11771"
+    assert b.H("\n".join(a["id"]+"|"+c["id"] for _,pp in RESERVED for a,c in pp)) == frozen["pair_hash"]
     for g,rr in sorted(buckets.items()):
         keep=[r for r in val if r["video_ref"]==g]
         for r in sorted(rr,key=lambda r:(float(r["end"]),float(r["start"]),b.H(r["id"]))):
