@@ -1,0 +1,31 @@
+name: T103 paired text masking audit
+on:
+  push:
+    branches: [t103-text-leakage-audit]
+    paths:
+      - .github/workflows/t103-mask.yml
+      - research/t103_mask.py
+permissions:
+  contents: read
+concurrency:
+  group: t103-mask
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Prepare temporary environment
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y ffmpeg tesseract-ocr tesseract-ocr-spa python3-venv
+          python3 -m venv "$RUNNER_TEMP/t103"
+          "$RUNNER_TEMP/t103/bin/pip" -q install numpy==1.26.4 mediapipe==0.10.21 opencv-contrib-python==4.11.0.86
+      - name: Run single development guide paired audit
+        env:
+          OMP_NUM_THREADS: "2"
+          OPENBLAS_NUM_THREADS: "2"
+        run: '"$RUNNER_TEMP/t103/bin/python" research/t103_mask.py'
