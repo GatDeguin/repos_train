@@ -28,13 +28,13 @@ def choose(rows):
         groups[g]=out
     order=sorted(groups,key=lambda g:(-len(groups[g]),b.H("T119:"+g)))
     assert len(order)==6
-    train=[q for j in (0,1,5) for q in groups[order[j]]]
-    dev=[q for j in (2,3,4) for q in groups[order[j]]]
+    train=[q for j in (0,2,3) for q in groups[order[j]]]
+    dev=[q for j in (1,4,5) for q in groups[order[j]]]
     assert not {r["video_ref"] for r in train}&{r["video_ref"] for r in dev}
     assert not {r["video_ref"] for r in train+dev}&hold
     assert len({q["id"] for q in train+dev})==len(train+dev)
-    emit("selection",train=len(train),dev=len(dev),train_counts=[len(groups[order[j]]) for j in (0,1,5)],
-         dev_counts=[len(groups[order[j]]) for j in (2,3,4)],train_sha256=b.H("\n".join(r["id"] for r in train)),
+    emit("selection",train=len(train),dev=len(dev),train_counts=[len(groups[order[j]]) for j in (0,2,3)],
+         dev_counts=[len(groups[order[j]]) for j in (1,4,5)],train_sha256=b.H("\n".join(r["id"] for r in train)),
          dev_sha256=b.H("\n".join(r["id"] for r in dev)),previous_holdout_opened=False,signer_certified=False,
          previously_used_training_recordings=True,official_dev_poses=0,test_poses=0)
     return train,dev
@@ -50,7 +50,7 @@ def center(q,mean):
     # No direct mask features. Mask remains a gate, and can still leak through support.
     d=len(mean);v=q[:,:d];m=q[:,d:]
     x=np.zeros_like(q)
-    if np.any(v!=0): x[:,:d]=np.where(m>0,v-mean[None,:]*m,0)
+    x[:,:d]=np.where((m>0)&np.any(v!=0,axis=1,keepdims=True),v-mean[None,:]*m,0)
     return x
 
 def donor(q,source,mean):
@@ -76,6 +76,8 @@ def selftest():
     d=donor(q,q[::-1],mu);assert np.array_equal(d[:,8:],mask)
     assert np.array_equal(d[:,:8][mask==0],np.zeros(int((mask==0).sum())))
     assert np.array_equal(center(q[:7],mu),center(q,mu)[:7])
+    lead=q.copy();lead[:5,:8]=0
+    assert np.array_equal(center(lead[:5],mu),center(lead,mu)[:5])
     emit("selftest",synthetic=True,template_zero=True,mask_only_zero=True,blank_zero=True,causal_prefix=True,donor_preserves_receiver_mask=True)
 
 def main():
@@ -99,7 +101,7 @@ def main():
     if len(train)<200 or len(dev)<30 or len({r["video_ref"] for r in dev})<3:
         return emit("blocked",reason="insufficient admitted internal TRAIN data")
     vocab=prev.vocab(train);Y=prev.targets(train,vocab);yd=prev.targets(dev,vocab)
-    if not len(vocab):return emit("blocked",reason="no recurrent factors")
+    if len(vocab)<5:return emit("blocked",reason="fewer than five recurrent factors",factors=len(vocab))
     emit("targets",factors=len(vocab),vocab_sha256=b.H(json.dumps(vocab,ensure_ascii=False)),
          train_nonempty=int((Y.sum(1)>0).sum()),dev_nonempty=int((yd.sum(1)>0).sum()))
     seq=[t.frames(bank[r["id"]],"original",r["id"]) for r in train]
@@ -171,6 +173,15 @@ def main():
             met["gated_hits_at_1_3_5"]=[int(((np.take_along_axis(yd,order[:,:kk],1).sum(1)>0)&active).sum()) for kk in (1,3,5)]
             met["gated_emitted_factors"]=int(((o>=0)&active[:,None]).sum())
             met["geometry_abstentions"]=int((~active).sum())
+            pred=(o>=0)&active[:,None];actual=yd>0
+            tp=(pred&actual).sum(0);fp=(pred&~actual).sum(0);fn=(~pred&actual).sum(0)
+            met["gated_micro_precision"]=float(tp.sum()/max(1,(tp+fp).sum()))
+            met["gated_micro_recall"]=float(tp.sum()/max(1,(tp+fn).sum()))
+            met["gated_macro_f1"]=float(np.mean(2*tp[actual.any(0)]/np.maximum(1,(2*tp+fp+fn)[actual.any(0)]))) if actual.any() else 0.
+            met["clip_coverage"]=float(active.mean())
+            if mode=="original":
+                met["per_factor_counts"]=[[int(a),int(c),int(e)] for a,c,e in zip(tp,fp,fn)]
+                met["per_recording"]={b.H(g)[:16]:prev.factor_metrics(o[ids],yd[ids]) for g,ids in by.items()}
             result=old.summarize(margin,pairgroups) if len(flat) else None
             emit("evaluation",kind=k,mode=mode,factors=met,pairs=result,feature_and_score_ms=feat_ms+(time.perf_counter()-st2)*1000)
     for k,s in scores.items():
