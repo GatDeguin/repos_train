@@ -1,0 +1,7 @@
+{
+  "base_manifest_sha256": "1cb16e43c533219dc855cbf5ce2045c5f249db1bbdaac34cd1b9e1fd07b084c1",
+  "before_external_T116_scores": true,
+  "finding": "11/12 frozen donor pairs reuse the same wrong segment on both sides, preventing reciprocal wins even if model is unrelated to the pictures.",
+  "rule": "Keep the original donor and add a stricter paired sensitivity analysis. Within each page choose two DISTINCT donors outside both targets and nonoverlapping each other and both target videos. Minimize total absolute log duration ratio per assigned side; tie-break with IDs. On pairs without two eligible donors, exclude from this one comparison and report counts. Compare original raw, original calibrated, static and distinct-donor on exactly the same eligible pairs. Failure against this matched control cannot advance.",
+  "tuning": false
+}
