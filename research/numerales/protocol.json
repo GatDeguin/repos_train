@@ -1,0 +1,19 @@
+{
+  "scope": "Correspondencia de valor cardinal aislado LSA y diez etiquetas 1..10. No hay segmentación ni traducción de frases.",
+  "fit": "Una toma institucional Sueñaletras Argentina /letras/*/{nombre}/sign.avi por valor, diez clases. Fotogramas de una toma permanecen juntos.",
+  "development": "Una toma publicitada por HandUp por valor, diez clases. Excluir copias de FIT o de la misma toma; registrar cobertura y no sustituir valores excluidos. Asignación por colección, identidad de señante no certificada.",
+  "closed": "InSign videos, otros bancos históricos y reservas Educ.ar. Sólo metadatos de fuente para inventario. Sin test si procedencia o cobertura insuficientes.",
+  "candidate": "Diez prototipos aprendidos a partir de secuencias. MediaPipe Hands 0.10.21, 12 Hz máximo, imagen completa, modo por imagen, máximo dos manos. Elegir mano más alta a nivel de muñeca entre detectadas. Recentrar en muñeca, escalar por distancia muñeca a MCP medio. Descriptor de distancias entre articulaciones XY; añadir coordenadas XY normalizadas y cociente de desplazamientos. Comparar ocho tramos por distancia DTW normalizada con coste local geométrico y desplazamientos. Minimizar sobre reflexiones horizontales. Parámetros idénticos para todas las clases.",
+  "baseline": "Prototipo estático con geometría mediana, misma extracción. Baseline especialista externo congelado SIGNALIS si su runtime es ejecutable. V6.2, RGB128 y T116 no tienen interfaz de 10 valores autónomos equivalente. Intentar T52 decoder español libre en los mismos videos.",
+  "controls": [
+    "sin geometría conservando máscara y duración",
+    "vacío",
+    "fotograma de la mediana temporal repetido",
+    "permutación fija de fotogramas",
+    "inversión temporal",
+    "clasificador de duración y número de detecciones",
+    "azar uniforme 1/10"
+  ],
+  "decision": "Fijar diseño y parámetros antes de puntuar desarrollo. Top-1/3/5, macro-F1, abstenciones, precisión condicional, conteos de clase, tiempos y recursos. Sin puntos válidos o escalas válidas: abstención. Informar métodos de deduplicación. No promover con una sola toma de desarrollo por valor. No alterar el modelo después de ver desarrollo para volver a puntuarlo como prueba.",
+  "pre_score_observations": "Inspección de procedencia con fotogramas centrales: FIT es plano único, desarrollo HandUp muestra tres vistas de la misma demostración. Mantener imagen completa como análisis primario preespecificado y añadir sensibilidad con ROI frontal HandUp x=0.16–0.62, y=0–1. El agente consultó metadatos técnicos de algunos medios InSign, sin puntuaciones; no tratar toda la colección como intocada."
+}
