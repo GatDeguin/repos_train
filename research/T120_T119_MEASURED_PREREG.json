@@ -1,0 +1,5227 @@
+{
+  "experiment": "T120",
+  "previous": {
+    "run": 47551998219,
+    "job": 145773584865,
+    "commit": "a7b3695cd5f9f4a7c7c681fbeefb8518571fbd63",
+    "records": [
+      {
+        "blank_zero": true,
+        "causal_prefix": true,
+        "donor_preserves_receiver_mask": true,
+        "mask_only_zero": true,
+        "stage": "selftest",
+        "synthetic": true,
+        "template_zero": true
+      },
+      {
+        "dev": 80,
+        "dev_counts": [
+          64,
+          13,
+          3
+        ],
+        "dev_sha256": "33a7052a78f594c37cfbac2d2b6e933a98763f2ad1d477c20e4da85c61148965",
+        "official_dev_poses": 0,
+        "previous_holdout_opened": false,
+        "previously_used_training_recordings": true,
+        "signer_certified": false,
+        "stage": "selection",
+        "test_poses": 0,
+        "train": 271,
+        "train_counts": [
+          210,
+          39,
+          22
+        ],
+        "train_sha256": "3b8c95eb779b98386bd0b8f9c2b6dc734de686416946bd10ff54615095362fd6"
+      },
+      {
+        "bytes": 648891195,
+        "dev_clips": 79,
+        "dev_groups": 3,
+        "downloaded": 351,
+        "native_frames": 74114,
+        "pair_groups": 2,
+        "pairs": 29,
+        "receipt_sha256": "e0d25d3707008c95cc8ef26fc18ad17284e4e22b4476d7250c8f40a018ec1ba2",
+        "selected": 351,
+        "stage": "acquisition",
+        "train_clips": 246,
+        "train_groups": 3
+      },
+      {
+        "dev_nonempty": 76,
+        "factors": 44,
+        "stage": "targets",
+        "train_nonempty": 237,
+        "vocab_sha256": "e622a7c9184b3e8ffa482cfa24febf30ddb7664db78d6d96027fcdbb85da6616"
+      },
+      {
+        "kind": "direct",
+        "params": 22124,
+        "stage": "fit",
+        "weights_sha256": "7dfff8a5c191238bfb39d95f1e37af9435b84b2fa2dd58b3ddd4e57b2f2366a1"
+      },
+      {
+        "kind": "residual",
+        "params": 22124,
+        "stage": "fit",
+        "weights_sha256": "c5b748a2dbe5e28eef869e0f9fb05e2d2556ed49d67f3303ea20314634f7ab5a"
+      },
+      {
+        "kind": "centered",
+        "params": 22124,
+        "stage": "fit",
+        "weights_sha256": "afc01959387be6c0454d9f7bd71acd0b5303c33219e6393ef440709072a0ba54"
+      },
+      {
+        "kind": "template_trained",
+        "params": 22124,
+        "stage": "fit",
+        "weights_sha256": "0caefd36acebdfee53d63876358aa7614772deb5cf9a59e2626fd9078ae0774f"
+      },
+      {
+        "kind": "mask_trained",
+        "params": 22124,
+        "stage": "fit",
+        "weights_sha256": "991d63aa22f4253e3c3599f3560b15574048706acad9a763b6beee1f9aad6be1"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.04000861695289129,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 123,
+          "gated_hits_at_1_3_5": [
+            30,
+            47,
+            58
+          ],
+          "gated_macro_f1": 0.04000861695289129,
+          "gated_micro_precision": 0.43902439024390244,
+          "gated_micro_recall": 0.144,
+          "geometry_abstentions": 0,
+          "hit_at_1": 30,
+          "hit_at_3": 47,
+          "hit_at_5": 58,
+          "nonempty_targets": 76,
+          "per_factor_counts": [
+            [
+              29,
+              18,
+              12
+            ],
+            [
+              18,
+              23,
+              12
+            ],
+            [
+              6,
+              14,
+              20
+            ],
+            [
+              0,
+              0,
+              16
+            ],
+            [
+              1,
+              4,
+              9
+            ],
+            [
+              0,
+              1,
+              25
+            ],
+            [
+              0,
+              1,
+              24
+            ],
+            [
+              0,
+              3,
+              12
+            ],
+            [
+              0,
+              2,
+              11
+            ],
+            [
+              0,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              19
+            ],
+            [
+              0,
+              0,
+              8
+            ],
+            [
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              14
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "per_recording": {
+            "1c023a3152d87dcf": {
+              "clips": 63,
+              "factor_macro_f1": 0.0441379133686826,
+              "factors_with_support": 39,
+              "hit_at_1": 26,
+              "hit_at_3": 40,
+              "hit_at_5": 51,
+              "nonempty_targets": 61,
+              "precision_at_1": 0.4126984179019928,
+              "precision_at_3": 0.35449734330177307,
+              "precision_at_5": 0.3333333134651184,
+              "predicted_factors": 119
+            },
+            "77bb26d8103a5207": {
+              "clips": 13,
+              "factor_macro_f1": 0.016666666666666666,
+              "factors_with_support": 24,
+              "hit_at_1": 2,
+              "hit_at_3": 4,
+              "hit_at_5": 4,
+              "nonempty_targets": 12,
+              "precision_at_1": 0.1538461595773697,
+              "precision_at_3": 0.10256410390138626,
+              "precision_at_5": 0.10769231617450714,
+              "predicted_factors": 4
+            },
+            "93035a5eb534964c": {
+              "clips": 3,
+              "factor_macro_f1": 0,
+              "factors_with_support": 16,
+              "hit_at_1": 2,
+              "hit_at_3": 3,
+              "hit_at_5": 3,
+              "nonempty_targets": 3,
+              "precision_at_1": 0.6666666865348816,
+              "precision_at_3": 0.7777777314186096,
+              "precision_at_5": 0.7333333492279053,
+              "predicted_factors": 0
+            }
+          },
+          "precision_at_1": 0.37974682450294495,
+          "precision_at_3": 0.3291139304637909,
+          "precision_at_5": 0.3113923966884613,
+          "predicted_factors": 123
+        },
+        "feature_and_score_ms": 93.16941200000883,
+        "kind": "direct",
+        "mode": "original",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 9,
+              "margin": -0.024940675124526024,
+              "n": 24,
+              "tie": 1,
+              "win": 14
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": 0.054887622594833374,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 13,
+          "margin": -0.011177174746990204,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.04954311137132443,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 159,
+          "gated_hits_at_1_3_5": [
+            29,
+            46,
+            60
+          ],
+          "gated_macro_f1": 0.04954311137132443,
+          "gated_micro_precision": 0.34591194968553457,
+          "gated_micro_recall": 0.14666666666666667,
+          "geometry_abstentions": 0,
+          "hit_at_1": 29,
+          "hit_at_3": 46,
+          "hit_at_5": 60,
+          "nonempty_targets": 76,
+          "per_factor_counts": [
+            [
+              27,
+              20,
+              14
+            ],
+            [
+              14,
+              13,
+              16
+            ],
+            [
+              10,
+              16,
+              16
+            ],
+            [
+              0,
+              3,
+              16
+            ],
+            [
+              0,
+              16,
+              10
+            ],
+            [
+              0,
+              2,
+              25
+            ],
+            [
+              1,
+              2,
+              23
+            ],
+            [
+              0,
+              6,
+              12
+            ],
+            [
+              1,
+              3,
+              10
+            ],
+            [
+              0,
+              1,
+              16
+            ],
+            [
+              0,
+              1,
+              19
+            ],
+            [
+              0,
+              2,
+              8
+            ],
+            [
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              1,
+              11
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              2,
+              1,
+              12
+            ],
+            [
+              0,
+              5,
+              6
+            ],
+            [
+              0,
+              2,
+              6
+            ],
+            [
+              0,
+              5,
+              1
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              10
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "per_recording": {
+            "1c023a3152d87dcf": {
+              "clips": 63,
+              "factor_macro_f1": 0.05211161387631977,
+              "factors_with_support": 39,
+              "hit_at_1": 28,
+              "hit_at_3": 41,
+              "hit_at_5": 51,
+              "nonempty_targets": 61,
+              "precision_at_1": 0.4444444477558136,
+              "precision_at_3": 0.3650793731212616,
+              "precision_at_5": 0.3301587402820587,
+              "predicted_factors": 145
+            },
+            "77bb26d8103a5207": {
+              "clips": 13,
+              "factor_macro_f1": 0.044444444444444446,
+              "factors_with_support": 24,
+              "hit_at_1": 1,
+              "hit_at_3": 2,
+              "hit_at_5": 6,
+              "nonempty_targets": 12,
+              "precision_at_1": 0.07692307978868484,
+              "precision_at_3": 0.07692307978868484,
+              "precision_at_5": 0.12307693064212799,
+              "predicted_factors": 13
+            },
+            "93035a5eb534964c": {
+              "clips": 3,
+              "factor_macro_f1": 0,
+              "factors_with_support": 16,
+              "hit_at_1": 0,
+              "hit_at_3": 3,
+              "hit_at_5": 3,
+              "nonempty_targets": 3,
+              "precision_at_1": 0,
+              "precision_at_3": 0.4444444477558136,
+              "precision_at_5": 0.4000000059604645,
+              "predicted_factors": 1
+            }
+          },
+          "precision_at_1": 0.3670886158943176,
+          "precision_at_3": 0.3206751048564911,
+          "precision_at_5": 0.298734188079834,
+          "predicted_factors": 159
+        },
+        "feature_and_score_ms": 117.53903400006038,
+        "kind": "residual",
+        "mode": "original",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 9,
+              "margin": 0.5763953328132629,
+              "n": 24,
+              "tie": 1,
+              "win": 14
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -0.3085753619670868,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 13,
+          "margin": 0.42381417751312256,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.07965090228328109,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 272,
+          "gated_hits_at_1_3_5": [
+            25,
+            44,
+            54
+          ],
+          "gated_macro_f1": 0.07965090228328109,
+          "gated_micro_precision": 0.27205882352941174,
+          "gated_micro_recall": 0.19733333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 25,
+          "hit_at_3": 44,
+          "hit_at_5": 54,
+          "nonempty_targets": 76,
+          "per_factor_counts": [
+            [
+              28,
+              25,
+              13
+            ],
+            [
+              18,
+              28,
+              12
+            ],
+            [
+              6,
+              24,
+              20
+            ],
+            [
+              2,
+              12,
+              14
+            ],
+            [
+              1,
+              10,
+              9
+            ],
+            [
+              0,
+              6,
+              25
+            ],
+            [
+              8,
+              17,
+              16
+            ],
+            [
+              2,
+              21,
+              10
+            ],
+            [
+              0,
+              3,
+              11
+            ],
+            [
+              0,
+              0,
+              16
+            ],
+            [
+              4,
+              10,
+              15
+            ],
+            [
+              0,
+              2,
+              8
+            ],
+            [
+              0,
+              0,
+              7
+            ],
+            [
+              1,
+              4,
+              10
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              0,
+              1,
+              14
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              1,
+              7,
+              0
+            ],
+            [
+              0,
+              1,
+              9
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              10
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              6,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "per_recording": {
+            "1c023a3152d87dcf": {
+              "clips": 63,
+              "factor_macro_f1": 0.07386312317819166,
+              "factors_with_support": 39,
+              "hit_at_1": 20,
+              "hit_at_3": 36,
+              "hit_at_5": 45,
+              "nonempty_targets": 61,
+              "precision_at_1": 0.3174603283405304,
+              "precision_at_3": 0.3174603283405304,
+              "precision_at_5": 0.2825396656990051,
+              "predicted_factors": 168
+            },
+            "77bb26d8103a5207": {
+              "clips": 13,
+              "factor_macro_f1": 0.12088929588929588,
+              "factors_with_support": 24,
+              "hit_at_1": 4,
+              "hit_at_3": 5,
+              "hit_at_5": 6,
+              "nonempty_targets": 12,
+              "precision_at_1": 0.3076923191547394,
+              "precision_at_3": 0.23076923191547394,
+              "precision_at_5": 0.21538463234901428,
+              "predicted_factors": 95
+            },
+            "93035a5eb534964c": {
+              "clips": 3,
+              "factor_macro_f1": 0.1125,
+              "factors_with_support": 16,
+              "hit_at_1": 1,
+              "hit_at_3": 3,
+              "hit_at_5": 3,
+              "nonempty_targets": 3,
+              "precision_at_1": 0.3333333432674408,
+              "precision_at_3": 0.555555522441864,
+              "precision_at_5": 0.4000000059604645,
+              "predicted_factors": 9
+            }
+          },
+          "precision_at_1": 0.3164556920528412,
+          "precision_at_3": 0.3122362792491913,
+          "precision_at_5": 0.2759493589401245,
+          "predicted_factors": 272
+        },
+        "feature_and_score_ms": 86.4005470000393,
+        "kind": "centered",
+        "mode": "original",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 7,
+              "margin": 0.16712899506092072,
+              "n": 24,
+              "tie": 1,
+              "win": 16
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.1787894070148468,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 10,
+          "margin": 0.10748789459466934,
+          "n": 29,
+          "tie": 1,
+          "win": 18
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.022087060226595113,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 69,
+          "gated_hits_at_1_3_5": [
+            30,
+            49,
+            58
+          ],
+          "gated_macro_f1": 0.022087060226595113,
+          "gated_micro_precision": 0.463768115942029,
+          "gated_micro_recall": 0.08533333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 30,
+          "hit_at_3": 49,
+          "hit_at_5": 58,
+          "nonempty_targets": 76,
+          "per_factor_counts": [
+            [
+              25,
+              20,
+              16
+            ],
+            [
+              7,
+              13,
+              23
+            ],
+            [
+              0,
+              0,
+              26
+            ],
+            [
+              0,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              25
+            ],
+            [
+              0,
+              0,
+              24
+            ],
+            [
+              0,
+              1,
+              12
+            ],
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              19
+            ],
+            [
+              0,
+              0,
+              8
+            ],
+            [
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              14
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "per_recording": {
+            "1c023a3152d87dcf": {
+              "clips": 63,
+              "factor_macro_f1": 0.024184149184149184,
+              "factors_with_support": 39,
+              "hit_at_1": 28,
+              "hit_at_3": 42,
+              "hit_at_5": 49,
+              "nonempty_targets": 61,
+              "precision_at_1": 0.4444444477558136,
+              "precision_at_3": 0.34391534328460693,
+              "precision_at_5": 0.3301587402820587,
+              "predicted_factors": 67
+            },
+            "77bb26d8103a5207": {
+              "clips": 13,
+              "factor_macro_f1": 0,
+              "factors_with_support": 24,
+              "hit_at_1": 1,
+              "hit_at_3": 4,
+              "hit_at_5": 6,
+              "nonempty_targets": 12,
+              "precision_at_1": 0.07692307978868484,
+              "precision_at_3": 0.12820513546466827,
+              "precision_at_5": 0.13846154510974884,
+              "predicted_factors": 2
+            },
+            "93035a5eb534964c": {
+              "clips": 3,
+              "factor_macro_f1": 0,
+              "factors_with_support": 16,
+              "hit_at_1": 1,
+              "hit_at_3": 3,
+              "hit_at_5": 3,
+              "nonempty_targets": 3,
+              "precision_at_1": 0.3333333432674408,
+              "precision_at_3": 0.555555522441864,
+              "precision_at_5": 0.4000000059604645,
+              "predicted_factors": 0
+            }
+          },
+          "precision_at_1": 0.37974682450294495,
+          "precision_at_3": 0.3164556920528412,
+          "precision_at_5": 0.30126580595970154,
+          "predicted_factors": 69
+        },
+        "feature_and_score_ms": 80.50200700006371,
+        "kind": "template_trained",
+        "mode": "original",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 10,
+              "margin": 0.06150498986244202,
+              "n": 24,
+              "tie": 1,
+              "win": 13
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.10836603492498398,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 13,
+          "margin": 0.0322168804705143,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.023094410562441253,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 74,
+          "gated_hits_at_1_3_5": [
+            38,
+            46,
+            56
+          ],
+          "gated_macro_f1": 0.023094410562441253,
+          "gated_micro_precision": 0.47297297297297297,
+          "gated_micro_recall": 0.09333333333333334,
+          "geometry_abstentions": 0,
+          "hit_at_1": 38,
+          "hit_at_3": 46,
+          "hit_at_5": 56,
+          "nonempty_targets": 76,
+          "per_factor_counts": [
+            [
+              27,
+              24,
+              14
+            ],
+            [
+              8,
+              13,
+              22
+            ],
+            [
+              0,
+              0,
+              26
+            ],
+            [
+              0,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              25
+            ],
+            [
+              0,
+              0,
+              24
+            ],
+            [
+              0,
+              0,
+              12
+            ],
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              19
+            ],
+            [
+              0,
+              0,
+              8
+            ],
+            [
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              14
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "per_recording": {
+            "1c023a3152d87dcf": {
+              "clips": 63,
+              "factor_macro_f1": 0.025406401876990115,
+              "factors_with_support": 39,
+              "hit_at_1": 34,
+              "hit_at_3": 40,
+              "hit_at_5": 48,
+              "nonempty_targets": 61,
+              "precision_at_1": 0.5396825671195984,
+              "precision_at_3": 0.33862435817718506,
+              "precision_at_5": 0.3333333134651184,
+              "predicted_factors": 71
+            },
+            "77bb26d8103a5207": {
+              "clips": 13,
+              "factor_macro_f1": 0,
+              "factors_with_support": 24,
+              "hit_at_1": 1,
+              "hit_at_3": 3,
+              "hit_at_5": 5,
+              "nonempty_targets": 12,
+              "precision_at_1": 0.07692307978868484,
+              "precision_at_3": 0.10256410390138626,
+              "precision_at_5": 0.13846154510974884,
+              "predicted_factors": 3
+            },
+            "93035a5eb534964c": {
+              "clips": 3,
+              "factor_macro_f1": 0,
+              "factors_with_support": 16,
+              "hit_at_1": 3,
+              "hit_at_3": 3,
+              "hit_at_5": 3,
+              "nonempty_targets": 3,
+              "precision_at_1": 1,
+              "precision_at_3": 0.555555522441864,
+              "precision_at_5": 0.46666663885116577,
+              "predicted_factors": 0
+            }
+          },
+          "precision_at_1": 0.4810126721858978,
+          "precision_at_3": 0.3080168664455414,
+          "precision_at_5": 0.3063291013240814,
+          "predicted_factors": 74
+        },
+        "feature_and_score_ms": 77.81602900007556,
+        "kind": "mask_trained",
+        "mode": "original",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 11,
+              "margin": 0.10192131996154785,
+              "n": 24,
+              "tie": 1,
+              "win": 12
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -0.20478522777557373,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 15,
+          "margin": 0.04904088005423546,
+          "n": 29,
+          "tie": 1,
+          "win": 13
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.016171401478747807,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 36,
+          "gated_hits_at_1_3_5": [
+            39,
+            52,
+            61
+          ],
+          "gated_macro_f1": 0.016171401478747807,
+          "gated_micro_precision": 0.5277777777777778,
+          "gated_micro_recall": 0.050666666666666665,
+          "geometry_abstentions": 0,
+          "hit_at_1": 39,
+          "hit_at_3": 52,
+          "hit_at_5": 61,
+          "nonempty_targets": 76,
+          "per_factor_counts": [
+            [
+              17,
+              11,
+              24
+            ],
+            [
+              0,
+              0,
+              30
+            ],
+            [
+              0,
+              1,
+              26
+            ],
+            [
+              0,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              2,
+              2,
+              23
+            ],
+            [
+              0,
+              0,
+              24
+            ],
+            [
+              0,
+              3,
+              12
+            ],
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              19
+            ],
+            [
+              0,
+              0,
+              8
+            ],
+            [
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              14
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "per_recording": {
+            "1c023a3152d87dcf": {
+              "clips": 63,
+              "factor_macro_f1": 0.016788766788766788,
+              "factors_with_support": 39,
+              "hit_at_1": 33,
+              "hit_at_3": 43,
+              "hit_at_5": 50,
+              "nonempty_targets": 61,
+              "precision_at_1": 0.523809552192688,
+              "precision_at_3": 0.380952388048172,
+              "precision_at_5": 0.3333333134651184,
+              "predicted_factors": 26
+            },
+            "77bb26d8103a5207": {
+              "clips": 13,
+              "factor_macro_f1": 0.020833333333333332,
+              "factors_with_support": 24,
+              "hit_at_1": 3,
+              "hit_at_3": 6,
+              "hit_at_5": 8,
+              "nonempty_targets": 12,
+              "precision_at_1": 0.23076923191547394,
+              "precision_at_3": 0.25641027092933655,
+              "precision_at_5": 0.21538463234901428,
+              "predicted_factors": 8
+            },
+            "93035a5eb534964c": {
+              "clips": 3,
+              "factor_macro_f1": 0.05,
+              "factors_with_support": 16,
+              "hit_at_1": 3,
+              "hit_at_3": 3,
+              "hit_at_5": 3,
+              "nonempty_targets": 3,
+              "precision_at_1": 1,
+              "precision_at_3": 0.6666666865348816,
+              "precision_at_5": 0.6666666269302368,
+              "predicted_factors": 2
+            }
+          },
+          "precision_at_1": 0.49367088079452515,
+          "precision_at_3": 0.37130799889564514,
+          "precision_at_5": 0.32658228278160095,
+          "predicted_factors": 36
+        },
+        "feature_and_score_ms": 269.0634980000368,
+        "kind": "scratch",
+        "mode": "original",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 10,
+              "margin": 0.14251285791397095,
+              "n": 24,
+              "tie": 1,
+              "win": 13
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.5691683292388916,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 13,
+          "margin": 0.01980920508503914,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.18322482356662279,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 774,
+          "gated_hits_at_1_3_5": [
+            34,
+            46,
+            55
+          ],
+          "gated_macro_f1": 0.18322482356662279,
+          "gated_micro_precision": 0.20930232558139536,
+          "gated_micro_recall": 0.432,
+          "geometry_abstentions": 0,
+          "hit_at_1": 34,
+          "hit_at_3": 46,
+          "hit_at_5": 55,
+          "nonempty_targets": 76,
+          "per_factor_counts": [
+            [
+              33,
+              17,
+              8
+            ],
+            [
+              20,
+              17,
+              10
+            ],
+            [
+              18,
+              21,
+              8
+            ],
+            [
+              8,
+              33,
+              8
+            ],
+            [
+              3,
+              14,
+              7
+            ],
+            [
+              12,
+              17,
+              13
+            ],
+            [
+              16,
+              24,
+              8
+            ],
+            [
+              4,
+              23,
+              8
+            ],
+            [
+              6,
+              18,
+              5
+            ],
+            [
+              1,
+              11,
+              15
+            ],
+            [
+              12,
+              16,
+              7
+            ],
+            [
+              3,
+              19,
+              5
+            ],
+            [
+              0,
+              18,
+              7
+            ],
+            [
+              2,
+              2,
+              9
+            ],
+            [
+              2,
+              19,
+              4
+            ],
+            [
+              3,
+              6,
+              11
+            ],
+            [
+              2,
+              17,
+              4
+            ],
+            [
+              3,
+              12,
+              3
+            ],
+            [
+              0,
+              16,
+              1
+            ],
+            [
+              0,
+              14,
+              5
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              10,
+              3
+            ],
+            [
+              1,
+              12,
+              3
+            ],
+            [
+              0,
+              17,
+              6
+            ],
+            [
+              0,
+              16,
+              0
+            ],
+            [
+              2,
+              16,
+              2
+            ],
+            [
+              0,
+              6,
+              5
+            ],
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              3,
+              9,
+              6
+            ],
+            [
+              0,
+              7,
+              3
+            ],
+            [
+              0,
+              7,
+              10
+            ],
+            [
+              2,
+              12,
+              1
+            ],
+            [
+              4,
+              12,
+              6
+            ],
+            [
+              0,
+              9,
+              0
+            ],
+            [
+              1,
+              13,
+              1
+            ],
+            [
+              0,
+              15,
+              0
+            ],
+            [
+              0,
+              14,
+              2
+            ],
+            [
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              12,
+              3
+            ],
+            [
+              0,
+              14,
+              9
+            ],
+            [
+              0,
+              14,
+              0
+            ],
+            [
+              0,
+              16,
+              3
+            ],
+            [
+              0,
+              14,
+              1
+            ],
+            [
+              0,
+              15,
+              1
+            ]
+          ],
+          "per_recording": {
+            "1c023a3152d87dcf": {
+              "clips": 63,
+              "factor_macro_f1": 0.14289046127382127,
+              "factors_with_support": 39,
+              "hit_at_1": 34,
+              "hit_at_3": 43,
+              "hit_at_5": 49,
+              "nonempty_targets": 61,
+              "precision_at_1": 0.5396825671195984,
+              "precision_at_3": 0.380952388048172,
+              "precision_at_5": 0.32380953431129456,
+              "predicted_factors": 338
+            },
+            "77bb26d8103a5207": {
+              "clips": 13,
+              "factor_macro_f1": 0.2281163281163281,
+              "factors_with_support": 24,
+              "hit_at_1": 0,
+              "hit_at_3": 2,
+              "hit_at_5": 3,
+              "nonempty_targets": 12,
+              "precision_at_1": 0,
+              "precision_at_3": 0.05128205195069313,
+              "precision_at_5": 0.061538465321063995,
+              "predicted_factors": 348
+            },
+            "93035a5eb534964c": {
+              "clips": 3,
+              "factor_macro_f1": 0.6166666666666667,
+              "factors_with_support": 16,
+              "hit_at_1": 0,
+              "hit_at_3": 1,
+              "hit_at_5": 3,
+              "nonempty_targets": 3,
+              "precision_at_1": 0,
+              "precision_at_3": 0.1111111119389534,
+              "precision_at_5": 0.3333333134651184,
+              "predicted_factors": 88
+            }
+          },
+          "precision_at_1": 0.4303797483444214,
+          "precision_at_3": 0.3164556920528412,
+          "precision_at_5": 0.2810126543045044,
+          "predicted_factors": 774
+        },
+        "feature_and_score_ms": 65.67328600004885,
+        "kind": "nuisance",
+        "mode": "original",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 9,
+              "margin": 0.389169842004776,
+              "n": 24,
+              "tie": 1,
+              "win": 14
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 1.1955235004425049,
+              "n": 5,
+              "tie": 0,
+              "win": 5
+            }
+          },
+          "loss": 9,
+          "margin": 0.528196394443512,
+          "n": 29,
+          "tie": 1,
+          "win": 19
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.045273020450783866,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 115,
+          "gated_hits_at_1_3_5": [
+            34,
+            52,
+            58
+          ],
+          "gated_macro_f1": 0.045273020450783866,
+          "gated_micro_precision": 0.43478260869565216,
+          "gated_micro_recall": 0.13333333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 34,
+          "hit_at_3": 52,
+          "hit_at_5": 58,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4303797483444214,
+          "precision_at_3": 0.3502109944820404,
+          "precision_at_5": 0.29620254039764404,
+          "predicted_factors": 115
+        },
+        "feature_and_score_ms": 67.97835700001542,
+        "kind": "direct",
+        "mode": "static",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 8,
+              "margin": 0.041766464710235596,
+              "n": 24,
+              "tie": 1,
+              "win": 15
+            },
+            "77bb26d8103a5207": {
+              "loss": 1,
+              "margin": -0.02315891906619072,
+              "n": 5,
+              "tie": 0,
+              "win": 4
+            }
+          },
+          "loss": 9,
+          "margin": 0.03057243302464485,
+          "n": 29,
+          "tie": 1,
+          "win": 19
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.07500415973724762,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 204,
+          "gated_hits_at_1_3_5": [
+            34,
+            50,
+            64
+          ],
+          "gated_macro_f1": 0.07500415973724762,
+          "gated_micro_precision": 0.3137254901960784,
+          "gated_micro_recall": 0.17066666666666666,
+          "geometry_abstentions": 0,
+          "hit_at_1": 34,
+          "hit_at_3": 50,
+          "hit_at_5": 64,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4303797483444214,
+          "precision_at_3": 0.3291139304637909,
+          "precision_at_5": 0.3037974536418915,
+          "predicted_factors": 204
+        },
+        "feature_and_score_ms": 100.42770600000495,
+        "kind": "residual",
+        "mode": "static",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 14,
+              "margin": 0.09650427103042603,
+              "n": 24,
+              "tie": 1,
+              "win": 9
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": 0.39946117997169495,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 16,
+          "margin": 0.14873823523521423,
+          "n": 29,
+          "tie": 1,
+          "win": 12
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.08048920280661143,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 193,
+          "gated_hits_at_1_3_5": [
+            22,
+            46,
+            55
+          ],
+          "gated_macro_f1": 0.08048920280661143,
+          "gated_micro_precision": 0.30569948186528495,
+          "gated_micro_recall": 0.15733333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 22,
+          "hit_at_3": 46,
+          "hit_at_5": 55,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.27848100662231445,
+          "precision_at_3": 0.29535865783691406,
+          "precision_at_5": 0.2683544456958771,
+          "predicted_factors": 193
+        },
+        "feature_and_score_ms": 74.80185500003245,
+        "kind": "centered",
+        "mode": "static",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 12,
+              "margin": -0.7133515477180481,
+              "n": 24,
+              "tie": 1,
+              "win": 11
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": -0.6721102595329285,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 14,
+          "margin": -0.7062410116195679,
+          "n": 29,
+          "tie": 1,
+          "win": 14
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.03163569356229907,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 158,
+          "gated_hits_at_1_3_5": [
+            41,
+            49,
+            57
+          ],
+          "gated_macro_f1": 0.03163569356229907,
+          "gated_micro_precision": 0.44936708860759494,
+          "gated_micro_recall": 0.18933333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 41,
+          "hit_at_3": 49,
+          "hit_at_5": 57,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.5189873576164246,
+          "precision_at_3": 0.3417721688747406,
+          "precision_at_5": 0.33164554834365845,
+          "predicted_factors": 158
+        },
+        "feature_and_score_ms": 69.07844900001692,
+        "kind": "template_trained",
+        "mode": "static",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 11,
+              "margin": -3.54523450596389e-7,
+              "n": 24,
+              "tie": 2,
+              "win": 11
+            },
+            "77bb26d8103a5207": {
+              "loss": 1,
+              "margin": 0.000821745372377336,
+              "n": 5,
+              "tie": 0,
+              "win": 4
+            }
+          },
+          "loss": 12,
+          "margin": 0.00014138684491626918,
+          "n": 29,
+          "tie": 2,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.03163569356229907,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 158,
+          "gated_hits_at_1_3_5": [
+            41,
+            49,
+            57
+          ],
+          "gated_macro_f1": 0.03163569356229907,
+          "gated_micro_precision": 0.44936708860759494,
+          "gated_micro_recall": 0.18933333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 41,
+          "hit_at_3": 49,
+          "hit_at_5": 57,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.5189873576164246,
+          "precision_at_3": 0.3417721688747406,
+          "precision_at_5": 0.33164554834365845,
+          "predicted_factors": 158
+        },
+        "feature_and_score_ms": 69.74535699998796,
+        "kind": "mask_trained",
+        "mode": "static",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 11,
+              "margin": 7.481624919591923e-8,
+              "n": 24,
+              "tie": 2,
+              "win": 11
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.017196865752339363,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 14,
+          "margin": -0.0029649147763848305,
+          "n": 29,
+          "tie": 2,
+          "win": 13
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.008678500986193294,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 24,
+          "gated_hits_at_1_3_5": [
+            34,
+            54,
+            59
+          ],
+          "gated_macro_f1": 0.008678500986193294,
+          "gated_micro_precision": 0.4583333333333333,
+          "gated_micro_recall": 0.029333333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 34,
+          "hit_at_3": 54,
+          "hit_at_5": 59,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4303797483444214,
+          "precision_at_3": 0.3206751048564911,
+          "precision_at_5": 0.27341771125793457,
+          "predicted_factors": 24
+        },
+        "feature_and_score_ms": 259.96990000004416,
+        "kind": "scratch",
+        "mode": "static",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 8,
+              "margin": 0.053026098757982254,
+              "n": 24,
+              "tie": 1,
+              "win": 15
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": -0.1926271766424179,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 10,
+          "margin": 0.010672084055840969,
+          "n": 29,
+          "tie": 1,
+          "win": 18
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.15782246948872772,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 781,
+          "gated_hits_at_1_3_5": [
+            31,
+            43,
+            52
+          ],
+          "gated_macro_f1": 0.15782246948872772,
+          "gated_micro_precision": 0.24455825864276567,
+          "gated_micro_recall": 0.5093333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 31,
+          "hit_at_3": 43,
+          "hit_at_5": 52,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.39240506291389465,
+          "precision_at_3": 0.29535865783691406,
+          "precision_at_5": 0.2506329119205475,
+          "predicted_factors": 781
+        },
+        "feature_and_score_ms": 53.21097000000918,
+        "kind": "nuisance",
+        "mode": "static",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 13,
+              "margin": 0.0018651075661182404,
+              "n": 24,
+              "tie": 1,
+              "win": 10
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": 0.45765048265457153,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 15,
+          "margin": 0.08044879138469696,
+          "n": 29,
+          "tie": 1,
+          "win": 13
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.04667719886101294,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 140,
+          "gated_hits_at_1_3_5": [
+            30,
+            44,
+            54
+          ],
+          "gated_macro_f1": 0.04667719886101294,
+          "gated_micro_precision": 0.42857142857142855,
+          "gated_micro_recall": 0.16,
+          "geometry_abstentions": 0,
+          "hit_at_1": 30,
+          "hit_at_3": 44,
+          "hit_at_5": 54,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.37974682450294495,
+          "precision_at_3": 0.3164556920528412,
+          "precision_at_5": 0.3113923966884613,
+          "predicted_factors": 140
+        },
+        "feature_and_score_ms": 74.31745500002762,
+        "kind": "direct",
+        "mode": "shuffle",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 7,
+              "margin": 0.11141441017389297,
+              "n": 24,
+              "tie": 1,
+              "win": 16
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": -0.025777559727430344,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 9,
+          "margin": 0.08776062726974487,
+          "n": 29,
+          "tie": 1,
+          "win": 19
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.08470966779728882,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 240,
+          "gated_hits_at_1_3_5": [
+            31,
+            47,
+            52
+          ],
+          "gated_macro_f1": 0.08470966779728882,
+          "gated_micro_precision": 0.32083333333333336,
+          "gated_micro_recall": 0.20533333333333334,
+          "geometry_abstentions": 0,
+          "hit_at_1": 31,
+          "hit_at_3": 47,
+          "hit_at_5": 52,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.39240506291389465,
+          "precision_at_3": 0.3206751048564911,
+          "precision_at_5": 0.27848100662231445,
+          "predicted_factors": 240
+        },
+        "feature_and_score_ms": 106.5755740000327,
+        "kind": "residual",
+        "mode": "shuffle",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 5,
+              "margin": 0.823915958404541,
+              "n": 24,
+              "tie": 1,
+              "win": 18
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.3951563835144043,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 8,
+          "margin": 0.6137310266494751,
+          "n": 29,
+          "tie": 1,
+          "win": 20
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.18375427523922136,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 978,
+          "gated_hits_at_1_3_5": [
+            15,
+            32,
+            40
+          ],
+          "gated_macro_f1": 0.18375427523922136,
+          "gated_micro_precision": 0.1656441717791411,
+          "gated_micro_recall": 0.432,
+          "geometry_abstentions": 0,
+          "hit_at_1": 15,
+          "hit_at_3": 32,
+          "hit_at_5": 40,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.18987341225147247,
+          "precision_at_3": 0.17721520364284515,
+          "precision_at_5": 0.17721518874168396,
+          "predicted_factors": 978
+        },
+        "feature_and_score_ms": 77.23740600005158,
+        "kind": "centered",
+        "mode": "shuffle",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 6,
+              "margin": 0.10141581296920776,
+              "n": 24,
+              "tie": 1,
+              "win": 17
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": -0.09941884130239487,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 8,
+          "margin": 0.06678915023803711,
+          "n": 29,
+          "tie": 1,
+          "win": 20
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.02044867976970419,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 61,
+          "gated_hits_at_1_3_5": [
+            29,
+            44,
+            58
+          ],
+          "gated_macro_f1": 0.02044867976970419,
+          "gated_micro_precision": 0.4098360655737705,
+          "gated_micro_recall": 0.06666666666666667,
+          "geometry_abstentions": 0,
+          "hit_at_1": 29,
+          "hit_at_3": 44,
+          "hit_at_5": 58,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.3670886158943176,
+          "precision_at_3": 0.29113924503326416,
+          "precision_at_5": 0.298734188079834,
+          "predicted_factors": 61
+        },
+        "feature_and_score_ms": 72.47633400004361,
+        "kind": "template_trained",
+        "mode": "shuffle",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 12,
+              "margin": 0.02092401124536991,
+              "n": 24,
+              "tie": 1,
+              "win": 11
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": 0.06553395837545395,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 14,
+          "margin": 0.028615381568670273,
+          "n": 29,
+          "tie": 1,
+          "win": 14
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.02698486773309827,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 67,
+          "gated_hits_at_1_3_5": [
+            37,
+            45,
+            56
+          ],
+          "gated_macro_f1": 0.02698486773309827,
+          "gated_micro_precision": 0.4925373134328358,
+          "gated_micro_recall": 0.088,
+          "geometry_abstentions": 0,
+          "hit_at_1": 37,
+          "hit_at_3": 45,
+          "hit_at_5": 56,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4683544337749481,
+          "precision_at_3": 0.3037974536418915,
+          "precision_at_5": 0.2860759496688843,
+          "predicted_factors": 67
+        },
+        "feature_and_score_ms": 71.89594700002999,
+        "kind": "mask_trained",
+        "mode": "shuffle",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 10,
+              "margin": 0.0721578299999237,
+              "n": 24,
+              "tie": 1,
+              "win": 13
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": 0.05469543859362602,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 12,
+          "margin": 0.06914708018302917,
+          "n": 29,
+          "tie": 1,
+          "win": 16
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.006993006993006992,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 16,
+          "gated_hits_at_1_3_5": [
+            30,
+            51,
+            62
+          ],
+          "gated_macro_f1": 0.006993006993006992,
+          "gated_micro_precision": 0.375,
+          "gated_micro_recall": 0.016,
+          "geometry_abstentions": 0,
+          "hit_at_1": 30,
+          "hit_at_3": 51,
+          "hit_at_5": 62,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.37974682450294495,
+          "precision_at_3": 0.3502109944820404,
+          "precision_at_5": 0.3037974536418915,
+          "predicted_factors": 16
+        },
+        "feature_and_score_ms": 266.2806340000543,
+        "kind": "scratch",
+        "mode": "shuffle",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 10,
+              "margin": 0.013063612394034863,
+              "n": 24,
+              "tie": 1,
+              "win": 13
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": 0.02896289899945259,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 13,
+          "margin": 0.015804866328835487,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.17946777715637882,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 942,
+          "gated_hits_at_1_3_5": [
+            30,
+            46,
+            54
+          ],
+          "gated_macro_f1": 0.17946777715637882,
+          "gated_micro_precision": 0.18577494692144372,
+          "gated_micro_recall": 0.4666666666666667,
+          "geometry_abstentions": 0,
+          "hit_at_1": 30,
+          "hit_at_3": 46,
+          "hit_at_5": 54,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.37974682450294495,
+          "precision_at_3": 0.2995780408382416,
+          "precision_at_5": 0.26075950264930725,
+          "predicted_factors": 942
+        },
+        "feature_and_score_ms": 59.04497400001674,
+        "kind": "nuisance",
+        "mode": "shuffle",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 11,
+              "margin": 0.3407036364078522,
+              "n": 24,
+              "tie": 1,
+              "win": 12
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": 0.2767604887485504,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 13,
+          "margin": 0.3296789824962616,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.03404558404558405,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 109,
+          "gated_hits_at_1_3_5": [
+            36,
+            47,
+            58
+          ],
+          "gated_macro_f1": 0.03404558404558405,
+          "gated_micro_precision": 0.47706422018348627,
+          "gated_micro_recall": 0.13866666666666666,
+          "geometry_abstentions": 0,
+          "hit_at_1": 36,
+          "hit_at_3": 47,
+          "hit_at_5": 58,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4556961953639984,
+          "precision_at_3": 0.36286917328834534,
+          "precision_at_5": 0.30886074900627136,
+          "predicted_factors": 109
+        },
+        "feature_and_score_ms": 72.1103800000833,
+        "kind": "direct",
+        "mode": "reverse",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 9,
+              "margin": -0.026765743270516396,
+              "n": 24,
+              "tie": 1,
+              "win": 14
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": 0.1862238198518753,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 11,
+          "margin": 0.009956594556570053,
+          "n": 29,
+          "tie": 1,
+          "win": 17
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.05257279655698488,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 152,
+          "gated_hits_at_1_3_5": [
+            33,
+            45,
+            52
+          ],
+          "gated_macro_f1": 0.05257279655698488,
+          "gated_micro_precision": 0.3815789473684211,
+          "gated_micro_recall": 0.15466666666666667,
+          "geometry_abstentions": 0,
+          "hit_at_1": 33,
+          "hit_at_3": 45,
+          "hit_at_5": 52,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4177215099334717,
+          "precision_at_3": 0.3502109944820404,
+          "precision_at_5": 0.2936708927154541,
+          "predicted_factors": 152
+        },
+        "feature_and_score_ms": 130.45607700007622,
+        "kind": "residual",
+        "mode": "reverse",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 9,
+              "margin": 0.3332843482494354,
+              "n": 24,
+              "tie": 1,
+              "win": 14
+            },
+            "77bb26d8103a5207": {
+              "loss": 2,
+              "margin": 0.15993766486644745,
+              "n": 5,
+              "tie": 0,
+              "win": 3
+            }
+          },
+          "loss": 11,
+          "margin": 0.303396999835968,
+          "n": 29,
+          "tie": 1,
+          "win": 17
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.09423545921616007,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 280,
+          "gated_hits_at_1_3_5": [
+            32,
+            47,
+            53
+          ],
+          "gated_macro_f1": 0.09423545921616007,
+          "gated_micro_precision": 0.28214285714285714,
+          "gated_micro_recall": 0.21066666666666667,
+          "geometry_abstentions": 0,
+          "hit_at_1": 32,
+          "hit_at_3": 47,
+          "hit_at_5": 53,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.40506330132484436,
+          "precision_at_3": 0.3291139304637909,
+          "precision_at_5": 0.27848100662231445,
+          "predicted_factors": 280
+        },
+        "feature_and_score_ms": 80.53018900005782,
+        "kind": "centered",
+        "mode": "reverse",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 9,
+              "margin": 0.41871991753578186,
+              "n": 24,
+              "tie": 1,
+              "win": 14
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.0674285739660263,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 12,
+          "margin": 0.33490118384361267,
+          "n": 29,
+          "tie": 1,
+          "win": 16
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.024160986692632263,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 64,
+          "gated_hits_at_1_3_5": [
+            35,
+            48,
+            54
+          ],
+          "gated_macro_f1": 0.024160986692632263,
+          "gated_micro_precision": 0.5,
+          "gated_micro_recall": 0.08533333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 35,
+          "hit_at_3": 48,
+          "hit_at_5": 54,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4430379867553711,
+          "precision_at_3": 0.3206751048564911,
+          "precision_at_5": 0.3037974536418915,
+          "predicted_factors": 64
+        },
+        "feature_and_score_ms": 73.83050900006083,
+        "kind": "template_trained",
+        "mode": "reverse",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 16,
+              "margin": -0.18405781686306,
+              "n": 24,
+              "tie": 1,
+              "win": 7
+            },
+            "77bb26d8103a5207": {
+              "loss": 1,
+              "margin": 0.41250377893447876,
+              "n": 5,
+              "tie": 0,
+              "win": 4
+            }
+          },
+          "loss": 17,
+          "margin": -0.08120236545801163,
+          "n": 29,
+          "tie": 1,
+          "win": 11
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.024788245462402766,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 72,
+          "gated_hits_at_1_3_5": [
+            40,
+            48,
+            56
+          ],
+          "gated_macro_f1": 0.024788245462402766,
+          "gated_micro_precision": 0.5,
+          "gated_micro_recall": 0.096,
+          "geometry_abstentions": 0,
+          "hit_at_1": 40,
+          "hit_at_3": 48,
+          "hit_at_5": 56,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.5063291192054749,
+          "precision_at_3": 0.3291139304637909,
+          "precision_at_5": 0.29620254039764404,
+          "predicted_factors": 72
+        },
+        "feature_and_score_ms": 72.30111800004124,
+        "kind": "mask_trained",
+        "mode": "reverse",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 16,
+              "margin": -0.22743701934814453,
+              "n": 24,
+              "tie": 1,
+              "win": 7
+            },
+            "77bb26d8103a5207": {
+              "loss": 1,
+              "margin": 0.41433173418045044,
+              "n": 5,
+              "tie": 0,
+              "win": 4
+            }
+          },
+          "loss": 17,
+          "margin": -0.11678723990917206,
+          "n": 29,
+          "tie": 1,
+          "win": 11
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.006953498478922208,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 18,
+          "gated_hits_at_1_3_5": [
+            38,
+            50,
+            60
+          ],
+          "gated_macro_f1": 0.006953498478922208,
+          "gated_micro_precision": 0.4444444444444444,
+          "gated_micro_recall": 0.021333333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 38,
+          "hit_at_3": 50,
+          "hit_at_5": 60,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4810126721858978,
+          "precision_at_3": 0.3544304072856903,
+          "precision_at_5": 0.33924049139022827,
+          "predicted_factors": 18
+        },
+        "feature_and_score_ms": 271.80824400005577,
+        "kind": "scratch",
+        "mode": "reverse",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 11,
+              "margin": 0.15869778394699097,
+              "n": 24,
+              "tie": 1,
+              "win": 12
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -0.3734460175037384,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 15,
+          "margin": 0.06694884598255157,
+          "n": 29,
+          "tie": 1,
+          "win": 13
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.18322482356662279,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 774,
+          "gated_hits_at_1_3_5": [
+            34,
+            46,
+            55
+          ],
+          "gated_macro_f1": 0.18322482356662279,
+          "gated_micro_precision": 0.20930232558139536,
+          "gated_micro_recall": 0.432,
+          "geometry_abstentions": 0,
+          "hit_at_1": 34,
+          "hit_at_3": 46,
+          "hit_at_5": 55,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4303797483444214,
+          "precision_at_3": 0.3164556920528412,
+          "precision_at_5": 0.2810126543045044,
+          "predicted_factors": 774
+        },
+        "feature_and_score_ms": 59.45164700005989,
+        "kind": "nuisance",
+        "mode": "reverse",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 9,
+              "margin": 0.3891703188419342,
+              "n": 24,
+              "tie": 1,
+              "win": 14
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 1.1955217123031616,
+              "n": 5,
+              "tie": 0,
+              "win": 5
+            }
+          },
+          "loss": 9,
+          "margin": 0.528196394443512,
+          "n": 29,
+          "tie": 1,
+          "win": 19
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.000641025641025641,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 79,
+          "gated_hits_at_1_3_5": [
+            1,
+            14,
+            21
+          ],
+          "gated_macro_f1": 0.000641025641025641,
+          "gated_micro_precision": 0.012658227848101266,
+          "gated_micro_recall": 0.0026666666666666666,
+          "geometry_abstentions": 0,
+          "hit_at_1": 1,
+          "hit_at_3": 14,
+          "hit_at_5": 21,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.012658228166401386,
+          "precision_at_3": 0.06329113990068436,
+          "precision_at_5": 0.05822784826159477,
+          "predicted_factors": 79
+        },
+        "feature_and_score_ms": 72.19773200000645,
+        "kind": "direct",
+        "mode": "blank",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 0,
+          "clips": 79,
+          "factor_macro_f1": 0,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 0,
+          "gated_hits_at_1_3_5": [
+            0,
+            0,
+            0
+          ],
+          "gated_macro_f1": 0,
+          "gated_micro_precision": 0,
+          "gated_micro_recall": 0,
+          "geometry_abstentions": 79,
+          "hit_at_1": 8,
+          "hit_at_3": 49,
+          "hit_at_5": 51,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.10126582533121109,
+          "precision_at_3": 0.3333333432674408,
+          "precision_at_5": 0.22531644999980927,
+          "predicted_factors": 0
+        },
+        "feature_and_score_ms": 104.01176999999961,
+        "kind": "residual",
+        "mode": "blank",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 0,
+          "clips": 79,
+          "factor_macro_f1": 0.006622840051958827,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 0,
+          "gated_hits_at_1_3_5": [
+            0,
+            0,
+            0
+          ],
+          "gated_macro_f1": 0,
+          "gated_micro_precision": 0,
+          "gated_micro_recall": 0,
+          "geometry_abstentions": 79,
+          "hit_at_1": 1,
+          "hit_at_3": 10,
+          "hit_at_5": 49,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.012658228166401386,
+          "precision_at_3": 0.04641349986195564,
+          "precision_at_5": 0.15696202218532562,
+          "predicted_factors": 237
+        },
+        "feature_and_score_ms": 82.8757819999737,
+        "kind": "centered",
+        "mode": "blank",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.000641025641025641,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 79,
+          "gated_hits_at_1_3_5": [
+            1,
+            5,
+            18
+          ],
+          "gated_macro_f1": 0.000641025641025641,
+          "gated_micro_precision": 0.012658227848101266,
+          "gated_micro_recall": 0.0026666666666666666,
+          "geometry_abstentions": 0,
+          "hit_at_1": 1,
+          "hit_at_3": 5,
+          "hit_at_5": 18,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.012658228166401386,
+          "precision_at_3": 0.02109704725444317,
+          "precision_at_5": 0.053164560347795486,
+          "predicted_factors": 79
+        },
+        "feature_and_score_ms": 72.57379999998648,
+        "kind": "template_trained",
+        "mode": "blank",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.000641025641025641,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 79,
+          "gated_hits_at_1_3_5": [
+            1,
+            12,
+            12
+          ],
+          "gated_macro_f1": 0.000641025641025641,
+          "gated_micro_precision": 0.012658227848101266,
+          "gated_micro_recall": 0.0026666666666666666,
+          "geometry_abstentions": 0,
+          "hit_at_1": 1,
+          "hit_at_3": 12,
+          "hit_at_5": 12,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.012658228166401386,
+          "precision_at_3": 0.05485232174396515,
+          "precision_at_5": 0.03291139379143715,
+          "predicted_factors": 79
+        },
+        "feature_and_score_ms": 71.8705669999622,
+        "kind": "mask_trained",
+        "mode": "blank",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 0,
+          "gated_hits_at_1_3_5": [
+            8,
+            44,
+            52
+          ],
+          "gated_macro_f1": 0,
+          "gated_micro_precision": 0,
+          "gated_micro_recall": 0,
+          "geometry_abstentions": 0,
+          "hit_at_1": 8,
+          "hit_at_3": 44,
+          "hit_at_5": 52,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.10126582533121109,
+          "precision_at_3": 0.2194092869758606,
+          "precision_at_5": 0.18987342715263367,
+          "predicted_factors": 0
+        },
+        "feature_and_score_ms": 261.2531689999855,
+        "kind": "scratch",
+        "mode": "blank",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.2012560454841341,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 3431,
+          "gated_hits_at_1_3_5": [
+            2,
+            17,
+            21
+          ],
+          "gated_macro_f1": 0.2012560454841341,
+          "gated_micro_precision": 0.10725735937044593,
+          "gated_micro_recall": 0.9813333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 2,
+          "hit_at_3": 17,
+          "hit_at_5": 21,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.025316456332802773,
+          "precision_at_3": 0.07172995805740356,
+          "precision_at_5": 0.060759492218494415,
+          "predicted_factors": 3431
+        },
+        "feature_and_score_ms": 59.761275000028036,
+        "kind": "nuisance",
+        "mode": "blank",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 14,
+              "margin": -0.06022694334387779,
+              "n": 24,
+              "tie": 1,
+              "win": 9
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": 0.06457380950450897,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 17,
+          "margin": -0.03870956599712372,
+          "n": 29,
+          "tie": 1,
+          "win": 11
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.03715215604938981,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 129,
+          "gated_hits_at_1_3_5": [
+            35,
+            47,
+            55
+          ],
+          "gated_macro_f1": 0.03715215604938981,
+          "gated_micro_precision": 0.43410852713178294,
+          "gated_micro_recall": 0.14933333333333335,
+          "geometry_abstentions": 0,
+          "hit_at_1": 35,
+          "hit_at_3": 47,
+          "hit_at_5": 55,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4430379867553711,
+          "precision_at_3": 0.3333333432674408,
+          "precision_at_5": 0.31392404437065125,
+          "predicted_factors": 129
+        },
+        "feature_and_score_ms": 73.72066300001734,
+        "kind": "direct",
+        "mode": "mask_only",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 8,
+              "margin": 0.1036939024925232,
+              "n": 24,
+              "tie": 1,
+              "win": 15
+            },
+            "77bb26d8103a5207": {
+              "loss": 5,
+              "margin": -0.21921996772289276,
+              "n": 5,
+              "tie": 0,
+              "win": 0
+            }
+          },
+          "loss": 13,
+          "margin": 0.04801909253001213,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 0,
+          "clips": 79,
+          "factor_macro_f1": 0,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 0,
+          "gated_hits_at_1_3_5": [
+            0,
+            0,
+            0
+          ],
+          "gated_macro_f1": 0,
+          "gated_micro_precision": 0,
+          "gated_micro_recall": 0,
+          "geometry_abstentions": 79,
+          "hit_at_1": 8,
+          "hit_at_3": 49,
+          "hit_at_5": 51,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.10126582533121109,
+          "precision_at_3": 0.3333333432674408,
+          "precision_at_5": 0.22531644999980927,
+          "predicted_factors": 0
+        },
+        "feature_and_score_ms": 106.34293200001821,
+        "kind": "residual",
+        "mode": "mask_only",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 0,
+          "clips": 79,
+          "factor_macro_f1": 0.006622840051958827,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 0,
+          "gated_hits_at_1_3_5": [
+            0,
+            0,
+            0
+          ],
+          "gated_macro_f1": 0,
+          "gated_micro_precision": 0,
+          "gated_micro_recall": 0,
+          "geometry_abstentions": 79,
+          "hit_at_1": 1,
+          "hit_at_3": 10,
+          "hit_at_5": 49,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.012658228166401386,
+          "precision_at_3": 0.04641349986195564,
+          "precision_at_5": 0.15696202218532562,
+          "predicted_factors": 237
+        },
+        "feature_and_score_ms": 79.34878499997922,
+        "kind": "centered",
+        "mode": "mask_only",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.022087060226595113,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 69,
+          "gated_hits_at_1_3_5": [
+            30,
+            49,
+            58
+          ],
+          "gated_macro_f1": 0.022087060226595113,
+          "gated_micro_precision": 0.463768115942029,
+          "gated_micro_recall": 0.08533333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 30,
+          "hit_at_3": 49,
+          "hit_at_5": 58,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.37974682450294495,
+          "precision_at_3": 0.3164556920528412,
+          "precision_at_5": 0.30126580595970154,
+          "predicted_factors": 69
+        },
+        "feature_and_score_ms": 74.41986900005304,
+        "kind": "template_trained",
+        "mode": "mask_only",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 10,
+              "margin": 0.06150498986244202,
+              "n": 24,
+              "tie": 1,
+              "win": 13
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.10836603492498398,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 13,
+          "margin": 0.0322168804705143,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.023094410562441253,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 74,
+          "gated_hits_at_1_3_5": [
+            38,
+            46,
+            56
+          ],
+          "gated_macro_f1": 0.023094410562441253,
+          "gated_micro_precision": 0.47297297297297297,
+          "gated_micro_recall": 0.09333333333333334,
+          "geometry_abstentions": 0,
+          "hit_at_1": 38,
+          "hit_at_3": 46,
+          "hit_at_5": 56,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4810126721858978,
+          "precision_at_3": 0.3080168664455414,
+          "precision_at_5": 0.3063291013240814,
+          "predicted_factors": 74
+        },
+        "feature_and_score_ms": 73.32071900003712,
+        "kind": "mask_trained",
+        "mode": "mask_only",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 11,
+              "margin": 0.10192131996154785,
+              "n": 24,
+              "tie": 1,
+              "win": 12
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -0.20478522777557373,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 15,
+          "margin": 0.04904088005423546,
+          "n": 29,
+          "tie": 1,
+          "win": 13
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 0,
+          "gated_hits_at_1_3_5": [
+            8,
+            44,
+            52
+          ],
+          "gated_macro_f1": 0,
+          "gated_micro_precision": 0,
+          "gated_micro_recall": 0,
+          "geometry_abstentions": 0,
+          "hit_at_1": 8,
+          "hit_at_3": 44,
+          "hit_at_5": 52,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.10126582533121109,
+          "precision_at_3": 0.2194092869758606,
+          "precision_at_5": 0.18987342715263367,
+          "predicted_factors": 0
+        },
+        "feature_and_score_ms": 265.1438160000339,
+        "kind": "scratch",
+        "mode": "mask_only",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.18322482356662279,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 774,
+          "gated_hits_at_1_3_5": [
+            34,
+            46,
+            55
+          ],
+          "gated_macro_f1": 0.18322482356662279,
+          "gated_micro_precision": 0.20930232558139536,
+          "gated_micro_recall": 0.432,
+          "geometry_abstentions": 0,
+          "hit_at_1": 34,
+          "hit_at_3": 46,
+          "hit_at_5": 55,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4303797483444214,
+          "precision_at_3": 0.3164556920528412,
+          "precision_at_5": 0.2810126543045044,
+          "predicted_factors": 774
+        },
+        "feature_and_score_ms": 60.501624000039556,
+        "kind": "nuisance",
+        "mode": "mask_only",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 9,
+              "margin": 0.389169842004776,
+              "n": 24,
+              "tie": 1,
+              "win": 14
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 1.1955235004425049,
+              "n": 5,
+              "tie": 0,
+              "win": 5
+            }
+          },
+          "loss": 9,
+          "margin": 0.528196394443512,
+          "n": 29,
+          "tie": 1,
+          "win": 19
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.038809982811113336,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 123,
+          "gated_hits_at_1_3_5": [
+            34,
+            46,
+            57
+          ],
+          "gated_macro_f1": 0.038809982811113336,
+          "gated_micro_precision": 0.3902439024390244,
+          "gated_micro_recall": 0.128,
+          "geometry_abstentions": 0,
+          "hit_at_1": 34,
+          "hit_at_3": 46,
+          "hit_at_5": 57,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4303797483444214,
+          "precision_at_3": 0.3122362792491913,
+          "precision_at_5": 0.29113924503326416,
+          "predicted_factors": 123
+        },
+        "feature_and_score_ms": 72.47974799997792,
+        "kind": "direct",
+        "mode": "wrong_video",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 11,
+              "margin": -0.4371908903121948,
+              "n": 24,
+              "tie": 1,
+              "win": 12
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -1.8091151714324951,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 15,
+          "margin": -0.6737295389175415,
+          "n": 29,
+          "tie": 1,
+          "win": 13
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.03993330326981197,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 159,
+          "gated_hits_at_1_3_5": [
+            26,
+            46,
+            52
+          ],
+          "gated_macro_f1": 0.03993330326981197,
+          "gated_micro_precision": 0.2893081761006289,
+          "gated_micro_recall": 0.12266666666666666,
+          "geometry_abstentions": 0,
+          "hit_at_1": 26,
+          "hit_at_3": 46,
+          "hit_at_5": 52,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.3291139304637909,
+          "precision_at_3": 0.3037974536418915,
+          "precision_at_5": 0.25569620728492737,
+          "predicted_factors": 159
+        },
+        "feature_and_score_ms": 103.58477500000163,
+        "kind": "residual",
+        "mode": "wrong_video",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 8,
+              "margin": -0.2832666039466858,
+              "n": 24,
+              "tie": 1,
+              "win": 15
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -2.5793540477752686,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 12,
+          "margin": -0.6791438460350037,
+          "n": 29,
+          "tie": 1,
+          "win": 16
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.0642767524964438,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 272,
+          "gated_hits_at_1_3_5": [
+            25,
+            42,
+            54
+          ],
+          "gated_macro_f1": 0.0642767524964438,
+          "gated_micro_precision": 0.25735294117647056,
+          "gated_micro_recall": 0.18666666666666668,
+          "geometry_abstentions": 0,
+          "hit_at_1": 25,
+          "hit_at_3": 42,
+          "hit_at_5": 54,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.3164556920528412,
+          "precision_at_3": 0.29113924503326416,
+          "precision_at_5": 0.2632911503314972,
+          "predicted_factors": 272
+        },
+        "feature_and_score_ms": 78.47165900000164,
+        "kind": "centered",
+        "mode": "wrong_video",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 14,
+              "margin": -1.1299967765808105,
+              "n": 24,
+              "tie": 1,
+              "win": 9
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -1.0008440017700195,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 17,
+          "margin": -1.1077290773391724,
+          "n": 29,
+          "tie": 1,
+          "win": 11
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.02251639833035182,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 69,
+          "gated_hits_at_1_3_5": [
+            33,
+            46,
+            57
+          ],
+          "gated_macro_f1": 0.02251639833035182,
+          "gated_micro_precision": 0.463768115942029,
+          "gated_micro_recall": 0.08533333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 33,
+          "hit_at_3": 46,
+          "hit_at_5": 57,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4177215099334717,
+          "precision_at_3": 0.3080168664455414,
+          "precision_at_5": 0.2886075973510742,
+          "predicted_factors": 69
+        },
+        "feature_and_score_ms": 72.74944499999947,
+        "kind": "template_trained",
+        "mode": "wrong_video",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 15,
+              "margin": -0.21085788309574127,
+              "n": 24,
+              "tie": 1,
+              "win": 8
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -1.2434145212173462,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 19,
+          "margin": -0.38888493180274963,
+          "n": 29,
+          "tie": 1,
+          "win": 9
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.024209237764224976,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 74,
+          "gated_hits_at_1_3_5": [
+            35,
+            45,
+            54
+          ],
+          "gated_macro_f1": 0.024209237764224976,
+          "gated_micro_precision": 0.5,
+          "gated_micro_recall": 0.09866666666666667,
+          "geometry_abstentions": 0,
+          "hit_at_1": 35,
+          "hit_at_3": 45,
+          "hit_at_5": 54,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4430379867553711,
+          "precision_at_3": 0.29535865783691406,
+          "precision_at_5": 0.2759493589401245,
+          "predicted_factors": 74
+        },
+        "feature_and_score_ms": 74.21555999997054,
+        "kind": "mask_trained",
+        "mode": "wrong_video",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 14,
+              "margin": -0.1438818722963333,
+              "n": 24,
+              "tie": 1,
+              "win": 9
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -1.5300952196121216,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 18,
+          "margin": -0.3828842043876648,
+          "n": 29,
+          "tie": 1,
+          "win": 10
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.012173400479247557,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 36,
+          "gated_hits_at_1_3_5": [
+            38,
+            54,
+            62
+          ],
+          "gated_macro_f1": 0.012173400479247557,
+          "gated_micro_precision": 0.4166666666666667,
+          "gated_micro_recall": 0.04,
+          "geometry_abstentions": 0,
+          "hit_at_1": 38,
+          "hit_at_3": 54,
+          "hit_at_5": 62,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4810126721858978,
+          "precision_at_3": 0.37130799889564514,
+          "precision_at_5": 0.32151898741722107,
+          "predicted_factors": 36
+        },
+        "feature_and_score_ms": 262.3200309999447,
+        "kind": "scratch",
+        "mode": "wrong_video",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 12,
+              "margin": -0.19891388714313507,
+              "n": 24,
+              "tie": 1,
+              "win": 11
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.05049668624997139,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 15,
+          "margin": -0.17332471907138824,
+          "n": 29,
+          "tie": 1,
+          "win": 13
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.18865375848162652,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 751,
+          "gated_hits_at_1_3_5": [
+            25,
+            43,
+            49
+          ],
+          "gated_macro_f1": 0.18865375848162652,
+          "gated_micro_precision": 0.20639147802929428,
+          "gated_micro_recall": 0.41333333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 25,
+          "hit_at_3": 43,
+          "hit_at_5": 49,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.3164556920528412,
+          "precision_at_3": 0.29113924503326416,
+          "precision_at_5": 0.23797468841075897,
+          "predicted_factors": 751
+        },
+        "feature_and_score_ms": 59.22658800000136,
+        "kind": "nuisance",
+        "mode": "wrong_video",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 8,
+              "margin": 0.6343826055526733,
+              "n": 24,
+              "tie": 1,
+              "win": 15
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.2828364372253418,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 11,
+          "margin": 0.4762413501739502,
+          "n": 29,
+          "tie": 1,
+          "win": 17
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.046184058969267465,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 201,
+          "gated_hits_at_1_3_5": [
+            33,
+            45,
+            55
+          ],
+          "gated_macro_f1": 0.046184058969267465,
+          "gated_micro_precision": 0.36318407960199006,
+          "gated_micro_recall": 0.19466666666666665,
+          "geometry_abstentions": 0,
+          "hit_at_1": 33,
+          "hit_at_3": 45,
+          "hit_at_5": 55,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4177215099334717,
+          "precision_at_3": 0.3206751048564911,
+          "precision_at_5": 0.3113923966884613,
+          "predicted_factors": 201
+        },
+        "feature_and_score_ms": 27.678990999959296,
+        "kind": "direct",
+        "mode": "training_mean_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 7,
+              "margin": 0.0062844157218933105,
+              "n": 24,
+              "tie": 1,
+              "win": 16
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.02597793936729431,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 10,
+          "margin": 0.0007219407125376165,
+          "n": 29,
+          "tie": 1,
+          "win": 18
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.023804658339762703,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 70,
+          "gated_hits_at_1_3_5": [
+            20,
+            45,
+            57
+          ],
+          "gated_macro_f1": 0.023804658339762703,
+          "gated_micro_precision": 0.3,
+          "gated_micro_recall": 0.056,
+          "geometry_abstentions": 0,
+          "hit_at_1": 20,
+          "hit_at_3": 45,
+          "hit_at_5": 57,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.2531645596027374,
+          "precision_at_3": 0.27004221081733704,
+          "precision_at_5": 0.2683544456958771,
+          "predicted_factors": 70
+        },
+        "feature_and_score_ms": 58.86405000001105,
+        "kind": "residual",
+        "mode": "training_mean_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 9,
+              "margin": 0.37539300322532654,
+              "n": 24,
+              "tie": 1,
+              "win": 14
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -0.3813323378562927,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 13,
+          "margin": 0.24492309987545013,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 0,
+          "clips": 79,
+          "factor_macro_f1": 0.006622840051958827,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 0,
+          "gated_hits_at_1_3_5": [
+            0,
+            0,
+            0
+          ],
+          "gated_macro_f1": 0,
+          "gated_micro_precision": 0,
+          "gated_micro_recall": 0,
+          "geometry_abstentions": 79,
+          "hit_at_1": 1,
+          "hit_at_3": 10,
+          "hit_at_5": 49,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.012658228166401386,
+          "precision_at_3": 0.04641349986195564,
+          "precision_at_5": 0.15696202218532562,
+          "predicted_factors": 237
+        },
+        "feature_and_score_ms": 34.11026700001685,
+        "kind": "centered",
+        "mode": "training_mean_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 0,
+              "margin": 0,
+              "n": 24,
+              "tie": 24,
+              "win": 0
+            },
+            "77bb26d8103a5207": {
+              "loss": 0,
+              "margin": 0,
+              "n": 5,
+              "tie": 5,
+              "win": 0
+            }
+          },
+          "loss": 0,
+          "margin": 0,
+          "n": 29,
+          "tie": 29,
+          "win": 0
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.022087060226595113,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 69,
+          "gated_hits_at_1_3_5": [
+            30,
+            49,
+            58
+          ],
+          "gated_macro_f1": 0.022087060226595113,
+          "gated_micro_precision": 0.463768115942029,
+          "gated_micro_recall": 0.08533333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 30,
+          "hit_at_3": 49,
+          "hit_at_5": 58,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.37974682450294495,
+          "precision_at_3": 0.3164556920528412,
+          "precision_at_5": 0.30126580595970154,
+          "predicted_factors": 69
+        },
+        "feature_and_score_ms": 28.44003199999179,
+        "kind": "template_trained",
+        "mode": "training_mean_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 10,
+              "margin": 0.06150498986244202,
+              "n": 24,
+              "tie": 1,
+              "win": 13
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.10836603492498398,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 13,
+          "margin": 0.0322168804705143,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.023094410562441253,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 74,
+          "gated_hits_at_1_3_5": [
+            38,
+            46,
+            56
+          ],
+          "gated_macro_f1": 0.023094410562441253,
+          "gated_micro_precision": 0.47297297297297297,
+          "gated_micro_recall": 0.09333333333333334,
+          "geometry_abstentions": 0,
+          "hit_at_1": 38,
+          "hit_at_3": 46,
+          "hit_at_5": 56,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4810126721858978,
+          "precision_at_3": 0.3080168664455414,
+          "precision_at_5": 0.3063291013240814,
+          "predicted_factors": 74
+        },
+        "feature_and_score_ms": 27.288671999997405,
+        "kind": "mask_trained",
+        "mode": "training_mean_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 11,
+              "margin": 0.10192131996154785,
+              "n": 24,
+              "tie": 1,
+              "win": 12
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -0.20478522777557373,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 15,
+          "margin": 0.04904088005423546,
+          "n": 29,
+          "tie": 1,
+          "win": 13
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.04230799763069351,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 109,
+          "gated_hits_at_1_3_5": [
+            32,
+            49,
+            58
+          ],
+          "gated_macro_f1": 0.04230799763069351,
+          "gated_micro_precision": 0.46788990825688076,
+          "gated_micro_recall": 0.136,
+          "geometry_abstentions": 0,
+          "hit_at_1": 32,
+          "hit_at_3": 49,
+          "hit_at_5": 58,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.40506330132484436,
+          "precision_at_3": 0.3459915816783905,
+          "precision_at_5": 0.31392404437065125,
+          "predicted_factors": 109
+        },
+        "feature_and_score_ms": 31.415616000003865,
+        "kind": "direct",
+        "mode": "unrelated_train_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 6,
+              "margin": 0.3893755376338959,
+              "n": 24,
+              "tie": 1,
+              "win": 17
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": 0.04869679734110832,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 9,
+          "margin": 0.3306378424167633,
+          "n": 29,
+          "tie": 1,
+          "win": 19
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.05451989104632441,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 138,
+          "gated_hits_at_1_3_5": [
+            32,
+            51,
+            57
+          ],
+          "gated_macro_f1": 0.05451989104632441,
+          "gated_micro_precision": 0.34782608695652173,
+          "gated_micro_recall": 0.128,
+          "geometry_abstentions": 0,
+          "hit_at_1": 32,
+          "hit_at_3": 51,
+          "hit_at_5": 57,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.40506330132484436,
+          "precision_at_3": 0.3459915816783905,
+          "precision_at_5": 0.2936708927154541,
+          "predicted_factors": 138
+        },
+        "feature_and_score_ms": 62.37152799997148,
+        "kind": "residual",
+        "mode": "unrelated_train_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 6,
+              "margin": 0.984367847442627,
+              "n": 24,
+              "tie": 1,
+              "win": 17
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -0.32683315873146057,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 10,
+          "margin": 0.7582987546920776,
+          "n": 29,
+          "tie": 1,
+          "win": 18
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.08410503044106281,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 238,
+          "gated_hits_at_1_3_5": [
+            28,
+            46,
+            57
+          ],
+          "gated_macro_f1": 0.08410503044106281,
+          "gated_micro_precision": 0.24369747899159663,
+          "gated_micro_recall": 0.15466666666666667,
+          "geometry_abstentions": 0,
+          "hit_at_1": 28,
+          "hit_at_3": 46,
+          "hit_at_5": 57,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.3544303774833679,
+          "precision_at_3": 0.2531645596027374,
+          "precision_at_5": 0.24810126423835754,
+          "predicted_factors": 238
+        },
+        "feature_and_score_ms": 43.527551999943626,
+        "kind": "centered",
+        "mode": "unrelated_train_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 7,
+              "margin": 1.1827611923217773,
+              "n": 24,
+              "tie": 1,
+              "win": 16
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -1.4091768264770508,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 11,
+          "margin": 0.7358753681182861,
+          "n": 29,
+          "tie": 1,
+          "win": 17
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.022087060226595113,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 69,
+          "gated_hits_at_1_3_5": [
+            30,
+            49,
+            58
+          ],
+          "gated_macro_f1": 0.022087060226595113,
+          "gated_micro_precision": 0.463768115942029,
+          "gated_micro_recall": 0.08533333333333333,
+          "geometry_abstentions": 0,
+          "hit_at_1": 30,
+          "hit_at_3": 49,
+          "hit_at_5": 58,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.37974682450294495,
+          "precision_at_3": 0.3164556920528412,
+          "precision_at_5": 0.30126580595970154,
+          "predicted_factors": 69
+        },
+        "feature_and_score_ms": 32.680326999980025,
+        "kind": "template_trained",
+        "mode": "unrelated_train_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 10,
+              "margin": 0.06150498986244202,
+              "n": 24,
+              "tie": 1,
+              "win": 13
+            },
+            "77bb26d8103a5207": {
+              "loss": 3,
+              "margin": -0.10836603492498398,
+              "n": 5,
+              "tie": 0,
+              "win": 2
+            }
+          },
+          "loss": 13,
+          "margin": 0.0322168804705143,
+          "n": 29,
+          "tie": 1,
+          "win": 15
+        },
+        "stage": "evaluation"
+      },
+      {
+        "factors": {
+          "clip_coverage": 1,
+          "clips": 79,
+          "factor_macro_f1": 0.023094410562441253,
+          "factors_with_support": 39,
+          "gated_emitted_factors": 74,
+          "gated_hits_at_1_3_5": [
+            38,
+            46,
+            56
+          ],
+          "gated_macro_f1": 0.023094410562441253,
+          "gated_micro_precision": 0.47297297297297297,
+          "gated_micro_recall": 0.09333333333333334,
+          "geometry_abstentions": 0,
+          "hit_at_1": 38,
+          "hit_at_3": 46,
+          "hit_at_5": 56,
+          "nonempty_targets": 76,
+          "precision_at_1": 0.4810126721858978,
+          "precision_at_3": 0.3080168664455414,
+          "precision_at_5": 0.3063291013240814,
+          "predicted_factors": 74
+        },
+        "feature_and_score_ms": 31.18817299997545,
+        "kind": "mask_trained",
+        "mode": "unrelated_train_geometry",
+        "pairs": {
+          "groups": {
+            "1c023a3152d87dcf": {
+              "loss": 11,
+              "margin": 0.10192131996154785,
+              "n": 24,
+              "tie": 1,
+              "win": 12
+            },
+            "77bb26d8103a5207": {
+              "loss": 4,
+              "margin": -0.20478522777557373,
+              "n": 5,
+              "tie": 0,
+              "win": 1
+            }
+          },
+          "loss": 15,
+          "margin": 0.04904088005423546,
+          "n": 29,
+          "tie": 1,
+          "win": 13
+        },
+        "stage": "evaluation"
+      },
+      {
+        "controls": [
+          "blank",
+          "mask_only",
+          "reverse",
+          "shuffle",
+          "static",
+          "training_mean_geometry",
+          "unrelated_train_geometry",
+          "wrong_video"
+        ],
+        "count": 3,
+        "kind": "direct",
+        "n": 29,
+        "stage": "strict"
+      },
+      {
+        "controls": [
+          "blank",
+          "mask_only",
+          "reverse",
+          "shuffle",
+          "static",
+          "training_mean_geometry",
+          "unrelated_train_geometry",
+          "wrong_video"
+        ],
+        "count": 3,
+        "kind": "residual",
+        "n": 29,
+        "stage": "strict"
+      },
+      {
+        "controls": [
+          "blank",
+          "mask_only",
+          "reverse",
+          "shuffle",
+          "static",
+          "training_mean_geometry",
+          "unrelated_train_geometry",
+          "wrong_video"
+        ],
+        "count": 3,
+        "kind": "centered",
+        "n": 29,
+        "stage": "strict"
+      },
+      {
+        "controls": [
+          "blank",
+          "mask_only",
+          "reverse",
+          "shuffle",
+          "static",
+          "training_mean_geometry",
+          "unrelated_train_geometry",
+          "wrong_video"
+        ],
+        "count": 0,
+        "kind": "template_trained",
+        "n": 29,
+        "stage": "strict"
+      },
+      {
+        "controls": [
+          "blank",
+          "mask_only",
+          "reverse",
+          "shuffle",
+          "static",
+          "training_mean_geometry",
+          "unrelated_train_geometry",
+          "wrong_video"
+        ],
+        "count": 0,
+        "kind": "mask_trained",
+        "n": 29,
+        "stage": "strict"
+      },
+      {
+        "controls": [
+          "blank",
+          "mask_only",
+          "reverse",
+          "shuffle",
+          "static",
+          "wrong_video"
+        ],
+        "count": 7,
+        "kind": "scratch",
+        "n": 29,
+        "stage": "strict"
+      },
+      {
+        "controls": [
+          "blank",
+          "mask_only",
+          "reverse",
+          "shuffle",
+          "static",
+          "wrong_video"
+        ],
+        "count": 0,
+        "kind": "nuisance",
+        "n": 29,
+        "stage": "strict"
+      },
+      {
+        "official_dev_poses": 0,
+        "peak_rss_kib": 744640,
+        "promotion": false,
+        "seconds": 252.17389200300002,
+        "stage": "done",
+        "test_poses": 0,
+        "translation_measured": false
+      }
+    ]
+  },
+  "decision": "T119 centered improves original over residual by 3/29 but shuffled is 20/29, nuisance 19/29, donor 17/29. Only two pair groups, no promotion. Do not select on T119.",
+  "protocol": {
+    "task": "LSA64 isolated recognition, TRAIN-only diagnostic, no claim of translation",
+    "train_signers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "train_repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validation_signers": [
+      5,
+      6
+    ],
+    "validation_repetitions": [
+      3,
+      4,
+      5
+    ],
+    "previous_exposure": "signers 5 and 6 were used in T109 pretrain; historical RGB overlap not certified; no new signer claim",
+    "seed": 120,
+    "epochs": 20,
+    "frames": 48,
+    "arms": [
+      "centered_clean",
+      "centered_visibility_aug",
+      "mask_only",
+      "duration_only"
+    ],
+    "controls": [
+      "static",
+      "shuffle",
+      "reverse",
+      "blank",
+      "mask_only",
+      "training_mean_geometry",
+      "unrelated_train_geometry",
+      "occlusion"
+    ],
+    "promotion": false,
+    "official_dev": false,
+    "official_test": false,
+    "selection": "fixed architecture and parameters before acquisition; no model promotion from this diagnostic"
+  }
+}
