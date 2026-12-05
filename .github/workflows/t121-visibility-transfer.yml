@@ -1,0 +1,29 @@
+name: T121 Visibility Transfer
+on:
+  push:
+    branches: [t121-visibility-transfer]
+    paths: ['.github/workflows/t121-visibility-transfer.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t121-visibility-transfer
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '120'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t121"
+          "$RUNNER_TEMP/t121/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Controlled transfer to LSA-T development
+        run: |
+          "$RUNNER_TEMP/t121/bin/python" -m py_compile research/t121_visibility_transfer.py
+          "$RUNNER_TEMP/t121/bin/python" research/t121_visibility_transfer.py
