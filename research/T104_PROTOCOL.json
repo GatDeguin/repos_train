@@ -1,0 +1,46 @@
+{
+  "iteration": "T104",
+  "date": "2026-12-04",
+  "parents": {
+    "main": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+    "T102": "t102-narracion-bilingue-20261205",
+    "T103": "t103-text-leakage-audit"
+  },
+  "hypothesis": "Additional official educational recordings may provide auditable simultaneous Spanish reference and visual LSA; causal tracked person crop may improve hand observability on layouts without using OCR or audio.",
+  "development": [
+    {
+      "id": 154746,
+      "url": "https://www.educ.ar/recursos/154746/ricitos-de-oro-en-lsa"
+    },
+    {
+      "id": 154747,
+      "url": "https://www.educ.ar/recursos/154747/la-nina-del-libro-en-lsa"
+    }
+  ],
+  "quarantine_metadata_only": [
+    {
+      "id": 153138,
+      "url": "https://www.educ.ar/recursos/153138/relaciones-entre-variables-en-lsa"
+    },
+    {
+      "id": 153136,
+      "url": "https://www.educ.ar/recursos/153136/el-mundo-del-trabajo-en-lsa"
+    },
+    {
+      "id": 153135,
+      "url": "https://www.educ.ar/recursos/153135/memorias-para-hacer-el-futuro-en-lsa"
+    }
+  ],
+  "reservation": "Whole work IDs, no media opened for quarantined items. Same production series; not independent signer, not a final test. Must reconcile T79 exposure and identify signers before admission. Juanito/APN historically exposed.",
+  "method": {
+    "sampling_hz": 2,
+    "maximum_seconds_per_development_work": 180,
+    "maximum_download_bytes_per_work": 180000000,
+    "baseline": "Holistic on full frame",
+    "candidate": "same detector on causal upper body ROI obtained from full-frame pose, hand-inclusive horizontal expansion, minimum crop and fallback full frame; no OCR/audio/labels used",
+    "metrics": "paired any-hand/both-hands counts, left/right lost/gained, face/pose availability, ROI fraction, latency, no claim of correct landmark identity. Report stream metadata and bytes SHA-256. OCR and audio track existence are only reference feasibility, no semantic label."
+  },
+  "promotion": false,
+  "privacy": "No media, decoded frames, subtitles, audio, individual coordinates or derived weights persisted. Aggregate metrics only.",
+  "limitations": "No independent signer identity, no verified temporal bilingual alignment, no camera, no new semantic evaluation; standard public runner, no paid runner/storage."
+}
