@@ -1,0 +1,29 @@
+name: T106 local motion motif grounding
+on:
+  push:
+    branches: [t106-local-motif-grounding]
+    paths: ['.github/workflows/t106-motif.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t106-motif-grounding
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '106'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t106"
+          "$RUNNER_TEMP/t106/bin/pip" install --disable-pip-version-check numpy==1.26.4 pose-format==0.10.0
+      - name: Fit train-only codebook and evaluate disjoint development clips
+        run: |
+          "$RUNNER_TEMP/t106/bin/python" -m py_compile research/t106_motif_grounding.py
+          "$RUNNER_TEMP/t106/bin/python" research/t106_motif_grounding.py
