@@ -1,0 +1,15 @@
+{
+  "iteration": "T102",
+  "purpose": "Development-only reanalysis. Inspect natural LSA media and quantify factual failures of previously frozen output, no test, model promotion or release.",
+  "source_selection": [
+    "Educ.ar 154655 technical source probe timed out; reserve other Educ.ar works at metadata level, unreviewed and not asserted signer-independent.",
+    "Use the sole T101 development video: APN Parque Nacional Los Glaciares 0 Bienvenida. SHA-256 verified prior to decode. Entire APN collection remains one quarantined production group. Use only its T101 partner audio. Do not fetch other media."
+  ],
+  "outcomes": [
+    "Measure presence of MediaPipe hand, face and pose detections on a uniform 4 Hz grid. Measure lower-band OCR token coverage with Spanish Tesseract to detect possible non-signing information. These are diagnostics, not counts of signs or captions.",
+    "Compare OCR with Spanish ASR of separate previously verified T101 audio, no human transcription. For each nonoverlapping 8 s video window map normalized times to full audio length; temporal nulls all circular shifts by 1 or more windows, reverse, one fixed shuffled order, static and empty. Multiset or set overlap of content tokens is a timing/overlay diagnostic. Retain natural and control scores; no offset tuning or alignment claim. Require at least 3 windows with speech and 3 with >=2 OCR content tokens to compute.",
+    "Seed 102. Audio speech model: faster-whisper multilingual tiny on CPU int8, Spanish, beam size 1, no prior prompt, offline transcript only in temporary memory. Audio and OCR are off limits as inputs to any sign-only model.",
+    "Archive code, sampling rules, counts, byte digests and elapsed time. No frames, poses, video, audio, references, OCR, model outputs or names of people in the report.",
+    "Independent historical Spanish fact protocol in fact_t100/protocolo.json. Fix primary and secondary decoders and selection before comparisons; omit private strings and private audit mappings."
+  ]
+}
