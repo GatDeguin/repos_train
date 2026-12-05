@@ -1,0 +1,29 @@
+name: T116 Causal Relational
+on:
+  push:
+    branches: [t116-causal-relational]
+    paths: ['.github/workflows/t116-causal-relational.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t116-causal-relational
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '116'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t116"
+          "$RUNNER_TEMP/t116/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Causal relational experiment
+        run: |
+          "$RUNNER_TEMP/t116/bin/python" -m py_compile research/t116_causal_relational.py
+          "$RUNNER_TEMP/t116/bin/python" research/t116_causal_relational.py
