@@ -1,0 +1,36 @@
+{
+  "project": "SLT-LSA",
+  "type": "Prospective external development, fixed before scoring the external models",
+  "base": "c2d78f5c9d9a22e100259b181d433558008c63a3",
+  "development": {
+    "publisher": "Educ.ar, UNICEF y Videolibros enSeñas",
+    "resource": "155191",
+    "identifier_sha256": "a3479c14ececf52458929a0d79860e0d30056b79751076d35dc6a35b108ddc1d",
+    "interval_seconds": [
+      105,
+      310
+    ],
+    "crop_fraction": [
+      0.02,
+      0.07,
+      0.5,
+      1
+    ],
+    "unit": "single credited LSA reader in one work; identity independence vs historical project unproven",
+    "references": "Publisher text, on-screen page, narration, end-exclusive intervals set without model outputs. External bilingual work; cue-level sign alignment is weak unless independently verified.",
+    "evaluation": "Keep denominator for every preregistered pair. Report exclusions. Count both individual preferences, ties and jointly correct as well as reciprocal. Compare against blank, mask/clock, static, reverse, shuffle and other window of same work. Keep within-page donor where possible and report unavailable. No official TEST."
+  },
+  "models": {
+    "T116_reference": "native_scratch from T116 incl native projection, no tuning, score 57 landmarks at actual 30Hz",
+    "candidate": "Exactly one change to the frozen score: subtract the vector of average original logits over the 472 admitted TRAIN examples before scoring either candidate independently. Never center on candidates, development/other clips or a recording. Joint assignment is invariant under this global subtraction; comparing it is a numerical check.",
+    "generation": "511204 frozen primary, 511203 comparator, free greedy decoding without text, images, OCR or sound at inference. Apply T102 8Hz pose pipeline. Include reference words/characters, exact, coverage and conditional, critical quantity and negation markers, known limits on referents and entailment."
+  },
+  "decision": "Require more reciprocal pairs than raw, strictly more than static and within-recording donor, previously unequal vectors and more than 0 reciprocal. This only qualifies for a second-source trial. One work cannot show robustness. Reject any apparent improvement confined to one side or repeated source text. Keep reserve sealed on failure; no promotion. Free translation must independently preserve facts.",
+  "reserve": {
+    "title": "Cuando se van al jardín, de Silvia Schujer. Videolibro en lengua de señas",
+    "publisher": "Educ.ar / UNICEF",
+    "reason": "separate work for possible later replication; only catalogue listing consulted, no media/poses/captions scored or used for selection",
+    "exposure": "no claim it is a new signer or a project-wide untouched test; consult prior work exposure before future inference."
+  },
+  "cost": "standard ubuntu public runner or local, no uploads of media/weights"
+}
