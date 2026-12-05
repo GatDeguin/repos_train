@@ -3165,5 +3165,12 @@
     "donor": "deterministic training clip, resampled by index with receiver mask, missing donor values replaced by train mean",
     "primary": "original paired accuracy and strict controls, clip factor precision and hits; no promotion or hyperparameter selection on this diagnostic split",
     "amendment_before_execution": "Swap rank 2 with ranks 3/4 to avoid a three-clip training recording bottleneck in vocabulary requiring three sources; no training or evaluation occurred; frame-local gate, not clip-global, for prefix consistency."
+  },
+  "local_synthetic_checks": {
+    "trials": 1000,
+    "max_prefix_error": 0,
+    "template_and_mask_zero": true,
+    "donor_mask_exact": true,
+    "scope": "independent local NumPy reproduction of center/template/donor functions; not linguistic or camera evidence"
   }
 }
