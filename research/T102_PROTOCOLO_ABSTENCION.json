@@ -1,0 +1,18 @@
+{
+  "purpose": "One experimental intervention on free decoding after the archived decoder emitted language on empty video. Engineering check for false emission, never a substitute for correct translation.",
+  "scope": "Available historical 41 T83B and historical 17 T52 CAL anchors in T73D; do not train or select from evaluation. Keep reference unchanged.",
+  "rule": "Before decoding inspect the normalized xy values at observed landmarks. If every observed coordinate is zero or there is no observed landmark, abstain and return no text. Otherwise call the frozen decoder unmodified. Exact existence check with no tuned threshold; do not reject static nonempty coordinates or infer semantic correctness.",
+  "conditions": [
+    "original",
+    "blank",
+    "zero_geometry_with_recipient_masks_and_timing",
+    "static",
+    "reverse",
+    "shuffle",
+    "wrong_source",
+    "mask_shuffle"
+  ],
+  "measures": [
+    "Report original emitted sequences unchanged and all tokens/EOS identical to archive on original; false emissions on empty and zero; compare both arms on identical inputs. Wrong source is not automatically detected. This decision reports robustness of an abstention wrapper; does not validate general camera absent-person detection."
+  ]
+}
