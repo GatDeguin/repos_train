@@ -1,0 +1,32 @@
+{
+  "bank": "11bdb30bc3dbc2fe36f9ee3e0d26dfdc6fd0062dd5a040b0c8e05f0c66c61328",
+  "stage": "fijado sin leer ninguna salida española de Educ.ar 155191",
+  "level": "revisión semántica en español de la salida frente a la referencia editorial temporizada; una persona evaluadora asistida por modelo, sin validación experta del intervalo LSA, sin pretensión de cegamiento clínico ni acuerdo entre anotadores",
+  "modes": [
+    "original",
+    "static",
+    "wrong_source"
+  ],
+  "models": [
+    "511204_ce_raw",
+    "511203_ce_raw"
+  ],
+  "criteria": {
+    "preservado": "Mantiene el hecho completo aceptando sinónimos y formulaciones equivalentes.",
+    "contradicho": "Expresa una proposición incompatible identificable sobre el mismo hecho.",
+    "parcial": "Expresa parte identificable específica, faltando al menos un argumento determinante.",
+    "omitido": "Ninguna parte específica identificable. Texto ininteligible o silencio se contabilizan aquí.",
+    "afirmacion_sin_apoyo": "Indicador independiente. Sólo marcar si hay una afirmación interpretable ajena al intervalo; fragmentos opacos no bastan. No confundir con falsedad fuera de la obra."
+  },
+  "facts": {
+    "p14-u03": "La zanahoria está vinculada con ver el paisaje.",
+    "p16-u03": "El maíz se trae como fuente de energía.",
+    "p18-u03": "Quien habla sostiene que con eso nunca enferma.",
+    "p18-u05": "Quien habla pregunta por un casco disponible para sí.",
+    "p20-u05": "Se enumeran exactamente dos hamburguesas.",
+    "p24-u02": "Con esa carga, la persona a quien se habla no llegará lejos.",
+    "p24-u04": "Quien habla apenas recorrió veinte metros corriendo.",
+    "p24-u05": "Se invita al interlocutor a ayudar al grupo con la reparación de su vehículo."
+  },
+  "notes": "Muestra intencional de 8 hechos entre 29 intervenciones, sin extrapolación a las otras. Informar disponibilidad de geometría, puntuación y denominadores."
+}
