@@ -1,0 +1,131 @@
+{
+  "iteration": "T103",
+  "parent": "0e0d91236baa1140abeda419ceaed7005e03bcbb",
+  "protocol_commit": "7ad7703d2b08ea55375cd63d8e4d16803195a8bb",
+  "code_commit": "a5d90973caa3c7d8a2ea22dcde98bf2e0f864aa1",
+  "execution_commit": "5e574dc9cdbd5cd9a2d0affef9cb1086284c9727",
+  "run": 47465525870,
+  "job": 145501223864,
+  "status": "success",
+  "input": {
+    "bytes": 132929148,
+    "sha256": "df72ca84f16b34278d057aed271bd90cb19545236b260144bc2b59e4312e0501"
+  },
+  "data": {
+    "conditions": {
+      "lower32": {
+        "any_hand": 99,
+        "both_hands": 77,
+        "face": 106,
+        "inference_ms": {
+          "n": 106,
+          "p50": 35.64753099999507,
+          "p95": 40.7661527499954
+        },
+        "left": 81,
+        "masked_frame_fraction": {
+          "n": 106,
+          "p50": 0.3194444444444444,
+          "p95": 0.3194444444444444
+        },
+        "ocr_positive": 0,
+        "ocr_words": 0,
+        "pose": 106,
+        "right": 95,
+        "samples": 106
+      },
+      "ocr_boxes": {
+        "any_hand": 104,
+        "both_hands": 99,
+        "face": 106,
+        "inference_ms": {
+          "n": 106,
+          "p50": 35.88474549999887,
+          "p95": 41.45649599999501
+        },
+        "left": 103,
+        "masked_frame_fraction": {
+          "n": 106,
+          "p50": 0.014646809895833333,
+          "p95": 0.024953342013888886
+        },
+        "ocr_positive": 54,
+        "ocr_words": 116,
+        "pose": 106,
+        "right": 100,
+        "samples": 106
+      },
+      "original": {
+        "any_hand": 106,
+        "both_hands": 98,
+        "face": 106,
+        "inference_ms": {
+          "n": 106,
+          "p50": 35.52761200003829,
+          "p95": 40.48673100002986
+        },
+        "left": 103,
+        "masked_frame_fraction": {
+          "n": 106,
+          "p50": 0,
+          "p95": 0
+        },
+        "ocr_positive": 102,
+        "ocr_words": 430,
+        "pose": 106,
+        "right": 101,
+        "samples": 106
+      }
+    },
+    "config": {
+      "cv2": "4.11.0",
+      "evaluation_psm": 6,
+      "height": 720,
+      "hz": 1,
+      "margin_px": 3,
+      "mask_psm": 11,
+      "mediapipe": "0.10.21",
+      "numpy": "1.26.4",
+      "ocr_confidence": 60,
+      "static_image_mode": true,
+      "width": 1280
+    },
+    "frames": 106,
+    "limits": "Same single development guide. Text detection proxy not linguistic annotation. Shared model static per image, no tracking. Joint displacement not ground truth. No translation evaluation.",
+    "paired_hand_displacement_shoulder_width": {
+      "lower32": {
+        "n": 172,
+        "p50": 0.010895239795214052,
+        "p95": 0.05310523745787968
+      },
+      "ocr_boxes": {
+        "n": 200,
+        "p50": 0.010364345462750394,
+        "p95": 0.051496289395061415
+      }
+    },
+    "paired_hand_presence_changes": {
+      "lower32": {
+        "left_gained": 2,
+        "left_lost": 24,
+        "right_gained": 2,
+        "right_lost": 8
+      },
+      "ocr_boxes": {
+        "left_gained": 2,
+        "left_lost": 2,
+        "right_gained": 1,
+        "right_lost": 2
+      }
+    }
+  },
+  "derived": {
+    "selective_ocr_word_reduction": 0.7302325581395348,
+    "selective_ocr_positive_reduction": 0.47058823529411764,
+    "full_band_both_hands_loss": 21,
+    "selective_total_hand_slots_lost": 4,
+    "full_band_total_hand_slots_lost": 32
+  },
+  "decision": "Neither RGB masking policy accepted as leakage-free. Full band sacrifices hand observations; selective mask leaves text. Retain geometry-only path as candidate; exclude text/audio from inference. Keep APN pilot in development quarantine; OCR may serve separate weak reference only after linguistic verification. No new model fitting, historical test reopening, promotion or translation claim.",
+  "limitations": "One video, 1 Hz sampled frame grid, static detector, no ground-truth joints, OCR configurations share engine, counts not unique words; lower band only, not full-image leakage proof. Temporary runner, no media or poses persisted. Public standard Linux runner; account billing not independently checked."
+}
