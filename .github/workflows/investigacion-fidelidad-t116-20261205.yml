@@ -1,0 +1,31 @@
+name: Fidelidad T116 por clip
+on:
+  push:
+    branches: [investigacion-fidelidad-t116-20261205]
+    paths: ['.github/workflows/investigacion-fidelidad-t116-20261205.yml']
+permissions:
+  contents: read
+concurrency:
+  group: investigacion-fidelidad-t116-20261205
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '116'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t116"
+          "$RUNNER_TEMP/t116/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Frozen readout and reciprocal preferences
+        run: |
+          "$RUNNER_TEMP/t116/bin/python" -m py_compile research/frozen_probe.py
+          "$RUNNER_TEMP/t116/bin/python" research/frozen_probe.py
