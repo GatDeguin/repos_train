@@ -1,0 +1,15 @@
+{
+  "scope": "After 101/107 lower-band OCR positives on the development guide, prespecify single-video paired engineering comparison on the original consecutive 1 Hz grid. The first 4 Hz study is exploratory evidence about visible text.",
+  "condition": [
+    "Original frame",
+    "Lower 32% fully grey (127)",
+    "Only detected lower-band PSM 11 Spanish OCR boxes, alphanumeric & confidence >=60, margins 3 pixels, grey 127"
+  ],
+  "outcomes": [
+    "Independent second OCR configuration PSM 6, Spanish confidence >=60, alphanumeric counts per frame and total; tokens are not published.",
+    "Compare face, pose, one and both hand detections, same-tick joints normalized by shoulder width among co-observed hands, latency. Track omitted hands separately. Static independent model or separate tracker state per condition.",
+    "Keep any original timed reference disjoint from input; a lower OCR score does not establish absence of residual leakage or faithful translation."
+  ],
+  "file": "APN Los Glaciares bienvenida; unchanged SHA of T101, same development recording, no test.",
+  "selection": "Report all three conditions. No promotion. No reuse of this guide as independent validation."
+}
