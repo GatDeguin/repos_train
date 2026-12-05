@@ -1,0 +1,128 @@
+{
+  "source_run": 47563464284,
+  "source_job": 145809810444,
+  "source_commit": "a4574bbd0ab56fa81485ce5642b54c49c96b44bc",
+  "status": "completed_success_but_experiment_blocked_before_training",
+  "records": [
+    {
+      "source": "T120",
+      "timestamp": "2026-12-05T20:07:02.8026071Z",
+      "blank_zero": true,
+      "hidden_invariance": true,
+      "occlusion_subset": true,
+      "stage": "selftest",
+      "synthetic": true,
+      "template_zero": true
+    },
+    {
+      "source": "T118",
+      "timestamp": "2026-12-05T20:07:02.8115137Z",
+      "blank_tie": true,
+      "causal_prefix": true,
+      "gradient_max_error": 1.2783996083953753e-11,
+      "mask_invariance": true,
+      "residual_gradient_max_error": 7.578591532109158e-9,
+      "residual_mask_only_bias": true,
+      "stage": "selftest",
+      "synthetic": true
+    },
+    {
+      "source": "T118",
+      "timestamp": "2026-12-05T20:12:20.9588192Z",
+      "available_per_group": [
+        3,
+        13,
+        22,
+        39,
+        64,
+        210
+      ],
+      "excluded_recordings": 45,
+      "expanded_train": 301,
+      "legacy_train": 134,
+      "original_selection_sha256": "382d242964e1c5c2432c892c82519f37e747f299a94be6a314ef449d28e30826",
+      "overlap_within_training_allowed": true,
+      "selected_per_group": [
+        3,
+        13,
+        22,
+        39,
+        64,
+        160
+      ],
+      "stage": "capacity",
+      "validation_sha256": "73a6a8bda7b924edcb64ce5621a8307de2cdf7f9e541dbb5c75b0e60898739e0"
+    },
+    {
+      "source": "T119",
+      "timestamp": "2026-12-05T20:12:20.9597947Z",
+      "dev": 80,
+      "dev_counts": [
+        64,
+        13,
+        3
+      ],
+      "dev_sha256": "33a7052a78f594c37cfbac2d2b6e933a98763f2ad1d477c20e4da85c61148965",
+      "official_dev_poses": 0,
+      "previous_holdout_opened": false,
+      "previously_used_training_recordings": true,
+      "signer_certified": false,
+      "stage": "selection",
+      "test_poses": 0,
+      "train": 271,
+      "train_counts": [
+        210,
+        39,
+        22
+      ],
+      "train_sha256": "3b8c95eb779b98386bd0b8f9c2b6dc734de686416946bd10ff54615095362fd6"
+    },
+    {
+      "source": "T121",
+      "timestamp": "2026-12-05T20:12:23.7348609Z",
+      "dev_hash": "872b6b4bbf6baed29c10f697477f303508a411b6e796cbed5f998e948d493f8e",
+      "official_test": 0,
+      "prior_dev_exposure_not_fully_certified": true,
+      "signer_certified_target": false,
+      "source_hash": "bec86acfbabe71f385c2fa7c0590415a1b95ddbdb74b1cea93513be49d281313",
+      "source_n": 1280,
+      "stage": "selection",
+      "target_dev": 100,
+      "target_dev_groups": 8,
+      "target_train": 271,
+      "target_train_groups": 3,
+      "train_hash": "3c9029b90bb7e0a77982cdae421e8f7a4534e71b8ed98b8d5f6c33578e13aac8"
+    },
+    {
+      "source": "T121",
+      "timestamp": "2026-12-05T20:12:36.8816022Z",
+      "dev": 99,
+      "pair_groups": 3,
+      "pairs": 44,
+      "source_bytes": 190823440,
+      "source_downloaded": 1280,
+      "source_ok": 1238,
+      "source_receipt": "08788bbe84bb812a90a383b577808dbf7ef4e3a2196e485d5f84bdd98909a855",
+      "stage": "acquisition",
+      "target_bytes": 674613919,
+      "target_downloaded": 371,
+      "target_receipt": "fc23831026a5c97cc75df9157d2d52f4ccaab79055e9e11b8e3eb3fe2e6e23c2",
+      "target_selected": 371,
+      "train": 246
+    },
+    {
+      "source": "T121",
+      "timestamp": "2026-12-05T20:12:36.8818623Z",
+      "reason": "insufficient admitted target pairs or source clips",
+      "stage": "blocked"
+    }
+  ],
+  "diagnosis": "44 pairs passed admission but only 3 recordings; required >=4. Selection thinned nonoverlapping clips before compatible pairing. Whether pair-first selection resolves shortage is unmeasured.",
+  "preregistered": {
+    "new_experiment": "T122",
+    "method": "pair before interval thinning; choose deterministic greedy ordering by count only; retain same T121 training data; cap 12 pairs/recording; at least 2 per recording; freeze pair identity before pose acquisition; no substitution after invalidation; retain T121 minima and all comparison arms",
+    "historical_exposure": "DEV intervals excluded by reconstructed history; no absolute guarantee; no TEST; target signer unknown",
+    "promotion": false,
+    "source_weights": "retrained T120-family source encoder, not recovered exact checkpoint"
+  }
+}
