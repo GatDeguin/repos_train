@@ -3152,17 +3152,18 @@
     "epochs": 25,
     "train_group_ranks_desc": [
       1,
-      2,
-      6
+      3,
+      4
     ],
     "dev_group_ranks_desc": [
-      3,
-      4,
-      5
+      2,
+      5,
+      6
     ],
     "all_eligible_clips": true,
     "recording_separation": true,
     "donor": "deterministic training clip, resampled by index with receiver mask, missing donor values replaced by train mean",
-    "primary": "original paired accuracy and strict controls, clip factor precision and hits; no promotion or hyperparameter selection on this diagnostic split"
+    "primary": "original paired accuracy and strict controls, clip factor precision and hits; no promotion or hyperparameter selection on this diagnostic split",
+    "amendment_before_execution": "Swap rank 2 with ranks 3/4 to avoid a three-clip training recording bottleneck in vocabulary requiring three sources; no training or evaluation occurred; frame-local gate, not clip-global, for prefix consistency."
   }
 }
