@@ -1,0 +1,28 @@
+name: T111 Local Contrastive Ranking
+on:
+  push:
+    branches: [t111-local-contrastive-ranking]
+    paths: ['.github/workflows/t111-local-rank.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t111-local-rank
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '111'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t111"
+          "$RUNNER_TEMP/t111/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Matched contrastive ranking
+        run: |
+          "$RUNNER_TEMP/t111/bin/python" research/t111_local_rank.py
