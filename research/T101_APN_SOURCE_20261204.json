@@ -1,0 +1,320 @@
+{
+  "iteration": "T101",
+  "date_local": "2026-12-04",
+  "parent": "https://github.com/GatDeguin/repos_train/blob/354adb7c484eb8cf7a689a5e66ddf435a80d6a3a/research/T100_MATCHED_SUPPORT_20261204.json",
+  "scope": "Public APN source inventory and bounded download. No training, no test, no release, no media exported.",
+  "source": "https://www.argentina.gob.ar/parquesnacionales/audioguias-y-signoguias",
+  "license_general": "https://www.argentina.gob.ar/terminos-y-condiciones",
+  "license_caveat": "CC BY 4.0 general portal terms subject to exceptions, audiovisual ownership and third-party rights still unverified.",
+  "reference_archive_sha256": {
+    "stable": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+    "T100": "d82064e3108b8f3b738e0982768ffb6d185be1d4d14fa908d33efd8670ced09b"
+  },
+  "stable_internal_hashes_checked": 54,
+  "results": [
+    {
+      "run": 47459128553,
+      "job": 145480010106,
+      "commit": "5a90affc221653011b70934376396484d1c05b16",
+      "prefix": "T101 ",
+      "rows": [
+        {
+          "folder": {
+            "bytes": 348978,
+            "contains_folder_id": true,
+            "data_id_count": 4,
+            "file_extension_labels": {
+              "mp4": 8
+            },
+            "host": "drive.google.com",
+            "http_status": 200,
+            "sha256": "d1a26dddc3f054d03f71761dd527f84cf3ad61f7d915481950668afdf12c2592"
+          },
+          "official": {
+            "bytes": 40802,
+            "direct_audio_links": [
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pni_1_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pni_1_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pni_2_viejo_hotel_cataratas.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pni_3_centro_de_visitantes.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pni_4_sendero_verde.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pni_1_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pni_2_viejo_hotel_cataratas.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pni_3_centro_de_visitantes.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pni_4_sendero_verde.mp3"
+            ],
+            "folder_id_present": true,
+            "host": "www.argentina.gob.ar",
+            "http_status": 200,
+            "sha256": "14faf610f36e710d504c95052b5745204a1459effd7dadc8aaf27a199242dbae"
+          },
+          "park": "iguazu"
+        },
+        {
+          "folder": {
+            "bytes": 370971,
+            "contains_folder_id": true,
+            "data_id_count": 6,
+            "file_extension_labels": {
+              "mp4": 12
+            },
+            "host": "drive.google.com",
+            "http_status": 200,
+            "sha256": "77d2ec077c801761b33d7656920757f660c0203160ddb8e50104bfe9e4498729"
+          },
+          "official": {
+            "bytes": 43207,
+            "direct_audio_links": [
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnlg_0_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnlg_1_intendencia.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnlg_2_perito_moreno.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnlg_3_el_huemul.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnlg_4_sendero_mirador_condores_y_aguilas.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnlg_5_lago_roca.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnlg_0_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnlg_1_intendencia.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnlg_2_perito_moreno.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnlg_3_el_huemul.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnlg_4_sendero_mirador_condores_y_aguilas.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnlg_5_lago_roca.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnlg_0_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnlg_1_intendencia.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnlg_2_perito_moreno.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnlg_3_el_huemul.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnlg_4_sendero_mirador_condores_y_aguilas.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnlg_5_lago_roca.mp3"
+            ],
+            "folder_id_present": true,
+            "host": "www.argentina.gob.ar",
+            "http_status": 200,
+            "sha256": "7463c713416a1fcec0e2c1c3cf4bb463c940d5c6f1a4e31b4037807e7e1d4812"
+          },
+          "park": "los-glaciares"
+        },
+        {
+          "folder": {
+            "bytes": 414751,
+            "contains_folder_id": true,
+            "data_id_count": 10,
+            "file_extension_labels": {
+              "mp4": 20
+            },
+            "host": "drive.google.com",
+            "http_status": 200,
+            "sha256": "d22cfbaea6db4fb428761775dfb24f27682622c6740273b6e2c859c69cd022b4"
+          },
+          "official": {
+            "bytes": 47745,
+            "direct_audio_links": [
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_0_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_1_pampa_linda.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_2_cerro_tronador.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_3_ventisquero_negro.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_4_garganta_del_diablo.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_5_istmo_de_quetrihue.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_6_sendero_balcon_de_la_mansa.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_7_siete_lagos_lanin.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_8_siete_lagos_nahuel.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pnnh_9_museo_de_la_patagonia.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_0_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_1_pampa_linda.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_2_cerro_tronador.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_3_ventisquero_negro.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_4_garganta_del_diablo.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_5_istmo_de_quetrihue.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_6_sendero_balcon_de_la_mansa.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_7_siete_lagos_lanin.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_8_siete_lagos_nahuel.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pnnh_9_museo_de_la_patagonia.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_0_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_1_pampa_linda.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_2_cerro_tronador.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_3_ventisquero_negro.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_4_garganta_del_diablo.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_5_istmo_de_quetrihue.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_6_sendero_balcon_de_la_mansa.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_7_siete_lagos_lanin.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_8_siete_lagos_nahuel.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pnnh_9_museo_de_la_patagonia.mp3"
+            ],
+            "folder_id_present": true,
+            "host": "www.argentina.gob.ar",
+            "http_status": 200,
+            "sha256": "0ded09c5cba593ebe4f24d168604a230fc139a8d71c8895520507dbae14f3140"
+          },
+          "park": "nahuel-huapi"
+        },
+        {
+          "folder": {
+            "bytes": 359704,
+            "contains_folder_id": true,
+            "data_id_count": 5,
+            "file_extension_labels": {
+              "mp4": 10
+            },
+            "host": "drive.google.com",
+            "http_status": 200,
+            "sha256": "0dfa01f62d224144e9e6354c28d9115fd6a7c3cf4892bcf5ae9111472c85a4f9"
+          },
+          "official": {
+            "bytes": 42078,
+            "direct_audio_links": [
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pntf_1_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pntf_2_ensenada.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pntf_3_laguna_negra.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pntf_4_castorera.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_esp_pntf_5_lapataia.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pntf_1_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pntf_2_ensenada.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pntf_3_laguna_negra.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pntf_4_castorera.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_ing_pntf_5_lapataia.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pntf_1_bienvenida.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pntf_2_ensenada.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pntf_3_laguna_negra.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pntf_4_castorera.mp3",
+              "https://www.argentina.gob.ar/sites/default/files/apn_audioguia_por_pntf_5_lapataia.mp3"
+            ],
+            "folder_id_present": true,
+            "host": "www.argentina.gob.ar",
+            "http_status": 200,
+            "sha256": "75cb7e89c0d919a28dc0c71595353ecb81f82c4a8dccb7b80758b2845a7fe89e"
+          },
+          "park": "tierra-del-fuego"
+        }
+      ]
+    },
+    {
+      "run": 47459272727,
+      "job": 145480488302,
+      "commit": "6591506c34b5c7f6784ae8d51a49f415d4e85f2b",
+      "prefix": "T101PROBE ",
+      "rows": [
+        {
+          "error": "ValueError: ffmpeg missing",
+          "named_mp4_ids": 6,
+          "public_file_id": "1L8_mrZ6C46dFsH9mnzpo5Y50dsZ2CLcO",
+          "public_labels": [
+            "APN Signoguía ESP PNLG 0 Bienvenida.mp4 Video",
+            "APN Signoguía ESP PNLG 0 Bienvenida.mp4 Video Shared"
+          ],
+          "scope": "public APN feasibility; no training, no semantic admission, no media export",
+          "welcome_candidates": 1
+        }
+      ]
+    },
+    {
+      "run": 47459346358,
+      "job": 145480736686,
+      "commit": "eae50e6e6ea310f0d63114d5786cb0afe5b1e03e",
+      "prefix": "T101PROBE ",
+      "rows": [
+        {
+          "audio_download": {
+            "bytes": 4625408,
+            "sha256": "19a16849df8c599fe6d71124ce9ae58a4c4d783c7f1d6feebd1c4f3b16cc190e",
+            "type": "audio/mpeg"
+          },
+          "audio_probe": {
+            "format": {
+              "duration": "115.635200"
+            },
+            "programs": [],
+            "stream_groups": [],
+            "streams": [
+              {
+                "channels": 2,
+                "codec_name": "mp3",
+                "codec_type": "audio",
+                "r_frame_rate": "0/0",
+                "sample_rate": "48000"
+              }
+            ]
+          },
+          "error": "ValueError: declared size exceeds cap",
+          "named_mp4_ids": 6,
+          "public_file_id": "1L8_mrZ6C46dFsH9mnzpo5Y50dsZ2CLcO",
+          "public_labels": [
+            "APN Signoguía ESP PNLG 0 Bienvenida.mp4 Video",
+            "APN Signoguía ESP PNLG 0 Bienvenida.mp4 Video Shared"
+          ],
+          "scope": "public APN feasibility; no training, no semantic admission, no media export",
+          "welcome_candidates": 1
+        }
+      ]
+    },
+    {
+      "run": 47459489749,
+      "job": 145481222811,
+      "commit": "3a339b3df1a5ee6ede6ec0081ec02d4b188c9e72",
+      "prefix": "T101PROBE ",
+      "rows": [
+        {
+          "audio_comparison": "no audio stream in video",
+          "audio_download": {
+            "bytes": 4625408,
+            "sha256": "19a16849df8c599fe6d71124ce9ae58a4c4d783c7f1d6feebd1c4f3b16cc190e",
+            "type": "audio/mpeg"
+          },
+          "audio_probe": {
+            "format": {
+              "duration": "115.635200"
+            },
+            "programs": [],
+            "stream_groups": [],
+            "streams": [
+              {
+                "channels": 2,
+                "codec_name": "mp3",
+                "codec_type": "audio",
+                "r_frame_rate": "0/0",
+                "sample_rate": "48000"
+              }
+            ]
+          },
+          "named_mp4_ids": 6,
+          "public_file_id": "1L8_mrZ6C46dFsH9mnzpo5Y50dsZ2CLcO",
+          "public_labels": [
+            "APN Signoguía ESP PNLG 0 Bienvenida.mp4 Video",
+            "APN Signoguía ESP PNLG 0 Bienvenida.mp4 Video Shared"
+          ],
+          "scope": "public APN feasibility; no training, no semantic admission, no media export",
+          "video_download": {
+            "bytes": 132929148,
+            "sha256": "df72ca84f16b34278d057aed271bd90cb19545236b260144bc2b59e4312e0501",
+            "type": "video/mp4"
+          },
+          "video_probe": {
+            "format": {
+              "duration": "106.240000"
+            },
+            "programs": [],
+            "stream_groups": [],
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "height": 1080,
+                "r_frame_rate": "25/1",
+                "width": 1920
+              }
+            ]
+          },
+          "welcome_candidates": 1
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "folder_rows": 25,
+    "mp4_labels": 50,
+    "spanish_audio_links": 22,
+    "pilot_video_bytes": 132929148,
+    "pilot_audio_bytes": 4625408,
+    "pilot_duration_gap_seconds": 9.3952,
+    "semantic_admitted": 0
+  },
+  "decision": "Keep APN programme in one quarantine group. Separate narration from silent video; title-level match not synchronized supervision. No new semantic performance. Next: acquire reliable written reference / offline ASR as weak supervision only, verify source/license, visual content and identity continuity before admitting training or a new bank. Do not treat different parks as disjoint signers.",
+  "limits": "Downloaded media on temporary standard runner only, not persisted. No actual visual inspection or pose extraction. No private data uploaded. No account invoice checked."
+}
