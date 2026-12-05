@@ -1,0 +1,29 @@
+name: T118 Fixed Bank Expanded Train
+on:
+  push:
+    branches: [t118-fixed-bank-expanded-train]
+    paths: ['.github/workflows/t118-fixed-bank.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t118-fixed-bank-expanded-train
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '117'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t118"
+          "$RUNNER_TEMP/t118/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Fixed holdout and expanded training experiment
+        run: |
+          "$RUNNER_TEMP/t118/bin/python" -m py_compile research/t118_fixed_bank.py
+          "$RUNNER_TEMP/t118/bin/python" research/t118_fixed_bank.py
