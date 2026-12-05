@@ -1,0 +1,8 @@
+{
+  "cause": "First crop sampled from the opening inset gave hand detections in only 264/1212 ticks. Manual inspection of the picture layout at 20 s intervals showed a different central interpreter and a different panel during the story, a printed page at left and a subtitle bar below. Development adaptation, all previous results retained. Do not infer number of new signers or report this recording as a test.",
+  "fixed_before_second_run": [
+    "Select main story layout by >=60% pixels with luma<150 in the fixed anchor patch x=.39..46 y=.20..35. Otherwise mark geometry missing. Fixed crop x=.36..99 y=.18..835 excludes the printed page and subtitle strip. Upscale preserving aspect ratio, use same Holistic, same 8 Hz clock and same 48 step scoring. No identity attribution. This deliberately rejects intro, scene changes and credits.",
+    "Run the frozen pairing protocol unchanged with original OCR. Independently extract Spanish PSM6 OCR at 2 Hz in x=.39..99 y=.845..975 with dark-background polarity correction. Apply exact previous OCR-agreement threshold and report as a separate reference pipeline. Each uses the same signed-only landmark inputs and historical pretrained weights, never audio/OCR for visual inference. Comprehension remains unverified. Do not choose preprocessing settings on assignment accuracy.",
+    "For the visual-only evaluation compare counts on the common timestamps, same zero and temporal controls, unique window count and one work under all conditions. Scene detection and singer visibility diagnostics can justify subsequent prospective evaluation only."
+  ]
+}
