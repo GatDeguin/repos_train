@@ -1,5 +1,4 @@
 """Measure publicly accessible development sources. Emit aggregate counts only."""
-from collections import Counter
 import hashlib
 import json
 import math
@@ -9,6 +8,7 @@ import random
 import re
 import subprocess
 import sys
+import traceback
 import tempfile
 import time
 import unicodedata
@@ -95,6 +95,44 @@ def spanish_asr(audio):
                   'segments':segments_used,'timed_words':len(words),'speech_inference_seconds':round(time.monotonic()-started,3),
                   'faster_whisper_version':version('faster-whisper')}
 
+def fallback_asr(audio, folder):
+    """Use the same tiny multilingual family; never emit its private transcript."""
+    from huggingface_hub import HfApi, hf_hub_download
+    revision=HfApi().model_info('ggerganov/whisper.cpp').sha
+    model=hf_hub_download('ggerganov/whisper.cpp','ggml-tiny.bin',revision=revision)
+    cpp_revision='a8d002cfd879315632a579e73f0148d06959de36'
+    code=folder/'whisper-src'
+    code.mkdir()
+    subprocess.run(['curl','-fLsS','--retry','2','-o',str(folder/'src.tgz'),
+                    'https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/'+cpp_revision],check=True)
+    subprocess.run(['tar','-xzf',str(folder/'src.tgz'),'-C',str(code),'--strip-components=1'],check=True)
+    build=code/'build'
+    subprocess.run(['cmake','-S',str(code),'-B',str(build),'-DCMAKE_BUILD_TYPE=Release',
+                    '-DWHISPER_BUILD_TESTS=OFF','-DGGML_NATIVE=OFF'],check=True,stdout=subprocess.DEVNULL)
+    subprocess.run(['cmake','--build',str(build),'--target','whisper-cli','-j','3'],check=True,stdout=subprocess.DEVNULL)
+    wav=folder/'narration.wav'
+    subprocess.run(['ffmpeg','-loglevel','error','-i',str(audio),'-ar','16000','-ac','1','-c:a','pcm_s16le',str(wav)],check=True)
+    prefix=folder/'private_asr'
+    start=time.monotonic()
+    subprocess.run([str(build/'bin'/'whisper-cli'),'-m',model,'-f',str(wav),'-l','es','-t','2','-bs','1','-bo','1',
+                    '-ml','1','-sow','-ojf','-of',str(prefix)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    trans=json.loads(prefix.with_suffix('.json').read_text())['transcription']
+    words=[]
+    for seg in trans:
+        off=seg['offsets']
+        if seg['text'].strip():
+            words.append(((off['from']+off['to'])/2000,seg['text']))
+    if not words:
+        raise ValueError('empty alternate ASR')
+    return words,{'model':'ggerganov/whisper.cpp/ggml-tiny.bin','repository_revision':revision,'whisper_cpp_commit':cpp_revision,
+                  'weights_sha256':hashlib.sha256(Path(model).read_bytes()).hexdigest(),'timed_items':len(words),
+                  'timing':'whisper.cpp segments split on word, max length 1; segment midpoints',
+                  'duration_seconds':115.635200,'speech_inference_seconds':round(time.monotonic()-start,3)}
+
+def diagnosis(error):
+    # Only static function locations. No hypotheses, real references or decoder prompts.
+    return {'error_type':type(error).__name__, 'frames': [[Path(f.filename).name,f.name,f.lineno] for f in traceback.extract_tb(error.__traceback__)]}
+
 def main():
     # The temporary OCR file and media never leave the ephemeral runner.
     base=os.environ.get('RUNNER_TEMP') or tempfile.gettempdir()
@@ -108,12 +146,17 @@ def main():
         events=d/'ocr.jsonl'
         subprocess.run([sys.executable,str(vision),str(media),'--output',str(out),'--ocr-temp-jsonl',str(events)],check=True)
         emit('vision',json.loads(out.read_text()))
+        subprocess.run([sys.executable,str(Path(__file__).with_name('t102_redact.py')),str(media)],check=True)
         emit('audio',fetch(AUDIO[0],audio,*AUDIO[1:]))
         try:
             words,summary=spanish_asr(audio)
         except Exception as error:
-            emit('asr_unavailable',{'error_type':type(error).__name__})
-            return
+            emit('asr_primary_error',diagnosis(error))
+            try:
+                words,summary=fallback_asr(audio,d)
+            except Exception as second_error:
+                emit('asr_fallback_error',diagnosis(second_error))
+                raise RuntimeError('ASR did not complete') from None
         emit('asr',summary)
         ocr=[json.loads(x) for x in events.read_text().splitlines()] if events.exists() else []
         emit('crossmodal',compare(ocr,words,106.24,summary['duration_seconds']))
