@@ -1,0 +1,115 @@
+{
+  "sources": {
+    "A": {
+      "page": "https://www.cedeti.cl/recursos-gratuitos/tecnologias-inclusivas/suenaletras/",
+      "download": "https://descargas.cedeti.cl/apps/suenaletras/v20/sl_argentina_modificado_2014.zip",
+      "archive_sha256": "b94a64f4bce158fef47895302bba3a7b65dbb59d062cb1d9f8f2985e0f0124ec"
+    },
+    "B": {
+      "project": "https://github.com/Avril2304/HandUp",
+      "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+    }
+  },
+  "numeric": [
+    {
+      "value": 1,
+      "name": "uno",
+      "member_A": "media/languages/ar/letras/u/uno/sign.avi",
+      "A_sha256": "18b649f062a53adc8fbe91135740786752bc7cc0e7e54501c817195d42ae3472",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/uno.mp4",
+      "B_sha256": "9ac2f43f7d1fee9af44070b01983efcd6a9108a5a74093c4b573d49a336ed81c",
+      "B_git_blob": "ab1404c9c53525efa42c88515596018e4e375d9c",
+      "B_bytes": 130949
+    },
+    {
+      "value": 2,
+      "name": "dos",
+      "member_A": "media/languages/ar/letras/d/dos/sign.avi",
+      "A_sha256": "244a85b92f01c5db0b500b23acf229162c054db445d2895bff4393d5f6836621",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/dos.mp4",
+      "B_sha256": "3cd9d57f5ca74e3ed2f81766bc2366d3333b2559ea5a2890fd7f2a6f891742a1",
+      "B_git_blob": "7f30883764db3022ac583522d24faa97a716c252",
+      "B_bytes": 121875
+    },
+    {
+      "value": 3,
+      "name": "tres",
+      "member_A": "media/languages/ar/letras/t/tres/sign.avi",
+      "A_sha256": "19999e68ae65b7ede303430cd54c026e6fed936a0f37134bea17cd50c97283fb",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/tres.mp4",
+      "B_sha256": "0c66e9d49ff1380d61cac3ba396d5d13736eec9c2c97a999974e1685ffd60e03",
+      "B_git_blob": "5d17e8951262975de2c77fa5c85d90f1fd72a0db",
+      "B_bytes": 125588
+    },
+    {
+      "value": 4,
+      "name": "cuatro",
+      "member_A": "media/languages/ar/letras/c/cuatro/sign.avi",
+      "A_sha256": "8d9acd589891f64aaca85befd913f91b23d65438365aa908f1f25bf78ff7d6ed",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/cuatro.mp4",
+      "B_sha256": "fae8337761496df89563e7dacd2152ddca6199b1b3f57e636790b3d075a69759",
+      "B_git_blob": "20870c910c3fddb86f4c1af8f06a3a71829693f4",
+      "B_bytes": 109774
+    },
+    {
+      "value": 5,
+      "name": "cinco",
+      "member_A": "media/languages/ar/letras/c/cinco/sign.avi",
+      "A_sha256": "c13be8d48f5d69af693b06cecd18fd503f91dac78e1699d4795116f25c77450f",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/cinco.mp4",
+      "B_sha256": "58e361c7701c6c447133dbdda24817b8d0d2efcbfab609b0a4f565f6117b053f",
+      "B_git_blob": "01ff8870f9e91f3f65d71962c1ffc0700604f7d2",
+      "B_bytes": 124423
+    },
+    {
+      "value": 6,
+      "name": "seis",
+      "member_A": "media/languages/ar/letras/s/seis/sign.avi",
+      "A_sha256": "9d09840d5a7f50dd5289b57f16b8209d2e504dc206bb27db5b462dd265ff6302",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/seis.mp4",
+      "B_sha256": "121afbc0539e0ebbfd56db26f90116e57cdf8bced2ec2eeff1c6d3e30c4c3d9d",
+      "B_git_blob": "c3d6e25f1df1db7ffacb36069255049320e1a4e9",
+      "B_bytes": 116930
+    },
+    {
+      "value": 7,
+      "name": "siete",
+      "member_A": "media/languages/ar/letras/s/siete/sign.avi",
+      "A_sha256": "880f99325b64721511cce3f257c4a6be9fc8fe59a23fa5f8cb8d7dbe7c679081",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/siete.mp4",
+      "B_sha256": "f7458c381e0a439780434a47bad7a25f20f804a2b2dad00111a9a7d417b0d266",
+      "B_git_blob": "ea19e2a1a2ea3dd3041404d10f690fb6c4bc539e",
+      "B_bytes": 129555
+    },
+    {
+      "value": 8,
+      "name": "ocho",
+      "member_A": "media/languages/ar/letras/o/ocho/sign.avi",
+      "A_sha256": "3a6dede69bee17cc4c4b2ec18f5baddab1c84f23357dea7a0e174f463bad6868",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/ocho.mp4",
+      "B_sha256": "826f51e7de1b72ccb52b3ed9f74607279c929aa68819753906441b6a2484b36a",
+      "B_git_blob": "621758c03573d1e5bbf08cc6384c3663eb642d1d",
+      "B_bytes": 159960
+    },
+    {
+      "value": 9,
+      "name": "nueve",
+      "member_A": "media/languages/ar/letras/n/nueve/sign.avi",
+      "A_sha256": "c391a4182e0430e66275b6125f5f755fa5ff311bb50e4c357b8b946fe7b68847",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/nueve.mp4",
+      "B_sha256": "da73bd4fba9ff70fce9d6392b02b523a98de5e96cf91d33eeda733ad28816ef2",
+      "B_git_blob": "ee1f1b1aebb358801b7b5de30053c04b44fcfc32",
+      "B_bytes": 158900
+    },
+    {
+      "value": 10,
+      "name": "diez",
+      "member_A": "media/languages/ar/letras/d/diez/sign.avi",
+      "A_sha256": "75f2a76ff8d2617a84353bb7b54750122bf5a917e220954c9f5119809e7dfedc",
+      "B_url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/numeros/diez.mp4",
+      "B_sha256": "74135a3dd00be5f2efecf4b56cd717231cd82df405885f8f5f885e218b490a02",
+      "B_git_blob": "1979b3f237b6f16a2851c5d0e6a6b1ea9bf610a1",
+      "B_bytes": 165228
+    }
+  ]
+}
