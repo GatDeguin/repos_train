@@ -1,0 +1,29 @@
+name: T115 Trainable Frame Geometry
+on:
+  push:
+    branches: [t115-trainable-frame-geometry]
+    paths: ['.github/workflows/t115-frame-geometry.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t115-trainable-frame-geometry
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '115'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t115"
+          "$RUNNER_TEMP/t115/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Frame geometry experiment
+        run: |
+          "$RUNNER_TEMP/t115/bin/python" -m py_compile research/t115_frame_geometry.py
+          "$RUNNER_TEMP/t115/bin/python" research/t115_frame_geometry.py
