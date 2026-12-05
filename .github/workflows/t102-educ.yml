@@ -1,10 +1,11 @@
-name: T102 acceso audiovisual Educ.ar
+name: T102 desarrollo audiovisual LSA
 on:
   push:
     branches: [t102-narracion-bilingue-20261205]
     paths:
       - .github/workflows/t102-educ.yml
-      - research/t102_pipeline.py
+      - research/t102_apn.py
+      - research/t102_vision.py
 permissions:
   contents: read
 concurrency:
@@ -18,10 +19,15 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Auditar ficha de desarrollo
-        run: python3 research/t102_fuentes.py
-      - name: Analizar la obra de desarrollo
+      - name: Preparar entorno efímero de investigación
         run: |
-          if test -f research/t102_pipeline.py; then
-            python3 research/t102_pipeline.py
-          fi
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y ffmpeg tesseract-ocr tesseract-ocr-spa python3-venv
+          python3 -m venv "$RUNNER_TEMP/t102"
+          "$RUNNER_TEMP/t102/bin/pip" -q install numpy==1.26.4 mediapipe==0.10.21 opencv-contrib-python==4.11.0.86 faster-whisper==1.2.0 huggingface-hub==0.36.0
+      - name: Analizar video y narración de desarrollo con datos temporales
+        env:
+          HF_HUB_DISABLE_XET: "1"
+          OMP_NUM_THREADS: "2"
+          OPENBLAS_NUM_THREADS: "2"
+        run: '"$RUNNER_TEMP/t102/bin/python" research/t102_apn.py'
