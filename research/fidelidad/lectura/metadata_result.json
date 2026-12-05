@@ -1,0 +1,83 @@
+{
+  "catalog_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+  "t116_selection_sha256": "fd33aafe260331681900949607cf13729a11576d2c595a8239ad980f3dfd6b7f",
+  "actual_t116_train_admitted": 472,
+  "official_train_row_count": 6747,
+  "selected_fit": 550,
+  "selected_inner": 96,
+  "selected_train_groups": 19,
+  "scope": "Superset of exact vocabulary; identical encodings here imply identical historical T116 targets. Differing encodings are inconclusive for T116. No pose admission or visual inference.",
+  "superset_train": {
+    "rows": 550,
+    "vocab_factors": 141,
+    "unigrams": 113,
+    "bigrams": 28,
+    "unique_signatures": 523,
+    "empty_signatures": 14,
+    "rows_sharing_signature_with_different_normalized_text": 34,
+    "edits": {
+      "adjacent_unequal_token_swap": {
+        "tested": 6194,
+        "identical_target": 5115
+      },
+      "collapse_adjacent_repetitions": {
+        "tested": 5,
+        "identical_target": 5
+      },
+      "delete_no": {
+        "tested": 67,
+        "identical_target": 16
+      },
+      "increment_decimal_same_width": {
+        "tested": 79,
+        "identical_target": 79
+      },
+      "reverse_sentence": {
+        "tested": 540,
+        "identical_target": 297
+      }
+    },
+    "scope": "Spanish reference representation; edits need not be grammatical or change facts; no LSA predictions."
+  },
+  "superset_historical_reserved_before_admission": {
+    "rows": 96,
+    "vocab_factors": 141,
+    "unigrams": 113,
+    "bigrams": 28,
+    "unique_signatures": 90,
+    "empty_signatures": 6,
+    "rows_sharing_signature_with_different_normalized_text": 8,
+    "edits": {
+      "adjacent_unequal_token_swap": {
+        "tested": 688,
+        "identical_target": 587
+      },
+      "collapse_adjacent_repetitions": {
+        "tested": 4,
+        "identical_target": 4
+      },
+      "delete_no": {
+        "tested": 10,
+        "identical_target": 2
+      },
+      "increment_decimal_same_width": {
+        "tested": 25,
+        "identical_target": 25
+      },
+      "reverse_sentence": {
+        "tested": 91,
+        "identical_target": 61
+      }
+    },
+    "scope": "Spanish reference representation; edits need not be grammatical or change facts; no LSA predictions."
+  },
+  "authored_contrasts_distinguished_by_superset": {
+    "roles_names": false,
+    "roles_common_nouns": false,
+    "quantity_words": true,
+    "quantity_digits": false,
+    "polarity": true,
+    "negation_scope": false,
+    "whole_clause_repetition": false
+  }
+}

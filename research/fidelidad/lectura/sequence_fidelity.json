@@ -1,0 +1,219 @@
+{
+  "source_annotations_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+  "T116_selection_sha256": "fd33aafe260331681900949607cf13729a11576d2c595a8239ad980f3dfd6b7f",
+  "historical_tokenizer_sha256": "dca02d8e6fa898c2f586732bec78e5535f643ce348fcaa2407685dbb1f8d8834",
+  "T52_model_sha256": "26954d6572be6e40737603f5607464243fc85751764705de7659c050ea9538af",
+  "external_probe_sha256": "1236f374b1c7c7ff88e10031a803770e6cd3f8c61749eddade40b77e99ef0a20",
+  "scopes": {
+    "550_train_metadata_selected": {
+      "adjacent_unequal_token_swap": {
+        "n": 6194,
+        "distinguished": {
+          "T116_superset_upper_bound": 1079,
+          "T52_sequence": 6194,
+          "UTF8_NFC_EOS": 6194
+        }
+      },
+      "delete_no": {
+        "n": 67,
+        "distinguished": {
+          "T116_superset_upper_bound": 51,
+          "T52_sequence": 67,
+          "UTF8_NFC_EOS": 67
+        }
+      },
+      "increment_decimal_same_width": {
+        "n": 79,
+        "distinguished": {
+          "T116_superset_upper_bound": 0,
+          "T52_sequence": 79,
+          "UTF8_NFC_EOS": 79
+        }
+      }
+    },
+    "96_historical_holdout_metadata_selected": {
+      "adjacent_unequal_token_swap": {
+        "n": 688,
+        "distinguished": {
+          "T116_superset_upper_bound": 101,
+          "T52_sequence": 688,
+          "UTF8_NFC_EOS": 688
+        }
+      },
+      "delete_no": {
+        "n": 10,
+        "distinguished": {
+          "T116_superset_upper_bound": 8,
+          "T52_sequence": 10,
+          "UTF8_NFC_EOS": 10
+        }
+      },
+      "increment_decimal_same_width": {
+        "n": 25,
+        "distinguished": {
+          "T116_superset_upper_bound": 0,
+          "T52_sequence": 25,
+          "UTF8_NFC_EOS": 25
+        }
+      }
+    }
+  },
+  "round_trip_official_train": {
+    "n": 6747,
+    "T52_exact_surface": 6736,
+    "T52_exact_own_normalization": 6747,
+    "T52_lowercase_effect_only": 0,
+    "UTF8_exact_surface": 6747,
+    "T52_token_sequences_shared_by_distinct_NFC_references": 0
+  },
+  "target_lengths_official_train_including_EOS": {
+    "T52_with_EOS": {
+      "min": 3,
+      "median": 29,
+      "p95": 84,
+      "max": 332,
+      "sum": 241630
+    },
+    "UTF8_with_EOS": {
+      "min": 5,
+      "median": 78,
+      "p95": 228,
+      "max": 930,
+      "sum": 655543
+    }
+  },
+  "external_spanish_contrasts": [
+    {
+      "example": "15",
+      "contrast": "day",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "example": "15",
+      "contrast": "month",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "example": "15",
+      "contrast": "illocution",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "example": "16",
+      "contrast": "owner",
+      "distinct": {
+        "T116_superset_upper_bound": true,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "example": "16",
+      "contrast": "condition",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "example": "16",
+      "contrast": "illocution",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "example": "17",
+      "contrast": "negative",
+      "distinct": {
+        "T116_superset_upper_bound": true,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "example": "17",
+      "contrast": "argument",
+      "distinct": {
+        "T116_superset_upper_bound": true,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "example": "17",
+      "contrast": "illocution",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    }
+  ],
+  "authored_case_and_attribution_controls": [
+    {
+      "contrast": "proper_publication_La_Nacion",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": false,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "contrast": "proper_publication_La_Capital",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": false,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "contrast": "country_or_common_noun",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": false,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "contrast": "agents_swap_equal_all_bigrams",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "contrast": "polarity_scope_equal_all_bigrams",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    },
+    {
+      "contrast": "quantity_attribution_equal_all_bigrams",
+      "distinct": {
+        "T116_superset_upper_bound": false,
+        "T52_sequence": true,
+        "UTF8_NFC_EOS": true
+      }
+    }
+  ],
+  "interpretation": "T116 figures bound what its real 84 factors may distinguish. T52 uses the checkpoint-specific historical encoder. UTF8 predicts 256 byte IDs plus EOS. Greater representability is no evidence of visual translation. Official test and dev excluded."
+}

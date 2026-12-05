@@ -1,0 +1,282 @@
+{
+  "n_train": 472,
+  "selection_sha256": "fd33aafe260331681900949607cf13729a11576d2c595a8239ad980f3dfd6b7f",
+  "vocab_sha256": "e301b2c7b69822fb96031b49c6feaccf52525a652c31dbbd22e475ba0b1a205d",
+  "weights_sha256": "61ab7e4eb48b7465d0e08ef9bdc5e20b5531bedcdbc191954ddd8740d48376f6",
+  "historical_weights_sha256": "f3a6bd71d78c1b4de9fe1cb15bcd6aa36c131187f910b9417ed0c8b8b360a8d8",
+  "byte_equal": false,
+  "projection_sha256": [
+    "e96977d22fe679aef0ada740be1d5cd678a88f19cd0677d3d95766f57f782bda",
+    "67d9192ee9bb125f38c8f9aa694622e3eb6b093c6f98fb8e73fe6e87f49e8fae"
+  ],
+  "center_sha256": "f8daf107b254ffcc4b47ae6f902e8d7e6487db4ce99e9cafe2555a13a948c8dc",
+  "train_pose_bytes": 997197902,
+  "fit_train_receipt": "0c78b9e53ab35194905c094be441e3a8f3a2fcbbab6658c2c7ab3d47e12c03c8",
+  "calibration": "global per-factor mean raw original logits, 472 admitted train clips, float64 accumulation",
+  "historical_source_receipt_646": "ac645a4037d6eb06084756121fc7808a089ffdea5c72d4b460c3efdeed156c83",
+  "historical_pairs": 47,
+  "historical_joint_correct": 34,
+  "all_historical_groups_and_modes_match": true,
+  "historical_validation": {
+    "blank": {
+      "n": 47,
+      "tie": 47,
+      "win": 0,
+      "groups": {
+        "0c7b83a7e720653f": [
+          0,
+          7,
+          7
+        ],
+        "45f0ea8ff8b52b5a": [
+          0,
+          8,
+          8
+        ],
+        "d41b4aee177b8dd0": [
+          0,
+          8,
+          8
+        ],
+        "e28ca763a7fe24c3": [
+          0,
+          8,
+          8
+        ],
+        "f2fad6758ec9485e": [
+          0,
+          8,
+          8
+        ],
+        "f5a1b41199f3dc14": [
+          0,
+          8,
+          8
+        ]
+      }
+    },
+    "mask_only": {
+      "n": 47,
+      "tie": 47,
+      "win": 0,
+      "groups": {
+        "0c7b83a7e720653f": [
+          0,
+          7,
+          7
+        ],
+        "45f0ea8ff8b52b5a": [
+          0,
+          8,
+          8
+        ],
+        "d41b4aee177b8dd0": [
+          0,
+          8,
+          8
+        ],
+        "e28ca763a7fe24c3": [
+          0,
+          8,
+          8
+        ],
+        "f2fad6758ec9485e": [
+          0,
+          8,
+          8
+        ],
+        "f5a1b41199f3dc14": [
+          0,
+          8,
+          8
+        ]
+      }
+    },
+    "original": {
+      "n": 47,
+      "tie": 1,
+      "win": 34,
+      "groups": {
+        "0c7b83a7e720653f": [
+          5,
+          0,
+          7
+        ],
+        "45f0ea8ff8b52b5a": [
+          8,
+          0,
+          8
+        ],
+        "d41b4aee177b8dd0": [
+          6,
+          1,
+          8
+        ],
+        "e28ca763a7fe24c3": [
+          7,
+          0,
+          8
+        ],
+        "f2fad6758ec9485e": [
+          3,
+          0,
+          8
+        ],
+        "f5a1b41199f3dc14": [
+          5,
+          0,
+          8
+        ]
+      }
+    },
+    "reverse": {
+      "n": 47,
+      "tie": 1,
+      "win": 22,
+      "groups": {
+        "0c7b83a7e720653f": [
+          4,
+          0,
+          7
+        ],
+        "45f0ea8ff8b52b5a": [
+          6,
+          0,
+          8
+        ],
+        "d41b4aee177b8dd0": [
+          2,
+          1,
+          8
+        ],
+        "e28ca763a7fe24c3": [
+          3,
+          0,
+          8
+        ],
+        "f2fad6758ec9485e": [
+          3,
+          0,
+          8
+        ],
+        "f5a1b41199f3dc14": [
+          4,
+          0,
+          8
+        ]
+      }
+    },
+    "shuffle": {
+      "n": 47,
+      "tie": 1,
+      "win": 25,
+      "groups": {
+        "0c7b83a7e720653f": [
+          5,
+          0,
+          7
+        ],
+        "45f0ea8ff8b52b5a": [
+          6,
+          0,
+          8
+        ],
+        "d41b4aee177b8dd0": [
+          4,
+          1,
+          8
+        ],
+        "e28ca763a7fe24c3": [
+          2,
+          0,
+          8
+        ],
+        "f2fad6758ec9485e": [
+          4,
+          0,
+          8
+        ],
+        "f5a1b41199f3dc14": [
+          4,
+          0,
+          8
+        ]
+      }
+    },
+    "static": {
+      "n": 47,
+      "tie": 1,
+      "win": 27,
+      "groups": {
+        "0c7b83a7e720653f": [
+          4,
+          0,
+          7
+        ],
+        "45f0ea8ff8b52b5a": [
+          7,
+          0,
+          8
+        ],
+        "d41b4aee177b8dd0": [
+          5,
+          1,
+          8
+        ],
+        "e28ca763a7fe24c3": [
+          4,
+          0,
+          8
+        ],
+        "f2fad6758ec9485e": [
+          5,
+          0,
+          8
+        ],
+        "f5a1b41199f3dc14": [
+          2,
+          0,
+          8
+        ]
+      }
+    },
+    "wrong_video": {
+      "n": 47,
+      "tie": 1,
+      "win": 20,
+      "groups": {
+        "0c7b83a7e720653f": [
+          4,
+          0,
+          7
+        ],
+        "45f0ea8ff8b52b5a": [
+          5,
+          0,
+          8
+        ],
+        "d41b4aee177b8dd0": [
+          3,
+          1,
+          8
+        ],
+        "e28ca763a7fe24c3": [
+          3,
+          0,
+          8
+        ],
+        "f2fad6758ec9485e": [
+          3,
+          0,
+          8
+        ],
+        "f5a1b41199f3dc14": [
+          2,
+          0,
+          8
+        ]
+      }
+    }
+  },
+  "private_checkpoint_sha256": "103b30f14157bb1479ff56925a5e8b6128650120ddb4a57001f531bc9766f133"
+}

@@ -1,0 +1,20 @@
+{
+  "alignment_script_sha256": "4d8bf340721856f4d1f8833520e0dba1b099bcae534abea9ed11e74140a53ce5",
+  "linguistic_limitation": "Reproduces editorial Spanish timing, without independent alignment or annotation of the corresponding signed facts.",
+  "manual_choices_before_inference": "Five printed spreads, safe video intervals, utterance/list spans and narrator crop set during development. Replay performs all acquisition, OCR, speech recognition and interval reconstruction automatically.",
+  "reproduced_manifest_sha256": "11bdb30bc3dbc2fe36f9ee3e0d26dfdc6fd0062dd5a040b0c8e05f0c66c61328",
+  "script_sha256": "401122cfc8bf66b84ebac5697887eefe05e4485aa7003fcc9b15e7db8457199a",
+  "source_sha256": {
+    "ref.pdf": "b73d01012c47b631f0b212f03b18f6685a4644a74967ab4ded4e6f5d93cdea21",
+    "spa.traineddata": "6f2e04d02774a18f01bed44b1111f2cd7f3ba7ac9dc4373cd3f898a40ea6b464",
+    "video.mp4": "a3479c14ececf52458929a0d79860e0d30056b79751076d35dc6a35b108ddc1d",
+    "vosk.zip": "09b239888f633ef2f0b4e09736e3d9936acfd810bc65d53fad45261762c6511f"
+  },
+  "source_url": {
+    "ref.pdf": "https://www.educ.ar/recursos/adjuntos/descarga/4579/que-vas-a-llevar-de-pablo-bernasconi?disposition=inline",
+    "spa.traineddata": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/spa.traineddata",
+    "video.mp4": "https://educar.arsat.com.ar/descarga/educar/app/files/repositorio/video_streaming/54/66/39cb2900-3621-11eb-9b11-495d184f6d54/QuevasallevarenLSA_cuento.mp4",
+    "vosk.zip": "https://alphacephei.com/vosk/models/vosk-model-small-es-0.42.zip"
+  },
+  "units": 29
+}

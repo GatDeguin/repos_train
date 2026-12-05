@@ -1,0 +1,57 @@
+{
+  "scope": "Selección documental para evaluación. Las referencias se localizaron antes de evaluar video. Sin corpus, subtítulos, imágenes, datos de participantes o pesos adjuntos.",
+  "lsa_t_official_train": {
+    "recordings": 51,
+    "previous_fit_recordings": 43,
+    "previous_calibration_recordings_disjoint_from_fit": 6,
+    "lower_bound_confirmed_never_exposed_recordings": 0,
+    "notes": "T52 ya usó 43 para entrenamiento y 6 disjuntas para calibración. El registro de exposición anterior T79 reconcilió 51/51 grabaciones observadas, 51 reservadas, 48 tanto de ajuste como reservadas, 0 estrictamente admisibles. Observación no significa entrenamiento de todas las grabaciones ni de todos los clips. El catálogo no certifica identidad de la persona.",
+    "sources": [
+      "https://github.com/GatDeguin/repos_train/blob/06983950f75c54e079485b508aa0da21f1036000/research/T52_RESULTS_AND_STATE.md",
+      "https://github.com/GatDeguin/repos_train/blob/666d0d7864994e4fb87778731d7b81886af45c32/research/T105_EVIDENCIA_20261205.json",
+      "https://github.com/GatDeguin/repos_train/blob/30b0281945f1e2c91a82fd20d237679e250b3bb2/research/T79_EXPOSURE_RECONCILIATION_20261204.json"
+    ],
+    "upper_bound_never_exposed_if_only_T52_were_considered": 2,
+    "recordings_observed_T79": 51,
+    "recordings_reserved_T79": 51,
+    "strict_admissible_T79": 0,
+    "upper_bound_never_previously_observed_recordings": 0
+  },
+  "sapei_moretti_ferreyra_2024": {
+    "publication": "https://doi.org/10.34096/sys.n45.14492",
+    "pdf": "https://dialnet.unirioja.es/descarga/articulo/9783140.pdf",
+    "pages": "17–19, ejemplos 15–17, notas 4–7",
+    "independent_basis": "Las autoras presentan glosas, traducción e interpretación lingüística propia. Recrearon los ejemplos para proteger a las personas de las grabaciones originales.",
+    "access": "Tres enlaces de YouTube figuran en el artículo. Durante esta búsqueda no se obtuvieron bytes de video ni una descarga de video o de los archivos de ELAN ofrecida por las autoras para el ejecutor. No se deduce que hayan sido eliminados.",
+    "examples": [
+      {
+        "number": 15,
+        "video": "https://youtu.be/H4r-ssnHghU",
+        "facts": "La pregunta ofrece el día 17 o el 24 del mismo febrero. Las dos fechas figuran en una emisión. Disyunción manual e interrogativo manual, con rasgos no manuales."
+      },
+      {
+        "number": 16,
+        "video": "https://youtu.be/HhCrYakNatI",
+        "facts": "Se pregunta por la tarjeta del interlocutor y se contrapone el desgaste a la caducidad. La disyunción es no manual y el interrogativo es manual."
+      },
+      {
+        "number": 17,
+        "video": "https://youtu.be/1MziNQhZgG8",
+        "facts": "Se pregunta a la persona interlocutora si se siente identificada o si lo dicho no guarda relación con ella. Disyunción y elemento interrogativo no manuales."
+      }
+    ],
+    "limitations": "Tres ejemplos de una sola publicación y un solo tipo de construcción. No son tres pares mínimos filmados ni una prueba de sensibilidad específica a la negación, al número o a los roles."
+  },
+  "beker_2025": {
+    "publication": "https://sedici.unlp.edu.ar/handle/10915/192029",
+    "pdf": "https://www.memoria.fahce.unlp.edu.ar/tesis/te.3419/te.3419.pdf",
+    "author_refs": "Anexo 1, pp. 19–20, ocho muestras en tres montajes y una narración ilustrativa extra. El anexo 2 documenta tiempos y transcripción multilineal.",
+    "additional_narration": "https://youtu.be/J54KDJMz6vc",
+    "video1": "Consultar el enlace embebido en el PDF: extracción de caracteres l/I inconsistente entre dos versiones.",
+    "video2": "https://youtu.be/DQ1w3uSxfb4",
+    "video3": "https://youtu.be/dG4qay6hEB4",
+    "limitations": "Las muestras 1–4 son diálogos entre dos parejas: las mismas parejas aparecen en los dos primeros montajes. La grabación tres reúne cuatro extractos. Hay repeticiones de escenas para análisis y español visible. Las fichas de descarga ofrecen el PDF. No se verificó un canal de acceso computacional a los medios ni permiso de redistribución."
+  },
+  "official_test_used": false,
+  "prediction_outcomes": null
+}

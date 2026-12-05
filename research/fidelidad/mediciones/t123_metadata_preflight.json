@@ -1,0 +1,25 @@
+{
+  "catalog_rows_considered": {
+    "dev": 898,
+    "train": 6747
+  },
+  "commit": "f22e1815627cc45f9ce5a7e0bb2037dfc70a8205",
+  "development_groups": 8,
+  "development_ids": 100,
+  "development_ids_sha256": "2ef9a3cd89a2c5a5ddb5d59a930ca9f10a3d617b1d081a6af24420488099a1dc",
+  "disjoint_train_dev_groups": true,
+  "elapsed_seconds": 4.481701727999962,
+  "fixed_pair_sha256": "9e3d333b83353672f062cffd957752b1817f847235c327e82f07bb6deca11771",
+  "fixed_pairs": 29,
+  "groups_with_fixed_pairs": 3,
+  "models_fitted": 0,
+  "official_catalog_scope": "Annotation file hashed in full and CSV rows filtered TRAIN/DEV before selection; zero TEST projections, labels used, scores or media.",
+  "poses_read": 0,
+  "predictions_computed": 0,
+  "private_receipt_sha256": "5dd62cf51c3289d744c8df2cf443ee1419af8868e0fcb283b1067b7c865cbd56",
+  "source_annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+  "test_rows_used": 0,
+  "training_groups": 3,
+  "training_ids": 271,
+  "training_ids_sha256": "3c9029b90bb7e0a77982cdae421e8f7a4534e71b8ed98b8d5f6c33578e13aac8"
+}

@@ -1,0 +1,104 @@
+{
+  "scope": "Text capability audit. Spanish paraphrases and foils by this project. No LSA/video scoring, dataset annotation, or trained weights used.",
+  "source_commit": "a0617c58a3f057a063d4430440fa63046a800f58",
+  "upstream_blobs": {
+    "t112_text_structure.py": "8642b234dd91ffefce8c68805b9d4eaffa945aa8",
+    "t113_factor_learning.py": "b6737217463916490ee10444ba018497c931bfaa"
+  },
+  "article": "https://doi.org/10.34096/sys.n45.14492",
+  "published_examples_paraphrased": [
+    {
+      "example": "15",
+      "video": "https://youtu.be/H4r-ssnHghU",
+      "modality": {
+        "contrast": "pregunta_o_enunciado",
+        "positive": "¿Es el diecisiete de febrero o el veinticuatro de febrero?",
+        "foil": "Es el diecisiete de febrero o el veinticuatro de febrero.",
+        "different_maximal_features": 0,
+        "necessarily_tied_for_every_vocabulary_and_video": true
+      },
+      "lexical": {
+        "contrast": "fecha",
+        "positive": "¿Es el diecisiete de febrero o el veinticuatro de febrero?",
+        "foil": "¿Es el dieciocho de febrero o el veinticuatro de febrero?",
+        "different_maximal_features": 6,
+        "necessarily_tied_for_every_vocabulary_and_video": false
+      }
+    },
+    {
+      "example": "16",
+      "video": "https://youtu.be/HhCrYakNatI",
+      "modality": {
+        "contrast": "pregunta_o_enunciado",
+        "positive": "¿Tu tarjeta está deteriorada o caducada?",
+        "foil": "Tu tarjeta está deteriorada o caducada.",
+        "different_maximal_features": 0,
+        "necessarily_tied_for_every_vocabulary_and_video": true
+      },
+      "lexical": {
+        "contrast": "poseedor",
+        "positive": "¿Tu tarjeta está deteriorada o caducada?",
+        "foil": "¿Mi tarjeta está deteriorada o caducada?",
+        "different_maximal_features": 4,
+        "necessarily_tied_for_every_vocabulary_and_video": false
+      }
+    },
+    {
+      "example": "17",
+      "video": "https://youtu.be/1MziNQhZgG8",
+      "modality": {
+        "contrast": "pregunta_o_enunciado",
+        "positive": "¿Te identificás o no te representa?",
+        "foil": "Te identificás o no te representa.",
+        "different_maximal_features": 0,
+        "necessarily_tied_for_every_vocabulary_and_video": true
+      },
+      "lexical": {
+        "contrast": "negacion",
+        "positive": "¿Te identificás o no te representa?",
+        "foil": "¿Te identificás o te representa?",
+        "different_maximal_features": 4,
+        "necessarily_tied_for_every_vocabulary_and_video": false
+      }
+    }
+  ],
+  "constructed_compositional_cases": [
+    {
+      "contrast": "cantidad_por_dia",
+      "positive": "El lunes llegaron dos personas y el martes llegaron tres personas.",
+      "foil": "El lunes llegaron tres personas y el martes llegaron dos personas.",
+      "different_maximal_features": 0,
+      "necessarily_tied_for_every_vocabulary_and_video": true
+    },
+    {
+      "contrast": "destinatario_por_agente",
+      "positive": "Ana le entregó la carta a Luis por la mañana y Eva le entregó la carta a Juan por la tarde.",
+      "foil": "Ana le entregó la carta a Juan por la mañana y Eva le entregó la carta a Luis por la tarde.",
+      "different_maximal_features": 0,
+      "necessarily_tied_for_every_vocabulary_and_video": true
+    },
+    {
+      "contrast": "negacion_por_dia",
+      "positive": "El lunes dijo que no viajaría en tren y el martes dijo que sí viajaría en tren.",
+      "foil": "El lunes dijo que sí viajaría en tren y el martes dijo que no viajaría en tren.",
+      "different_maximal_features": 0,
+      "necessarily_tied_for_every_vocabulary_and_video": true
+    }
+  ],
+  "modality_collisions": [
+    3,
+    3
+  ],
+  "constructed_binding_collisions": [
+    3,
+    3
+  ],
+  "lexical_changes_distinct_in_maximal_vocabulary": [
+    3,
+    3
+  ],
+  "actual_frozen_vocabulary_lexical_coverage": null,
+  "videos_scored": 0,
+  "signers_certified": 0,
+  "proof": "Equal vectors on the vocabulary union imply equality on every selected subset. For T116 motion the original pair margin is the dot product of the clip-logit difference with the reference-vector difference, so these collisions force an exact tie."
+}

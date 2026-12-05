@@ -1,0 +1,102 @@
+{
+  "calibration": "subtract mean 472 original training logits per factor; fixed before inference",
+  "crop_receipt": [
+    0.02,
+    0.07,
+    0.5,
+    1.0
+  ],
+  "frozen_pairs": [
+    {
+      "a": "p14-u01",
+      "b": "p14-u04",
+      "donor_a": "p14-u03",
+      "donor_b": "p14-u02",
+      "page": "p14"
+    },
+    {
+      "a": "p16-u02",
+      "b": "p16-u04",
+      "donor_a": "p16-u03",
+      "donor_b": "p16-u03",
+      "page": "p16"
+    },
+    {
+      "a": "p18-u01",
+      "b": "p18-u05",
+      "donor_a": "p18-u02",
+      "donor_b": "p18-u02",
+      "page": "p18"
+    },
+    {
+      "a": "p18-u02",
+      "b": "p18-u04",
+      "donor_a": "p18-u05",
+      "donor_b": "p18-u05",
+      "page": "p18"
+    },
+    {
+      "a": "p20-u01",
+      "b": "p20-u05",
+      "donor_a": "p20-u11",
+      "donor_b": "p20-u11",
+      "page": "p20"
+    },
+    {
+      "a": "p20-u02",
+      "b": "p20-u11",
+      "donor_a": "p20-u10",
+      "donor_b": "p20-u10",
+      "page": "p20"
+    },
+    {
+      "a": "p20-u03",
+      "b": "p20-u08",
+      "donor_a": "p20-u09",
+      "donor_b": "p20-u09",
+      "page": "p20"
+    },
+    {
+      "a": "p20-u04",
+      "b": "p20-u06",
+      "donor_a": "p20-u07",
+      "donor_b": "p20-u07",
+      "page": "p20"
+    },
+    {
+      "a": "p20-u09",
+      "b": "p20-u10",
+      "donor_a": "p20-u02",
+      "donor_b": "p20-u02",
+      "page": "p20"
+    },
+    {
+      "a": "p24-u01",
+      "b": "p24-u02",
+      "donor_a": "p24-u07",
+      "donor_b": "p24-u07",
+      "page": "p24"
+    },
+    {
+      "a": "p24-u04",
+      "b": "p24-u05",
+      "donor_a": "p24-u02",
+      "donor_b": "p24-u02",
+      "page": "p24"
+    },
+    {
+      "a": "p24-u06",
+      "b": "p24-u07",
+      "donor_a": "p24-u01",
+      "donor_b": "p24-u01",
+      "page": "p24"
+    }
+  ],
+  "grid_hz": 30,
+  "groups": 5,
+  "selector": "same page, nonoverlap, unequal normalized text, duration ratio <=1.5; maximize cardinality then minimize sum absolute log duration ratios then lexicographic IDs. Independent nearest-duration donor per side, same page, disjoint from both members, lowest ID to break ties. No replacement after pose admission.",
+  "source_sha256": "a3479c14ececf52458929a0d79860e0d30056b79751076d35dc6a35b108ddc1d",
+  "time_origin_s": 105,
+  "units": 29,
+  "units_sha256": "11bdb30bc3dbc2fe36f9ee3e0d26dfdc6fd0062dd5a040b0c8e05f0c66c61328"
+}

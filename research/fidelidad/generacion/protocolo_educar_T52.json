@@ -1,0 +1,12 @@
+{
+  "obra":"¿Qué vas a llevar?, recurso 155191 de Educ.ar; video sha256 a3479c14ececf52458929a0d79860e0d30056b79751076d35dc6a35b108ddc1d",
+  "objetivo":"Evaluar generación española libre a partir de geometría en una obra ajena a los modelos T52. Una grabación de una persona, en desarrollo. Identidad de señante respecto del entrenamiento desconocida.",
+  "modelos":["511204_ce_raw principal fijo","511203_ce_raw comparador fijo"],
+  "entrada":"Real MediaPipe Holistic. Usar todas las unidades congeladas a partir de PDF/voz y aparición de página dentro de [105,310) sin consultar puntuaciones de la traducción. Tiempos de referencia asistidos. No filtrar por calidad de manos; publicarla. Tomar 48 muestras espaciadas del intervalo [inicio, fin), 104 puntos ya normalizados por hombros. Si no hay ningún fotograma, contar abstención. Si no hay ningún punto observado no nulo, guardar el resultado histórico bruto y medir la abstención experimental por separado. El modelo nunca ve los textos antes de emitir.",
+  "inferencia":"Dos T52 congelados, greedy hasta EOS o 123 piezas sin datos externos. No seleccionar modelos, ejemplos o controles por resultados.",
+  "controles":["original","static","shuffle","reverse","zero","blank","wrong_source"],
+  "donante":"Siguiente unidad no solapada en orden temporal cíclico de la misma obra; guardar máscara y reloj de la unidad receptora y sustituir geometría. Sin donante contar faltante. Comparar el original y cada control sobre el mismo denominador.",
+  "metricas":"WER/CER, BLEU corpus 13a, chrF++ (SacreBLEU 2.5.1), exactas, cobertura, abstenciones, precisión condicional, longitud, tiempo p50/p95. BERTScore si hay pesos oficiales, biblioteca compatible y cómputo, usando configuración T102. Un único referente español débil por unidad y límites derivados del español.",
+  "hechos":"Aplicar Cribado de cifras y negación de protocolo_T52.json. Documentar recuperación de hechos cotejando actor, acción, objeto y sus calificadores contra las unidades predefinidas por anotación previa al score. Reportar cobertura de adjudicación separada, denominadores y errores de omisión/alucinación. Un marcador lexical por sí solo no demuestra un hecho.",
+  "decision":"No promoción. Interpretable como ensayo de generación aislando la geometría bajo límites externos. Una sola obra no permite inferir generalización, segmentación ni latencia de cámara."
+}

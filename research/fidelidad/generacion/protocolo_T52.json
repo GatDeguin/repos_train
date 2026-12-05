@@ -1,0 +1,17 @@
+{
+  "estatus": "diagnostico secundario, fijado localmente antes de la nueva inferencia",
+  "modelos": ["511203_ce_raw","511204_ce_raw"],
+  "principal": "511204_ce_raw, el comparador congelado de menor WER historica. No se elige por esta evaluacion.",
+  "catalogo": "Solo anotaciones de TRAIN oficial; nunca se puntua DEV ni TEST.",
+  "bancos": {
+    "repeticion_T83": "41 de 352 clips T73D en dos grabaciones ajenas a FIT+CAL del T52. Coinciden en su totalidad con las 41 muestras historicas T83.",
+    "intervalos_FIT_separados": "72 de 352 clips T73D de 15 grabaciones vistas en el FIT/CAL de T52; IDs distintos y sin solapamiento temporal con ningun intervalo FIT/CAL de esos 2 conjuntos del T52. Usados en T73D. No son nuevos ejemplos ciegos ni nuevos signantes."
+  },
+  "entrada": "Pose H543 original verificada por SHA256. 104 puntos seleccionados; 48 pasos, 873 rasgos. Modelo temporal+GRU. Greedy max. 123 tokens; ambos modelos fijos sin puerta de abstencion.",
+  "controles": ["original","static","shuffle","reverse","zero","blank","wrong_source"],
+  "wrong_source": "Reemplazar solo geometria conservando mascara y reloj del original. Donante de la misma grabacion con intervalo disjunto segun orden ciclico estable por SHA256 de ID entre clips T73D del mismo banco y, si falta, los otros clips de T73D. Si no existe, reportar faltante sin duplicar.",
+  "parejas": "Contraste secundario descriptivo sobre ambos subconjuntos. Por grabacion, pares disjuntos, duracion max/min <=1.25 y distintas cantidades observables o presencia de negacion. Ordenar por menor razon de duracion y huella determinista del par. Elegir sin reutilizar clips ni tiempo dentro del banco de pares. Tras generacion libre medir si cada texto generado prefiere su referencia autentica frente a la rival usando similitud de edicion de palabras 1 - distancia / longitud maxima. Empate falla. No pasar las alternativas al modelo.",
+  "medidas": "WER y CER micro con NFC minusculas y espacios normalizados conservando puntuacion. BLEU corpus 13a, chrF++ (6 caracteres,2 palabras,beta2) si implementacion contrastada. Comparar 511204 frente a static, blank, zero, wrong_source y 511203 en los mismos clips. Contar emisiones, EOS, exactas, precision condicional, tiempos y recursos. BERTScore solo si modelo y runtime locales disponibles.",
+  "hechos": "Cribado de superficie. Numeros: cifras y equivalencias cardinales de cero y dos a noventa y nueve (excluir un/una/uno; no descomponer centenas/millares escritos en castellano). Comparar multiconjuntos exactos, valores omitidos o agregados y sus denominadores. Negacion: presencia de no, nunca, jamas, tampoco, ni, sin, nada, nadie, ningun/ninguno y sus flexiones; omision y adicion. Sin adjudicacion de alcance, referente, unidades o equivalencia semantica de la LSA. No promover por ninguno de estos valores.",
+  "decision": "Un resultado igual o peor que controles o una perdida numerica/polaridad reduce la utilidad de estos decodificadores. Esos resultados no se usaran para afinarlos ni abrir pruebas reservadas."
+}

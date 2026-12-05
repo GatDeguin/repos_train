@@ -1,0 +1,20 @@
+{
+  "metadata_only": true,
+  "official_train": 6747,
+  "selection_sha256": "fd33aafe260331681900949607cf13729a11576d2c595a8239ad980f3dfd6b7f",
+  "pairs": {
+    "all_recordings/no_presence": {
+      "pairs": 1,
+      "identical_target_even_with_superset": 0,
+      "clips": 2,
+      "recordings": 2
+    },
+    "both_recordings_outside_T116_fit/no_presence": {
+      "pairs": 1,
+      "identical_target_even_with_superset": 0,
+      "clips": 2,
+      "recordings": 2
+    }
+  },
+  "meaning": "Two original catalog Spanish references with identical normalized context except one numeral or insertion/removal of no. Linguistic truth of corresponding signs unverified; zero entries omitted, category can be empty. Multiplicities are pairs, not independent observations."
+}

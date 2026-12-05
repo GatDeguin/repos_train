@@ -1,0 +1,341 @@
+{
+  "book_publisher": "https://www.unicef.org/lac/crianza/seguridad-proteccion/cuentos-que-cuidan",
+  "factual_inventory_prior_to_model_output": {
+    "cardinals_gt_one": {
+      "p20-u05": "2; hamburguesas",
+      "p24-u04": "20; metros recorridos"
+    },
+    "negative_surface": {
+      "p18-u03": "negación categórica, enfermedad",
+      "p18-u05": "interrogativa negativa, casco disponible",
+      "p24-u02": "predicción negativa, distancia alcanzable por el interlocutor"
+    }
+  },
+  "periods_are": "Intervals derived from Spanish speech aligned against print; sign-to-Spanish timing has no independent adjudication.",
+  "private_manifest_sha256": "11bdb30bc3dbc2fe36f9ee3e0d26dfdc6fd0062dd5a040b0c8e05f0c66c61328",
+  "reference_normalization": "NFD, lowercase, strip combining marks, match [a-z0-9]+ and join with a single space.",
+  "time_unit": "seconds since start of original 1920x1080 30fps container",
+  "units": [
+    {
+      "end": 115.39,
+      "group": "p14",
+      "id": "p14-u01",
+      "matched_audio": 4,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "9a31655b9e7fd736450f158039e6266d1517e6e190bfbeeb83c3556a58aea7ec",
+      "reference_utf8_sha256": "9553ef165d978343de4087a2734cba1e64dd1481a623367cf4fb1a61f7766c91",
+      "start": 111.38,
+      "words": 5
+    },
+    {
+      "end": 117.76,
+      "group": "p14",
+      "id": "p14-u02",
+      "matched_audio": 3,
+      "matched_ocr": 4,
+      "normalized_reference_sha256": "8fa5a4cd6c019c3043a4d393344f831fc693434b70e60529182d9f1f357fe135",
+      "reference_utf8_sha256": "595382c79ec97ebb0f110da000b30c0aa2a52e8aff1b0c734b38ecc568f76c21",
+      "start": 116.0,
+      "words": 4
+    },
+    {
+      "end": 124.57,
+      "group": "p14",
+      "id": "p14-u03",
+      "matched_audio": 12,
+      "matched_ocr": 12,
+      "normalized_reference_sha256": "87842ce0ee2eb1b939046396e8f93a4bed3f46197dd6a90fef77756d8d4745f5",
+      "reference_utf8_sha256": "0ee6a0d0cbeaa66c0aee9a4cbdb8e99d6fae396e7e1ab71ab9f7f4d8e3d83190",
+      "start": 118.7,
+      "words": 12
+    },
+    {
+      "end": 130.27,
+      "group": "p14",
+      "id": "p14-u04",
+      "matched_audio": 5,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "2e7dc2c36883997cc31425d29fdd065e8dc538f4cd757ae6717defcc0b39bf6b",
+      "reference_utf8_sha256": "356b26a6a64d981c9e0e8a2e6a1081c185df34266d6b5bf03dc6bb09e3819c0c",
+      "start": 127.1,
+      "words": 5
+    },
+    {
+      "end": 146.26,
+      "group": "p16",
+      "id": "p16-u02",
+      "matched_audio": 4,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "be765acde5dd53382b3d43d481a0686792b6be30b81a8a4d42d6677d00a1aa3a",
+      "reference_utf8_sha256": "a7a64d241f8936f55053a2715a670db6e730ae9963dd760a36f2b8763e2309bc",
+      "start": 143.42,
+      "words": 5
+    },
+    {
+      "end": 153.61,
+      "group": "p16",
+      "id": "p16-u03",
+      "matched_audio": 12,
+      "matched_ocr": 12,
+      "normalized_reference_sha256": "7f253f0ee7d219a1d7c19454ce9c4c2f874b93188495f86101387596868b3766",
+      "reference_utf8_sha256": "393f9084fac107e178dce44a441930c97f0cf56903a2f69871d6c542f9ececa6",
+      "start": 146.72,
+      "words": 12
+    },
+    {
+      "end": 159.97,
+      "group": "p16",
+      "id": "p16-u04",
+      "matched_audio": 8,
+      "matched_ocr": 8,
+      "normalized_reference_sha256": "64c51ac684a9a3be174e87e20d6e1e1e0fc06a9c2d58feb4f614b77971f02803",
+      "reference_utf8_sha256": "63006f2e0d7ac77bfece815e329d5ce625cedc8b116f5bd76bdd71eb3c23ac7e",
+      "start": 155.96,
+      "words": 8
+    },
+    {
+      "end": 174.04,
+      "group": "p18",
+      "id": "p18-u01",
+      "matched_audio": 5,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "9a31655b9e7fd736450f158039e6266d1517e6e190bfbeeb83c3556a58aea7ec",
+      "reference_utf8_sha256": "9553ef165d978343de4087a2734cba1e64dd1481a623367cf4fb1a61f7766c91",
+      "start": 171.44,
+      "words": 5
+    },
+    {
+      "end": 177.22,
+      "group": "p18",
+      "id": "p18-u02",
+      "matched_audio": 4,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "fd754f7dfa9b058af3e1df5d232b5706e1fd164b80201a139a165ed134d2bcbf",
+      "reference_utf8_sha256": "074541e8e20c1581f86686f90851fb809dcbed459723e5c09ffd1c36d1f4b384",
+      "start": 174.98,
+      "words": 5
+    },
+    {
+      "end": 187.57,
+      "group": "p18",
+      "id": "p18-u03",
+      "matched_audio": 24,
+      "matched_ocr": 24,
+      "normalized_reference_sha256": "33dcef4a9f8faa6e506476796b3b0a45c736e52ffc305c6ac999cdb973d553a5",
+      "reference_utf8_sha256": "6b9eb14629733a26ac4ab868885d5d873ed90e1f6dd7766c96f54a5b31768983",
+      "start": 177.62,
+      "words": 24
+    },
+    {
+      "end": 192.49,
+      "group": "p18",
+      "id": "p18-u04",
+      "matched_audio": 4,
+      "matched_ocr": 4,
+      "normalized_reference_sha256": "8d0c2501c2830369b1a520f23d398d88c3221585b91a880b2878a70c87d558b0",
+      "reference_utf8_sha256": "805b2a906724a461ad6117fd47f38ca2f7b6907b388ad11c6fd853531ba07b29",
+      "start": 190.67,
+      "words": 4
+    },
+    {
+      "end": 196.54,
+      "group": "p18",
+      "id": "p18-u05",
+      "matched_audio": 5,
+      "matched_ocr": 7,
+      "normalized_reference_sha256": "eefad33eb5490ca21887e7255db3a5e2d29b0bc8159201e964382f19183fd6f4",
+      "reference_utf8_sha256": "4e0dfd303bb2e524dba0b372efc873d97e9c74128d7dd5fb4d288ff71c7a996c",
+      "start": 194.09,
+      "words": 7
+    },
+    {
+      "end": 204.67,
+      "group": "p20",
+      "id": "p20-u01",
+      "matched_audio": 4,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "9a31655b9e7fd736450f158039e6266d1517e6e190bfbeeb83c3556a58aea7ec",
+      "reference_utf8_sha256": "9553ef165d978343de4087a2734cba1e64dd1481a623367cf4fb1a61f7766c91",
+      "start": 201.23,
+      "words": 5
+    },
+    {
+      "end": 208.15,
+      "group": "p20",
+      "id": "p20-u02",
+      "matched_audio": 4,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "02902d791a561609543539e5f17ba99dd97f6320534876347593af12c66d04c1",
+      "reference_utf8_sha256": "514b58ad0d9d561e14c7c22bf170e0a9eba79d264ed4d317b56023ff31fb1a8e",
+      "start": 205.7,
+      "words": 5
+    },
+    {
+      "end": 212.14,
+      "group": "p20",
+      "id": "p20-u03",
+      "matched_audio": 4,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "795d87b41c40c3386ae0c708176616a71fae1a9724a95bf6bab9f4b0f945cb6f",
+      "reference_utf8_sha256": "70abd2d1f6103a68b7d31063461d1d451efe8a67ef416a4072bff57b0bb4d5f1",
+      "start": 209.99,
+      "words": 5
+    },
+    {
+      "end": 214.9,
+      "group": "p20",
+      "id": "p20-u04",
+      "matched_audio": 3,
+      "matched_ocr": 4,
+      "normalized_reference_sha256": "1c2553ab9dd916480471eda2dc4488a32a973fb827cc7076700176870a1915e7",
+      "reference_utf8_sha256": "13d5a12f854757fcbf0c2e9cb540484208c1e72af510f2bdb6049c77a6fc8c93",
+      "start": 213.02,
+      "words": 4
+    },
+    {
+      "end": 219.7,
+      "group": "p20",
+      "id": "p20-u05",
+      "matched_audio": 6,
+      "matched_ocr": 7,
+      "normalized_reference_sha256": "2dc9f369b5f2b4d3daa5060a00f0387164fd1cc1c24288fbdcc13d36513a0bc1",
+      "reference_utf8_sha256": "539f42a78a296462a695aea05e9fe317851546d326422c296f9e1abaf0a2d75e",
+      "start": 216.41,
+      "words": 7
+    },
+    {
+      "end": 224.86,
+      "group": "p20",
+      "id": "p20-u06",
+      "matched_audio": 3,
+      "matched_ocr": 4,
+      "normalized_reference_sha256": "96de6157150f365d135afbf9d5343f25e202aceec4aa7a9912f7edeac0ca1385",
+      "reference_utf8_sha256": "a92917e9fdfbd087bc02a974c1cec8f9541311d1c9d17849a6db76af2cda1786",
+      "start": 222.98,
+      "words": 4
+    },
+    {
+      "end": 227.47,
+      "group": "p20",
+      "id": "p20-u07",
+      "matched_audio": 5,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "0a95fa114a34945b1146a1832ed3ed554cff5eae8fac9365250d0d0ee5cab594",
+      "reference_utf8_sha256": "3955729771a9381a72fe74fac2fa88e1b0bce2814afe7fd9382e966f779a1819",
+      "start": 225.62,
+      "words": 5
+    },
+    {
+      "end": 230.47,
+      "group": "p20",
+      "id": "p20-u08",
+      "matched_audio": 5,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "44d65bb20d601ca95a6116770a87d8012c63d89f3387c39a554c3fb9a57e9a76",
+      "reference_utf8_sha256": "700cf0260a0023ef14f881cfd6a085a79cd3c746b0462527809760c5d21f199f",
+      "start": 228.32,
+      "words": 5
+    },
+    {
+      "end": 234.31,
+      "group": "p20",
+      "id": "p20-u09",
+      "matched_audio": 6,
+      "matched_ocr": 6,
+      "normalized_reference_sha256": "8402d2c2d6152e1ae8c83157e3b0f7c2b7bc63a951a4e9ada0dcab1c8fab7a49",
+      "reference_utf8_sha256": "02b91e57ecf5ce143ce9d08a43febba0d984b2fc1817048c5e620f559f000678",
+      "start": 231.98,
+      "words": 6
+    },
+    {
+      "end": 238.75,
+      "group": "p20",
+      "id": "p20-u10",
+      "matched_audio": 5,
+      "matched_ocr": 6,
+      "normalized_reference_sha256": "9a077e6e7639f5d14e3547d2ceb18741852c59b08cd9cbaa694eaa6b251c29f6",
+      "reference_utf8_sha256": "2a8bf35f71fac7de1a8654e3887d5f627c43eb33910fbbcab1baa4aa5a8a886e",
+      "start": 236.39,
+      "words": 6
+    },
+    {
+      "end": 244.51,
+      "group": "p20",
+      "id": "p20-u11",
+      "matched_audio": 5,
+      "matched_ocr": 5,
+      "normalized_reference_sha256": "120b73bcd0b7c0c1ccf8b00d6529c2adce309f2f4e0eb36a3a7bf4470970bd30",
+      "reference_utf8_sha256": "bebc4f5ddf12af7f1d0ae8e4d35acf9b44004d2f0749872a33badc54e379857b",
+      "start": 241.76,
+      "words": 5
+    },
+    {
+      "end": 270.85,
+      "group": "p24",
+      "id": "p24-u01",
+      "matched_audio": 3,
+      "matched_ocr": 4,
+      "normalized_reference_sha256": "d70f859861afda7b1e19546791285ad391163aa75dda0e32bea15c1782f0d3d4",
+      "reference_utf8_sha256": "7d5c72964817b755f56209ac68b9921733af941a70ca7ac352b28ca93f109959",
+      "start": 268.19,
+      "words": 4
+    },
+    {
+      "end": 277.09,
+      "group": "p24",
+      "id": "p24-u02",
+      "matched_audio": 9,
+      "matched_ocr": 9,
+      "normalized_reference_sha256": "2175a629dbf1d46c0f3be6e91e036b9ec0d9affd9beae4aa53762a0c557858f9",
+      "reference_utf8_sha256": "6d2616027d2efaba7b460c1c2d058fbb532ff602235fb3e6ca3ef5c29a18dee1",
+      "start": 274.34,
+      "words": 9
+    },
+    {
+      "end": 287.59,
+      "group": "p24",
+      "id": "p24-u04",
+      "matched_audio": 10,
+      "matched_ocr": 10,
+      "normalized_reference_sha256": "93c2f0b6c7831fd884a82a2a377a90ea86b1b948bc4b50bf1822cea73222773c",
+      "reference_utf8_sha256": "5e55cf6df68b414a19d29d68d0efc320fe371c182347a0af340704050a423f7c",
+      "start": 283.04,
+      "words": 10
+    },
+    {
+      "end": 294.7,
+      "group": "p24",
+      "id": "p24-u05",
+      "matched_audio": 9,
+      "matched_ocr": 13,
+      "normalized_reference_sha256": "91d7994948952bb7bcb8e0aca408d18eb40c6f9230b44ecce6947d9623575350",
+      "reference_utf8_sha256": "0d5c6d8e066adfb1db9ae247fa48475764825686ad1468736b48212d5e59a972",
+      "start": 289.19,
+      "words": 13
+    },
+    {
+      "end": 300.01,
+      "group": "p24",
+      "id": "p24-u06",
+      "matched_audio": 6,
+      "matched_ocr": 6,
+      "normalized_reference_sha256": "2ea1bff363b6a816a9ae8d763ae31f78ddc0bd2a593eacbbf3dc88364e4a6e12",
+      "reference_utf8_sha256": "9de1fd72cae1fb0c938471dcc4206a44b8c062f05c0c237631c65411a78094aa",
+      "start": 297.62,
+      "words": 6
+    },
+    {
+      "end": 306.46,
+      "group": "p24",
+      "id": "p24-u07",
+      "matched_audio": 7,
+      "matched_ocr": 8,
+      "normalized_reference_sha256": "41e3ce123620ff4720ff52e0fe557e581cd1391e05b2ebdb15be67ff675c9385",
+      "reference_utf8_sha256": "56ed13302c985932ac221b68e71bfb8b8ed2ed66b136348be1111f4f0c5879b8",
+      "start": 303.83,
+      "words": 8
+    }
+  ],
+  "video_publisher": "https://www.educ.ar/recursos/155191/bernasconi-videolibro-lsa",
+  "video_sha256": "a3479c14ececf52458929a0d79860e0d30056b79751076d35dc6a35b108ddc1d"
+}

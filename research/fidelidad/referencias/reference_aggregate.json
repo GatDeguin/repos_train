@@ -1,0 +1,63 @@
+{
+  "audio_model": {
+    "asr_all_words": 305,
+    "name": "vosk-model-small-es-0.42",
+    "release_zip_sha256": "09b239888f633ef2f0b4e09736e3d9936acfd810bc65d53fad45261762c6511f"
+  },
+  "by_group": {
+    "p14": 4,
+    "p16": 3,
+    "p18": 5,
+    "p20": 11,
+    "p24": 6
+  },
+  "groups": 5,
+  "manifest_sha256": "11bdb30bc3dbc2fe36f9ee3e0d26dfdc6fd0062dd5a040b0c8e05f0c66c61328",
+  "matched_audio": 184,
+  "matched_page_ocr": 203,
+  "omitted_reasons_nonexclusive": {
+    "audio_support": 2,
+    "duration": 1,
+    "unanchored_endpoint": 1
+  },
+  "private_input_sha256": {
+    "page_14_ocr_private.txt": "6d98cb18f87b648784dd555e9676c6e9b867725f997b2578c619bfcabafdd04c",
+    "page_16_ocr_private.txt": "29a625c33d923fd79137a2d95c32f7cb024e603358c8a74ee5dbeb1dbee29acb",
+    "page_18_ocr_private.txt": "85a90589b4cc41c8e22d6b821f88cca1ea73520fe7c2be1a7685cc0f55586a9c",
+    "page_20_ocr_private.txt": "285d103d82fb42c6494f9c8391cc090be22f3953929f532d258ae1be82845765",
+    "page_24_ocr_private.txt": "70e85b340459c6c28674d1dda3d8dfa7c937754fe601aec4b80ad3f60a35b1b8",
+    "publisher_pdf_lines_private.json": "55e4173bae2261dee9b1303d0225beea283b5f52066f169ed87c95ba8377f00b",
+    "spanish.traineddata": "6f2e04d02774a18f01bed44b1111f2cd7f3ba7ac9dc4373cd3f898a40ea6b464",
+    "words_private.json": "79eaa2c2ba858144b8401fed727c5758d53c359a94b5ed47f9d90dad670cf386"
+  },
+  "readout": "5 displayed story spreads. Turns derived from dialogue punctuation or individual listed food items on p20; greetings without ≥3 exact matches excluded. Fourier/audio features never provided to visual models.",
+  "reference_sha256_semantics": "Each full private reference encoded as stored in UTF8. No text, images, media or voices in public receipt.",
+  "scope": "Spanish reference alignment for external development; 1 work, 1 credited LSA reader; no independent LSA-to-text timing or factual adjudication; no model scores used",
+  "source_sha256": "a3479c14ececf52458929a0d79860e0d30056b79751076d35dc6a35b108ddc1d",
+  "units_admitted": 29,
+  "units_considered": 31,
+  "visual_segmentation": {
+    "14": [
+      109,
+      134
+    ],
+    "16": [
+      135,
+      163
+    ],
+    "18": [
+      168,
+      199
+    ],
+    "20": [
+      201,
+      248
+    ],
+    "24": [
+      265,
+      309
+    ]
+  },
+  "window_s": 94.63000000000001,
+  "word_tokens": 203
+}

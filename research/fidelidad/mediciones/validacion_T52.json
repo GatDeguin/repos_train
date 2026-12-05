@@ -1,0 +1,34 @@
+{
+  "T83_511203_six_matching_modes": {
+    "original": {
+      "edits_denominators_bleu_chrfpp_match": true,
+      "bertscore_abs_error": 4.361315419920686e-09
+    },
+    "static": {
+      "edits_denominators_bleu_chrfpp_match": true,
+      "bertscore_abs_error": 1.4537717696327945e-09
+    },
+    "shuffle": {
+      "edits_denominators_bleu_chrfpp_match": true,
+      "bertscore_abs_error": 5.815087300575783e-09
+    },
+    "reverse": {
+      "edits_denominators_bleu_chrfpp_match": true,
+      "bertscore_abs_error": 0.0
+    },
+    "zero": {
+      "edits_denominators_bleu_chrfpp_match": true,
+      "bertscore_abs_error": 3.634429557308749e-08
+    },
+    "blank": {
+      "edits_denominators_bleu_chrfpp_match": true,
+      "bertscore_abs_error": 4.361315419920686e-09
+    }
+  },
+  "T83_original_checkpoint_parity_by_model": {
+    "511203_ce_raw": 41,
+    "511204_ce_raw": 41
+  },
+  "synthetic_marker_unit_tests": 7,
+  "reference_source": "T102/desarrollo/t102/metricas_texto.json; legacy wrong_source donor mapping differs from current diagnostic"
+}

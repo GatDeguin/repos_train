@@ -1,0 +1,62 @@
+{
+  "source": "Independent Spanish editorial reference and frozen eight-fact review. No verification by an LSA signer.",
+  "rubric_commit": "22cb8568c6e80014c39ef424faeadf0be554e29a",
+  "one_work": 1,
+  "distinct_case_hypotheses": 31,
+  "assessor": "One assistant, mode and checkpoint masked until adjudication; no inter-rater reliability.",
+  "extra_assertion_rule": "High specificity; questions and uninterpretable/elliptical fragments excluded.",
+  "metrics": {
+    "511203_ce_raw": {
+      "original": {
+        "cases": 8,
+        "omitted": 8,
+        "complete": 0,
+        "partial": 0,
+        "contradicted": 0,
+        "unsupported_assertion": 3
+      },
+      "static": {
+        "cases": 8,
+        "omitted": 8,
+        "complete": 0,
+        "partial": 0,
+        "contradicted": 0,
+        "unsupported_assertion": 2
+      },
+      "wrong_source": {
+        "cases": 8,
+        "omitted": 8,
+        "complete": 0,
+        "partial": 0,
+        "contradicted": 0,
+        "unsupported_assertion": 1
+      }
+    },
+    "511204_ce_raw": {
+      "original": {
+        "cases": 8,
+        "omitted": 8,
+        "complete": 0,
+        "partial": 0,
+        "contradicted": 0,
+        "unsupported_assertion": 0
+      },
+      "static": {
+        "cases": 8,
+        "omitted": 8,
+        "complete": 0,
+        "partial": 0,
+        "contradicted": 0,
+        "unsupported_assertion": 0
+      },
+      "wrong_source": {
+        "cases": 8,
+        "omitted": 8,
+        "complete": 0,
+        "partial": 0,
+        "contradicted": 0,
+        "unsupported_assertion": 0
+      }
+    }
+  }
+}
