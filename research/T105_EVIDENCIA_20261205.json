@@ -1,0 +1,81 @@
+{
+  "iteration": "T105",
+  "date": "2026-12-05",
+  "parent": "T104",
+  "production_main": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+  "t104": {
+    "run": 47470880340,
+    "job": 145518866024,
+    "conclusion": "success",
+    "scientific_status": "both sources failed acquisition URLError",
+    "failed_ids": [
+      154746,
+      154747
+    ],
+    "semantic_samples_admitted": 0,
+    "quarantined_media_opened": 0,
+    "artifacts": 0
+  },
+  "catalog": {
+    "blob_sha": "1c7217a58ac67d1c3a58f120d5be73e08ed21ecd",
+    "revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+    "train": {
+      "n": 6747,
+      "recordings": 51,
+      "signer_labels": 0,
+      "missing_signer": 6747,
+      "eligible_duration": 5559,
+      "groups_ge8_eligible": 50,
+      "greedy_nonoverlap_duration_pairs": 2758,
+      "groups_ge6_pairs": 49,
+      "minimum_pairs": 0,
+      "maximum_pairs": 120,
+      "overlapping_intervals": 13
+    },
+    "dev": {
+      "n": 898,
+      "recordings": 8,
+      "signer_labels": 0,
+      "missing_signer": 898,
+      "eligible_duration": 731,
+      "groups_ge8_eligible": 7,
+      "greedy_nonoverlap_duration_pairs": 361,
+      "groups_ge6_pairs": 7,
+      "minimum_pairs": 0,
+      "maximum_pairs": 133,
+      "overlapping_intervals": 0
+    },
+    "shared_video_refs": 0,
+    "method": "Greedy pairing within recording, duration 1.5–15s and ratio <=1.22, intervals separated >=1s. Metadata only, before text difference and geometry filters; not a maximum matching or a semantic claim."
+  },
+  "experiment": {
+    "script_commit": "1039434db9609eaf9f38296c54effba769f54804",
+    "workflow_commit": "2faef46ec17a8d8ba2c2768c7fe19ecb0480c87e",
+    "run": 47476331668,
+    "job": 145536549723,
+    "last_observed_status": "in_progress",
+    "model": "pair differences ridge, bag vs 4-bin position/delta vs duration-only",
+    "train_group_cap": 20,
+    "dev_group_cap": 8,
+    "pairs_per_group": 6,
+    "seed": 105,
+    "selection": "fixed metadata/text filter, train and dev recording-disjoint; no test acquisition",
+    "limitations": [
+      "signer IDs absent; dev historical exposure not excluded",
+      "text character ngrams are a proxy, not factual semantic labels",
+      "shared observation mask but pointwise permutation can break interjoint coherence; reverse not exact whole-frame reversal under missingness",
+      "32 phase-normalized frames, clip boundaries supplied, no causal streaming",
+      "no model output or metric yet; no comparison with stable isolated recognizer because task differs"
+    ]
+  },
+  "prior": {
+    "T102_commit": "ca71366c8bce4d9fd5511255d7df911252e82336",
+    "stable_archive_sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "rgb_archive_sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+    "binary_recovered_this_run": false,
+    "extraction_verified_in_T102": 3200
+  },
+  "promotion": false,
+  "robust_semantic_improvement": false,
+  "privacy": "aggregate logs only, no pose or text output, public standard runner, no main changes"
+}
