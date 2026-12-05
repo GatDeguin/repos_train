@@ -1,0 +1,31 @@
+name: T104 multiwork causal ROI probe
+on:
+  push:
+    branches: [t104-educar-multiwork-probe]
+    paths:
+      - .github/workflows/t104-probe.yml
+      - research/t104_probe.py
+permissions:
+  contents: read
+concurrency:
+  group: t104-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Prepare temporary environment
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y ffmpeg python3-venv
+          python3 -m venv "$RUNNER_TEMP/t104"
+          "$RUNNER_TEMP/t104/bin/pip" -q install numpy==1.26.4 mediapipe==0.10.21 opencv-contrib-python==4.11.0.86
+      - name: Probe only predeclared development works
+        env:
+          OMP_NUM_THREADS: "2"
+          OPENBLAS_NUM_THREADS: "2"
+        run: '"$RUNNER_TEMP/t104/bin/python" research/t104_probe.py'
