@@ -1,0 +1,127 @@
+{
+  "previous_run": 47569009756,
+  "job": 145827268921,
+  "source_commit": "b925fc2a8cea4a2561bd27e20351e33645923031",
+  "records": [
+    {
+      "tag": "122",
+      "edges": 6,
+      "input_order_invariant": true,
+      "pairs": 2,
+      "stage": "selftest",
+      "synthetic": true
+    },
+    {
+      "tag": "120",
+      "blank_zero": true,
+      "hidden_invariance": true,
+      "occlusion_subset": true,
+      "stage": "selftest",
+      "synthetic": true,
+      "template_zero": true
+    },
+    {
+      "tag": "122",
+      "groups": [
+        {
+          "edges": 1,
+          "eligible": 2,
+          "group": "03e70fe15b0558e5",
+          "pairs": 1
+        },
+        {
+          "edges": 0,
+          "eligible": 2,
+          "group": "47d5445758493b4e",
+          "pairs": 0
+        },
+        {
+          "edges": 29,
+          "eligible": 11,
+          "group": "da2670c7db711fde",
+          "pairs": 5
+        },
+        {
+          "edges": 0,
+          "eligible": 1,
+          "group": "a92c63f992c8f522",
+          "pairs": 0
+        },
+        {
+          "edges": 0,
+          "eligible": 2,
+          "group": "06ec9ec9f51b106f",
+          "pairs": 0
+        },
+        {
+          "edges": 661,
+          "eligible": 72,
+          "group": "8028db55e2e4f327",
+          "pairs": 12
+        },
+        {
+          "edges": 4380,
+          "eligible": 195,
+          "group": "ea788b5357786588",
+          "pairs": 12
+        },
+        {
+          "edges": 0,
+          "eligible": 2,
+          "group": "704b0f756618917e",
+          "pairs": 0
+        }
+      ],
+      "old_selected": 100,
+      "pair_groups": 3,
+      "pair_hash": "9e3d333b83353672f062cffd957752b1817f847235c327e82f07bb6deca11771",
+      "pairs": 29,
+      "selected": 58,
+      "stage": "metadata_reservation",
+      "test_used": false,
+      "train_hash": "3c9029b90bb7e0a77982cdae421e8f7a4534e71b8ed98b8d5f6c33578e13aac8"
+    },
+    {
+      "tag": "122",
+      "reason": "not enough metadata-compatible pairs",
+      "stage": "blocked_before_pose_download"
+    },
+    {
+      "tag": "121",
+      "dev_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "official_test": 0,
+      "prior_dev_exposure_not_fully_certified": true,
+      "signer_certified_target": false,
+      "source_hash": "bec86acfbabe71f385c2fa7c0590415a1b95ddbdb74b1cea93513be49d281313",
+      "source_n": 1280,
+      "stage": "selection",
+      "target_dev": 0,
+      "target_dev_groups": 0,
+      "target_train": 271,
+      "target_train_groups": 3,
+      "train_hash": "3c9029b90bb7e0a77982cdae421e8f7a4534e71b8ed98b8d5f6c33578e13aac8"
+    },
+    {
+      "tag": "121",
+      "reason": "insufficient selected target data",
+      "stage": "blocked"
+    }
+  ],
+  "decision": "No training occurred in T122. Preserve pair gate for confirmation; decouple exploratory independent clip objective and ranking from pair feasibility. No promotion.",
+  "protocol": {
+    "train_hash": "3c9029b90bb7e0a77982cdae421e8f7a4534e71b8ed98b8d5f6c33578e13aac8",
+    "pair_hash": "9e3d333b83353672f062cffd957752b1817f847235c327e82f07bb6deca11771",
+    "validation": "Unscored remaining DEV intervals after reconstructed historical exclusions; frozen T122 pairs plus non-overlapping clips, max 40 per recording",
+    "primary": "macro recording average precision on covered reference factors; report target coverage",
+    "secondary": "frozen pairs, per-group and controls; four-group gate unchanged for confirmation",
+    "exploratory_minimum": {
+      "train": 200,
+      "dev": 32,
+      "dev_groups": 3,
+      "source": 900
+    },
+    "no_test": true,
+    "signer_identity_certified": false,
+    "no_promotion": true
+  }
+}
