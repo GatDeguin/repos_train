@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-05",
+  "source_result_commit": "e88c9369fd0f69c7982151be280c2a94c40f5395",
+  "source_blob": "625c01dd295ddd20562c9e50826db6ecb5dd3d21",
+  "original": 26,
+  "n": 42,
+  "strict": 6,
+  "groups": [
+    "03e70fe15b0558e5",
+    "06ec9ec9f51b106f",
+    "47d5445758493b4e",
+    "8028db55e2e4f327",
+    "a92c63f992c8f522",
+    "da2670c7db711fde",
+    "ea788b5357786588"
+  ],
+  "vs_own_controls": {
+    "reverse": {
+      "delta": 3,
+      "group_deltas": [
+        0,
+        1,
+        0,
+        1,
+        -1,
+        -1,
+        3
+      ],
+      "positive_groups": 3,
+      "negative_groups": 2,
+      "tied_groups": 2,
+      "signflip_one_sided": 0.34375
+    },
+    "shuffle": {
+      "delta": 6,
+      "group_deltas": [
+        0,
+        -1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "positive_groups": 5,
+      "negative_groups": 1,
+      "tied_groups": 1,
+      "signflip_one_sided": 0.078125
+    },
+    "static": {
+      "delta": 7,
+      "group_deltas": [
+        3,
+        2,
+        0,
+        -2,
+        3,
+        -2,
+        3
+      ],
+      "positive_groups": 4,
+      "negative_groups": 2,
+      "tied_groups": 1,
+      "signflip_one_sided": 0.15625
+    },
+    "wrong_video": {
+      "delta": 3,
+      "group_deltas": [
+        2,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        2
+      ],
+      "positive_groups": 4,
+      "negative_groups": 3,
+      "tied_groups": 0,
+      "signflip_one_sided": 0.296875
+    }
+  },
+  "vs_trained_nuisance_original": {
+    "delta": 5,
+    "group_deltas": [
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      0,
+      4
+    ],
+    "positive_groups": 4,
+    "negative_groups": 2,
+    "tied_groups": 1,
+    "signflip_one_sided": 0.25
+  },
+  "vs_trained_nuisance_blank": {
+    "delta": -2,
+    "group_deltas": [
+      0,
+      -1,
+      -2,
+      2,
+      0,
+      -3,
+      2
+    ],
+    "positive_groups": 2,
+    "negative_groups": 3,
+    "tied_groups": 2,
+    "signflip_one_sided": 0.71875
+  },
+  "notes": [
+    "Group sign flips descriptive; not independent signer generalization, no multiple-testing correction.",
+    "Geometry-only zero control gives all ties by construction; separately trained nuisance includes duration and position even when mask is blank.",
+    "T109 fixes source selection to train signers 1–6, repetitions 1–2, class IDs only. Source uses pinned third-party pose extraction; not V6.2 RGB or original full extractor.",
+    "Both common arms omit face and use common frame index convention; no verified physical source FPS. This does not establish LSA semantics.",
+    "Target dev excludes previous selected clips, not necessarily previous recordings/signers; official test closed.",
+    "No data, weights, references or production edits uploaded. No promotion."
+  ],
+  "experiment": {
+    "branch": "t109-transfer-shared-geometry",
+    "code_commit": "cb6c5f41e8e39a24645e38eb2848c1fb5e8357a0",
+    "workflow_commit": "996b7f7a5a5d14ae85bb84156e13dabc0cdf8b08",
+    "run": 47496988955,
+    "status_at_dispatch": "queued"
+  }
+}
