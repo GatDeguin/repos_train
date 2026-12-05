@@ -1,0 +1,31 @@
+name: T107 numerical repair of frozen T106 panel
+on:
+  push:
+    branches: [t107-numeric-motif-repair]
+    paths: ['.github/workflows/t107-numeric.yml']
+permissions:
+  contents: read
+concurrency:
+  group: t107-numeric-motif-repair
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '106'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t107"
+          "$RUNNER_TEMP/t107/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0
+      - name: Reproduce numeric fixture before real data replay
+        run: |
+          "$RUNNER_TEMP/t107/bin/python" research/t107_stable_motif.py --selftest-only
+      - name: Replay frozen development selection without tuning
+        run: |
+          "$RUNNER_TEMP/t107/bin/python" research/t107_stable_motif.py
