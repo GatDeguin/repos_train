@@ -1,0 +1,25 @@
+name: T108 Native Event Encoder
+on:
+  push:
+    branches: [t108-native-event-encoder]
+    paths: ['.github/workflows/t108-native-event.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONHASHSEED: '108'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Temporary isolated environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/t108"
+          "$RUNNER_TEMP/t108/bin/pip" install --disable-pip-version-check numpy==2.3.5 pose-format==0.10.0 scipy==1.18.1 tqdm==4.70.1
+      - name: Native-rate encoder on new development clips
+        run: |
+          "$RUNNER_TEMP/t108/bin/python" research/t108_native_event.py
