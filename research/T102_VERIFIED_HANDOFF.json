@@ -1,0 +1,177 @@
+{
+  "iteration": "T102 verified handoff",
+  "parent": "7daf256d3e042a0648f871f9a1da8226142dddaf",
+  "run": 47464925142,
+  "job": 145499235477,
+  "commit": "307dfaf82a64cdc8853802be413385d08659142d",
+  "source_rows": [
+    {
+      "data": {
+        "bytes": 132929148,
+        "sha256": "df72ca84f16b34278d057aed271bd90cb19545236b260144bc2b59e4312e0501"
+      },
+      "stage": "video"
+    },
+    {
+      "data": {
+        "config": {
+          "aggregate_window_seconds": 30,
+          "grid_hz": 4,
+          "grid_origin": "first video presentation timestamp",
+          "grid_sampling": "ffmpeg fps, nearest rounding; may repeat frames at gaps",
+          "height": 720,
+          "holistic": {
+            "enable_segmentation": false,
+            "min_detection_confidence": 0.5,
+            "min_tracking_confidence": 0.5,
+            "model_complexity": 1,
+            "refine_face_landmarks": false,
+            "smooth_landmarks": true,
+            "static_image_mode": false
+          },
+          "lower_band_fraction": 0.32,
+          "min_word_confidence": 60,
+          "ocr_hz_if_available": 1,
+          "ocr_language_available": "spa",
+          "ocr_psm": 11,
+          "width": 1280
+        },
+        "landmark_inference_latency": {
+          "max_ms": 84.36589400000116,
+          "n": 425,
+          "p50_ms": 43.54678600000739,
+          "p95_ms": 51.93907619999436
+        },
+        "ocr_latency": {
+          "max_ms": 224.98045199999694,
+          "n": 107,
+          "p50_ms": 158.27537600000596,
+          "p95_ms": 181.68574790000633
+        },
+        "sha256_video": "df72ca84f16b34278d057aed271bd90cb19545236b260144bc2b59e4312e0501",
+        "stream_metadata": {
+          "format": {
+            "duration": "106.240000",
+            "start_time": "0.000000"
+          },
+          "programs": [],
+          "streams": [
+            {
+              "avg_frame_rate": "25/1",
+              "duration": "106.240000",
+              "height": 1080,
+              "start_time": "0.000000",
+              "width": 1920
+            }
+          ]
+        },
+        "totals": {
+          "any_hand": 423,
+          "both_hands": 367,
+          "face": 425,
+          "face_pose_any_hand": 423,
+          "left_hand": 411,
+          "ocr_attempted": 107,
+          "ocr_errors": 0,
+          "ocr_with_text": 101,
+          "ocr_words": 615,
+          "pose": 425,
+          "right_hand": 379,
+          "samples": 425
+        },
+        "versions": {
+          "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+          "mediapipe": "0.10.21",
+          "numpy": "1.26.4",
+          "opencv": "4.11.0",
+          "tesseract": "tesseract 5.3.4"
+        },
+        "wall_seconds_including_decode_landmarks_ocr": 36.50405611699999,
+        "windows": [
+          {
+            "any_hand": 119,
+            "both_hands": 100,
+            "face": 120,
+            "face_pose_any_hand": 119,
+            "left_hand": 117,
+            "ocr_attempted": 30,
+            "ocr_errors": 0,
+            "ocr_with_text": 30,
+            "ocr_words": 184,
+            "pose": 120,
+            "right_hand": 102,
+            "samples": 120,
+            "start_seconds": 0
+          },
+          {
+            "any_hand": 120,
+            "both_hands": 104,
+            "face": 120,
+            "face_pose_any_hand": 120,
+            "left_hand": 118,
+            "ocr_attempted": 30,
+            "ocr_errors": 0,
+            "ocr_with_text": 29,
+            "ocr_words": 161,
+            "pose": 120,
+            "right_hand": 106,
+            "samples": 120,
+            "start_seconds": 30
+          },
+          {
+            "any_hand": 119,
+            "both_hands": 104,
+            "face": 120,
+            "face_pose_any_hand": 119,
+            "left_hand": 115,
+            "ocr_attempted": 30,
+            "ocr_errors": 0,
+            "ocr_with_text": 30,
+            "ocr_words": 194,
+            "pose": 120,
+            "right_hand": 108,
+            "samples": 120,
+            "start_seconds": 60
+          },
+          {
+            "any_hand": 65,
+            "both_hands": 59,
+            "face": 65,
+            "face_pose_any_hand": 65,
+            "left_hand": 61,
+            "ocr_attempted": 17,
+            "ocr_errors": 0,
+            "ocr_with_text": 12,
+            "ocr_words": 76,
+            "pose": 65,
+            "right_hand": 63,
+            "samples": 65,
+            "start_seconds": 90
+          }
+        ]
+      },
+      "stage": "vision"
+    },
+    {
+      "data": {
+        "bytes": 4625408,
+        "sha256": "19a16849df8c599fe6d71124ce9ae58a4c4d783c7f1d6feebd1c4f3b16cc190e"
+      },
+      "stage": "audio"
+    },
+    {
+      "data": {
+        "error_type": "TypeError"
+      },
+      "stage": "asr_unavailable"
+    }
+  ],
+  "previous_failure": {
+    "run": 47464513025,
+    "reason": "ConnectTimeout Educ.ar"
+  },
+  "semantic_admitted": 0,
+  "translation_improvement": null,
+  "decision": "OCR presence 101/107 signals visible text risk; T103 paired masking diagnostic only, no promotion or semantic claims.",
+  "limitations": "One development guide; text and coordinates not retained; no signer identity certification, no camera test, no ASR score."
+}
