@@ -1,0 +1,18 @@
+{
+  "horas_2": {
+    "file": "horas_2.gif",
+    "frames": 352,
+    "seconds": 5.88,
+    "sampled": 59,
+    "observed": 1,
+    "sha256": "d3c36b148176b2da841cee19facdeb69247a37e0f70d8f80eccf4957d3582bef"
+  },
+  "horas_3": {
+    "file": "horas_3.gif",
+    "frames": 256,
+    "seconds": 4.26,
+    "sampled": 43,
+    "observed": 3,
+    "sha256": "b314565c9a932b8ab619a7e3dba18fc1b9e7e202a65c6309a6c4f0f9a345119a"
+  }
+}
