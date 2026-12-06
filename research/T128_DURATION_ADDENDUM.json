@@ -1,0 +1,108 @@
+{
+  "prior_receipt_commit": "1b77565f27263d5481eefa82a91cfdfa68625a20",
+  "scope": "posthoc fit-only diagnostic, no dev scoring, no promotion; nearest class mean of raw frame count, no geometric input",
+  "result": {
+    "class_means": [
+      76.66666666666667,
+      115.33333333333333
+    ],
+    "threshold": 96,
+    "fit_correct": 4,
+    "outputs": [
+      {
+        "id": "053_001_002",
+        "signer": 1,
+        "y": 53,
+        "frames": 68,
+        "pred": 53
+      },
+      {
+        "id": "054_001_002",
+        "signer": 1,
+        "y": 54,
+        "frames": 96,
+        "pred": null
+      },
+      {
+        "id": "053_002_002",
+        "signer": 2,
+        "y": 53,
+        "frames": 101,
+        "pred": 54
+      },
+      {
+        "id": "054_002_002",
+        "signer": 2,
+        "y": 54,
+        "frames": 125,
+        "pred": 54
+      },
+      {
+        "id": "053_003_002",
+        "signer": 3,
+        "y": 53,
+        "frames": 61,
+        "pred": 53
+      },
+      {
+        "id": "054_003_002",
+        "signer": 3,
+        "y": 54,
+        "frames": 125,
+        "pred": 54
+      }
+    ],
+    "loo_correct": 4,
+    "loo": [
+      {
+        "id": "053_001_002",
+        "signer": 1,
+        "y": 53,
+        "frames": 68,
+        "threshold": 103,
+        "pred": 53
+      },
+      {
+        "id": "054_001_002",
+        "signer": 1,
+        "y": 54,
+        "frames": 96,
+        "threshold": 103,
+        "pred": 53
+      },
+      {
+        "id": "053_002_002",
+        "signer": 2,
+        "y": 53,
+        "frames": 101,
+        "threshold": 87.5,
+        "pred": 54
+      },
+      {
+        "id": "054_002_002",
+        "signer": 2,
+        "y": 54,
+        "frames": 125,
+        "threshold": 87.5,
+        "pred": 54
+      },
+      {
+        "id": "053_003_002",
+        "signer": 3,
+        "y": 53,
+        "frames": 61,
+        "threshold": 97.5,
+        "pred": 53
+      },
+      {
+        "id": "054_003_002",
+        "signer": 3,
+        "y": 54,
+        "frames": 125,
+        "threshold": 97.5,
+        "pred": 54
+      }
+    ]
+  },
+  "replay_function": "function audit(rows,classes){function fit(train){let m=classes.map(y=>{let a=train.filter(r=>r.y===y);return a.reduce((s,r)=>s+r.frames,0)/a.length;});return {m,threshold:(m[0]+m[1])/2,predict:x=>Math.abs(x-m[0])<Math.abs(x-m[1])?classes[0]:Math.abs(x-m[0])>Math.abs(x-m[1])?classes[1]:null};}let m=fit(rows),outputs=rows.map(r=>({id:r.id,signer:r.signer,y:r.y,frames:r.frames,pred:m.predict(r.frames)}));let loo=rows.map(r=>{let q=fit(rows.filter(a=>a.signer!==r.signer));return {id:r.id,signer:r.signer,y:r.y,frames:r.frames,threshold:q.threshold,pred:q.predict(r.frames)};});return {class_means:m.m,threshold:m.threshold,fit_correct:outputs.filter(r=>r.y===r.pred).length,outputs,loo_correct:loo.filter(r=>r.y===r.pred).length,loo};}"
+}
