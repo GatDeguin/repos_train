@@ -1,0 +1,187 @@
+{
+  "prior": "a4e0d8765a6327376f8b3a5a8335a8cd33fd9698",
+  "paired_comparison": {
+    "global": {
+      "same": 12,
+      "learned_only": 0,
+      "alternative_only": 0
+    },
+    "local": {
+      "same": 12,
+      "learned_only": 0,
+      "alternative_only": 0
+    },
+    "mask": {
+      "same": 5,
+      "learned_only": 4,
+      "alternative_only": 3
+    },
+    "duration": {
+      "same": 8,
+      "learned_only": 3,
+      "alternative_only": 1
+    }
+  },
+  "per_class": {
+    "57": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 2
+    },
+    "58": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 2
+    }
+  },
+  "rows": [
+    {
+      "id": "057_001_004",
+      "ref": 2,
+      "target": 57,
+      "pred": 57,
+      "global": 57,
+      "local": 57,
+      "mask": 57,
+      "duration": 58
+    },
+    {
+      "id": "057_001_004",
+      "ref": 3,
+      "target": 57,
+      "pred": 57,
+      "global": 57,
+      "local": 57,
+      "mask": null,
+      "duration": 58
+    },
+    {
+      "id": "057_002_004",
+      "ref": 1,
+      "target": 57,
+      "pred": 58,
+      "global": 58,
+      "local": 58,
+      "mask": 57,
+      "duration": 58
+    },
+    {
+      "id": "057_002_004",
+      "ref": 3,
+      "target": 57,
+      "pred": 57,
+      "global": 57,
+      "local": 57,
+      "mask": 57,
+      "duration": 57
+    },
+    {
+      "id": "057_003_004",
+      "ref": 1,
+      "target": 57,
+      "pred": 58,
+      "global": 58,
+      "local": 58,
+      "mask": 57,
+      "duration": 58
+    },
+    {
+      "id": "057_003_004",
+      "ref": 2,
+      "target": 57,
+      "pred": 57,
+      "global": 57,
+      "local": 57,
+      "mask": 57,
+      "duration": 58
+    },
+    {
+      "id": "058_001_004",
+      "ref": 2,
+      "target": 58,
+      "pred": 58,
+      "global": 58,
+      "local": 58,
+      "mask": null,
+      "duration": 58
+    },
+    {
+      "id": "058_001_004",
+      "ref": 3,
+      "target": 58,
+      "pred": 57,
+      "global": 57,
+      "local": 57,
+      "mask": 58,
+      "duration": 58
+    },
+    {
+      "id": "058_002_004",
+      "ref": 1,
+      "target": 58,
+      "pred": 58,
+      "global": 58,
+      "local": 58,
+      "mask": 57,
+      "duration": 58
+    },
+    {
+      "id": "058_002_004",
+      "ref": 3,
+      "target": 58,
+      "pred": 57,
+      "global": 57,
+      "local": 57,
+      "mask": 57,
+      "duration": 57
+    },
+    {
+      "id": "058_003_004",
+      "ref": 1,
+      "target": 58,
+      "pred": 58,
+      "global": 58,
+      "local": 58,
+      "mask": 58,
+      "duration": 58
+    },
+    {
+      "id": "058_003_004",
+      "ref": 2,
+      "target": 58,
+      "pred": 58,
+      "global": 58,
+      "local": 58,
+      "mask": null,
+      "duration": 58
+    }
+  ],
+  "source_checks": {
+    "actions_before": {
+      "repos_train": {
+        "in_progress": 0,
+        "queued": 0
+      },
+      "SLT_v2": {
+        "in_progress": 0,
+        "queued": 0
+      }
+    },
+    "artifacts": {
+      "repos_train": 5,
+      "SLT_v2": 0,
+      "requested_RGB_zip_found": false
+    },
+    "lsat": {
+      "catalog_path": "docs/catalog/lsat.json",
+      "catalog_blob": "1c7217a58ac67d1c3a58f120d5be73e08ed21ecd",
+      "shard": "docs/catalog/shards/lsat-train-000.json",
+      "shard_blob": "d052b06f0546f31403e5d656607ccaf1bbdf9e72",
+      "source_revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+      "local_probe": "urllib request to first pose failed: temporary failure in name resolution",
+      "signer": "empty on inspected rows; video_ref grouping only",
+      "format": "GloSL 543, not H553 or XY75"
+    }
+  },
+  "decision": "Stop repeated isolated two-class probes; seek actual LSA-T pose batch via already authorized existing access; do not trigger CI until cost and authorization verified. Do not open development of T130."
+}
