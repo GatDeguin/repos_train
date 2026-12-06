@@ -2281,13 +2281,29 @@
     "interface_changed": false,
     "stable": "V6.2 untouched; Windows rollback not physically verified"
   },
-  "limits": "No negation, no continuous translation, no actual extractor, no new signers, no reserved test, binary Top3/5 trivial, blank abstention forced. Geometry may still encode visibility via zero-filled unavailable features. No stable RGB comparison or camera latency measured.",
-  "decision": "Acquisition via connector succeeded if input records nonempty; original gate cannot be evaluated, no promotion; inspect reduced controls and move to eligible contrast with independent recordings; do not tune this bank.",
+  "limits": "No negation, no continuous translation, no actual extractor, no new signers, no reserved test, binary Top3/5 trivial, blank abstention forced. Geometry may still encode visibility via zero-filled unavailable features. No stable RGB comparison or camera latency measured. Nuisance only uses mean point visibility and duration, not the full temporal mask pattern; feature counts differ between arms and zero filling can encode missingness. Elapsed time is whole JS retrieval+experiment, not real-time inference. No exact SHA256 of V6.2/config or weights available.",
+  "decision": "FOLLOW connector acquisition; CHANGE learning hypothesis from temporal fusion superiority to matched-support lexical diagnostic; no promotion. Spatial and temporal classifiers both 6/6 original (3/3 reciprocal) while nuisance 2/6 (0/3). Combined cannot demonstrate incremental temporal value because spatial alone matches it and is invariant to order. Signer 4,5,6 deltas combined minus nuisance +1,+2,+1; exact one-sided sign test 1/8=0.125 under independent exchangeable sign assumption, descriptive only. Original prereg gate not evaluated; not semantic evidence or unseen signers. Do not tune this reduced bank.",
   "active_runs_checked": {
     "repos_train": 0,
     "SLT_v2": 0
   },
   "rgb_zip": "not found in current library/artifacts results",
   "codex": "audit recovered, original parity arrays not recovered",
-  "cost": "no CI or paid compute"
+  "cost": "no CI or paid compute",
+  "code_git_blob_sha": "846eac7f4db14c44aefac92679427d28161f3c38",
+  "next": "Use the new connector route for accessible authorized source files, or the existing remote GloSL acquisition route only if zero-cost quota can be verified. Before scaling, construct a different contrast with authenticated LSA-T whole-clip labels and recording-level groups; if no such data, test temporal mask-only with identical 8-bin support and use matched mask/geometry donors on a new LSA64 development subset, not this one. For LSA natural, require independent polarity/quantity facts and free outputs, not lexical label retrieval.",
+  "metrics_interpretation": {
+    "new_signers": false,
+    "official_test_opened": false,
+    "original_gate": "not evaluated",
+    "signer_delta": [
+      1,
+      2,
+      1
+    ],
+    "descriptive_sign_p": 0.125,
+    "temporal_increment_over_spatial": 0,
+    "translation_metrics": null,
+    "camera_latency": null
+  }
 }
