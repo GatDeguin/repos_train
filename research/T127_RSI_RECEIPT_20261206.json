@@ -2896,7 +2896,13 @@
     }
   },
   "elapsed_ms": 191,
-  "decision": "diagnostic only; binary isolated historical signers; compare gate using summary, no promotion",
+  "decision": {
+    "state": "CAMBIAR",
+    "gate_pass": false,
+    "why": "combined 5/6 vs mask and nuisance 3/6, positive in 2/3 signers, but only 3/6 actual prediction flips (required 4/6). Donor target 4/6 is not the same as flips. Reverse and shuffle reach 6/6 versus original 5/6, so ordered dynamics not validated. T126 had 6/6 on a different repetition of same historical signers; no independent signer claim.",
+    "next": "Do not tune on these repeats. Select new isolated contrast with independently documented directional motion and matched hand count, then test a phase-sensitive representation against order-invariant geometry and a capacity-matched mask control; parallel acquisition of natural LSA remains necessary, no translation claim.",
+    "limitations": "Mask control includes 8 ordered bins, duration, mean visibility, transition rates and mean feature validity, not the entire raw mask sequence. Same-signer opposite-class donor substitution preserves target masks and length, with nearest valid donor frame imputation (189 of 27069 point observations; zero unresolved), and can yield out-of-distribution geometry. No stable/RGB comparison, official test, LSA-T or camera evaluation."
+  },
   "integration": {
     "role": "experimental diagnostic; no weights exported",
     "schema": "NPY v1 little-endian float64 [T,225] interpreted [T,75,3], pose 33 + two hand blocks 21 each; only XY consumed; inferred finite and whole-block-zero masks; shoulder center/scale; clip-level eight bins; PTS/FPS, mirror, lateral identity and physical units not verified; no change to V6.2",
@@ -2904,7 +2910,9 @@
     "stable_baseline": "not run",
     "rgb_candidate": "not run",
     "codex_parity": "not retrieved",
-    "latency": "feature fit/score wall time only; no camera measurement"
+    "latency": "feature fit/score wall time only; no camera measurement",
+    "replay_validation": "Source stored, original execution via connector; standalone network replay not separately executed.",
+    "artifact_recovery": "Library search did not return named RGB ZIP; Codex summary located, original parity tensors not retrieved."
   },
   "summary": {
     "spatial": {
@@ -3224,5 +3232,33 @@
     }
   },
   "replay_commit": "639924881cdcd571d623778f1013a8d34222a802",
-  "replay_command": "node research/t127_mask_intervention.mjs"
+  "replay_command": "node research/t127_mask_intervention.mjs",
+  "posthoc_donor_audit": {
+    "spatial": {
+      "prediction_flips": 2,
+      "donor_class_correct": 4,
+      "exact_equal_margins": false
+    },
+    "temporal": {
+      "prediction_flips": 3,
+      "donor_class_correct": 4,
+      "exact_equal_margins": false
+    },
+    "combined": {
+      "prediction_flips": 3,
+      "donor_class_correct": 4,
+      "exact_equal_margins": false
+    },
+    "nuisance": {
+      "prediction_flips": 0,
+      "donor_class_correct": 3,
+      "exact_equal_margins": true
+    },
+    "mask": {
+      "prediction_flips": 0,
+      "donor_class_correct": 3,
+      "exact_equal_margins": true
+    }
+  },
+  "external_runs": "Latest five runs per repo all completed before and after writes; no new run observed in that query."
 }
