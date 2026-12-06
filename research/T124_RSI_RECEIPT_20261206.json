@@ -1,0 +1,500 @@
+{
+  "schema": "slt-lsa/research-receipt/v1",
+  "id": "T124",
+  "date_utc": "2026-12-06",
+  "role": "research_diagnostic_not_model",
+  "status": "metadata-only fit and design audit completed; visual fit blocked",
+  "base_receipt_commit": "ce64d039c8d8cf4348d2dfa6fa29876a07e9d455",
+  "code_commit": "8beb46e2678621c3f57c4bb3746a988c3c3e4c44",
+  "inputs": [
+    {
+      "repo": "GatDeguin/repos_train",
+      "commit": "077fa68eb30552832cbdb25ea2931bb7d821f68a",
+      "path": "research/referentes/contrastes/fuentes_polaridad.json",
+      "git_blob_sha": "cbc32a4af698a17b1c10cc664bfe8430d96401bb"
+    },
+    {
+      "repo": "GatDeguin/repos_train",
+      "commit": "077fa68eb30552832cbdb25ea2931bb7d821f68a",
+      "path": "research/referentes/contrastes/neg_resultado.json",
+      "git_blob_sha": "53755734422f513c9dc5519d17f90058cefb6db0"
+    },
+    {
+      "repo": "Avril2304/HandUp",
+      "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+      "path": "ProyectoFinal/signs_database.json",
+      "git_blob_sha": "0054583524a15d3801b872068937bab9a5f706e6"
+    },
+    {
+      "repo": "SantiagoLAguirre/lsa_dicc",
+      "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+      "path": "data/diccionario.json",
+      "git_blob_sha": "22924503b1b4df1390f4391b3a90f5a9ef945752"
+    }
+  ],
+  "execution": "JS audit executed directly over retrieved immutable JSON blobs; no CI triggered deliberately; local network DNS unavailable",
+  "configuration": {
+    "fit": "leave-one-predicate-out scalar paired ridge on four Cuaderno entries, lambda=1, train-only mean and population sd; raw/log bytes prespecified in this diagnostic; no validation-based selection",
+    "control": "known source x predicate XOR is a post hoc alias witness, not trained"
+  },
+  "result": {
+    "prior_dev_replay": {
+      "reloj_mascaras": {
+        "real": {
+          "n": 4,
+          "top1": 3,
+          "reciprocal_pairs": 1,
+          "coverage": 1,
+          "macro_f1": 0.7333333333333334,
+          "predictions": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "static": {
+          "n": 4,
+          "top1": 3,
+          "reciprocal_pairs": 1,
+          "coverage": 1,
+          "macro_f1": 0.7333333333333334,
+          "predictions": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "reverse": {
+          "n": 4,
+          "top1": 3,
+          "reciprocal_pairs": 1,
+          "coverage": 1,
+          "macro_f1": 0.7333333333333334,
+          "predictions": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "shuffle": {
+          "n": 4,
+          "top1": 3,
+          "reciprocal_pairs": 1,
+          "coverage": 1,
+          "macro_f1": 0.7333333333333334,
+          "predictions": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "blank": {
+          "n": 4,
+          "top1": 2,
+          "reciprocal_pairs": 0,
+          "coverage": 1,
+          "macro_f1": 0.3333333333333333,
+          "predictions": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "mask_only": {
+          "n": 4,
+          "top1": 3,
+          "reciprocal_pairs": 1,
+          "coverage": 1,
+          "macro_f1": 0.7333333333333334,
+          "predictions": [
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "wrong_clip": {
+          "n": 4,
+          "top1": 1,
+          "reciprocal_pairs": 0,
+          "coverage": 1,
+          "macro_f1": 0.2,
+          "predictions": [
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "geometria_estatica": {
+        "real": {
+          "n": 4,
+          "top1": 1,
+          "reciprocal_pairs": 0,
+          "coverage": 1,
+          "macro_f1": 0.2,
+          "predictions": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "static": {
+          "n": 4,
+          "top1": 2,
+          "reciprocal_pairs": 0,
+          "coverage": 1,
+          "macro_f1": 0.3333333333333333,
+          "predictions": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "reverse": {
+          "n": 4,
+          "top1": 1,
+          "reciprocal_pairs": 0,
+          "coverage": 1,
+          "macro_f1": 0.2,
+          "predictions": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "shuffle": {
+          "n": 4,
+          "top1": 1,
+          "reciprocal_pairs": 0,
+          "coverage": 1,
+          "macro_f1": 0.2,
+          "predictions": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "blank": {
+          "n": 4,
+          "top1": 0,
+          "reciprocal_pairs": 0,
+          "coverage": 0,
+          "macro_f1": 0,
+          "predictions": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "mask_only": {
+          "n": 4,
+          "top1": 0,
+          "reciprocal_pairs": 0,
+          "coverage": 0,
+          "macro_f1": 0,
+          "predictions": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "wrong_clip": {
+          "n": 4,
+          "top1": 3,
+          "reciprocal_pairs": 1,
+          "coverage": 1,
+          "macro_f1": 0.7333333333333334,
+          "predictions": [
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "geometria_temporal": {
+        "real": {
+          "n": 4,
+          "top1": 2,
+          "reciprocal_pairs": 0,
+          "coverage": 1,
+          "macro_f1": 0.5,
+          "predictions": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "static": {
+          "n": 4,
+          "top1": 2,
+          "reciprocal_pairs": 0,
+          "coverage": 1,
+          "macro_f1": 0.5,
+          "predictions": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "reverse": {
+          "n": 4,
+          "top1": 2,
+          "reciprocal_pairs": 1,
+          "coverage": 1,
+          "macro_f1": 0.5,
+          "predictions": [
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "shuffle": {
+          "n": 4,
+          "top1": 3,
+          "reciprocal_pairs": 1,
+          "coverage": 1,
+          "macro_f1": 0.7333333333333334,
+          "predictions": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "blank": {
+          "n": 4,
+          "top1": 0,
+          "reciprocal_pairs": 0,
+          "coverage": 0,
+          "macro_f1": 0,
+          "predictions": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "mask_only": {
+          "n": 4,
+          "top1": 0,
+          "reciprocal_pairs": 0,
+          "coverage": 0,
+          "macro_f1": 0,
+          "predictions": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "wrong_clip": {
+          "n": 4,
+          "top1": 2,
+          "reciprocal_pairs": 0,
+          "coverage": 1,
+          "macro_f1": 0.5,
+          "predictions": [
+            1,
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "metadata_control": {
+      "raw_bytes": {
+        "n": 4,
+        "top1": 2,
+        "reciprocal_pairs": 0,
+        "coverage": 1,
+        "macro_f1": 0.3333333333333333,
+        "predictions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scores": [
+          -0.5486676732071947,
+          -0.7586785039821861,
+          -0.2646068562035495,
+          -0.1482106382557284
+        ],
+        "fit": [
+          {
+            "held_predicate": "entender",
+            "n": 4,
+            "correct": 4,
+            "reciprocal_pairs": 2
+          },
+          {
+            "held_predicate": "gustar",
+            "n": 4,
+            "correct": 2,
+            "reciprocal_pairs": 1
+          }
+        ]
+      },
+      "log_bytes": {
+        "n": 4,
+        "top1": 2,
+        "reciprocal_pairs": 0,
+        "coverage": 1,
+        "macro_f1": 0.3333333333333333,
+        "predictions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scores": [
+          -0.5765198618840884,
+          -1.1133158701237311,
+          -0.6911856518846823,
+          -0.22636433254038538
+        ],
+        "fit": [
+          {
+            "held_predicate": "entender",
+            "n": 4,
+            "correct": 4,
+            "reciprocal_pairs": 2
+          },
+          {
+            "held_predicate": "gustar",
+            "n": 4,
+            "correct": 2,
+            "reciprocal_pairs": 1
+          }
+        ]
+      }
+    },
+    "source_predicate_alias": {
+      "n": 4,
+      "rank_additive": 3,
+      "rank_additive_with_polarity": 4,
+      "rank_interaction": 4,
+      "rank_interaction_with_polarity": 4,
+      "posthoc_oracle_not_trained": {
+        "n": 4,
+        "top1": 4,
+        "reciprocal_pairs": 2,
+        "coverage": 1,
+        "macro_f1": 1,
+        "predictions": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "completed_factorial_rows": 8,
+      "completed_factorial_rank": 5,
+      "min_missing_for_every_cell_both_polarities": 4
+    },
+    "catalog_counts": {
+      "HandUp": 640,
+      "Cuaderno": 180
+    },
+    "catalog_exact_label_support": {
+      "HandUp": {
+        "entender": [
+          [],
+          [
+            "no entiendo"
+          ]
+        ],
+        "gustar": [
+          [
+            "gustar"
+          ],
+          []
+        ],
+        "haber": [
+          [
+            "tener"
+          ],
+          []
+        ],
+        "poder": [
+          [],
+          []
+        ],
+        "saber": [
+          [],
+          []
+        ]
+      },
+      "Cuaderno": {
+        "entender": [
+          [
+            "entender"
+          ],
+          [
+            "no entender"
+          ]
+        ],
+        "gustar": [
+          [
+            "gustar"
+          ],
+          [
+            "no gustar"
+          ]
+        ],
+        "haber": [
+          [
+            "hay / estar / tener"
+          ],
+          [
+            "no hay / no estar / no tener"
+          ]
+        ],
+        "poder": [
+          [],
+          []
+        ],
+        "saber": [
+          [],
+          []
+        ]
+      }
+    },
+    "limits": [
+      "The file-size control is offline metadata, not an input intended for webcam.",
+      "The oracle uses the known held-out design; it is a structural counterexample, not generalization.",
+      "Labels are dictionary entries, not annotated scopes in continuous LSA. No new media opened; no signer identity verified. Exact-label search cannot exclude synonyms.",
+      "No official reserve or historical RGB bank opened. No visual training or weight file produced."
+    ]
+  },
+  "integration": {
+    "interface_changed": false,
+    "stable": "V6.2 untouched; XY75 and H553 remain distinct",
+    "candidate_weights_path": null,
+    "candidate_weight_sha256": null,
+    "configuration_file_sha256": null,
+    "source_contract": "dictionary metadata only, no tensor input/output; no Codex changes",
+    "output": "aggregate metrics and catalog admission only",
+    "replay": "node research/t124_polarity_admission.mjs fuentes_polaridad.json neg_resultado.json signs_database.json diccionario.json (retrieve inputs at immutable commits above)"
+  },
+  "decision": "CHANGE: do not rerun old polarity geometry benchmark; acquire both polarities per source/predicate with certified recording and interval, and assess capacity on fit alone. HandUp exact label catalog lacks opposite cells, Cuaderno has complete pairs but one source. Do not substitute weak subtitle matches for scope certification.",
+  "next": "Find a second independently sourced complete predicate pair or continuous annotated interval. Prefer within-recording both polarities, nonoverlap, and source/predicate balanced. Before any development access compare geometry vs same-capacity mask/duration on fit. No promotion."
+}
