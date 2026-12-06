@@ -1,0 +1,3228 @@
+{
+  "config": {
+    "id": "T127",
+    "classes": [
+      24,
+      25
+    ],
+    "fit": [
+      1,
+      2,
+      3
+    ],
+    "dev": [
+      4,
+      5,
+      6
+    ],
+    "rep": 3,
+    "bins": 8,
+    "sd_floor": 0.05,
+    "gate": "fit spatial/combined 6/6; dev geometry > full temporal mask and duration by >=2/6 with positive difference in >=2/3 signers; donor geometry flips >=4/6 while preserving masks; no test; no promotion",
+    "prior": "T126 receipt 583740061a9ea707eb52b48145273f0371d9d984",
+    "catalog": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+    "source": "3d96957e4931dede612558a0712c47e7f507357a"
+  },
+  "config_sha256": "5a0a1099aa447e2db8f88262f4aada7baa2cf56e6933c17b88e326704c667a2f",
+  "inputs": [
+    {
+      "id": "024_001_003",
+      "y": 24,
+      "signer": 1,
+      "rep": 3,
+      "frames": 64,
+      "bytes": 115328,
+      "git_blob": "6b55d1eaaf1a4f59fcbb4c9275fa85a2705fae5c",
+      "sha256": "9f976378e0fd576662597c78f9cbafb785a1b1e818dbb4b4b0151426808bebb4"
+    },
+    {
+      "id": "025_001_003",
+      "y": 25,
+      "signer": 1,
+      "rep": 3,
+      "frames": 85,
+      "bytes": 153128,
+      "git_blob": "6e7e0ac9526003ef3615ef8b850bfb4f410c9568",
+      "sha256": "7fb00c44b4b7d5ec29af6dd6ffe1f74f9360dc3a07c8ee93cd37e9ea1d5f7c91"
+    },
+    {
+      "id": "024_002_003",
+      "y": 24,
+      "signer": 2,
+      "rep": 3,
+      "frames": 55,
+      "bytes": 99128,
+      "git_blob": "d68dcdc2f3a6bba350fe47c18689497b9646c627",
+      "sha256": "2d49f5510595cf939570b6c135ec6cf9f3146716bca6ea5cc16a84cd7b77271f"
+    },
+    {
+      "id": "025_002_003",
+      "y": 25,
+      "signer": 2,
+      "rep": 3,
+      "frames": 92,
+      "bytes": 165728,
+      "git_blob": "2ac9d28cd25234c133567c8881a342f854fa47fc",
+      "sha256": "5040a00db11cd4966a66221ca1a2fc72efd6640de39f3cf0ff2da1f1b4edb6b8"
+    },
+    {
+      "id": "024_003_003",
+      "y": 24,
+      "signer": 3,
+      "rep": 3,
+      "frames": 65,
+      "bytes": 117128,
+      "git_blob": "8e606939a450bf8c62c254df5fb0db62ae5ada31",
+      "sha256": "58ad71d1965a0343e45ad220503c5689805138b0c59eecccb79c48adab7a6eed"
+    },
+    {
+      "id": "025_003_003",
+      "y": 25,
+      "signer": 3,
+      "rep": 3,
+      "frames": 93,
+      "bytes": 167528,
+      "git_blob": "6e394d03a1b63f79963cef2de324bf2e29b83f46",
+      "sha256": "5f5ff74a26ea8aac22646e610bc4ddd8d9d005a89c292fa39a16637aee466b93"
+    },
+    {
+      "id": "024_004_003",
+      "y": 24,
+      "signer": 4,
+      "rep": 3,
+      "frames": 69,
+      "bytes": 124328,
+      "git_blob": "91560b665b96f462f74593a9d658bf7b3dbda567",
+      "sha256": "48da3c9a0cfc436d4f8678bbd294f06d6cee1378150381711d794d46eff1244e"
+    },
+    {
+      "id": "025_004_003",
+      "y": 25,
+      "signer": 4,
+      "rep": 3,
+      "frames": 81,
+      "bytes": 145928,
+      "git_blob": "83edb13cbc099514f3657eebd69c06f8337b958e",
+      "sha256": "5de30d3a47c1f2a044610551dbc77c5179a4dbd0936516e9229a2c8cd7d04068"
+    },
+    {
+      "id": "024_005_003",
+      "y": 24,
+      "signer": 5,
+      "rep": 3,
+      "frames": 61,
+      "bytes": 109928,
+      "git_blob": "30abf49ebbdf53eee5ff9d21397ed3d8db0987c1",
+      "sha256": "9be93dfd3e3a62c34fff38bb11be4a28ebdf50217ca578824741a21485b2611e"
+    },
+    {
+      "id": "025_005_003",
+      "y": 25,
+      "signer": 5,
+      "rep": 3,
+      "frames": 89,
+      "bytes": 160328,
+      "git_blob": "99641db18033b397fdf7b5c8318b5db0d9d28750",
+      "sha256": "eca96da7af24d59d303a50531a15b2c57a8e43d4bcf1146273b9e1d5b3313eb8"
+    },
+    {
+      "id": "024_006_003",
+      "y": 24,
+      "signer": 6,
+      "rep": 3,
+      "frames": 64,
+      "bytes": 115328,
+      "git_blob": "5885b7710e7ae28adc62c1d0cb9384ee7bd9deae",
+      "sha256": "7856c5c1e2eff48ebba69e9ba5412f90b1d0a453eb7d1ef814bb5ffc810be592"
+    },
+    {
+      "id": "025_006_003",
+      "y": 25,
+      "signer": 6,
+      "rep": 3,
+      "frames": 140,
+      "bytes": 252128,
+      "git_blob": "d7dfa74632b71877f6b7df86d6e16375c1fe44d2",
+      "sha256": "49e1d95b0173895106903e62bb20d1c61c2e2b6b96a3dcdc224531bba84e164d"
+    }
+  ],
+  "failures": [],
+  "models": {
+    "spatial": {
+      "features": 154,
+      "sha256": "cb5a82a0cba42e54ace6275ac45f5d14a64d5d1d3abb5f94fee0a391ff6ef804"
+    },
+    "temporal": {
+      "features": 1232,
+      "sha256": "ff062173fd4172a6b6f920cd65c6f21dabbd92d4f2a942b05585bb34f0f97911"
+    },
+    "combined": {
+      "features": 1386,
+      "sha256": "08b3366ca7e887058471d6020d5b80146280584723991626c2a1ef2f60c363c0"
+    },
+    "nuisance": {
+      "features": 76,
+      "sha256": "f4d2694123f66d53a399948848dbe410df5d7fab9ef73b7915510a08c3dcfeef"
+    },
+    "mask": {
+      "features": 905,
+      "sha256": "4ee2ac25705a125a0999b3317523abbcb79a40c71c312f75405e5485d03fa6bf"
+    }
+  },
+  "results": {
+    "spatial": {
+      "fit": {
+        "n": 6,
+        "correct": 6,
+        "top1": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "macro_f1": 1,
+        "reciprocal": 3,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "024_001_003",
+            "y": 24,
+            "signer": 1,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 2.735335761811648
+          },
+          {
+            "id": "025_001_003",
+            "y": 25,
+            "signer": 1,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -3.0736552426708372
+          },
+          {
+            "id": "024_002_003",
+            "y": 24,
+            "signer": 2,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 3.1052164407640674
+          },
+          {
+            "id": "025_002_003",
+            "y": 25,
+            "signer": 2,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -2.864156404634326
+          },
+          {
+            "id": "024_003_003",
+            "y": 24,
+            "signer": 3,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 1.8976170827381578
+          },
+          {
+            "id": "025_003_003",
+            "y": 25,
+            "signer": 3,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -1.8003576380087079
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 4,
+          "top1": 0.6666666666666666,
+          "coverage": 1,
+          "conditional_accuracy": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "reciprocal": 1,
+          "per_signer": {
+            "4": 1,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.1817612974003175
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.08561506140697106
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.197952927893477
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -1.407796249299456
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 2.845550960776588
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.26103444060396574
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 4,
+          "top1": 0.6666666666666666,
+          "coverage": 1,
+          "conditional_accuracy": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "reciprocal": 1,
+          "per_signer": {
+            "4": 1,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.2094146429840986
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.7354701938931949
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.3248977977747582
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -2.2551459935786498
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 2.887354687473593
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.7271665121481683
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 4,
+          "top1": 0.6666666666666666,
+          "coverage": 1,
+          "conditional_accuracy": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "reciprocal": 1,
+          "per_signer": {
+            "4": 1,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.1817612974003184
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.08561506140697239
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.197952927893478
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -1.4077962492994551
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 2.845550960776588
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.26103444060396574
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 4,
+          "top1": 0.6666666666666666,
+          "coverage": 1,
+          "conditional_accuracy": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "reciprocal": 1,
+          "per_signer": {
+            "4": 1,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.181761297400318
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.08561506140697195
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.197952927893478
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -1.407796249299456
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 2.8455509607765883
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.2610344406039651
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        },
+        "swap": {
+          "n": 6,
+          "correct": 2,
+          "top1": 0.3333333333333333,
+          "coverage": 1,
+          "conditional_accuracy": 0.3333333333333333,
+          "macro_f1": 0.25,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 0,
+            "6": 1
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.08934137323140612
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.165289169480214
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -1.4490790105696525
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 3.1686853967803135
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.25923338118066797
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 2.8480362766077465
+            }
+          ]
+        }
+      }
+    },
+    "temporal": {
+      "fit": {
+        "n": 6,
+        "correct": 6,
+        "top1": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "macro_f1": 1,
+        "reciprocal": 3,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "024_001_003",
+            "y": 24,
+            "signer": 1,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.5394789311403652
+          },
+          {
+            "id": "025_001_003",
+            "y": 25,
+            "signer": 1,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.840618044448171
+          },
+          {
+            "id": "024_002_003",
+            "y": 24,
+            "signer": 2,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.699003057392293
+          },
+          {
+            "id": "025_002_003",
+            "y": 25,
+            "signer": 2,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.3042237390237646
+          },
+          {
+            "id": "024_003_003",
+            "y": 24,
+            "signer": 3,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.3281386019731938
+          },
+          {
+            "id": "025_003_003",
+            "y": 25,
+            "signer": 3,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.4217788070339157
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 5,
+          "top1": 0.8333333333333334,
+          "coverage": 1,
+          "conditional_accuracy": 0.8333333333333334,
+          "macro_f1": 0.8285714285714285,
+          "reciprocal": 2,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4430245880569555
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.028453838469668202
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.6620992408356604
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -1.064574470360759
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.48376155231380596
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.21719085373169844
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.15076292219062198
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.15076292219062198
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.15076292219062198
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.15076292219062198
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.15076292219062198
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.15076292219062198
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.12108231211308329
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.31027448979604877
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 1.2881976361623693
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.8870290588170882
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4430896494622141
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.5404023760935459
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4632299132725315
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.22499276213899577
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.8156684232135163
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.5044660350451
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 1.124460890143526
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.38427899517581965
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        },
+        "swap": {
+          "n": 6,
+          "correct": 2,
+          "top1": 0.3333333333333333,
+          "coverage": 1,
+          "conditional_accuracy": 0.3333333333333333,
+          "macro_f1": 0.25,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 0,
+            "6": 1
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.09627590309154388
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5329920484692258
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.6911004553850895
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.7503015113449104
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.21719085373169844
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.48376155231380596
+            }
+          ]
+        }
+      }
+    },
+    "combined": {
+      "fit": {
+        "n": 6,
+        "correct": 6,
+        "top1": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "macro_f1": 1,
+        "reciprocal": 3,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "024_001_003",
+            "y": 24,
+            "signer": 1,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.783463023437176
+          },
+          {
+            "id": "025_001_003",
+            "y": 25,
+            "signer": 1,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -1.0887332886951353
+          },
+          {
+            "id": "024_002_003",
+            "y": 24,
+            "signer": 2,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.9663600999891574
+          },
+          {
+            "id": "025_002_003",
+            "y": 25,
+            "signer": 2,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.5886607018693817
+          },
+          {
+            "id": "024_003_003",
+            "y": 24,
+            "signer": 3,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.502525099835968
+          },
+          {
+            "id": "025_003_003",
+            "y": 25,
+            "signer": 3,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.5749542326977812
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 5,
+          "top1": 0.8333333333333334,
+          "coverage": 1,
+          "conditional_accuracy": 0.8333333333333334,
+          "macro_f1": 0.8285714285714285,
+          "reciprocal": 2,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.7473286668728844
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.015779516261152482
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.943860761619863
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -1.1027102235761677
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.7461825976985581
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.22206236338417207
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 4,
+          "top1": 0.6666666666666666,
+          "coverage": 1,
+          "conditional_accuracy": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "reciprocal": 1,
+          "per_signer": {
+            "4": 1,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4906131133898961
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.21573039682423983
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5034445750333036
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.11656029067263085
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4548286738887286
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.21480776551923686
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.46115775492277633
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.26628676188460165
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 1.5003926685769358
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.9448920799817895
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.7100297951638108
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.45135384090493336
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.7652889559533946
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.1904807817450016
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 1.0803667015112932
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.6048360588511414
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 1.315693120213865
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.312577502311401
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        },
+        "swap": {
+          "n": 6,
+          "correct": 2,
+          "top1": 0.3333333333333333,
+          "coverage": 1,
+          "conditional_accuracy": 0.3333333333333333,
+          "macro_f1": 0.25,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 0,
+            "6": 1
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.09550539977375005
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.8254695063593367
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.7753202948500411
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 1.0190108319488436
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.2218622456704722
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.74645874390202
+            }
+          ]
+        }
+      }
+    },
+    "nuisance": {
+      "fit": {
+        "n": 6,
+        "correct": 4,
+        "top1": 0.6666666666666666,
+        "coverage": 1,
+        "conditional_accuracy": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666,
+        "reciprocal": 2,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 0
+        },
+        "confusion": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "024_001_003",
+            "y": 24,
+            "signer": 1,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.2827078423227333
+          },
+          {
+            "id": "025_001_003",
+            "y": 25,
+            "signer": 1,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.9608860651723178
+          },
+          {
+            "id": "024_002_003",
+            "y": 24,
+            "signer": 2,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.6333882129563108
+          },
+          {
+            "id": "025_002_003",
+            "y": 25,
+            "signer": 2,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.26029775381096804
+          },
+          {
+            "id": "024_003_003",
+            "y": 24,
+            "signer": 3,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.057064743990136085
+          },
+          {
+            "id": "025_003_003",
+            "y": 25,
+            "signer": 3,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.3621525076943788
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.2866819177720546
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5371201592227965
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.47628529630971794
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5136976693330236
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5957007629724619
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4010440603820012
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5769941919978901
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5371201592227965
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.6076397023528827
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5136976693330236
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5957007629724619
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4010440603820012
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.2866819177720546
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5371201592227965
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.47628529630971794
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5136976693330236
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5957007629724619
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4010440603820012
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.2866819177720546
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5371201592227965
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.47628529630971794
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5136976693330236
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5957007629724619
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4010440603820012
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        },
+        "swap": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.2866819177720546
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5371201592227965
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.47628529630971794
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5136976693330236
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.5957007629724619
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.4010440603820012
+            }
+          ]
+        }
+      }
+    },
+    "mask": {
+      "fit": {
+        "n": 6,
+        "correct": 5,
+        "top1": 0.8333333333333334,
+        "coverage": 1,
+        "conditional_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8285714285714285,
+        "reciprocal": 2,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 1
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "024_001_003",
+            "y": 24,
+            "signer": 1,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.3454052693583656
+          },
+          {
+            "id": "025_001_003",
+            "y": 25,
+            "signer": 1,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.7429290999319464
+          },
+          {
+            "id": "024_002_003",
+            "y": 24,
+            "signer": 2,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.345350543366982
+          },
+          {
+            "id": "025_002_003",
+            "y": 25,
+            "signer": 2,
+            "pred": 25,
+            "literal": "Uruguay",
+            "margin": -0.32396504720982866
+          },
+          {
+            "id": "024_003_003",
+            "y": 24,
+            "signer": 3,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.1617452222175594
+          },
+          {
+            "id": "025_003_003",
+            "y": 25,
+            "signer": 3,
+            "pred": 24,
+            "literal": "Argentina",
+            "margin": 0.2143931121988664
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.35371079288015317
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33726615432416746
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.412979419767732
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33529918279751253
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.34218563044016154
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.32583876922814564
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.3406146918831809
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33726615432416746
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.3431882375041527
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33529918279751253
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.34218563044016154
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.32583876922814564
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 2,
+          "top1": 0.3333333333333333,
+          "coverage": 1,
+          "conditional_accuracy": 0.3333333333333333,
+          "macro_f1": 0.25,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 25,
+              "literal": "Uruguay",
+              "margin": -0.0421982610844438
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33726615432416746
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.2119998397886309
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33529918279751253
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.34218563044016154
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.32583876922814564
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.10310305807352182
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33726615432416746
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.1623716849611018
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33529918279751253
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.34218563044016154
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.32583876922814564
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        },
+        "swap": {
+          "n": 6,
+          "correct": 3,
+          "top1": 0.5,
+          "coverage": 1,
+          "conditional_accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "024_004_003",
+              "y": 24,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.35371079288015317
+            },
+            {
+              "id": "025_004_003",
+              "y": 25,
+              "signer": 4,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33726615432416746
+            },
+            {
+              "id": "024_005_003",
+              "y": 24,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.412979419767732
+            },
+            {
+              "id": "025_005_003",
+              "y": 25,
+              "signer": 5,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.33529918279751253
+            },
+            {
+              "id": "024_006_003",
+              "y": 24,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.34218563044016154
+            },
+            {
+              "id": "025_006_003",
+              "y": 25,
+              "signer": 6,
+              "pred": 24,
+              "literal": "Argentina",
+              "margin": 0.32583876922814564
+            }
+          ]
+        }
+      }
+    }
+  },
+  "swaps": {
+    "024_004_003": {
+      "missing": 0,
+      "borrowed": 0,
+      "valid": 3621,
+      "mask_exact": true,
+      "donor": "025_004_003"
+    },
+    "025_004_003": {
+      "missing": 0,
+      "borrowed": 126,
+      "valid": 4374,
+      "mask_exact": true,
+      "donor": "024_004_003"
+    },
+    "024_005_003": {
+      "missing": 0,
+      "borrowed": 0,
+      "valid": 3252,
+      "mask_exact": true,
+      "donor": "025_005_003"
+    },
+    "025_005_003": {
+      "missing": 0,
+      "borrowed": 63,
+      "valid": 4806,
+      "mask_exact": true,
+      "donor": "024_005_003"
+    },
+    "024_006_003": {
+      "missing": 0,
+      "borrowed": 0,
+      "valid": 3456,
+      "mask_exact": true,
+      "donor": "025_006_003"
+    },
+    "025_006_003": {
+      "missing": 0,
+      "borrowed": 0,
+      "valid": 7560,
+      "mask_exact": true,
+      "donor": "024_006_003"
+    }
+  },
+  "elapsed_ms": 191,
+  "decision": "diagnostic only; binary isolated historical signers; compare gate using summary, no promotion",
+  "integration": {
+    "role": "experimental diagnostic; no weights exported",
+    "schema": "NPY v1 little-endian float64 [T,225] interpreted [T,75,3], pose 33 + two hand blocks 21 each; only XY consumed; inferred finite and whole-block-zero masks; shoulder center/scale; clip-level eight bins; PTS/FPS, mirror, lateral identity and physical units not verified; no change to V6.2",
+    "output": "binary class or abstain; not streaming",
+    "stable_baseline": "not run",
+    "rgb_candidate": "not run",
+    "codex_parity": "not retrieved",
+    "latency": "feature fit/score wall time only; no camera measurement"
+  },
+  "summary": {
+    "spatial": {
+      "fit": 6,
+      "original": {
+        "correct": 4,
+        "reciprocal": 1,
+        "macro_f1": 0.625,
+        "per_signer": {
+          "4": 1,
+          "5": 2,
+          "6": 1
+        }
+      },
+      "static": {
+        "correct": 4,
+        "reciprocal": 1,
+        "macro_f1": 0.625,
+        "per_signer": {
+          "4": 1,
+          "5": 2,
+          "6": 1
+        }
+      },
+      "shuffle": {
+        "correct": 4,
+        "reciprocal": 1,
+        "macro_f1": 0.625,
+        "per_signer": {
+          "4": 1,
+          "5": 2,
+          "6": 1
+        }
+      },
+      "reverse": {
+        "correct": 4,
+        "reciprocal": 1,
+        "macro_f1": 0.625,
+        "per_signer": {
+          "4": 1,
+          "5": 2,
+          "6": 1
+        }
+      },
+      "blank": {
+        "correct": 0,
+        "reciprocal": 0,
+        "macro_f1": 0,
+        "per_signer": {
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      "swap": {
+        "correct": 2,
+        "reciprocal": 0,
+        "macro_f1": 0.25,
+        "per_signer": {
+          "4": 1,
+          "5": 0,
+          "6": 1
+        }
+      }
+    },
+    "temporal": {
+      "fit": 6,
+      "original": {
+        "correct": 5,
+        "reciprocal": 2,
+        "macro_f1": 0.8285714285714285,
+        "per_signer": {
+          "4": 2,
+          "5": 2,
+          "6": 1
+        }
+      },
+      "static": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "shuffle": {
+        "correct": 6,
+        "reciprocal": 3,
+        "macro_f1": 1,
+        "per_signer": {
+          "4": 2,
+          "5": 2,
+          "6": 2
+        }
+      },
+      "reverse": {
+        "correct": 6,
+        "reciprocal": 3,
+        "macro_f1": 1,
+        "per_signer": {
+          "4": 2,
+          "5": 2,
+          "6": 2
+        }
+      },
+      "blank": {
+        "correct": 0,
+        "reciprocal": 0,
+        "macro_f1": 0,
+        "per_signer": {
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      "swap": {
+        "correct": 2,
+        "reciprocal": 0,
+        "macro_f1": 0.25,
+        "per_signer": {
+          "4": 1,
+          "5": 0,
+          "6": 1
+        }
+      }
+    },
+    "combined": {
+      "fit": 6,
+      "original": {
+        "correct": 5,
+        "reciprocal": 2,
+        "macro_f1": 0.8285714285714285,
+        "per_signer": {
+          "4": 2,
+          "5": 2,
+          "6": 1
+        }
+      },
+      "static": {
+        "correct": 4,
+        "reciprocal": 1,
+        "macro_f1": 0.625,
+        "per_signer": {
+          "4": 1,
+          "5": 2,
+          "6": 1
+        }
+      },
+      "shuffle": {
+        "correct": 6,
+        "reciprocal": 3,
+        "macro_f1": 1,
+        "per_signer": {
+          "4": 2,
+          "5": 2,
+          "6": 2
+        }
+      },
+      "reverse": {
+        "correct": 6,
+        "reciprocal": 3,
+        "macro_f1": 1,
+        "per_signer": {
+          "4": 2,
+          "5": 2,
+          "6": 2
+        }
+      },
+      "blank": {
+        "correct": 0,
+        "reciprocal": 0,
+        "macro_f1": 0,
+        "per_signer": {
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      "swap": {
+        "correct": 2,
+        "reciprocal": 0,
+        "macro_f1": 0.25,
+        "per_signer": {
+          "4": 1,
+          "5": 0,
+          "6": 1
+        }
+      }
+    },
+    "nuisance": {
+      "fit": 4,
+      "original": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "static": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "shuffle": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "reverse": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "blank": {
+        "correct": 0,
+        "reciprocal": 0,
+        "macro_f1": 0,
+        "per_signer": {
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      "swap": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      }
+    },
+    "mask": {
+      "fit": 5,
+      "original": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "static": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "shuffle": {
+        "correct": 2,
+        "reciprocal": 0,
+        "macro_f1": 0.25,
+        "per_signer": {
+          "4": 0,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "reverse": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      },
+      "blank": {
+        "correct": 0,
+        "reciprocal": 0,
+        "macro_f1": 0,
+        "per_signer": {
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      "swap": {
+        "correct": 3,
+        "reciprocal": 0,
+        "macro_f1": 0.3333333333333333,
+        "per_signer": {
+          "4": 1,
+          "5": 1,
+          "6": 1
+        }
+      }
+    }
+  },
+  "replay_commit": "639924881cdcd571d623778f1013a8d34222a802",
+  "replay_command": "node research/t127_mask_intervention.mjs"
+}
