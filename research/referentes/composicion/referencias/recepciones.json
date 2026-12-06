@@ -1,0 +1,42 @@
+{
+  "2": {
+    "source_sha256": "d3c36b148176b2da841cee19facdeb69247a37e0f70d8f80eccf4957d3582bef",
+    "presented_frames": 352,
+    "unique_decoded_RGB_frames": 352,
+    "delay_ms_histogram": {
+      "20": 236,
+      "10": 116
+    },
+    "duration_s": 5.88,
+    "shape": [
+      176,
+      220
+    ],
+    "SLI_n": 88,
+    "SLI_hands": 0,
+    "SIGNALIS_n": 71,
+    "SIGNALIS_hands": 2,
+    "SIGNALIS_body": 0,
+    "elapsed_s": 2.2595396629994866
+  },
+  "3": {
+    "source_sha256": "b314565c9a932b8ab619a7e3dba18fc1b9e7e202a65c6309a6c4f0f9a345119a",
+    "presented_frames": 256,
+    "unique_decoded_RGB_frames": 256,
+    "delay_ms_histogram": {
+      "20": 170,
+      "10": 86
+    },
+    "duration_s": 4.26,
+    "shape": [
+      176,
+      220
+    ],
+    "SLI_n": 64,
+    "SLI_hands": 13,
+    "SIGNALIS_n": 52,
+    "SIGNALIS_hands": 5,
+    "SIGNALIS_body": 52,
+    "elapsed_s": 2.4611034320005274
+  }
+}

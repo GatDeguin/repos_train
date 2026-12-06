@@ -1,0 +1,74 @@
+{
+  "source_pdf": {
+    "Q": {
+      "url": "https://revele.uncoma.edu.ar/index.php/lingustica/article/download/4724/61702",
+      "sha256": "23cd036522b9d87a734844d38e72fa4f0aa7de70bca37cbdd7ae05f99c93cf9d"
+    },
+    "B": {
+      "url": "https://escuela-linguistica-de-buenos-aires.github.io/files/2020-workshop-BoriaMunozPerez.pdf",
+      "sha256": "2a44942a02c281a2b6b3e76096daf56561a85e8c8528a184defe5e7b92d4fd99"
+    }
+  },
+  "photos": {
+    "persona_sg.png": {
+      "src": "Q",
+      "page": 4,
+      "object": 12,
+      "sha256": "3d7a85a42c7f4bbc2460efd54114b541e61ffcba2f3d8487c53f358dcc04a0f5"
+    },
+    "persona_pl.png": {
+      "src": "Q",
+      "page": 4,
+      "object": 13,
+      "sha256": "a79aa9186a8e9a3b67b7f8f09c8346b4bdf0bcd95560de777bb6556633d3184a"
+    },
+    "mes_sg.png": {
+      "src": "Q",
+      "page": 6,
+      "object": 26,
+      "sha256": "f54916fea46eb28a98f2b574bd176eb71b4dd631475df515e0979afb2b00fab6"
+    },
+    "mes_pl.png": {
+      "src": "Q",
+      "page": 6,
+      "object": 27,
+      "sha256": "b39db4e3ced2daaa5142f39f8e291210e56e992ce6a1b3f7ec4a8ba2226a2ab9"
+    },
+    "libro_sg.jpeg": {
+      "src": "B",
+      "page": 1,
+      "object": 12,
+      "sha256": "19b99e02241cf7039fcbe004eb53444c657509d92166635e33ce852b50370773"
+    },
+    "libro_pl.jpeg": {
+      "src": "B",
+      "page": 1,
+      "object": 19,
+      "sha256": "b836d9813d3c11ff4794a76a18c292b273795a23b1e3d3ea6f082cf51f351973"
+    },
+    "medico_sg.jpeg": {
+      "src": "B",
+      "page": 1,
+      "object": 16,
+      "sha256": "e246252ef5d182f8b5956115b31040b81ec934b7a5a35a7f7155f201550b1ec2"
+    },
+    "medico_pl.jpeg": {
+      "src": "B",
+      "page": 1,
+      "object": 21,
+      "sha256": "e24b7dac75f5463667ef720a14df37bb1b0a3f78ef802c83240c102a19eb20dd"
+    }
+  },
+  "videos": {
+    "mes.mp4": {
+      "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/tiempo/mes.mp4",
+      "sha256": "3b9f9c0655c24e4e93a2c0dd6ced40f11e58c2c855dacd8d5a904e8b3d97ef7a",
+      "bytes": 98233
+    },
+    "meses.mp4": {
+      "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/tiempo/meses.mp4",
+      "sha256": "45725d4c97f584b8a3b2e3865192d056e680918b13c615e0a4d8c0bfc40033c7",
+      "bytes": 116050
+    }
+  }
+}

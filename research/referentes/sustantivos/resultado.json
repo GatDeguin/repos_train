@@ -1,0 +1,191 @@
+{
+  "receipts": {
+    "libro_pl": {
+      "observations": 1,
+      "with_hand": 1,
+      "source_sha256": "b836d9813d3c11ff4794a76a18c292b273795a23b1e3d3ea6f082cf51f351973",
+      "decoded_frames": 1,
+      "rate": null
+    },
+    "libro_sg": {
+      "observations": 1,
+      "with_hand": 1,
+      "source_sha256": "19b99e02241cf7039fcbe004eb53444c657509d92166635e33ce852b50370773",
+      "decoded_frames": 1,
+      "rate": null
+    },
+    "medico_pl": {
+      "observations": 1,
+      "with_hand": 1,
+      "source_sha256": "e24b7dac75f5463667ef720a14df37bb1b0a3f78ef802c83240c102a19eb20dd",
+      "decoded_frames": 1,
+      "rate": null
+    },
+    "medico_sg": {
+      "observations": 1,
+      "with_hand": 1,
+      "source_sha256": "e246252ef5d182f8b5956115b31040b81ec934b7a5a35a7f7155f201550b1ec2",
+      "decoded_frames": 1,
+      "rate": null
+    },
+    "mes": {
+      "observations": 48,
+      "with_hand": 47,
+      "source_sha256": "3b9f9c0655c24e4e93a2c0dd6ced40f11e58c2c855dacd8d5a904e8b3d97ef7a",
+      "decoded_frames": 113,
+      "rate": 25.0
+    },
+    "mes_pl": {
+      "observations": 1,
+      "with_hand": 1,
+      "source_sha256": "b39db4e3ced2daaa5142f39f8e291210e56e992ce6a1b3f7ec4a8ba2226a2ab9",
+      "decoded_frames": 1,
+      "rate": null
+    },
+    "mes_sg": {
+      "observations": 1,
+      "with_hand": 1,
+      "source_sha256": "f54916fea46eb28a98f2b574bd176eb71b4dd631475df515e0979afb2b00fab6",
+      "decoded_frames": 1,
+      "rate": null
+    },
+    "meses": {
+      "observations": 48,
+      "with_hand": 48,
+      "source_sha256": "45725d4c97f584b8a3b2e3865192d056e680918b13c615e0a4d8c0bfc40033c7",
+      "decoded_frames": 136,
+      "rate": 25.0
+    },
+    "persona_pl": {
+      "observations": 1,
+      "with_hand": 1,
+      "source_sha256": "a79aa9186a8e9a3b67b7f8f09c8346b4bdf0bcd95560de777bb6556633d3184a",
+      "decoded_frames": 1,
+      "rate": null
+    },
+    "persona_sg": {
+      "observations": 1,
+      "with_hand": 1,
+      "source_sha256": "3d7a85a42c7f4bbc2460efd54114b541e61ffcba2f3d8487c53f358dcc04a0f5",
+      "decoded_frames": 1,
+      "rate": null
+    }
+  },
+  "results": {
+    "otros_tres_sustantivos": {
+      "real": {
+        "margins": [
+          -0.03378217652922839,
+          -0.038240727321110904
+        ],
+        "correct": 1,
+        "abstain": 0,
+        "plural_above_singular": false
+      },
+      "static": {
+        "margins": [
+          -0.04033262925119234,
+          -0.10668949634118306
+        ],
+        "correct": 1,
+        "abstain": 0,
+        "plural_above_singular": false
+      },
+      "reverse": {
+        "margins": [
+          -0.03378217652922839,
+          -0.038240727321110904
+        ],
+        "correct": 1,
+        "abstain": 0,
+        "plural_above_singular": false
+      },
+      "shuffle": {
+        "margins": [
+          -0.03378217652922839,
+          -0.038240727321110904
+        ],
+        "correct": 1,
+        "abstain": 0,
+        "plural_above_singular": false
+      },
+      "blank": {
+        "margins": [
+          null,
+          null
+        ],
+        "correct": 0,
+        "abstain": 2,
+        "plural_above_singular": null
+      },
+      "mask_only": {
+        "margins": [
+          null,
+          null
+        ],
+        "correct": 0,
+        "abstain": 2,
+        "plural_above_singular": null
+      }
+    },
+    "plantilla_mismo_sustantivo": {
+      "real": {
+        "margins": [
+          -0.0983712552459494,
+          -0.09854558263161399
+        ],
+        "correct": 1,
+        "abstain": 0,
+        "plural_above_singular": false
+      },
+      "static": {
+        "margins": [
+          -0.045757461381186394,
+          -0.008541271897224784
+        ],
+        "correct": 1,
+        "abstain": 0,
+        "plural_above_singular": true
+      },
+      "reverse": {
+        "margins": [
+          -0.0983712552459494,
+          -0.09854558263161399
+        ],
+        "correct": 1,
+        "abstain": 0,
+        "plural_above_singular": false
+      },
+      "shuffle": {
+        "margins": [
+          -0.0983712552459494,
+          -0.09854558263161399
+        ],
+        "correct": 1,
+        "abstain": 0,
+        "plural_above_singular": false
+      },
+      "blank": {
+        "margins": [
+          null,
+          null
+        ],
+        "correct": 0,
+        "abstain": 2,
+        "plural_above_singular": null
+      },
+      "mask_only": {
+        "margins": [
+          null,
+          null
+        ],
+        "correct": 0,
+        "abstain": 2,
+        "plural_above_singular": null
+      }
+    }
+  },
+  "seconds": 3.8578325999997105,
+  "rss_kib": 994744,
+  "source_notes": "Ambos videos muestran un solo plano frontal en la miniatura de composición. Fotografías del emisor real con flechas superpuestas; los descriptores se obtienen con Holistic y no leen píxeles directamente."
+}

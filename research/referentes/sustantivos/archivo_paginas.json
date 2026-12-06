@@ -1,0 +1,38 @@
+[
+  {
+    "url": "http://diccionariodigitallsa.com/copia-de-b-1-muchas-veces",
+    "archived_snapshots": {}
+  },
+  {
+    "url": "http://www.diccionariodigitallsa.com/copia-de-b-1-muchas-veces",
+    "archived_snapshots": {}
+  },
+  {
+    "url": "https://diccionariodigitallsa.com/copia-de-b-1-muchas-veces",
+    "archived_snapshots": {},
+    "error": {
+      "code": "timeout",
+      "message": "client timeout at 5.0 seconds"
+    }
+  },
+  {
+    "url": "https://www.diccionariodigitallsa.com/copia-de-b-1-muchas-veces",
+    "archived_snapshots": {}
+  },
+  {
+    "url": "http://diccionariodigitallsa.com/copia-de-b-1-nacer",
+    "archived_snapshots": {}
+  },
+  {
+    "url": "http://www.diccionariodigitallsa.com/copia-de-b-1-nacer",
+    "archived_snapshots": {}
+  },
+  {
+    "url": "https://diccionariodigitallsa.com/copia-de-b-1-nacer",
+    "archived_snapshots": {}
+  },
+  {
+    "url": "https://www.diccionariodigitallsa.com/copia-de-b-1-nacer",
+    "archived_snapshots": {}
+  }
+]

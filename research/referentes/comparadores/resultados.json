@@ -1,0 +1,2261 @@
+{
+  "entries_sha256": "fd9e1e4f3b3ecd855db8897096573a486c860319f9720ab5b4dd651a8638aef7",
+  "classes": [
+    "yo",
+    "nosotros",
+    "vos",
+    "ustedes",
+    "él / ella",
+    "ellos / ellas"
+  ],
+  "source_samples": [
+    {
+      "id": "sign_476",
+      "geometry_sha256": "4dbde0de2a611d33ae3177df3e427d98de94842088756f3e3f420ebf64f553b5",
+      "rgb_sha256": "f55c33a41f71ae2d7e3a8387f0a7c47dd38b64901feec751bb492b7e80010c44",
+      "n_real_observations": 53,
+      "sample_fps": 14.98501498501499,
+      "n_t52_ticks": 48,
+      "distinct_source_ticks": 48
+    },
+    {
+      "id": "sign_567",
+      "geometry_sha256": "417c0688766347847c6fc637c1516a44433bd6f91489c9fe8f81457cf852c911",
+      "rgb_sha256": "60e6902c480487677c0ccbffbe0712084dd6de71fe9ce4270e959104b94a8949",
+      "n_real_observations": 20,
+      "sample_fps": 6.0,
+      "n_t52_ticks": 48,
+      "distinct_source_ticks": 20
+    },
+    {
+      "id": "sign_565",
+      "geometry_sha256": "4878195b730e2d053dd103f47c9b0d0a44e65ddb822f9ca3a353df24dbb4960d",
+      "rgb_sha256": "4a6c9ad23a21205f3567c5c5ee279579c63db2ad260a8d11c6b42957515524b0",
+      "n_real_observations": 20,
+      "sample_fps": 6.0,
+      "n_t52_ticks": 48,
+      "distinct_source_ticks": 20
+    },
+    {
+      "id": "sign_569",
+      "geometry_sha256": "4b1f4896f8528df66c890791318549d16e62ce42ea4475eaf2de0f18dfe93940",
+      "rgb_sha256": "d2702c20cf845cd710d7b909b5c75bab40f90ec165b64c4e8bbee039c734d87c",
+      "n_real_observations": 27,
+      "sample_fps": 6.000000000000002,
+      "n_t52_ticks": 48,
+      "distinct_source_ticks": 27
+    },
+    {
+      "id": "sign_566",
+      "geometry_sha256": "c3e92d0360192272b41c15c3ed4f2c0aea2ba259af6b060b350b094f23ca574a",
+      "rgb_sha256": "e2233040aee700405a3804df15cfb6393e276989fb50d265724280ac493ac752",
+      "n_real_observations": 27,
+      "sample_fps": 6.000000000000002,
+      "n_t52_ticks": 48,
+      "distinct_source_ticks": 27
+    },
+    {
+      "id": "sign_568",
+      "geometry_sha256": "24c69d160891c211ede6cda8c5008033cef86b790122cf2baf38b51e922045cf",
+      "rgb_sha256": "c18209194a29e769f7844e8c7875c5837e7f6b68144ffbd2e03efcdee34aa385",
+      "n_real_observations": 19,
+      "sample_fps": 6.0,
+      "n_t52_ticks": 48,
+      "distinct_source_ticks": 19
+    }
+  ],
+  "by_model": {
+    "511203_ce_raw": {
+      "sha256": "40da40553e89d60fda839d2f7920be2db8a39e98cf3193b50cd2c1b2e87ddf63",
+      "original": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 4.0,
+          "cer_canonical": 4.481481481481482,
+          "bleu_13a": 0.0,
+          "chrfpp": 5.590529030835581,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 30,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 2.0569894995787763,
+        "combined_encode_forced_and_greedy_ms_p95": 3.047260499897675
+      },
+      "blank": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "vos",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 1.6666666666666667,
+          "cer_canonical": 1.6666666666666667,
+          "bleu_13a": 0.0,
+          "chrfpp": 1.742160278745644,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 22,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.8473455002094852,
+        "combined_encode_forced_and_greedy_ms_p95": 1.8951164997815795
+      },
+      "zero": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "vos",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 14.333333333333334,
+          "cer_canonical": 14.555555555555555,
+          "bleu_13a": 0.0,
+          "chrfpp": 1.7787956016524702,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 95,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.9643309997263714,
+        "combined_encode_forced_and_greedy_ms_p95": 4.4853077497464255
+      },
+      "static": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 4.166666666666667,
+          "cer_canonical": 4.703703703703703,
+          "bleu_13a": 0.0,
+          "chrfpp": 5.494934383265382,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 31,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.9260384997323854,
+        "combined_encode_forced_and_greedy_ms_p95": 2.0712034997814044
+      },
+      "shuffle": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 2,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 2.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "vos",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 4.333333333333333,
+          "cer_canonical": 4.777777777777778,
+          "bleu_13a": 0.0,
+          "chrfpp": 6.322694621151995,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 34,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.9416019999880518,
+        "combined_encode_forced_and_greedy_ms_p95": 2.217420249735369
+      },
+      "reverse": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 4.166666666666667,
+          "cer_canonical": 4.703703703703703,
+          "bleu_13a": 0.0,
+          "chrfpp": 5.494934383265382,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 31,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.9130339996991097,
+        "combined_encode_forced_and_greedy_ms_p95": 1.9945332501265511
+      },
+      "wrong_source": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 4,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 4.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 4.0,
+          "cer_canonical": 4.481481481481482,
+          "bleu_13a": 0.0,
+          "chrfpp": 5.590529030835581,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 30,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.982497999961197,
+        "combined_encode_forced_and_greedy_ms_p95": 2.208288999781871
+      }
+    },
+    "511204_ce_raw": {
+      "sha256": "f92907074a62c0143d83f6397aac209e13ab807a8c08580fba538339a76efa95",
+      "original": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 1.5,
+          "cer_canonical": 2.111111111111111,
+          "bleu_13a": 0.0,
+          "chrfpp": 5.203145434775997,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 15,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.891447000161861,
+        "combined_encode_forced_and_greedy_ms_p95": 2.030026250395167
+      },
+      "blank": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "vos",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "nosotros"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 21.0,
+          "cer_canonical": 23.185185185185187,
+          "bleu_13a": 0.0,
+          "chrfpp": 0.8229098090849242,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 248,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 5.121507499552536,
+        "combined_encode_forced_and_greedy_ms_p95": 5.188222500237316
+      },
+      "zero": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 4.0,
+          "cer_canonical": 4.666666666666667,
+          "bleu_13a": 0.0,
+          "chrfpp": 5.7420010915113275,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 33,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.9738354994842666,
+        "combined_encode_forced_and_greedy_ms_p95": 2.164163000315966
+      },
+      "static": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 1.0,
+          "cer_canonical": 1.6296296296296295,
+          "bleu_13a": 0.0,
+          "chrfpp": 6.010171058714748,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 12,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.9119724997835874,
+        "combined_encode_forced_and_greedy_ms_p95": 1.971283749981012
+      },
+      "shuffle": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 1.5,
+          "cer_canonical": 2.111111111111111,
+          "bleu_13a": 0.0,
+          "chrfpp": 5.203145434775997,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 15,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.942914000210294,
+        "combined_encode_forced_and_greedy_ms_p95": 2.0254422502148373
+      },
+      "reverse": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 1.5,
+          "cer_canonical": 2.111111111111111,
+          "bleu_13a": 0.0,
+          "chrfpp": 5.203145434775997,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 15,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.8986980003319331,
+        "combined_encode_forced_and_greedy_ms_p95": 1.9304932502564043
+      },
+      "wrong_source": {
+        "closed": {
+          "n": 6,
+          "top1_if_unique": 1,
+          "top3_guaranteed": 3,
+          "top5_guaranteed": 5,
+          "expected_hits_uniform_within_ties": {
+            "1": 1.0,
+            "3": 3.0,
+            "5": 5.0
+          },
+          "macro_f1": 0.047619047619047616,
+          "abstentions_tied": 0,
+          "coverage": 1.0,
+          "conditional_accuracy": 0.16666666666666666,
+          "by_class": [
+            {
+              "id": "yo",
+              "rank_best": 5,
+              "rank_worst": 5,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "nosotros",
+              "rank_best": 2,
+              "rank_worst": 2,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "vos",
+              "rank_best": 3,
+              "rank_worst": 3,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ustedes",
+              "rank_best": 6,
+              "rank_worst": 6,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "él / ella",
+              "rank_best": 1,
+              "rank_worst": 1,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            },
+            {
+              "id": "ellos / ellas",
+              "rank_best": 4,
+              "rank_worst": 4,
+              "top_tie_size": 1,
+              "top_if_unique": "él / ella"
+            }
+          ]
+        },
+        "generation": {
+          "n": 6,
+          "emitted": 6,
+          "abstentions": 0,
+          "exact_any_official_variant": 0,
+          "contains_correct": 0,
+          "omitted_correct": 6,
+          "other_pronoun": 0,
+          "multiple_pronoun_classes": 0,
+          "explicit_negation": 0,
+          "wer_canonical": 1.5,
+          "cer_canonical": 2.111111111111111,
+          "bleu_13a": 0.0,
+          "chrfpp": 6.833979378218307,
+          "bleu_ref_len": 6,
+          "bleu_sys_len": 15,
+          "sacrebleu": "2.5.1",
+          "by_class": [
+            {
+              "label": "yo",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "nosotros",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "vos",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ustedes",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "él / ella",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            },
+            {
+              "label": "ellos / ellas",
+              "only_correct_form": 0,
+              "mentions_correct": 0,
+              "wrong_pronoun": 0
+            }
+          ]
+        },
+        "combined_encode_forced_and_greedy_ms_p50": 1.8982820001838263,
+        "combined_encode_forced_and_greedy_ms_p95": 2.0633367503251066
+      }
+    },
+    "T116": {
+      "sha256": "103b30f14157bb1479ff56925a5e8b6128650120ddb4a57001f531bc9766f133",
+      "different_pairs": 0,
+      "total_pairs": 15,
+      "unique_class_vectors": 1,
+      "target_factor_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "indistinguishable": [
+        [
+          "yo",
+          "nosotros"
+        ],
+        [
+          "yo",
+          "vos"
+        ],
+        [
+          "yo",
+          "ustedes"
+        ],
+        [
+          "yo",
+          "él / ella"
+        ],
+        [
+          "yo",
+          "ellos / ellas"
+        ],
+        [
+          "nosotros",
+          "vos"
+        ],
+        [
+          "nosotros",
+          "ustedes"
+        ],
+        [
+          "nosotros",
+          "él / ella"
+        ],
+        [
+          "nosotros",
+          "ellos / ellas"
+        ],
+        [
+          "vos",
+          "ustedes"
+        ],
+        [
+          "vos",
+          "él / ella"
+        ],
+        [
+          "vos",
+          "ellos / ellas"
+        ],
+        [
+          "ustedes",
+          "él / ella"
+        ],
+        [
+          "ustedes",
+          "ellos / ellas"
+        ],
+        [
+          "él / ella",
+          "ellos / ellas"
+        ]
+      ],
+      "original": {
+        "n": 6,
+        "top1_if_unique": 0,
+        "top3_guaranteed": 0,
+        "top5_guaranteed": 0,
+        "expected_hits_uniform_within_ties": {
+          "1": 0.9999999999999999,
+          "3": 3.0,
+          "5": 5.0
+        },
+        "macro_f1": 0.0,
+        "abstentions_tied": 6,
+        "coverage": 0.0,
+        "conditional_accuracy": null,
+        "by_class": [
+          {
+            "id": "yo",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "nosotros",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "vos",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ustedes",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "él / ella",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ellos / ellas",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          }
+        ]
+      },
+      "blank": {
+        "n": 6,
+        "top1_if_unique": 0,
+        "top3_guaranteed": 0,
+        "top5_guaranteed": 0,
+        "expected_hits_uniform_within_ties": {
+          "1": 0.9999999999999999,
+          "3": 3.0,
+          "5": 5.0
+        },
+        "macro_f1": 0.0,
+        "abstentions_tied": 6,
+        "coverage": 0.0,
+        "conditional_accuracy": null,
+        "by_class": [
+          {
+            "id": "yo",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "nosotros",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "vos",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ustedes",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "él / ella",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ellos / ellas",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          }
+        ]
+      },
+      "zero": {
+        "n": 6,
+        "top1_if_unique": 0,
+        "top3_guaranteed": 0,
+        "top5_guaranteed": 0,
+        "expected_hits_uniform_within_ties": {
+          "1": 0.9999999999999999,
+          "3": 3.0,
+          "5": 5.0
+        },
+        "macro_f1": 0.0,
+        "abstentions_tied": 6,
+        "coverage": 0.0,
+        "conditional_accuracy": null,
+        "by_class": [
+          {
+            "id": "yo",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "nosotros",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "vos",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ustedes",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "él / ella",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ellos / ellas",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          }
+        ]
+      },
+      "static": {
+        "n": 6,
+        "top1_if_unique": 0,
+        "top3_guaranteed": 0,
+        "top5_guaranteed": 0,
+        "expected_hits_uniform_within_ties": {
+          "1": 0.9999999999999999,
+          "3": 3.0,
+          "5": 5.0
+        },
+        "macro_f1": 0.0,
+        "abstentions_tied": 6,
+        "coverage": 0.0,
+        "conditional_accuracy": null,
+        "by_class": [
+          {
+            "id": "yo",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "nosotros",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "vos",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ustedes",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "él / ella",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ellos / ellas",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          }
+        ]
+      },
+      "shuffle": {
+        "n": 6,
+        "top1_if_unique": 0,
+        "top3_guaranteed": 0,
+        "top5_guaranteed": 0,
+        "expected_hits_uniform_within_ties": {
+          "1": 0.9999999999999999,
+          "3": 3.0,
+          "5": 5.0
+        },
+        "macro_f1": 0.0,
+        "abstentions_tied": 6,
+        "coverage": 0.0,
+        "conditional_accuracy": null,
+        "by_class": [
+          {
+            "id": "yo",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "nosotros",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "vos",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ustedes",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "él / ella",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ellos / ellas",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          }
+        ]
+      },
+      "reverse": {
+        "n": 6,
+        "top1_if_unique": 0,
+        "top3_guaranteed": 0,
+        "top5_guaranteed": 0,
+        "expected_hits_uniform_within_ties": {
+          "1": 0.9999999999999999,
+          "3": 3.0,
+          "5": 5.0
+        },
+        "macro_f1": 0.0,
+        "abstentions_tied": 6,
+        "coverage": 0.0,
+        "conditional_accuracy": null,
+        "by_class": [
+          {
+            "id": "yo",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "nosotros",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "vos",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ustedes",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "él / ella",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ellos / ellas",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          }
+        ]
+      },
+      "wrong_source": {
+        "n": 6,
+        "top1_if_unique": 0,
+        "top3_guaranteed": 0,
+        "top5_guaranteed": 0,
+        "expected_hits_uniform_within_ties": {
+          "1": 0.9999999999999999,
+          "3": 3.0,
+          "5": 5.0
+        },
+        "macro_f1": 0.0,
+        "abstentions_tied": 6,
+        "coverage": 0.0,
+        "conditional_accuracy": null,
+        "by_class": [
+          {
+            "id": "yo",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "nosotros",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "vos",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ustedes",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "él / ella",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          },
+          {
+            "id": "ellos / ellas",
+            "rank_best": 1,
+            "rank_worst": 6,
+            "top_tie_size": 6,
+            "top_if_unique": null
+          }
+        ]
+      }
+    }
+  },
+  "pronoun_forms": [
+    [
+      "yo"
+    ],
+    [
+      "nosotros"
+    ],
+    [
+      "vos"
+    ],
+    [
+      "ustedes"
+    ],
+    [
+      "él",
+      "ella"
+    ],
+    [
+      "ellos",
+      "ellas"
+    ]
+  ],
+  "standard_reference_bleu_and_bert": [
+    "yo",
+    "nosotros",
+    "vos",
+    "ustedes",
+    "él",
+    "ellos"
+  ],
+  "peak_rss_KiB_linux": 61212
+}

@@ -1,0 +1,198 @@
+{
+  "receipts": {
+    "Q/persona": [
+      {
+        "object": 12,
+        "page": 4,
+        "sha256": "3d7a85a42c7f4bbc2460efd54114b541e61ffcba2f3d8487c53f358dcc04a0f5",
+        "admitted": true,
+        "coordinates_present": 25
+      },
+      {
+        "object": 13,
+        "page": 4,
+        "sha256": "a79aa9186a8e9a3b67b7f8f09c8346b4bdf0bcd95560de777bb6556633d3184a",
+        "admitted": true,
+        "coordinates_present": 25
+      }
+    ],
+    "Q/mes": [
+      {
+        "object": 26,
+        "page": 6,
+        "sha256": "f54916fea46eb28a98f2b574bd176eb71b4dd631475df515e0979afb2b00fab6",
+        "admitted": true,
+        "coordinates_present": 25
+      },
+      {
+        "object": 27,
+        "page": 6,
+        "sha256": "b39db4e3ced2daaa5142f39f8e291210e56e992ce6a1b3f7ec4a8ba2226a2ab9",
+        "admitted": true,
+        "coordinates_present": 25
+      }
+    ],
+    "Q/nino": [
+      {
+        "object": 10,
+        "page": 4,
+        "sha256": "bdeb5b407a897cd63e4bf766e5a6b34f9c773ffa9073a7db8bbfa318c00afcd6",
+        "admitted": true,
+        "coordinates_present": 25
+      },
+      {
+        "object": 11,
+        "page": 4,
+        "sha256": "32d1476c2645c7091f4838d7647596963d94000759ea4ec306ac7eeca4125de3",
+        "admitted": true,
+        "coordinates_present": 25
+      }
+    ],
+    "Q/moneda": [
+      {
+        "object": 28,
+        "page": 6,
+        "sha256": "9b6c80ea0ad06ae6834e6ba5274e1d1136daa68b73ea615cf68bb7fdf486605d",
+        "admitted": true,
+        "coordinates_present": 25
+      },
+      {
+        "object": 29,
+        "page": 6,
+        "sha256": "778bf8dc297bd85cc637622f4178500668636884fdef819764d2f6a201d51c9f",
+        "admitted": true,
+        "coordinates_present": 25
+      }
+    ],
+    "B/libro": [
+      {
+        "object": 12,
+        "page": 1,
+        "sha256": "19b99e02241cf7039fcbe004eb53444c657509d92166635e33ce852b50370773",
+        "admitted": true,
+        "coordinates_present": 16
+      },
+      {
+        "object": 19,
+        "page": 1,
+        "sha256": "b836d9813d3c11ff4794a76a18c292b273795a23b1e3d3ea6f082cf51f351973",
+        "admitted": true,
+        "coordinates_present": 25
+      }
+    ],
+    "B/medico": [
+      {
+        "object": 16,
+        "page": 1,
+        "sha256": "e246252ef5d182f8b5956115b31040b81ec934b7a5a35a7f7155f201550b1ec2",
+        "admitted": true,
+        "coordinates_present": 25
+      },
+      {
+        "object": 21,
+        "page": 1,
+        "sha256": "e24b7dac75f5463667ef720a14df37bb1b0a3f78ef802c83240c102a19eb20dd",
+        "admitted": true,
+        "coordinates_present": 25
+      }
+    ],
+    "B/nino": [
+      {
+        "object": 11,
+        "page": 1,
+        "sha256": "63e4a0736b3f5fa39c4018c604116bba3127379a73650245c3377d6526355c6b",
+        "admitted": true,
+        "coordinates_present": 25
+      },
+      {
+        "object": 17,
+        "page": 1,
+        "sha256": "8e9d59e3ae62f86ccdef3785e7790e41bac3fc647298263302f1de2d14644f59",
+        "admitted": true,
+        "coordinates_present": 16
+      }
+    ]
+  },
+  "postura": {
+    "by": {
+      "Q/nino": {
+        "margins": [
+          -0.039754818017355226,
+          -0.021624290766119842
+        ],
+        "correct": 1,
+        "reciprocal": false,
+        "ranked": true,
+        "abstentions": 0
+      },
+      "Q/moneda": {
+        "margins": [
+          -0.04897431887996293,
+          -0.014166046710691483
+        ],
+        "correct": 1,
+        "reciprocal": false,
+        "ranked": true,
+        "abstentions": 0
+      },
+      "B/nino": {
+        "margins": [
+          0.024742922410030566,
+          0.020199226936670256
+        ],
+        "correct": 1,
+        "reciprocal": false,
+        "ranked": false,
+        "abstentions": 0
+      }
+    },
+    "correct": 3,
+    "ranked": 2,
+    "reciprocal": 0,
+    "abstentions": 0,
+    "orientations_at_least_correct": 11,
+    "orientations_at_least_ranked": 8,
+    "label_orientations": 16
+  },
+  "solo_visibilidad": {
+    "by": {
+      "Q/nino": {
+        "margins": [
+          0.09,
+          0.09
+        ],
+        "correct": 1,
+        "reciprocal": false,
+        "ranked": false,
+        "abstentions": 0
+      },
+      "Q/moneda": {
+        "margins": [
+          0.09,
+          0.09
+        ],
+        "correct": 1,
+        "reciprocal": false,
+        "ranked": false,
+        "abstentions": 0
+      },
+      "B/nino": {
+        "margins": [
+          0.09,
+          -0.09
+        ],
+        "correct": 0,
+        "reciprocal": false,
+        "ranked": false,
+        "abstentions": 0
+      }
+    },
+    "correct": 2,
+    "ranked": 0,
+    "reciprocal": 0,
+    "abstentions": 0,
+    "orientations_at_least_correct": 16,
+    "orientations_at_least_ranked": 16,
+    "label_orientations": 16
+  }
+}

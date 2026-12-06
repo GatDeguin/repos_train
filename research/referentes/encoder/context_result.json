@@ -1,0 +1,211 @@
+{
+  "source_frames": [
+    {
+      "id": "example_04",
+      "example": 4,
+      "region": "right",
+      "window_inclusive": [
+        160,
+        198
+      ],
+      "source_sha256": "a839eb05eda9d6964ff4ba1c98365ab002c81404bf0f427aec00c862f7535402",
+      "derived_sha256": "0c398a73b62e4ab640680d48e5be45738082460aac7fd800023f323375648291"
+    },
+    {
+      "id": "example_05",
+      "example": 5,
+      "region": "left",
+      "window_inclusive": [
+        179,
+        217
+      ],
+      "source_sha256": "0a8212060f04327c7aafd313a322ec88bc9215f3f762302d9fe9b97712d97326",
+      "derived_sha256": "554584b8de134d779be9bf37bdd4f61e69f3c5759e4c83a598f9a37e609563e3"
+    },
+    {
+      "id": "example_10",
+      "example": 10,
+      "region": "center",
+      "window_inclusive": [
+        45,
+        83
+      ],
+      "source_sha256": "6b718ed7191f7a524346b0edab65e3fd8eae390440432171a0bc9bd7ccf96f8f",
+      "derived_sha256": "1cf3e2dad6cda42c38f1c792746d5d1f695b807288d74c412cbf17178969c0cb"
+    },
+    {
+      "id": "example_16",
+      "example": 16,
+      "region": "right",
+      "window_inclusive": [
+        207,
+        245
+      ],
+      "source_sha256": "2eab1f0fd61c647f8dee6b224dd3408c48c1c0d3ce8a721dc076a5d579786438",
+      "derived_sha256": "529fa488914b4b0110eca5cd2e21709f8a7f405875df048994dc370121448f2d"
+    }
+  ],
+  "n_queries": 2,
+  "n_total_windows": 4,
+  "meaning": "Un único concepto repetido, personas sordas, está atestiguado en los ejemplos 4 y 5 del mismo programa; los otros dos son empresa y variante. Las cuatro categorías de número son plural.",
+  "original": {
+    "reciprocal_queries_top1": 1,
+    "abstentions": 0,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": 1,
+        "candidates": 3,
+        "top": "example_05"
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": 2,
+        "candidates": 3,
+        "top": "example_16"
+      }
+    }
+  },
+  "static": {
+    "reciprocal_queries_top1": 0,
+    "abstentions": 0,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": 3,
+        "candidates": 3,
+        "top": "example_16"
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": 2,
+        "candidates": 3,
+        "top": "example_10"
+      }
+    }
+  },
+  "shuffle": {
+    "reciprocal_queries_top1": 0,
+    "abstentions": 0,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": 3,
+        "candidates": 3,
+        "top": "example_16"
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": 3,
+        "candidates": 3,
+        "top": "example_10"
+      }
+    }
+  },
+  "reverse": {
+    "reciprocal_queries_top1": 0,
+    "abstentions": 0,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": 2,
+        "candidates": 3,
+        "top": "example_16"
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": 2,
+        "candidates": 3,
+        "top": "example_16"
+      }
+    }
+  },
+  "blank": {
+    "reciprocal_queries_top1": 0,
+    "abstentions": 2,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": null,
+        "candidates": 3,
+        "top": null
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": null,
+        "candidates": 3,
+        "top": null
+      }
+    }
+  },
+  "mask_only": {
+    "reciprocal_queries_top1": 0,
+    "abstentions": 2,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": null,
+        "candidates": 3,
+        "top": null
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": null,
+        "candidates": 3,
+        "top": null
+      }
+    }
+  },
+  "no_face": {
+    "reciprocal_queries_top1": 1,
+    "abstentions": 0,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": 1,
+        "candidates": 3,
+        "top": "example_05"
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": 2,
+        "candidates": 3,
+        "top": "example_16"
+      }
+    }
+  },
+  "no_body": {
+    "reciprocal_queries_top1": 2,
+    "abstentions": 0,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": 1,
+        "candidates": 3,
+        "top": "example_05"
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": 1,
+        "candidates": 3,
+        "top": "example_04"
+      }
+    }
+  },
+  "no_contact": {
+    "reciprocal_queries_top1": 1,
+    "abstentions": 0,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": 1,
+        "candidates": 3,
+        "top": "example_05"
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": 2,
+        "candidates": 3,
+        "top": "example_16"
+      }
+    }
+  },
+  "no_hands": {
+    "reciprocal_queries_top1": 0,
+    "abstentions": 2,
+    "details": {
+      "example_04": {
+        "rank_of_other_attested_occurrence": null,
+        "candidates": 3,
+        "top": null
+      },
+      "example_05": {
+        "rank_of_other_attested_occurrence": null,
+        "candidates": 3,
+        "top": null
+      }
+    }
+  }
+}

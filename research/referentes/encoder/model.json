@@ -1,0 +1,12 @@
+{
+  "repo": "DF-Team/sli-sentences",
+  "revision": "d4dab591cc04b109ca91e8cf23a451477fdce903",
+  "license_weights": "CC-BY-NC-SA-4.0",
+  "code_license": "MIT",
+  "digest": {
+    "sli-sentences-phone-v1.onnx": "59f47f5dc7ffc02f00df6b0563bead2eca0de15b4bd96851b0c690ab8f58e805",
+    "feats.py": "ffd68e7d9dce5f6b723f351398b52e9711988aaf21d7c8821176e7f437f00f89",
+    "face_idx.json": "0df19e38756612f8c5d64ab005d84cc46d3d72cbdc0ab02fe54031a090d6f3b9",
+    "conventions.json": "00936409fe397f374fee87f56d81a0ea6b4e2640f4e15289e2502f29b81463ec"
+  }
+}

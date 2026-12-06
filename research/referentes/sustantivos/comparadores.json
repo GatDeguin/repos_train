@@ -1,0 +1,660 @@
+{
+  "selection": {
+    "native_target_distinguishes": 0,
+    "t116_checkpoint": "103b30f14157bb1479ff56925a5e8b6128650120ddb4a57001f531bc9766f133",
+    "t52_checkpoints": {
+      "511203_ce_raw": "40da40553e89d60fda839d2f7920be2db8a39e98cf3193b50cd2c1b2e87ddf63",
+      "511204_ce_raw": "f92907074a62c0143d83f6397aac209e13ab807a8c08580fba538339a76efa95"
+    },
+    "time_read_pose": 0.0014311880004242994,
+    "video": [
+      {
+        "sha256": "3b9f9c0655c24e4e93a2c0dd6ced40f11e58c2c855dacd8d5a904e8b3d97ef7a",
+        "frames": 48,
+        "hands": 47,
+        "seconds": 4.52,
+        "mean_sampling_rate": 10.491071428571427,
+        "maximum_grid_error_seconds": 0.019574468085106655
+      },
+      {
+        "sha256": "45725d4c97f584b8a3b2e3865192d056e680918b13c615e0a4d8c0bfc40033c7",
+        "frames": 48,
+        "hands": 48,
+        "seconds": 5.44,
+        "mean_sampling_rate": 8.703703703703702,
+        "maximum_grid_error_seconds": 0.019574468085106433
+      }
+    ],
+    "fit_weak_pairs": 37
+  },
+  "original": {
+    "scores": {
+      "T116": {
+        "margins": [
+          0.0,
+          0.0
+        ],
+        "correct": 0,
+        "paired": false,
+        "ties": 2,
+        "abstentions": 2
+      },
+      "motion": {
+        "margins": [
+          -0.459702637738499,
+          -0.31768127582336675
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "posture": {
+        "margins": [
+          -0.38268287398782735,
+          -0.5384304244352253
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "duration_visibility": {
+        "margins": [
+          -0.027223221736014394,
+          -0.057392334498446315
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511203_ce_raw": {
+        "margins": [
+          3.9283985863931035,
+          3.9828208213984135
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511204_ce_raw": {
+        "margins": [
+          3.2998715095212114,
+          3.3433971620927085
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      }
+    },
+    "free": {
+      "511203_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ],
+      "511204_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ]
+    }
+  },
+  "static": {
+    "scores": {
+      "T116": {
+        "margins": [
+          0.0,
+          0.0
+        ],
+        "correct": 0,
+        "paired": false,
+        "ties": 2,
+        "abstentions": 2
+      },
+      "motion": {
+        "margins": [
+          -0.4411543535559337,
+          -0.4411543535559337
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "posture": {
+        "margins": [
+          -0.1890572652058847,
+          -0.24006030712820986
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "duration_visibility": {
+        "margins": [
+          0.14418326106505325,
+          0.11864084176555924
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511203_ce_raw": {
+        "margins": [
+          4.100078365349102,
+          4.105618825827087
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511204_ce_raw": {
+        "margins": [
+          2.7714850633419674,
+          2.8187557083446633
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      }
+    },
+    "free": {
+      "511203_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ],
+      "511204_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ]
+    }
+  },
+  "reverse": {
+    "scores": {
+      "T116": {
+        "margins": [
+          0.0,
+          0.0
+        ],
+        "correct": 0,
+        "paired": false,
+        "ties": 2,
+        "abstentions": 2
+      },
+      "motion": {
+        "margins": [
+          -0.45970264101028113,
+          -0.31768127512475036
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "posture": {
+        "margins": [
+          -0.38268287398782735,
+          -0.5384304244352253
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "duration_visibility": {
+        "margins": [
+          -0.027223221736014394,
+          -0.057392334498446315
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511203_ce_raw": {
+        "margins": [
+          3.9821720617047545,
+          3.9076833407460745
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511204_ce_raw": {
+        "margins": [
+          3.17000432513231,
+          3.1708576270402746
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      }
+    },
+    "free": {
+      "511203_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ],
+      "511204_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ]
+    }
+  },
+  "shuffle": {
+    "scores": {
+      "T116": {
+        "margins": [
+          0.0,
+          0.0
+        ],
+        "correct": 0,
+        "paired": false,
+        "ties": 2,
+        "abstentions": 2
+      },
+      "motion": {
+        "margins": [
+          -0.32175997068840917,
+          0.5853558167013644
+        ],
+        "correct": 2,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "posture": {
+        "margins": [
+          -0.38268287398782735,
+          -0.5384304244352253
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "duration_visibility": {
+        "margins": [
+          -0.027223221736014394,
+          -0.057392334498446315
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511203_ce_raw": {
+        "margins": [
+          4.60380531693156,
+          4.530587477373829
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511204_ce_raw": {
+        "margins": [
+          2.335107837414901,
+          3.177313387841015
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      }
+    },
+    "free": {
+      "511203_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ],
+      "511204_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ]
+    }
+  },
+  "blank": {
+    "scores": {
+      "T116": {
+        "margins": [
+          0.0,
+          0.0
+        ],
+        "correct": 0,
+        "paired": false,
+        "ties": 2,
+        "abstentions": 2
+      },
+      "motion": {
+        "margins": [
+          null,
+          null
+        ],
+        "correct": 0,
+        "paired": null,
+        "ties": 0,
+        "abstentions": 2
+      },
+      "posture": {
+        "margins": [
+          null,
+          null
+        ],
+        "correct": 0,
+        "paired": null,
+        "ties": 0,
+        "abstentions": 2
+      },
+      "duration_visibility": {
+        "margins": [
+          -0.47248172891386275,
+          -0.4980241482133568
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511203_ce_raw": {
+        "margins": [
+          3.4333362832039365,
+          3.60741679762136
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511204_ce_raw": {
+        "margins": [
+          0.45947490675929803,
+          0.5346899530061915
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      }
+    },
+    "free": {
+      "511203_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ],
+      "511204_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ]
+    }
+  },
+  "mask_only": {
+    "scores": {
+      "T116": {
+        "margins": [
+          0.0,
+          0.0
+        ],
+        "correct": 0,
+        "paired": false,
+        "ties": 2,
+        "abstentions": 2
+      },
+      "motion": {
+        "margins": [
+          null,
+          null
+        ],
+        "correct": 0,
+        "paired": null,
+        "ties": 0,
+        "abstentions": 2
+      },
+      "posture": {
+        "margins": [
+          null,
+          null
+        ],
+        "correct": 0,
+        "paired": null,
+        "ties": 0,
+        "abstentions": 2
+      },
+      "duration_visibility": {
+        "margins": [
+          -0.027223221736014394,
+          -0.057392334498446315
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511203_ce_raw": {
+        "margins": [
+          4.690082008343385,
+          4.68930862936604
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511204_ce_raw": {
+        "margins": [
+          3.537469019500847,
+          3.5467224262812573
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      }
+    },
+    "free": {
+      "511203_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ],
+      "511204_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ]
+    }
+  },
+  "wrong_source": {
+    "scores": {
+      "T116": {
+        "margins": [
+          0.0,
+          0.0
+        ],
+        "correct": 0,
+        "paired": false,
+        "ties": 2,
+        "abstentions": 2
+      },
+      "motion": {
+        "margins": [
+          -0.31768127582336675,
+          -0.459702637738499
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "posture": {
+        "margins": [
+          -0.5384304244352253,
+          -0.38268287398782735
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "duration_visibility": {
+        "margins": [
+          -0.057392334498446315,
+          -0.027223221736014394
+        ],
+        "correct": 1,
+        "paired": true,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511203_ce_raw": {
+        "margins": [
+          4.093194133432868,
+          3.931100469593229
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      },
+      "511204_ce_raw": {
+        "margins": [
+          3.3534731175473667,
+          3.3198726250870143
+        ],
+        "correct": 1,
+        "paired": false,
+        "ties": 0,
+        "abstentions": 0
+      }
+    },
+    "free": {
+      "511203_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ],
+      "511204_ce_raw": [
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        },
+        {
+          "exact": false,
+          "mentions_correct": false,
+          "mentions_wrong": false
+        }
+      ]
+    }
+  }
+}

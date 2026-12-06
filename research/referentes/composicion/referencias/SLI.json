@@ -1,0 +1,163 @@
+{
+  "original": {
+    "n": 2,
+    "accepted": 1,
+    "hits2": 1,
+    "hits10": 0,
+    "top3_of10": 1,
+    "top5_of10": 1,
+    "rows": [
+      {
+        "target": 2,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      },
+      {
+        "target": 3,
+        "rank10": 2,
+        "choice10": 1,
+        "choice2": 3
+      }
+    ],
+    "scoring_ms": 3.4884370006693644
+  },
+  "blank": {
+    "n": 2,
+    "accepted": 0,
+    "hits2": 0,
+    "hits10": 0,
+    "top3_of10": 0,
+    "top5_of10": 0,
+    "rows": [
+      {
+        "target": 2,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      },
+      {
+        "target": 3,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      }
+    ],
+    "scoring_ms": 0.07934899986139499
+  },
+  "mask_only": {
+    "n": 2,
+    "accepted": 0,
+    "hits2": 0,
+    "hits10": 0,
+    "top3_of10": 0,
+    "top5_of10": 0,
+    "rows": [
+      {
+        "target": 2,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      },
+      {
+        "target": 3,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      }
+    ],
+    "scoring_ms": 0.04094099949725205
+  },
+  "static": {
+    "n": 2,
+    "accepted": 0,
+    "hits2": 0,
+    "hits10": 0,
+    "top3_of10": 0,
+    "top5_of10": 0,
+    "rows": [
+      {
+        "target": 2,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      },
+      {
+        "target": 3,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      }
+    ],
+    "scoring_ms": 0.09013500039145583
+  },
+  "shuffle": {
+    "n": 2,
+    "accepted": 1,
+    "hits2": 1,
+    "hits10": 0,
+    "top3_of10": 0,
+    "top5_of10": 1,
+    "rows": [
+      {
+        "target": 2,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      },
+      {
+        "target": 3,
+        "rank10": 4,
+        "choice10": 4,
+        "choice2": 3
+      }
+    ],
+    "scoring_ms": 3.5416869995970046
+  },
+  "reverse": {
+    "n": 2,
+    "accepted": 1,
+    "hits2": 1,
+    "hits10": 1,
+    "top3_of10": 1,
+    "top5_of10": 1,
+    "rows": [
+      {
+        "target": 2,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      },
+      {
+        "target": 3,
+        "rank10": 1,
+        "choice10": 3,
+        "choice2": 3
+      }
+    ],
+    "scoring_ms": 2.808477999678871
+  },
+  "wrong_source": {
+    "n": 2,
+    "accepted": 1,
+    "hits2": 0,
+    "hits10": 0,
+    "top3_of10": 0,
+    "top5_of10": 0,
+    "rows": [
+      {
+        "target": 2,
+        "rank10": 6,
+        "choice10": 1,
+        "choice2": 3
+      },
+      {
+        "target": 3,
+        "rank10": null,
+        "choice10": null,
+        "choice2": null
+      }
+    ],
+    "scoring_ms": 2.6923440000246046
+  }
+}

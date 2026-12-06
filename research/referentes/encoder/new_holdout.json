@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sign_073",
+    "label": "fideos",
+    "A": "media/languages/ar/letras/f/fideos/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/fideos.mp4",
+    "B_oid": "47f9e224075e07644efcc50e6bc9e80184956c7a",
+    "source": "señario_v2",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_467",
+    "label": "nombre",
+    "A": "media/languages/ar/letras/n/nombre/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/saludos/nombre.mp4",
+    "B_oid": "b806595aa90317495a431d548695cd5203f705e7",
+    "source": "señario_v1",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_114",
+    "label": "pizza",
+    "A": "media/languages/ar/letras/p/pizza/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/pizza.mp4",
+    "B_oid": "dd34c08ec328d120b1a2c6f98153b4c49feeae5e",
+    "source": "señario_v2",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_272",
+    "label": "chancho",
+    "A": "media/languages/ar/letras/ch/chancho/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/juegos/chancho.mp4",
+    "B_oid": "f7e5b231342efd31428410632b7224495ea085e6",
+    "source": "señario_v1",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_092",
+    "label": "manteca",
+    "A": "media/languages/ar/letras/m/manteca/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/manteca.mp4",
+    "B_oid": "374ba2e699b505965e57d3deb94a43824718bde7",
+    "source": "señario_v2",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_143",
+    "label": "zanahoria",
+    "A": "media/languages/ar/letras/z/zanahoria/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/zanahoria.mp4",
+    "B_oid": "528c99ca730160c4282c3b39d0c242c881399c28",
+    "source": "señario_v2",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_476",
+    "label": "yo",
+    "A": "media/languages/ar/letras/y/yo/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/primeras_frases/yo.mp4",
+    "B_oid": "f945ad5c986009d682a297f9b1a7245aee82bdb3",
+    "source": "señario_v1",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_057",
+    "label": "chocolate",
+    "A": "media/languages/ar/letras/ch/chocolate/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/alimentos/chocolate.mp4",
+    "B_oid": "6594bfe08b3d5405800fdd54919f96d512b39e70",
+    "source": "señario_v2",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_159",
+    "label": "nieve",
+    "A": "media/languages/ar/letras/n/nieve/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/clima/nieve.mp4",
+    "B_oid": "dc687fff79055fd0db855f0db4e9b7335b50187e",
+    "source": "señario_v1",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_505",
+    "label": "hora",
+    "A": "media/languages/ar/letras/h/hora/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/tiempo/hora.mp4",
+    "B_oid": "a8e7816aed92cc91eeb8643ae913da908e54da12",
+    "source": "señario_v2",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_165",
+    "label": "viento",
+    "A": "media/languages/ar/letras/v/viento/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/clima/viento.mp4",
+    "B_oid": "e39af72f0f278c2503c8bf03dc63636a4bcf4d0d",
+    "source": "señario_v1",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  {
+    "id": "sign_509",
+    "label": "julio",
+    "A": "media/languages/ar/letras/j/julio/sign.avi",
+    "B": "ProyectoFinal/Assets/signs/tiempo/julio.mp4",
+    "B_oid": "35cffa09133f177e5ed2741cac74461875eb42d8",
+    "source": "señario_v2",
+    "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  }
+]
