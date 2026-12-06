@@ -1,0 +1,17 @@
+{
+  "portada": "https://web.archive.org/web/20250917164622id_/https://www.diccionariodigitallsa.com/",
+  "sha256_html_portada": "c2bf0d7b3e07fc8c894318925ba5f19083e0380e9bab605b6a1b5ec0706aeb74",
+  "titulos_de_pagina": 648,
+  "indices_de_galeria": {
+    "v-1": {
+      "captura": "https://web.archive.org/web/20250803123021id_/https://www.diccionariodigitallsa.com/v-1",
+      "sha256_html": "d6c351d50cbcbb3319e533d49012145f8036606da6d0df119cba443abd3c8a26",
+      "entradas_con_rotulo_y_gif": 25
+    },
+    "v-3": {
+      "captura": "https://web.archive.org/web/20250914232033id_/https://www.diccionariodigitallsa.com/v-3",
+      "sha256_html": "03ac6df67a50dd964ac55daee07f65de51aa7a48f3d844e65b1ccd3c16ee646d",
+      "entradas_con_rotulo_y_gif": 20
+    }
+  }
+}

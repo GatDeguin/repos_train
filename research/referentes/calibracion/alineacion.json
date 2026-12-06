@@ -1,0 +1,529 @@
+{
+  "particion": "alignment",
+  "umbrales": {
+    "SLI": 0.26341311692618735,
+    "DTW": 0.45467189739360525
+  },
+  "constancia_umbral_sha256": "1acb8b54afdeaa122aeb42c06e565008774bd4b5e215a1b3117f30467ef32899",
+  "resultados": {
+    "SLI": {
+      "original": {
+        "siempre_emitir_si_hay_geometria": {
+          "consultas": 16,
+          "presente": {
+            "emisiones": 16,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "aciertos": 8,
+            "exactitud_total": 0.5,
+            "precision_condicional": 0.5,
+            "top_k_aciertos": {
+              "1": 8,
+              "3": 10,
+              "5": 13
+            },
+            "macro_f1": 0.3958333333333333
+          },
+          "ausente": {
+            "falsas_aceptaciones": 16,
+            "fraccion_falsas_aceptaciones": 1.0,
+            "abstenciones_correctas": 0
+          },
+          "decisiones_correctas_dos_escenarios": 8,
+          "decisiones_totales": 32
+        },
+        "calibrado": {
+          "consultas": 16,
+          "presente": {
+            "emisiones": 1,
+            "abstenciones": 15,
+            "cobertura": 0.0625,
+            "aciertos": 1,
+            "exactitud_total": 0.0625,
+            "precision_condicional": 1.0,
+            "top_k_aciertos": {
+              "1": 1,
+              "3": 1,
+              "5": 1
+            },
+            "macro_f1": 0.0625
+          },
+          "ausente": {
+            "falsas_aceptaciones": 0,
+            "fraccion_falsas_aceptaciones": 0.0,
+            "abstenciones_correctas": 16
+          },
+          "decisiones_correctas_dos_escenarios": 17,
+          "decisiones_totales": 32,
+          "por_clase": {
+            "encontrar": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "queso": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "medias": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "mujer": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "aceptar": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "leche": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "semana": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "aprender": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "apagar": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "papa": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "correr": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "martes": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "trampa": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "carne": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "cebolla": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": true,
+              "acierto_presente": 1,
+              "acepta_ausente": 0
+            },
+            "agua": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            }
+          }
+        },
+        "latencia_consulta_ms": {
+          "mediana": 7.500786499804235,
+          "p95": 9.4269542503298
+        },
+        "colored_gloves": {
+          "siempre_emitir": {
+            "consultas": 8,
+            "presente": {
+              "emisiones": 8,
+              "abstenciones": 0,
+              "cobertura": 1.0,
+              "aciertos": 6,
+              "exactitud_total": 0.75,
+              "precision_condicional": 0.75,
+              "top_k_aciertos": {
+                "1": 6,
+                "3": 6,
+                "5": 7
+              },
+              "macro_f1": 0.6666666666666666
+            },
+            "ausente": {
+              "falsas_aceptaciones": 8,
+              "fraccion_falsas_aceptaciones": 1.0,
+              "abstenciones_correctas": 0
+            },
+            "decisiones_correctas_dos_escenarios": 6,
+            "decisiones_totales": 16
+          },
+          "calibrado": {
+            "consultas": 8,
+            "presente": {
+              "emisiones": 0,
+              "abstenciones": 8,
+              "cobertura": 0.0,
+              "aciertos": 0,
+              "exactitud_total": 0.0,
+              "precision_condicional": null,
+              "top_k_aciertos": {
+                "1": 0,
+                "3": 0,
+                "5": 0
+              },
+              "macro_f1": 0.0
+            },
+            "ausente": {
+              "falsas_aceptaciones": 0,
+              "fraccion_falsas_aceptaciones": 0.0,
+              "abstenciones_correctas": 8
+            },
+            "decisiones_correctas_dos_escenarios": 8,
+            "decisiones_totales": 16
+          }
+        },
+        "single_view_ungloved": {
+          "siempre_emitir": {
+            "consultas": 8,
+            "presente": {
+              "emisiones": 8,
+              "abstenciones": 0,
+              "cobertura": 1.0,
+              "aciertos": 2,
+              "exactitud_total": 0.25,
+              "precision_condicional": 0.25,
+              "top_k_aciertos": {
+                "1": 2,
+                "3": 4,
+                "5": 6
+              },
+              "macro_f1": 0.25
+            },
+            "ausente": {
+              "falsas_aceptaciones": 8,
+              "fraccion_falsas_aceptaciones": 1.0,
+              "abstenciones_correctas": 0
+            },
+            "decisiones_correctas_dos_escenarios": 2,
+            "decisiones_totales": 16
+          },
+          "calibrado": {
+            "consultas": 8,
+            "presente": {
+              "emisiones": 1,
+              "abstenciones": 7,
+              "cobertura": 0.125,
+              "aciertos": 1,
+              "exactitud_total": 0.125,
+              "precision_condicional": 1.0,
+              "top_k_aciertos": {
+                "1": 1,
+                "3": 1,
+                "5": 1
+              },
+              "macro_f1": 0.125
+            },
+            "ausente": {
+              "falsas_aceptaciones": 0,
+              "fraccion_falsas_aceptaciones": 0.0,
+              "abstenciones_correctas": 8
+            },
+            "decisiones_correctas_dos_escenarios": 9,
+            "decisiones_totales": 16
+          }
+        },
+        "cambio_pareado_aciertos_dos_escenarios_por_consulta": {
+          "mejor": 9,
+          "igual": 7,
+          "peor": 0
+        }
+      }
+    },
+    "DTW": {
+      "original": {
+        "siempre_emitir_si_hay_geometria": {
+          "consultas": 16,
+          "presente": {
+            "emisiones": 15,
+            "abstenciones": 1,
+            "cobertura": 0.9375,
+            "aciertos": 5,
+            "exactitud_total": 0.3125,
+            "precision_condicional": 0.3333333333333333,
+            "top_k_aciertos": {
+              "1": 5,
+              "3": 9,
+              "5": 10
+            },
+            "macro_f1": 0.21875
+          },
+          "ausente": {
+            "falsas_aceptaciones": 15,
+            "fraccion_falsas_aceptaciones": 0.9375,
+            "abstenciones_correctas": 1
+          },
+          "decisiones_correctas_dos_escenarios": 6,
+          "decisiones_totales": 32
+        },
+        "calibrado": {
+          "consultas": 16,
+          "presente": {
+            "emisiones": 0,
+            "abstenciones": 16,
+            "cobertura": 0.0,
+            "aciertos": 0,
+            "exactitud_total": 0.0,
+            "precision_condicional": null,
+            "top_k_aciertos": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "macro_f1": 0.0
+          },
+          "ausente": {
+            "falsas_aceptaciones": 0,
+            "fraccion_falsas_aceptaciones": 0.0,
+            "abstenciones_correctas": 16
+          },
+          "decisiones_correctas_dos_escenarios": 16,
+          "decisiones_totales": 32,
+          "por_clase": {
+            "encontrar": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "queso": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "medias": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "mujer": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "aceptar": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "leche": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "semana": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "aprender": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "apagar": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "papa": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "correr": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "martes": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "trampa": {
+              "estrato": "colored_gloves",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "carne": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "cebolla": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            },
+            "agua": {
+              "estrato": "single_view_ungloved",
+              "acepta_presente": false,
+              "acierto_presente": 0,
+              "acepta_ausente": 0
+            }
+          }
+        },
+        "latencia_consulta_ms": {
+          "mediana": 2.8104744997108355,
+          "p95": 3.559659749498678
+        },
+        "colored_gloves": {
+          "siempre_emitir": {
+            "consultas": 8,
+            "presente": {
+              "emisiones": 7,
+              "abstenciones": 1,
+              "cobertura": 0.875,
+              "aciertos": 2,
+              "exactitud_total": 0.25,
+              "precision_condicional": 0.2857142857142857,
+              "top_k_aciertos": {
+                "1": 2,
+                "3": 5,
+                "5": 5
+              },
+              "macro_f1": 0.25
+            },
+            "ausente": {
+              "falsas_aceptaciones": 7,
+              "fraccion_falsas_aceptaciones": 0.875,
+              "abstenciones_correctas": 1
+            },
+            "decisiones_correctas_dos_escenarios": 3,
+            "decisiones_totales": 16
+          },
+          "calibrado": {
+            "consultas": 8,
+            "presente": {
+              "emisiones": 0,
+              "abstenciones": 8,
+              "cobertura": 0.0,
+              "aciertos": 0,
+              "exactitud_total": 0.0,
+              "precision_condicional": null,
+              "top_k_aciertos": {
+                "1": 0,
+                "3": 0,
+                "5": 0
+              },
+              "macro_f1": 0.0
+            },
+            "ausente": {
+              "falsas_aceptaciones": 0,
+              "fraccion_falsas_aceptaciones": 0.0,
+              "abstenciones_correctas": 8
+            },
+            "decisiones_correctas_dos_escenarios": 8,
+            "decisiones_totales": 16
+          }
+        },
+        "single_view_ungloved": {
+          "siempre_emitir": {
+            "consultas": 8,
+            "presente": {
+              "emisiones": 8,
+              "abstenciones": 0,
+              "cobertura": 1.0,
+              "aciertos": 3,
+              "exactitud_total": 0.375,
+              "precision_condicional": 0.375,
+              "top_k_aciertos": {
+                "1": 3,
+                "3": 4,
+                "5": 5
+              },
+              "macro_f1": 0.2708333333333333
+            },
+            "ausente": {
+              "falsas_aceptaciones": 8,
+              "fraccion_falsas_aceptaciones": 1.0,
+              "abstenciones_correctas": 0
+            },
+            "decisiones_correctas_dos_escenarios": 3,
+            "decisiones_totales": 16
+          },
+          "calibrado": {
+            "consultas": 8,
+            "presente": {
+              "emisiones": 0,
+              "abstenciones": 8,
+              "cobertura": 0.0,
+              "aciertos": 0,
+              "exactitud_total": 0.0,
+              "precision_condicional": null,
+              "top_k_aciertos": {
+                "1": 0,
+                "3": 0,
+                "5": 0
+              },
+              "macro_f1": 0.0
+            },
+            "ausente": {
+              "falsas_aceptaciones": 0,
+              "fraccion_falsas_aceptaciones": 0.0,
+              "abstenciones_correctas": 8
+            },
+            "decisiones_correctas_dos_escenarios": 8,
+            "decisiones_totales": 16
+          }
+        },
+        "cambio_pareado_aciertos_dos_escenarios_por_consulta": {
+          "mejor": 10,
+          "igual": 6,
+          "peor": 0
+        }
+      }
+    }
+  },
+  "rss_max_kib_linux": 145496
+}

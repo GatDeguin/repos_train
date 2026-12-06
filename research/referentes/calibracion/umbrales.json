@@ -1,0 +1,12 @@
+{
+  "config": {
+    "modelo_sli_sha256": "59f47f5dc7ffc02f00df6b0563bead2eca0de15b4bd96851b0c690ab8f58e805",
+    "protocolo_sha256": "597bcee9cb3044b0c477a240d26ab8edc68bc2e857d9a63505d3be6c3a0cb1bd",
+    "manifiesto_abierto_sha256": "5a29e3e9a5aac50b124c489e8da7c418c961963a431745bf827f90c779f1df72",
+    "evaluador_sha256": "ba8efb67f43e655a6536886fed204ccc6ec090b1efd2b180e3d485643530002d"
+  },
+  "umbrales": {
+    "SLI": 0.26341311692618735,
+    "DTW": 0.45467189739360525
+  }
+}
