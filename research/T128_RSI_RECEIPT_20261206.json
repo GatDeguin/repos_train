@@ -1,0 +1,2564 @@
+{
+  "config": {
+    "id": "T128",
+    "prior": "c8b17c44a3b884be4f88665cdbe6dfb7b6707796",
+    "catalog": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+    "source": "3d96957e4931dede612558a0712c47e7f507357a",
+    "classes": [
+      55,
+      63
+    ],
+    "labels": {
+      "55": "Atrapar",
+      "63": "Dar"
+    },
+    "rep": 1,
+    "fit": [
+      1,
+      2,
+      3
+    ],
+    "dev": [
+      4,
+      5,
+      6
+    ],
+    "bins": 8,
+    "maskbins": 32,
+    "sdFloor": 0.1,
+    "gate": "phase fit 6/6; phase dev >=5/6 and >=2 more than both reversal-invariant and mask, positive gain in >=2 dev signers, phase reverse loses >=2/6; no test or promotion; candidate contrast lexical, motion direction not independently annotated"
+  },
+  "config_sha256": "a6fc496765cede5eca67535298086f2de81fc51e83506d04fa7d1264fb204192",
+  "inputs": [
+    {
+      "id": "055_001_001",
+      "y": 55,
+      "signer": 1,
+      "rep": 1,
+      "frames": 70,
+      "bytes": 126128,
+      "git_blob": "a8e83a2dd76d8c54aafe1af0fdf9ce6c17484401",
+      "sha256": "57c0ddb28a8f58d6075bd581beba6fb6b6d833f7a879c95bc03302c6c34e7104"
+    },
+    {
+      "id": "063_001_001",
+      "y": 63,
+      "signer": 1,
+      "rep": 1,
+      "frames": 108,
+      "bytes": 194528,
+      "git_blob": "1ddad527f7a96e396976ddc336eb21e9b0346d20",
+      "sha256": "08f39d772db848fbe3ab883adce71859db6884f2a4445fa057a610717a93772b"
+    },
+    {
+      "id": "055_002_001",
+      "y": 55,
+      "signer": 2,
+      "rep": 1,
+      "frames": 61,
+      "bytes": 109928,
+      "git_blob": "9aa33902a9cb8055c7bd8485734d329f64968061",
+      "sha256": "c8f1b7f1ca802f52c4f0784e08953670540482e77e65ef6dbe35e21ad72b3d2a"
+    },
+    {
+      "id": "063_002_001",
+      "y": 63,
+      "signer": 2,
+      "rep": 1,
+      "frames": 129,
+      "bytes": 232328,
+      "git_blob": "a4c1dfbbc82a97d79d9a3c886918a52fd911f323",
+      "sha256": "b4cb63069fe46974807d139f295f8f17662795617f10621879224d5aa20b8267"
+    },
+    {
+      "id": "055_003_001",
+      "y": 55,
+      "signer": 3,
+      "rep": 1,
+      "frames": 62,
+      "bytes": 111728,
+      "git_blob": "4f77dcf2daa03f4db5412bcb966072e10511a368",
+      "sha256": "2ba0a6798e3ccbb243cdb3326c85cf324cbd488585a1602c08400c212b10748a"
+    },
+    {
+      "id": "063_003_001",
+      "y": 63,
+      "signer": 3,
+      "rep": 1,
+      "frames": 73,
+      "bytes": 131528,
+      "git_blob": "fb16307dfe2396a6243eec673904be5707c4e24a",
+      "sha256": "718ca4ae372b3107bd0f73eff58be9314194a029623bdfe2bc654942ebe2f2ac"
+    },
+    {
+      "id": "055_004_001",
+      "y": 55,
+      "signer": 4,
+      "rep": 1,
+      "frames": 41,
+      "bytes": 73928,
+      "git_blob": "6bb3da1027de90b8a030f1de54e3e266e3db774b",
+      "sha256": "edaa70e02c6a0c4b80550f89aa6e8e36d86fe5572dd0846eeaf026e4d3376b51"
+    },
+    {
+      "id": "063_004_001",
+      "y": 63,
+      "signer": 4,
+      "rep": 1,
+      "frames": 62,
+      "bytes": 111728,
+      "git_blob": "d402d9d6fc15e385d59879892d78190714150c61",
+      "sha256": "ac3284ca15b33030336f058f30ceecf3bfe0780642b88e33bdddea923f93e6ed"
+    },
+    {
+      "id": "055_005_001",
+      "y": 55,
+      "signer": 5,
+      "rep": 1,
+      "frames": 50,
+      "bytes": 90128,
+      "git_blob": "442933fbeb8b0479f1feea0fbe5c806591cd642c",
+      "sha256": "9d88f92a1ce1f40a433aa156367564ea7332f424d6ab0b4c69585910441f7344"
+    },
+    {
+      "id": "063_005_001",
+      "y": 63,
+      "signer": 5,
+      "rep": 1,
+      "frames": 57,
+      "bytes": 102728,
+      "git_blob": "bc66a9ca041580e0228a2439fd6799bfe8633f61",
+      "sha256": "69207e07826be9bc4e622b2d31785e28810dfe06832849c6981439c359969d41"
+    },
+    {
+      "id": "055_006_001",
+      "y": 55,
+      "signer": 6,
+      "rep": 1,
+      "frames": 50,
+      "bytes": 90128,
+      "git_blob": "02f5497fb7999accac1c1ca0dc0d0d49f96ce55b",
+      "sha256": "f9dcb7ece424b1078155e4935bf52bd36862585933698513aa075ad5bca4d7be"
+    },
+    {
+      "id": "063_006_001",
+      "y": 63,
+      "signer": 6,
+      "rep": 1,
+      "frames": 78,
+      "bytes": 140528,
+      "git_blob": "3e590331e18fcca44cee380fe51f38c0fb287669",
+      "sha256": "d3cc1189405bc2409ed8e5db8e85c047e41b87921805f6fd9f5d4d4ddb7c1d39"
+    }
+  ],
+  "failures": [],
+  "models": {
+    "phase": {
+      "features": 1232,
+      "sha256": "13c9dfc73b6918e6f3ca046de4f91fe8e5300dffdeffc3bd2408aa2362aee343"
+    },
+    "sym": {
+      "features": 1232,
+      "sha256": "13df06f9b61c98a3a9154a79192fa9d832a5e055fef7567445f1780eaf916809"
+    },
+    "spatial": {
+      "features": 308,
+      "sha256": "7b8f219cf2307e4cc193a80bccaf946dfb564d3bfd3946fcd3bddf25e83d9ab3"
+    },
+    "mask": {
+      "features": 2476,
+      "sha256": "97dfa41ac72e28f933d3cecff035960a8adce7a3932e74cb7225d33f48edf1ba"
+    },
+    "duration": {
+      "features": 76,
+      "sha256": "9bc5a8b11e170b89d90f6fd815992e1dfbfec6e8666307165bee8beacdae7220"
+    }
+  },
+  "results": {
+    "phase": {
+      "fit": {
+        "n": 6,
+        "correct": 6,
+        "top1": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "macro_f1": 1,
+        "reciprocal": 3,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "055_001_001",
+            "y": 55,
+            "signer": 1,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 1.5872896586883587
+          },
+          {
+            "id": "063_001_001",
+            "y": 63,
+            "signer": 1,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -1.22678215172544
+          },
+          {
+            "id": "055_002_001",
+            "y": 55,
+            "signer": 2,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 1.1932375262296442
+          },
+          {
+            "id": "063_002_001",
+            "y": 63,
+            "signer": 2,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -1.9660871624151226
+          },
+          {
+            "id": "055_003_001",
+            "y": 55,
+            "signer": 3,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 1.5424005740080322
+          },
+          {
+            "id": "063_003_001",
+            "y": 63,
+            "signer": 3,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -1.130058444785464
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.383416236617594
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.167006348263457
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.0632115409950398
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.0812853758142373
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.1016017674469867
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.4747671724875673
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 5,
+          "top1": 0.8333333333333334,
+          "coverage": 1,
+          "conditional_accuracy": 0.8333333333333334,
+          "macro_f1": 0.8285714285714285,
+          "reciprocal": 2,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.82969944106617
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.5098877952728771
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.6377219985187339
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.5179158011700653
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.8572357468530785
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.7303739816125774
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.0889893900355476
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.8745171732961993
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.8492686116403922
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.7766238897856309
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.12652643367174288
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.1122429731742898
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 5,
+          "top1": 0.8333333333333334,
+          "coverage": 1,
+          "conditional_accuracy": 0.8333333333333334,
+          "macro_f1": 0.8285714285714285,
+          "reciprocal": 2,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.1823808161665799
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.9058335101332978
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.8716682437546739
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.6559916404592716
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.0034512685775728302
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.241668745346275
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        }
+      }
+    },
+    "sym": {
+      "fit": {
+        "n": 6,
+        "correct": 6,
+        "top1": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "macro_f1": 1,
+        "reciprocal": 3,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "055_001_001",
+            "y": 55,
+            "signer": 1,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 1.0433178232702467
+          },
+          {
+            "id": "063_001_001",
+            "y": 63,
+            "signer": 1,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.8984080381981245
+          },
+          {
+            "id": "055_002_001",
+            "y": 55,
+            "signer": 2,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 0.2516401294415851
+          },
+          {
+            "id": "063_002_001",
+            "y": 63,
+            "signer": 2,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -1.0831762038167494
+          },
+          {
+            "id": "055_003_001",
+            "y": 55,
+            "signer": 3,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 1.2463061741439794
+          },
+          {
+            "id": "063_003_001",
+            "y": 63,
+            "signer": 3,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.5596798848409335
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.0413743947282224
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.6109304623200906
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.164172500367755
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.5970770586791102
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.04879720157381717
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.7197396922619281
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.043271989528893
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.6105435877369647
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.156065894596417
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.5880739068556431
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.07240983147461644
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.7212240987970684
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.0168932659729613
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.49190228850050044
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.8258999911988263
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.4960997062526773
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.09983355147806672
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.6614831769945879
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.0954547631798954
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.5473965963301145
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.9164560222267035
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.36000880608776664
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.31153235797726664
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.7616054100782856
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        }
+      }
+    },
+    "spatial": {
+      "fit": {
+        "n": 6,
+        "correct": 6,
+        "top1": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "macro_f1": 1,
+        "reciprocal": 3,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "055_001_001",
+            "y": 55,
+            "signer": 1,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 1.1591875187611986
+          },
+          {
+            "id": "063_001_001",
+            "y": 63,
+            "signer": 1,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.6944841493306647
+          },
+          {
+            "id": "055_002_001",
+            "y": 55,
+            "signer": 2,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 0.07393152932620073
+          },
+          {
+            "id": "063_002_001",
+            "y": 63,
+            "signer": 2,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.8328523585163392
+          },
+          {
+            "id": "055_003_001",
+            "y": 55,
+            "signer": 3,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 1.2180431687581812
+          },
+          {
+            "id": "063_003_001",
+            "y": 63,
+            "signer": 3,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.9238257089985784
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.9704860701318216
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.8315577032708389
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.0513474204389293
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.7045844234192026
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.41568230221005287
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.0949787161569438
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.9704860701318212
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.8315577032708387
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.0513474204389301
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.7045844234192034
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.41568230221005353
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.0949787161569442
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.9704860701318214
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.8315577032708388
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 1.0513474204389293
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.7045844234192031
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.41568230221005265
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.0949787161569438
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.9666076335241107
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.8279365876055576
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.8343403858558007
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.6007302362359619
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.09451229686545504
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -1.083047738766619
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        }
+      }
+    },
+    "mask": {
+      "fit": {
+        "n": 6,
+        "correct": 5,
+        "top1": 0.8333333333333334,
+        "coverage": 1,
+        "conditional_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8285714285714285,
+        "reciprocal": 2,
+        "per_signer": {
+          "1": 2,
+          "2": 1,
+          "3": 2
+        },
+        "confusion": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "055_001_001",
+            "y": 55,
+            "signer": 1,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 0.15065704909204009
+          },
+          {
+            "id": "063_001_001",
+            "y": 63,
+            "signer": 1,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.04749719998986816
+          },
+          {
+            "id": "055_002_001",
+            "y": 55,
+            "signer": 2,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.0528931400827479
+          },
+          {
+            "id": "063_002_001",
+            "y": 63,
+            "signer": 2,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.0481684732638369
+          },
+          {
+            "id": "055_003_001",
+            "y": 55,
+            "signer": 3,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 0.051603455701901446
+          },
+          {
+            "id": "063_003_001",
+            "y": 63,
+            "signer": 3,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.05370169145748786
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 6,
+          "top1": 1,
+          "coverage": 1,
+          "conditional_accuracy": 1,
+          "macro_f1": 1,
+          "reciprocal": 3,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.3472150209853062
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05296635011846636
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.021031836486029576
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.00013034346785156803
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.0208691859383293
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.02179437875180018
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 4,
+          "top1": 0.6666666666666666,
+          "coverage": 1,
+          "conditional_accuracy": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "reciprocal": 1,
+          "per_signer": {
+            "4": 2,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.3472150209853062
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05296635011846636
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05140170735303684
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.0522084753521197
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.0515643579007119
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05351709868130894
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 5,
+          "top1": 0.8333333333333334,
+          "coverage": 1,
+          "conditional_accuracy": 0.8333333333333334,
+          "macro_f1": 0.8285714285714285,
+          "reciprocal": 2,
+          "per_signer": {
+            "4": 2,
+            "5": 2,
+            "6": 1
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.3474142679062773
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05296635011846636
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.13299280848309802
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.050691252013294275
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.04939689598810659
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05268952231467372
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 4,
+          "top1": 0.6666666666666666,
+          "coverage": 1,
+          "conditional_accuracy": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "reciprocal": 1,
+          "per_signer": {
+            "4": 2,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.3470157740644595
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05296635011846636
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05199785028322835
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05258778118682863
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05199785028322835
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05399996725812439
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        }
+      }
+    },
+    "duration": {
+      "fit": {
+        "n": 6,
+        "correct": 5,
+        "top1": 0.8333333333333334,
+        "coverage": 1,
+        "conditional_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8285714285714285,
+        "reciprocal": 2,
+        "per_signer": {
+          "1": 2,
+          "2": 1,
+          "3": 2
+        },
+        "confusion": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "055_001_001",
+            "y": 55,
+            "signer": 1,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 0.27380850954484015
+          },
+          {
+            "id": "063_001_001",
+            "y": 63,
+            "signer": 1,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.13115470074893348
+          },
+          {
+            "id": "055_002_001",
+            "y": 55,
+            "signer": 2,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.06611014312957436
+          },
+          {
+            "id": "063_002_001",
+            "y": 63,
+            "signer": 2,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.1515393020299361
+          },
+          {
+            "id": "055_003_001",
+            "y": 55,
+            "signer": 3,
+            "pred": 55,
+            "literal": "Atrapar",
+            "margin": 0.16744753217549635
+          },
+          {
+            "id": "063_003_001",
+            "y": 63,
+            "signer": 3,
+            "pred": 63,
+            "literal": "Dar",
+            "margin": -0.09245189581189209
+          }
+        ]
+      },
+      "dev": {
+        "original": {
+          "n": 6,
+          "correct": 5,
+          "top1": 0.8333333333333334,
+          "coverage": 1,
+          "conditional_accuracy": 0.8333333333333334,
+          "macro_f1": 0.8285714285714285,
+          "reciprocal": 2,
+          "per_signer": {
+            "4": 2,
+            "5": 1,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 3.16777808406351
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.06849524903008629
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.5077000495253458
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.10967598662561566
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.15211261465493228
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.008397276430140967
+            }
+          ]
+        },
+        "reverse": {
+          "n": 6,
+          "correct": 5,
+          "top1": 0.8333333333333334,
+          "coverage": 1,
+          "conditional_accuracy": 0.8333333333333334,
+          "macro_f1": 0.8285714285714285,
+          "reciprocal": 2,
+          "per_signer": {
+            "4": 2,
+            "5": 1,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 3.16777808406351
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.06849524903008629
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.5077000495253458
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.10967598662561566
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.15211261465493228
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.008397276430140967
+            }
+          ]
+        },
+        "shuffle": {
+          "n": 6,
+          "correct": 5,
+          "top1": 0.8333333333333334,
+          "coverage": 1,
+          "conditional_accuracy": 0.8333333333333334,
+          "macro_f1": 0.8285714285714285,
+          "reciprocal": 2,
+          "per_signer": {
+            "4": 2,
+            "5": 1,
+            "6": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 3.16777808406351
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.06849524903008629
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.5077000495253458
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.10967598662561566
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 0.15211261465493228
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.008397276430140967
+            }
+          ]
+        },
+        "static": {
+          "n": 6,
+          "correct": 4,
+          "top1": 0.6666666666666666,
+          "coverage": 1,
+          "conditional_accuracy": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "reciprocal": 1,
+          "per_signer": {
+            "4": 2,
+            "5": 1,
+            "6": 1
+          },
+          "confusion": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": 55,
+              "literal": "Atrapar",
+              "margin": 3.1430857035800273
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.06849524903008629
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.03694254387154189
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.05616187173094062
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.03694254387154189
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": 63,
+              "literal": "Dar",
+              "margin": -0.10216940742210327
+            }
+          ]
+        },
+        "blank": {
+          "n": 6,
+          "correct": 0,
+          "top1": 0,
+          "coverage": 0,
+          "conditional_accuracy": null,
+          "macro_f1": 0,
+          "reciprocal": 0,
+          "per_signer": {
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "output": [
+            {
+              "id": "055_004_001",
+              "y": 55,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_004_001",
+              "y": 63,
+              "signer": 4,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_005_001",
+              "y": 55,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_005_001",
+              "y": 63,
+              "signer": 5,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "055_006_001",
+              "y": 55,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            },
+            {
+              "id": "063_006_001",
+              "y": 63,
+              "signer": 6,
+              "pred": null,
+              "literal": "",
+              "margin": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "invariance": [
+    {
+      "id": "055_001_001",
+      "spatialMax": 1.1102230246251565e-15,
+      "symMax": 0.04666908713391704
+    },
+    {
+      "id": "063_001_001",
+      "spatialMax": 1.3322676295501878e-15,
+      "symMax": 0.027544758507109135
+    },
+    {
+      "id": "055_002_001",
+      "spatialMax": 8.881784197001252e-16,
+      "symMax": 0.007960622302090103
+    },
+    {
+      "id": "063_002_001",
+      "spatialMax": 9.992007221626409e-16,
+      "symMax": 0.029569419901037786
+    },
+    {
+      "id": "055_003_001",
+      "spatialMax": 1.5543122344752192e-15,
+      "symMax": 0.02154684804799334
+    },
+    {
+      "id": "063_003_001",
+      "spatialMax": 5.551115123125783e-16,
+      "symMax": 0.0039633194995890575
+    },
+    {
+      "id": "055_004_001",
+      "spatialMax": 6.661338147750939e-16,
+      "symMax": 0.010816849478677337
+    },
+    {
+      "id": "063_004_001",
+      "spatialMax": 4.440892098500626e-16,
+      "symMax": 0.0094156901859474
+    },
+    {
+      "id": "055_005_001",
+      "spatialMax": 1.5543122344752192e-15,
+      "symMax": 0.19324070528073156
+    },
+    {
+      "id": "063_005_001",
+      "spatialMax": 5.551115123125783e-16,
+      "symMax": 0.020987342618040028
+    },
+    {
+      "id": "055_006_001",
+      "spatialMax": 6.661338147750939e-16,
+      "symMax": 0.044890382987920474
+    },
+    {
+      "id": "063_006_001",
+      "spatialMax": 5.551115123125783e-16,
+      "symMax": 0.010725221428790122
+    }
+  ],
+  "gate": {
+    "fit": true,
+    "dev": true,
+    "vs_sym": false,
+    "vs_mask": false,
+    "per_signer_sym": false,
+    "per_signer_mask": false,
+    "reverse": false
+  },
+  "elapsed_ms": 296,
+  "replay_commit": "1fcd78641e30186e9ed195f721f8696949d5b84c",
+  "replay_command": "node research/t128_phase_order.mjs",
+  "role": "experimental diagnostic; not production",
+  "decision": "change hypothesis or contrast; gate failed",
+  "integration": {
+    "input": "third-party NPY <f8 [T,225], 33 pose + 21+21 hand points assumed catalog order, XY shoulder midpoint/scale clip [-8,8], masks inferred from finite values and all-zero blocks; no face mesh; FPS/PTS, lateral identity and mirror not verified",
+    "output": "binary isolated lexical centroid classification, no free translation",
+    "weights": "hashes of in-memory fitted centroid parameters; no exported weights",
+    "stable": "V6.2 XY75 unchanged; H553 not equivalent; parity arrays unavailable; no application modification",
+    "limits": "historical participants, repetition 1, no official test; no independent directional linguistic annotation; no V6.2 replay; 32-bin mask summary not full sequence; blank abstention by design; replay via network not separately executed; latency of classifier and physical camera not measured"
+  },
+  "source_url": "https://github.com/Iann7/LSA64DNN/tree/3d96957e4931dede612558a0712c47e7f507357a",
+  "prior_receipt": "https://github.com/GatDeguin/repos_train/blob/c8b17c44a3b884be4f88665cdbe6dfb7b6707796/research/T127_RSI_RECEIPT_20261206.json"
+}
