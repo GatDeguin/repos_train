@@ -1,0 +1,665 @@
+{
+  "config": {
+    "id": "T128",
+    "classes": [
+      53,
+      54
+    ],
+    "labels": [
+      "Aparecer",
+      "Aterrizar"
+    ],
+    "fit": [
+      1,
+      2,
+      3
+    ],
+    "dev": [
+      4,
+      5,
+      6
+    ],
+    "rep": 2,
+    "bins": 12,
+    "sdFloor": 0.1,
+    "maskFrames": 256,
+    "source": "3d96957e4931dede612558a0712c47e7f507357a",
+    "catalog": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+    "prior": "c8b17c44a3b884be4f88665cdbe6dfb7b6707796",
+    "gate": "fit phase 6/6; dev phase >=5/6 and >=2/6 better than invariant and full mask, positive gain in >=2/3 groups vs each; reverse and shuffle each >=2/6 below original; no test or promotion",
+    "selection": "new two-handed classes with plausible motion differences; directional minimal pair NOT linguistically certified",
+    "budget": "12 existing NPY reads; local JS; no Actions or new media"
+  },
+  "config_sha256": "102504ec4edd15feddc0da7f5bb1697dbfb7d3d3abef1785c7101417ad6a880d",
+  "protocol_commit": "42dbfacdb921e509f5356a579a9f09506fe323c1",
+  "inputs": [
+    {
+      "id": "053_001_002",
+      "y": 53,
+      "signer": 1,
+      "frames": 68,
+      "bytes": 122528,
+      "git_blob": "619679cb2c194497b40d0392ce8822aa63f0d8df",
+      "sha256": "c6e0eb76f63f3c83d77407b3cf6693fa7bc6c7c46065ace391e93a5906cefa41"
+    },
+    {
+      "id": "054_001_002",
+      "y": 54,
+      "signer": 1,
+      "frames": 96,
+      "bytes": 172928,
+      "git_blob": "19cbe7d311b96bccc00fcffa6c092934eb344840",
+      "sha256": "de829445a989b1385d1eebf6831b46bb8e16e43a16dfa28f9ea932a0300d593e"
+    },
+    {
+      "id": "053_002_002",
+      "y": 53,
+      "signer": 2,
+      "frames": 101,
+      "bytes": 181928,
+      "git_blob": "a3d41bd5ea0bd9ff735fbd3e490248804423f563",
+      "sha256": "b43ab5c94ed5e0087596fb3d491963b0676750124412bf1108f43bc2247b86e0"
+    },
+    {
+      "id": "054_002_002",
+      "y": 54,
+      "signer": 2,
+      "frames": 125,
+      "bytes": 225128,
+      "git_blob": "8832e42dfbfebc9d8df0ba49bf6306cce59dbfbb",
+      "sha256": "05745a3d0896b924b2ef823a61b118f1ef6642de20e7ec07b408bb39f55a3b01"
+    },
+    {
+      "id": "053_003_002",
+      "y": 53,
+      "signer": 3,
+      "frames": 61,
+      "bytes": 109928,
+      "git_blob": "818bf5337473def84f0951a86fafce8637be3dc3",
+      "sha256": "678d0ea9e3dd82c02511f0c3d9fdc82bbe8438496abfcaa0472b9a337ac487d4"
+    },
+    {
+      "id": "054_003_002",
+      "y": 54,
+      "signer": 3,
+      "frames": 125,
+      "bytes": 225128,
+      "git_blob": "f445e18d8c06457ef3666712bea21ba4919d494b",
+      "sha256": "7fe41abc1c4781908f93b344044823d8e002d2acfcd17504fd79ba5250d22f1c"
+    },
+    {
+      "id": "053_004_002",
+      "y": 53,
+      "signer": 4,
+      "frames": 66,
+      "bytes": 118928,
+      "git_blob": "f68f94abfe8432a3dd2e6eb1d8ea030eec28c0e3",
+      "sha256": "4fe4148247a679ec788bcffb39a85482b4c398775dd3d9c3dbb1e064d68ac550"
+    },
+    {
+      "id": "054_004_002",
+      "y": 54,
+      "signer": 4,
+      "frames": 60,
+      "bytes": 108128,
+      "git_blob": "f7c85fb90675cb80b7ba8b96583c77da9676a9a5",
+      "sha256": "3c9400bba4544779fbd8ddc642b7b50af9724f069a7e14392dd074c42749e65d"
+    },
+    {
+      "id": "053_005_002",
+      "y": 53,
+      "signer": 5,
+      "frames": 65,
+      "bytes": 117128,
+      "git_blob": "55f677accc2a327cb1dc1f275c9ba3e45f2b6337",
+      "sha256": "d2e8ccae937f42c22f276a0d464d0bca0c772db93c0dab92f68346127b53bd74"
+    },
+    {
+      "id": "054_005_002",
+      "y": 54,
+      "signer": 5,
+      "frames": 140,
+      "bytes": 252128,
+      "git_blob": "8634df6c64fe31ba5ba734b8eec58ae081df9172",
+      "sha256": "51840a7706d2704e3fe6c84abc72ada1b669780057457ee24ee2fdd039da3678"
+    },
+    {
+      "id": "053_006_002",
+      "y": 53,
+      "signer": 6,
+      "frames": 77,
+      "bytes": 138728,
+      "git_blob": "cded40fbc148b5c248501367f14f30f1b4a677a6",
+      "sha256": "9504d8561df12dfc5a0f0cd4867b2847f11f664ef61cfc93921dac10ad9e0456"
+    },
+    {
+      "id": "054_006_002",
+      "y": 54,
+      "signer": 6,
+      "frames": 91,
+      "bytes": 163928,
+      "git_blob": "6a5209bf4dfba7e3918b2d4161378315e8cfbf8e",
+      "sha256": "fe59eb8b45ffb9ce95d7d1118ea63e4bf80f686bdae1c7d177b6f923888732d0"
+    }
+  ],
+  "failures": [],
+  "models": {
+    "phase": {
+      "features": 1848,
+      "sha256": "9504c3a10796a03b3c925887fec22d8df8d39ad4b58d82ffaa1c12b0e3700cf9"
+    },
+    "invariant": {
+      "features": 1848,
+      "sha256": "45911daf14faad5959f45b53ed1f3da7d2d7ed6816405f0d0f337d2280b2a00c"
+    },
+    "spatial": {
+      "features": 154,
+      "sha256": "72f32889bf4181f179bcf3566ebe0461c1b29bf70ec3bd8a84061357571680cb"
+    },
+    "priorCombined": {
+      "features": 1386,
+      "sha256": "e4a0a1c330f61571f8cee1caec99aba782cb579a83729d199cc3f4ad72096838"
+    },
+    "mask": {
+      "features": 19201,
+      "sha256": "3a52b4975dc38fd633943724fe72c2067b386c4908383433692729d78c84b2c3"
+    },
+    "nuisance": {
+      "features": 76,
+      "sha256": "cdfb7819a7ec08be068bef6c2fbc071638a87642db96f3f4d3550e20973019eb"
+    }
+  },
+  "results": {
+    "phase": {
+      "fit": {
+        "n": 6,
+        "correct": 5,
+        "top1": 0.8333333333333334,
+        "coverage": 1,
+        "conditional_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8285714285714285,
+        "reciprocal": 2,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 1
+        },
+        "confusion": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "053_001_002",
+            "y": 53,
+            "signer": 1,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 2.43625014630971
+          },
+          {
+            "id": "054_001_002",
+            "y": 54,
+            "signer": 1,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -1.5362418367695312
+          },
+          {
+            "id": "053_002_002",
+            "y": 53,
+            "signer": 2,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 2.0312484306611616
+          },
+          {
+            "id": "054_002_002",
+            "y": 54,
+            "signer": 2,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -1.6393917089536651
+          },
+          {
+            "id": "053_003_002",
+            "y": 53,
+            "signer": 3,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.00504344369459564
+          },
+          {
+            "id": "054_003_002",
+            "y": 54,
+            "signer": 3,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -1.2868215875530857
+          }
+        ]
+      }
+    },
+    "invariant": {
+      "fit": {
+        "n": 6,
+        "correct": 5,
+        "top1": 0.8333333333333334,
+        "coverage": 1,
+        "conditional_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8285714285714285,
+        "reciprocal": 2,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 1
+        },
+        "confusion": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "053_001_002",
+            "y": 53,
+            "signer": 1,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 1.4620282415418644
+          },
+          {
+            "id": "054_001_002",
+            "y": 54,
+            "signer": 1,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.9312241760229574
+          },
+          {
+            "id": "053_002_002",
+            "y": 53,
+            "signer": 2,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 1.2694019930551745
+          },
+          {
+            "id": "054_002_002",
+            "y": 54,
+            "signer": 2,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -1.0484554970247748
+          },
+          {
+            "id": "053_003_002",
+            "y": 53,
+            "signer": 3,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.08224665029086342
+          },
+          {
+            "id": "054_003_002",
+            "y": 54,
+            "signer": 3,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.6695039112584416
+          }
+        ]
+      }
+    },
+    "spatial": {
+      "fit": {
+        "n": 6,
+        "correct": 5,
+        "top1": 0.8333333333333334,
+        "coverage": 1,
+        "conditional_accuracy": 0.8333333333333334,
+        "macro_f1": 0.8285714285714285,
+        "reciprocal": 2,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 1
+        },
+        "confusion": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "053_001_002",
+            "y": 53,
+            "signer": 1,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 1.5070708938550925
+          },
+          {
+            "id": "054_001_002",
+            "y": 54,
+            "signer": 1,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.6725341814364475
+          },
+          {
+            "id": "053_002_002",
+            "y": 53,
+            "signer": 2,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 1.4118025040820112
+          },
+          {
+            "id": "054_002_002",
+            "y": 54,
+            "signer": 2,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -1.2222413493502637
+          },
+          {
+            "id": "053_003_002",
+            "y": 53,
+            "signer": 3,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.28036870560583127
+          },
+          {
+            "id": "054_003_002",
+            "y": 54,
+            "signer": 3,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.7437291615445618
+          }
+        ]
+      }
+    },
+    "priorCombined": {
+      "fit": {
+        "n": 6,
+        "correct": 6,
+        "top1": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "macro_f1": 1,
+        "reciprocal": 3,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "053_001_002",
+            "y": 53,
+            "signer": 1,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 0.7774062306873115
+          },
+          {
+            "id": "054_001_002",
+            "y": 54,
+            "signer": 1,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.4834949342395533
+          },
+          {
+            "id": "053_002_002",
+            "y": 53,
+            "signer": 2,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 0.5951195185671962
+          },
+          {
+            "id": "054_002_002",
+            "y": 54,
+            "signer": 2,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.24965517293008588
+          },
+          {
+            "id": "053_003_002",
+            "y": 53,
+            "signer": 3,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 0.23010113625260825
+          },
+          {
+            "id": "054_003_002",
+            "y": 54,
+            "signer": 3,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.869476778337473
+          }
+        ]
+      }
+    },
+    "mask": {
+      "fit": {
+        "n": 6,
+        "correct": 6,
+        "top1": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "macro_f1": 1,
+        "reciprocal": 3,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "053_001_002",
+            "y": 53,
+            "signer": 1,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 0.606421344331437
+          },
+          {
+            "id": "054_001_002",
+            "y": 54,
+            "signer": 1,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.2650695276287599
+          },
+          {
+            "id": "053_002_002",
+            "y": 53,
+            "signer": 2,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 0.49929564464180126
+          },
+          {
+            "id": "054_002_002",
+            "y": 54,
+            "signer": 2,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.5486391905606274
+          },
+          {
+            "id": "053_003_002",
+            "y": 53,
+            "signer": 3,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 0.17467685488437756
+          },
+          {
+            "id": "054_003_002",
+            "y": 54,
+            "signer": 3,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.4666851256681898
+          }
+        ]
+      }
+    },
+    "nuisance": {
+      "fit": {
+        "n": 6,
+        "correct": 6,
+        "top1": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "macro_f1": 1,
+        "reciprocal": 3,
+        "per_signer": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "output": [
+          {
+            "id": "053_001_002",
+            "y": 53,
+            "signer": 1,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 1.4805540284273186
+          },
+          {
+            "id": "054_001_002",
+            "y": 54,
+            "signer": 1,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -0.17634137717130577
+          },
+          {
+            "id": "053_002_002",
+            "y": 53,
+            "signer": 2,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 1.5183371837939859
+          },
+          {
+            "id": "054_002_002",
+            "y": 54,
+            "signer": 2,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -2.0592416130450593
+          },
+          {
+            "id": "053_003_002",
+            "y": 53,
+            "signer": 3,
+            "pred": 53,
+            "literal": "Aparecer",
+            "margin": 0.7325758606749331
+          },
+          {
+            "id": "054_003_002",
+            "y": 54,
+            "signer": 3,
+            "pred": 54,
+            "literal": "Aterrizar",
+            "margin": -1.4958840826798745
+          }
+        ]
+      }
+    }
+  },
+  "elapsed_ms": 166,
+  "decision": "fit gate failed; dev unopened",
+  "replay_commit": "e5e5a23bf82de5863f23065dc0549f38abc39d11",
+  "replay_command": "node research/t128_phase.mjs",
+  "integration": {
+    "role": "experimental diagnostic only",
+    "weights_path": null,
+    "weights_exported": false,
+    "input": "NPY little-endian float64 [T,225] interpreted 33 pose + 21 each hand, XY normalized to shoulder center/distance; Z ignored; mask inferred from finite coords and all-zero blocks; no certified FPS/PTS, laterality or mirror, third-party pose not parity-certified; no H553 face",
+    "output": "binary lexical labels Aparecer/Aterrizar or abstention; no translation",
+    "label_version": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+    "compatibility": "not a drop-in replacement for V6.2 XY75; no interface changes; no production writes",
+    "missing": "RGB ZIP, actual parity tensors, stable/candidate scores on same bank, physical camera, LSA-T and continuous metrics; independent replay not run"
+  },
+  "limitations": [
+    "historical participants, not new signers",
+    "directional linguistic contrast not certified",
+    "full mask control same centroid algorithm but different dimensionality",
+    "reversal/shuffle are sensitivity probes not relabelled language",
+    "no official test opened; dev bytes loaded before fitting but not scored unless fit gate passes",
+    "priorCombined refit implementation of T127 feature baseline not original frozen model"
+  ],
+  "external_runs": "No list-all-runs connector endpoint found; no CI launched"
+}
