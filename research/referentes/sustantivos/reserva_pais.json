@@ -1,0 +1,28 @@
+{
+  "estado": "Reserva cerrada de una pareja nominal, 2 entradas del mismo catálogo y 1 contraste. Sólo metadatos, sin descarga del audiovisual ni extracción, puntuación o inspección de píxeles.",
+  "repositorio": "https://github.com/Avril2304/HandUp",
+  "revision": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+  "catalogo_ruta": "ProyectoFinal/signs_database.json",
+  "catalogo_git_sha1": "0054583524a15d3801b872068937bab9a5f706e6",
+  "catalogo_sha256_calculado": "ffc94b9f207b9a7dec6700f5629f0044584c93bc88ff9f487f9b1661f46db2eb",
+  "medio": [
+    {
+      "id_catalogo": "sign_359",
+      "titulo_catalogo": "PAÍS",
+      "fuente_catalogo": "señario_v2",
+      "ruta": "ProyectoFinal/Assets/signs/paises/pais.mp4",
+      "git_blob_sha1_publicado": "f7c1ee44009244a91a2e049816730e5858d9270f",
+      "bytes_segun_arbol_git": 158583
+    },
+    {
+      "id_catalogo": "sign_361",
+      "titulo_catalogo": "PAÍSES PLURAL",
+      "fuente_catalogo": "señario_v2",
+      "ruta": "ProyectoFinal/Assets/signs/paises/paises_plural.mp4",
+      "git_blob_sha1_publicado": "666fdf47d9b38e4af600f7666035123f06ac64c9",
+      "bytes_segun_arbol_git": 102037
+    }
+  ],
+  "control_de_solapamiento": "Sin coincidencias por ID o ruta de video en las particiones y registros experimentales locales inspeccionados; las coincidencias corresponden a copias del catálogo y árbol de archivos del editor. Las manifestaciones nominales de las publicaciones y los bancos lexicales y numéricos inspeccionados no listan este par. No se certifican independencia de señante, grabación o ausencia de inclusión inadvertida en corpus externos.",
+  "regla_de_apertura": "Congelar un lector elegido por validación independiente y el criterio de éxito antes de abrir el par. No emplearlo para desarrollar, elegir o recalibrar el lector. Revisar duplicación de fuente antes de atribuir transferencia."
+}
