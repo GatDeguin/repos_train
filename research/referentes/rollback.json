@@ -1,0 +1,16 @@
+{
+  "LSA64_V6_2_Windows_UTF8.zip": {
+    "sha256": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "bytes": 39231277,
+    "regular_members_crc_verified": 55
+  },
+  "LSA64_V6_2_experimento_RGB_128.zip": {
+    "sha256": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+    "bytes": 14147718,
+    "regular_members_crc_verified": 18
+  },
+  "modelos_usados": {
+    "candidate_sha256": "afb5bece3daa1b20ce093af8862b227b8eba67e7da1fd91d59f0af3bac1e8045",
+    "selection_sha256": "8cae1af03c0c5e09db7253709df4c477858ce4326bd05bbf0a19a3af2f278dda"
+  }
+}

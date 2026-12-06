@@ -17,6 +17,7 @@ def extract_timed(path, camera):
     from tasks_extractor import Extractor
 
     times, coords, masks = [], [], []
+    max_delay_ms = 0
     clock_ms = 0
     next_tick = 0
     models = Path(camera.__file__).resolve().parent / "models"
@@ -25,6 +26,7 @@ def extract_timed(path, camera):
             duration_ms = image.info.get("duration", 0)
             if duration_ms <= 0:
                 raise ValueError("GIF frame with missing or zero duration")
+            max_delay_ms = max(max_delay_ms, duration_ms)
             if 15 * clock_ms >= 1000 * next_tick:
                 bgr = np.asarray(image.convert("RGB"))[:, :, ::-1].copy()
                 x, mask, _, _ = extractor.process(bgr, clock_ms)
@@ -33,6 +35,12 @@ def extract_timed(path, camera):
                 times.append(clock_ms)
                 next_tick = (15 * clock_ms) // 1000 + 1
             clock_ms += duration_ms
+    if len(times) != len(set(times)) or any(b <= a for a, b in zip(times, times[1:])):
+        raise ValueError("Duplicated or out-of-order source timestamps")
+    # These two high-rate originals should cover every 15 Hz tick while a new frame exists.
+    for i, timestamp_ms in enumerate(times):
+        if not 0 <= 15*timestamp_ms - 1000*i <= 15*max_delay_ms:
+            raise ValueError("Missing tick or timing error exceeds a source frame")
     if len(times) < 12:
         return None, times
     return (np.stack(coords), np.stack(masks)), times
@@ -74,6 +82,7 @@ def run(media, archives, scratch, report, timed):
                             seconds=time.monotonic()-start, gif_duration=sources[name]["seconds"])
         if timed:
             inputs[name]["source_timestamps_ms"] = times
+            inputs[name]["max_sampling_delay_ms"] = max((15*t-1000*i)/15 for i,t in enumerate(times))
         rows.append(dict(id=name,label=label,split="development"))
     manifest = scratch/"entradas.json"
     manifest.write_text(json.dumps(rows,ensure_ascii=False)+"\n")

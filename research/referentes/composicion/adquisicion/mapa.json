@@ -1,0 +1,156 @@
+{
+  "uncuyo": [
+    {
+      "url": "https://web.archive.org/web/20250803123021id_/https://www.diccionariodigitallsa.com/v-1",
+      "sha256_of_html": "d6c351d50cbcbb3319e533d49012145f8036606da6d0df119cba443abd3c8a26",
+      "group": "v-1",
+      "entries": [
+        {
+          "title": "DOS HORAS.gif",
+          "item": "eda8a622-d2eb-4c86-b053-bc5b6dd876a8",
+          "page_id": "#dqux6",
+          "url": "https://static.wixstatic.com/media/012694_a84cff2249d94bd1b22669e18e5bc209~mv2.gif",
+          "width": 220,
+          "height": 176
+        }
+      ]
+    },
+    {
+      "url": "https://web.archive.org/web/20250914232033id_/https://www.diccionariodigitallsa.com/v-3",
+      "sha256_of_html": "03ac6df67a50dd964ac55daee07f65de51aa7a48f3d844e65b1ccd3c16ee646d",
+      "group": "v-3",
+      "entries": [
+        {
+          "title": "TERCER PISO.gif",
+          "item": "2670ed01-0160-4d20-a311-1cfc7937b497",
+          "page_id": "#dquyc",
+          "url": "https://static.wixstatic.com/media/012694_b1d74ab0969e41efbdf66557138c6057~mv2.gif",
+          "width": 220,
+          "height": 176
+        },
+        {
+          "title": "TRES HORAS.gif",
+          "item": "aefc55be-3b0a-46f2-a52b-65ba9fed2a6e",
+          "page_id": "#dquyd",
+          "url": "https://static.wixstatic.com/media/012694_9b364c5d9c4448a2b8c7a0821cba09a8~mv2.gif",
+          "width": 220,
+          "height": 176
+        }
+      ]
+    },
+    {
+      "url": "https://web.archive.org/web/20260510042355id_/https://www.diccionariodigitallsa.com/4-1",
+      "sha256_of_html": "64767021dc626afb6ea06c27a19d2e4cbcf3c2711519d94e3ed3db2b6ea43c15",
+      "group": "4-1",
+      "entries": [
+        {
+          "title": "CUATRO HORAS.gif",
+          "item": "eb132fcd-e3a1-4d77-b26a-fda0dbb00652",
+          "page_id": "#dqum9",
+          "url": "https://static.wixstatic.com/media/012694_a148f9abb2ca4434ae2685bbf9e1f70d~mv2.gif",
+          "width": 220,
+          "height": 176
+        },
+        {
+          "title": "CUARTO PISO.gif",
+          "item": "e424f67d-9e0f-4223-a8ab-1ddc77ea4374",
+          "page_id": "#dqum8",
+          "url": "https://static.wixstatic.com/media/012694_832c6629173743b082874f431126bda6~mv2.gif",
+          "width": 220,
+          "height": 176
+        }
+      ]
+    },
+    {
+      "url": "https://web.archive.org/web/20260611012707id_/https://www.diccionariodigitallsa.com/b-4",
+      "sha256_of_html": "752c366c2e008694298b37541cc803c990eda714feb0ce406f4a5a3b58c56c98",
+      "group": "b-4",
+      "entries": [
+        {
+          "title": "5 HORAS.gif",
+          "item": "14f09d1a-4704-43ca-8f29-a62a5e2daa9b",
+          "page_id": "#dqury",
+          "url": "https://static.wixstatic.com/media/012694_d1e4ae31d5ff48868c5152ae418f99c3~mv2.gif",
+          "width": 220,
+          "height": 176
+        },
+        {
+          "title": "ENTENDER.gif",
+          "item": "c901da0e-d001-4b3e-babd-b0371d37902c",
+          "page_id": "#dqus8",
+          "url": "https://static.wixstatic.com/media/012694_c0c3325dcc2f42b9aca85a7dc82c1856~mv2.gif",
+          "width": 220,
+          "height": 176
+        }
+      ]
+    }
+  ],
+  "polaridad_preexistente": [
+    {
+      "label": "Entender",
+      "source_label": "Clase 6",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mul9k3yq_tz3ub2.gif",
+      "old_sha256": "add9aad3663fb38e63f74234e4b235cdfe41c3d594384dbc990acd476a71693b",
+      "git_blob": "de16ad2103035a85f9d8bd7d53ffc4652c28b0f9",
+      "width": 426,
+      "height": 240,
+      "bytes_read": 10,
+      "request_range": "0-9",
+      "status": 206,
+      "content_range": "bytes 0-9/1882049"
+    },
+    {
+      "label": "No entender",
+      "source_label": "Clase 6",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mul9kpli_tef4gl.gif",
+      "old_sha256": "b2fd0f40598a35d0cdfb7f360e291f0d675105470e076b35c672b6be059b6538",
+      "git_blob": "195dddd978f62791cb02f1c1fdc0d18e41504d5d",
+      "width": 426,
+      "height": 240,
+      "bytes_read": 10,
+      "request_range": "0-9",
+      "status": 206,
+      "content_range": "bytes 0-9/1429568"
+    },
+    {
+      "label": "Gustar",
+      "source_label": "Clase 6",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mula2ec6_2lkzo9.gif",
+      "old_sha256": "a66ccf9c55e1edc5ee37c5c344c8868dc5355a1ad5a4b14c01a40d1dc66e7c65",
+      "git_blob": "2a109751325ccb1dbcbe8d2a85b2672b1e9adf90",
+      "width": 426,
+      "height": 240,
+      "bytes_read": 10,
+      "request_range": "0-9",
+      "status": 206,
+      "content_range": "bytes 0-9/634541"
+    },
+    {
+      "label": "No gustar",
+      "source_label": "Clase 6",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mula2wo2_a3y4py.gif",
+      "old_sha256": "14dc90a1f0aca83e6b1c039b3e9724e374833c184eeeb299da803539c490590e",
+      "git_blob": "fcb48bd2f64355ec38d03126fb8529b89cf7143b",
+      "width": 426,
+      "height": 240,
+      "bytes_read": 10,
+      "request_range": "0-9",
+      "status": 206,
+      "content_range": "bytes 0-9/2303400"
+    },
+    {
+      "label": "ENTENDER.gif",
+      "source_label": "UNCuyo",
+      "url": "https://static.wixstatic.com/media/012694_c0c3325dcc2f42b9aca85a7dc82c1856~mv2.gif",
+      "old_sha256": "8c5c0e9d95636c7c56ca07ea1596c42530d49360ce0f7a8ae7c9c0b343220ad9",
+      "width": 220,
+      "height": 176,
+      "bytes_read": 10,
+      "request_range": "0-9",
+      "status": 206,
+      "content_range": "bytes 0-9/678578"
+    }
+  ],
+  "archivos_auditoria_previa": 27,
+  "hashes_unicos_auditoria_previa": 24
+}

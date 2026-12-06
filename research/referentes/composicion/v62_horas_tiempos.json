@@ -104,7 +104,7 @@
           }
         }
       },
-      "combined_batch_seconds_two_models_after_extraction": 0.000400648999857367
+      "combined_batch_seconds_two_models_after_extraction": 0.0004396190006445977
     },
     "blank": {
       "stable": {
@@ -197,7 +197,7 @@
           }
         }
       },
-      "combined_batch_seconds_two_models_after_extraction": 0.00015319900012400467
+      "combined_batch_seconds_two_models_after_extraction": 0.0001457779999327613
     },
     "zero": {
       "stable": {
@@ -290,7 +290,7 @@
           }
         }
       },
-      "combined_batch_seconds_two_models_after_extraction": 0.0001712260000203969
+      "combined_batch_seconds_two_models_after_extraction": 0.000168972999745165
     },
     "static": {
       "stable": {
@@ -383,7 +383,7 @@
           }
         }
       },
-      "combined_batch_seconds_two_models_after_extraction": 0.00016712999968149234
+      "combined_batch_seconds_two_models_after_extraction": 0.00018211299993708963
     },
     "reverse": {
       "stable": {
@@ -476,7 +476,7 @@
           }
         }
       },
-      "combined_batch_seconds_two_models_after_extraction": 0.00016574800065427553
+      "combined_batch_seconds_two_models_after_extraction": 0.00018613899919728283
     },
     "shuffle": {
       "stable": {
@@ -569,7 +569,7 @@
           }
         }
       },
-      "combined_batch_seconds_two_models_after_extraction": 0.00019189699924027082
+      "combined_batch_seconds_two_models_after_extraction": 0.00016621899976598797
     },
     "wrong_clip": {
       "stable": {
@@ -662,17 +662,17 @@
           }
         }
       },
-      "combined_batch_seconds_two_models_after_extraction": 0.00016235300063272007
+      "combined_batch_seconds_two_models_after_extraction": 0.00017930899957718793
     }
   },
-  "wall_seconds": 0.08544538400019519,
-  "peak_rss_kib": 525788,
+  "wall_seconds": 0.12958614400031365,
+  "peak_rss_kib": 497360,
   "input_receipts": {
     "horas_2": {
       "sha256": "d3c36b148176b2da841cee19facdeb69247a37e0f70d8f80eccf4957d3582bef",
       "opencv_nominal_fps": 100.0,
       "input_frames": 88,
-      "seconds": 2.5268573809998998,
+      "seconds": 2.4927888519996486,
       "gif_duration": 5.88,
       "source_timestamps_ms": [
         0,
@@ -763,13 +763,14 @@
         5670,
         5740,
         5810
-      ]
+      ],
+      "max_sampling_delay_ms": 16.666666666666668
     },
     "horas_3": {
       "sha256": "b314565c9a932b8ab619a7e3dba18fc1b9e7e202a65c6309a6c4f0f9a345119a",
       "opencv_nominal_fps": 100.0,
       "input_frames": 64,
-      "seconds": 1.7379648850001104,
+      "seconds": 1.6570142609998584,
       "gif_duration": 4.26,
       "source_timestamps_ms": [
         0,
@@ -836,7 +837,8 @@
         4070,
         4140,
         4200
-      ]
+      ],
+      "max_sampling_delay_ms": 16.666666666666668
     }
   }
 }
