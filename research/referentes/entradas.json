@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sign_476",
+    "label": "YO",
+    "person": 1,
+    "plural": 0,
+    "source": "señario_v1",
+    "path": "ProyectoFinal/Assets/signs/primeras_frases/yo.mp4",
+    "blob": "f945ad5c986009d682a297f9b1a7245aee82bdb3",
+    "size": 89621,
+    "sha256": "f55c33a41f71ae2d7e3a8387f0a7c47dd38b64901feec751bb492b7e80010c44"
+  },
+  {
+    "id": "sign_567",
+    "label": "Nosotros",
+    "person": 1,
+    "plural": 1,
+    "source": "LSA Oficial / YouTube",
+    "path": "ProyectoFinal/Assets/signs/primeras_frases/nosotros.mp4",
+    "blob": "e18cb9a2fc9c7a14d6467725c387a1bf45ed10ef",
+    "size": 157443,
+    "sha256": "60e6902c480487677c0ccbffbe0712084dd6de71fe9ce4270e959104b94a8949"
+  },
+  {
+    "id": "sign_565",
+    "label": "Vos",
+    "person": 2,
+    "plural": 0,
+    "source": "LSA Oficial / YouTube",
+    "path": "ProyectoFinal/Assets/signs/primeras_frases/vos.mp4",
+    "blob": "77ec933f940d5cc3c6af25d8f9301a351389d01e",
+    "size": 133732,
+    "sha256": "4a6c9ad23a21205f3567c5c5ee279579c63db2ad260a8d11c6b42957515524b0"
+  },
+  {
+    "id": "sign_569",
+    "label": "Ustedes",
+    "person": 2,
+    "plural": 1,
+    "source": "LSA Oficial / YouTube",
+    "path": "ProyectoFinal/Assets/signs/primeras_frases/ustedes.mp4",
+    "blob": "51dd3a772a4c1c7b5820c973fd2b3b2c2be06f18",
+    "size": 194203,
+    "sha256": "d2702c20cf845cd710d7b909b5c75bab40f90ec165b64c4e8bbee039c734d87c"
+  },
+  {
+    "id": "sign_566",
+    "label": "Él / Ella",
+    "person": 3,
+    "plural": 0,
+    "source": "LSA Oficial / YouTube",
+    "path": "ProyectoFinal/Assets/signs/primeras_frases/el_ella.mp4",
+    "blob": "3240a3bb91f11357538c4b927630f2ad20485aaa",
+    "size": 152040,
+    "sha256": "e2233040aee700405a3804df15cfb6393e276989fb50d265724280ac493ac752"
+  },
+  {
+    "id": "sign_568",
+    "label": "Ellos / Ellas",
+    "person": 3,
+    "plural": 1,
+    "source": "LSA Oficial / YouTube",
+    "path": "ProyectoFinal/Assets/signs/primeras_frases/ellos.mp4",
+    "blob": "0d25877e174ec400b6abbdea7f0321e848d5689d",
+    "size": 156979,
+    "sha256": "c18209194a29e769f7844e8c7875c5837e7f6b68144ffbd2e03efcdee34aa385"
+  }
+]

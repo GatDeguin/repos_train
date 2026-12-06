@@ -1,0 +1,66 @@
+[
+  {
+    "ref": "aislado",
+    "quantity": 2,
+    "source_label": "NUM DOS.gif",
+    "url": "https://static.wixstatic.com/media/012694_e984e74cceeb4712aa033088552ae881~mv2.gif",
+    "archive": "https://web.archive.org/web/20250803123021id_/https://www.diccionariodigitallsa.com/v-1",
+    "html_sha256": "d6c351d50cbcbb3319e533d49012145f8036606da6d0df119cba443abd3c8a26"
+  },
+  {
+    "ref": "aislado",
+    "quantity": 3,
+    "source_label": "NUM TRES.gif",
+    "url": "https://static.wixstatic.com/media/012694_d86734ea08444b64ae46f599b45bb29b~mv2.gif",
+    "archive": "https://web.archive.org/web/20250914232033id_/https://www.diccionariodigitallsa.com/v-3",
+    "html_sha256": "03ac6df67a50dd964ac55daee07f65de51aa7a48f3d844e65b1ccd3c16ee646d"
+  },
+  {
+    "ref": "ellos",
+    "quantity": 2,
+    "source_label": "ELLOS -DOS.gif",
+    "url": "https://static.wixstatic.com/media/012694_d9148cdb6afb4d3ab99d2acf3971b466~mv2.gif",
+    "archive": "https://web.archive.org/web/20250803123021id_/https://www.diccionariodigitallsa.com/v-1",
+    "html_sha256": "d6c351d50cbcbb3319e533d49012145f8036606da6d0df119cba443abd3c8a26"
+  },
+  {
+    "ref": "ellos",
+    "quantity": 3,
+    "source_label": "ELLOS-3.gif",
+    "url": "https://static.wixstatic.com/media/012694_9f7b03cbdaae483cbbca6e5aec6ffd39~mv2.gif",
+    "archive": "https://web.archive.org/web/20250914232033id_/https://www.diccionariodigitallsa.com/v-3",
+    "html_sha256": "03ac6df67a50dd964ac55daee07f65de51aa7a48f3d844e65b1ccd3c16ee646d"
+  },
+  {
+    "ref": "horas",
+    "quantity": 2,
+    "source_label": "DOS HORAS.gif",
+    "url": "https://static.wixstatic.com/media/012694_a84cff2249d94bd1b22669e18e5bc209~mv2.gif",
+    "archive": "https://web.archive.org/web/20250803123021id_/https://www.diccionariodigitallsa.com/v-1",
+    "html_sha256": "d6c351d50cbcbb3319e533d49012145f8036606da6d0df119cba443abd3c8a26"
+  },
+  {
+    "ref": "horas",
+    "quantity": 3,
+    "source_label": "TRES HORAS.gif",
+    "url": "https://static.wixstatic.com/media/012694_9b364c5d9c4448a2b8c7a0821cba09a8~mv2.gif",
+    "archive": "https://web.archive.org/web/20250914232033id_/https://www.diccionariodigitallsa.com/v-3",
+    "html_sha256": "03ac6df67a50dd964ac55daee07f65de51aa7a48f3d844e65b1ccd3c16ee646d"
+  },
+  {
+    "ref": "nosotros",
+    "quantity": 2,
+    "source_label": "NOSOTROS-DOS.gif",
+    "url": "https://static.wixstatic.com/media/012694_c379b4d5b99a4f2d9d988ac3f4aa187c~mv2.gif",
+    "archive": "https://web.archive.org/web/20250803123021id_/https://www.diccionariodigitallsa.com/v-1",
+    "html_sha256": "d6c351d50cbcbb3319e533d49012145f8036606da6d0df119cba443abd3c8a26"
+  },
+  {
+    "ref": "nosotros",
+    "quantity": 3,
+    "source_label": "NOSOTROS TRES.gif",
+    "url": "https://static.wixstatic.com/media/012694_91954a76da16478e9ba773f93aac8583~mv2.gif",
+    "archive": "https://web.archive.org/web/20250914232033id_/https://www.diccionariodigitallsa.com/v-3",
+    "html_sha256": "03ac6df67a50dd964ac55daee07f65de51aa7a48f3d844e65b1ccd3c16ee646d"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "sign_476": {
+    "sha256": "f55c33a41f71ae2d7e3a8387f0a7c47dd38b64901feec751bb492b7e80010c44",
+    "native_fps": 29.97002997002997,
+    "native_frames": 106,
+    "sampled": 53,
+    "input_ticks": 54,
+    "both_shoulders": 53,
+    "hand_ticks": 53,
+    "seconds": 1.311562056999719
+  },
+  "sign_567": {
+    "sha256": "60e6902c480487677c0ccbffbe0712084dd6de71fe9ce4270e959104b94a8949",
+    "native_fps": 6.0,
+    "native_frames": 20,
+    "sampled": 20,
+    "input_ticks": 50,
+    "both_shoulders": 20,
+    "hand_ticks": 20,
+    "seconds": 0.6913035630004742
+  },
+  "sign_565": {
+    "sha256": "4a6c9ad23a21205f3567c5c5ee279579c63db2ad260a8d11c6b42957515524b0",
+    "native_fps": 6.0,
+    "native_frames": 20,
+    "sampled": 20,
+    "input_ticks": 50,
+    "both_shoulders": 20,
+    "hand_ticks": 20,
+    "seconds": 0.6555581839993465
+  },
+  "sign_569": {
+    "sha256": "d2702c20cf845cd710d7b909b5c75bab40f90ec165b64c4e8bbee039c734d87c",
+    "native_fps": 6.0,
+    "native_frames": 27,
+    "sampled": 27,
+    "input_ticks": 68,
+    "both_shoulders": 27,
+    "hand_ticks": 27,
+    "seconds": 0.6874035239998193
+  },
+  "sign_566": {
+    "sha256": "e2233040aee700405a3804df15cfb6393e276989fb50d265724280ac493ac752",
+    "native_fps": 6.0,
+    "native_frames": 27,
+    "sampled": 27,
+    "input_ticks": 68,
+    "both_shoulders": 27,
+    "hand_ticks": 27,
+    "seconds": 0.7081272929999614
+  },
+  "sign_568": {
+    "sha256": "c18209194a29e769f7844e8c7875c5837e7f6b68144ffbd2e03efcdee34aa385",
+    "native_fps": 6.0,
+    "native_frames": 19,
+    "sampled": 19,
+    "input_ticks": 48,
+    "both_shoulders": 19,
+    "hand_ticks": 19,
+    "seconds": 0.606935498999519
+  }
+}
