@@ -1,0 +1,5 @@
+// T128 addendum: exact overlap weighting for reversal-equivariant phase bins.
+function symmetricBins(seq,n){const T=seq.length,d=seq[0].v.length;return Array.from({length:n},(_,i)=>{let s=Array(d).fill(0),w=Array(d).fill(0);for(let j=0;j<T;j++){let a=Math.max(0,Math.min((j+1)*n,(i+1)*T)-Math.max(j*n,i*T));if(!a)continue;for(let k=0;k<d;k++)if(seq[j].ok[k]){s[k]+=a*seq[j].v[k];w[k]+=a;}}return s.map((v,k)=>w[k]?v/w[k]:0);});}
+function sym(z){return z.slice(0,z.length/2).flatMap((p,i)=>{let q=z[z.length-1-i];return [...p.map((v,j)=>(v+q[j])/2),...p.map((v,j)=>Math.abs(v-q[j])/2)];});}
+function test(){let n=0,max=0,oldMax=0;for(let T=1;T<=200;T++){let a=Array.from({length:T},(_,j)=>({v:[Math.sin(j*.13),j%11-5,Math.cos(j*.71)],ok:[j%5!==0,j%7!==0,j%3!==0]}));let b=symmetricBins(a,8),c=symmetricBins(a.slice().reverse(),8),s=sym(b),r=sym(c);max=Math.max(max,...s.map((v,i)=>Math.abs(v-r[i])));n++;}if(max>1e-12)throw Error("reversal invariance");return {cases:n,max_abs_error:max,threshold:1e-12,fixture:"synthetic varying length and missingness; no linguistic or real-data accuracy claim"};}
+console.log(JSON.stringify(test(),null,2));
