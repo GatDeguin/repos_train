@@ -1,0 +1,14 @@
+name: Verificar catálogo público de UNCuyo
+on:
+  push:
+    branches: [investigacion-referentes-lsa-20261205]
+    paths: [.github/workflows/fuentes-referentes-lsa.yml]
+permissions:
+  contents: read
+jobs:
+  consultar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python research/referentes/catalogo_uncuyo.py "$RUNNER_TEMP/entradas.json"
