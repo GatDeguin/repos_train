@@ -1,0 +1,56 @@
+{
+  "historico_256_recuento_desde_rankings": {
+    "stable": {
+      "top_k": {
+        "1": 206,
+        "3": 235,
+        "5": 239
+      },
+      "emitidos": 243
+    },
+    "previous": {
+      "top_k": {
+        "1": 216,
+        "3": 241,
+        "5": 242
+      },
+      "emitidos": 243
+    },
+    "T1": {
+      "top_k": {
+        "1": 236,
+        "3": 242,
+        "5": 243
+      },
+      "emitidos": 243
+    }
+  },
+  "huellas_pesos_archivos_originales": {
+    "LSA64_V6_2/weights/camera_adapted_svm.npz": "d91460d76995784dc521f6e63e6e76c9a268f0bdffc9341d5afae4640685ed64",
+    "LSA64_V6_2/weights/lsa64_dpc.safetensors": "8a91c0d774de732400051f2eecd9055ca59c676c6f3e02eeb7ca5d2624292188",
+    "lsa_v63_study/candidate.npz": "afb5bece3daa1b20ce093af8862b227b8eba67e7da1fd91d59f0af3bac1e8045",
+    "temporal_study/temporal.safetensors": "36c1a4a03611ed76f63be1f7b68ae28ed507974d2bf05741b0f6dd049ccaaf29",
+    "temporal_study/order_aux.safetensors": "e74c20d12ac938eb0d95550d81a40502d5c3affe98a43d18b5691a99ed787395",
+    "temporal_study/mask_only.safetensors": "f2b59615972bbf32435ffbab99bd9d5601151f8a634355fdbb9f99af90eb33e9",
+    "t3_study/body.safetensors": "7d5c09175a62b6ec9374bfb5a217a0380e5e746a169f25290949275484ca652b",
+    "t3_study/body_mask.safetensors": "f59192b4b0435d3b8f3601ef641b265a05e754e7bb2893b21f45c4421f8f85c5",
+    "t3_study/t2_finetune.safetensors": "7acf09c95eb728a4862d7fc6103bee0346302d23298fec0d0cd68bccfc29636b",
+    "t3_study/t2_order.safetensors": "1d4092e7e6830b60ac62ccaeb87c4517ae5e4929ba6916600d0cf943b03dac5d",
+    "t3_study/t2_scratch.safetensors": "a4689f303733f49ba022a4a7cf6a7e0e9ae73a8311595262211e0e1f90dd0d23",
+    "t4_study/body_full.safetensors": "7d51d15c35c85a0ca7154268eece4e5d088bef990cbcd20f63c694ca23f57652",
+    "t4_study/t3_full.safetensors": "0967d3e71de85514d4ee6f6a2d7c29e6695e929626153483307f9b4c99358bbb"
+  },
+  "cotejo_de_diez_videos_handup_con_lsa64": {
+    "sign_251": "all_cut/012_001_001.mp4",
+    "sign_285": "all_cut/013_001_001.mp4",
+    "sign_034": "all_cut/019_001_001.mp4",
+    "sign_294": "all_cut/032_001_001.mp4",
+    "sign_147": "all_cut/035_001_001.mp4",
+    "sign_547": "all_cut/037_001_001.mp4",
+    "sign_445": "all_cut/041_001_001.mp4",
+    "sign_550": "all_cut/053_001_001.mp4",
+    "sign_557": "all_cut/060_001_001.mp4",
+    "sign_559": "all_cut/063_001_001.mp4"
+  },
+  "fuente_cotejo_sha256": "2566644769b2630b083c0362f1322d1f2a6a887690ae0f299439cef26aaef78f"
+}

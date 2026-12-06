@@ -59,6 +59,7 @@ La comprobación compara los resultados de todas las condiciones, clases, grabac
 
 ## Otras pruebas con datos reales
 
+- [Historial, pesos y comparación T1–T3](t1/README.md)
 - [Transferencia de conceptos y reproducción por prefijos](encoder/README.md)
 - [Calibración con el referente presente y ausente](calibracion/README.md)
 - [Pronombres en los decodificadores congelados](comparadores/README.md)

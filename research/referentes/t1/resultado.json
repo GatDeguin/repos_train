@@ -1,0 +1,4972 @@
+{
+  "archivos_sha256": {
+    "LSA64_V6_2_Windows_UTF8.zip": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "LSA64_V6_2_experimento_RGB_128.zip": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04",
+    "LSA64_T1_codificador_temporal_auditoria.zip": "d0dd82a4392a80d0ba7a4db8903eb2ce7aa00a3b7812eae5091fe0007ec1ef4b",
+    "LSA64_T1_validacion_RGB_256_y_orden.zip": "0dbbc114645d94382998444aca36311e3161b4b1fb1ebbfde7c6076ed212aa28",
+    "LSA64_T2_auditoria_completa.zip": "7e8cbb8a80a98a914480238ba35447aaae03e587cba2411ab9b03cef2f26b8c6",
+    "LSA64_T3_corpus_completo_recuperacion_corporal.zip": "8029c99b7b5222f367773dad6cf53fc70a1b4cc6ee1a8170e85f6555250b0ebb"
+  },
+  "regla_corporal": {
+    "consensus": true,
+    "auth": 0.95,
+    "confidence": 0.95,
+    "margin": 0.15
+  },
+  "fuentes": {
+    "handup_historico": {
+      "controles": {
+        "original": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 7,
+              "3": 8,
+              "5": 8
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.7777777777777778,
+            "macro_f1": 0.7,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 7,
+              "3": 8,
+              "5": 9
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.7777777777777778,
+            "macro_f1": 0.7,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 9,
+              "3": 9,
+              "5": 9
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 1.0,
+            "macro_f1": 0.9,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 8,
+              "3": 9,
+              "5": 9
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.8888888888888888,
+            "macro_f1": 0.8,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 8,
+              "3": 9,
+              "5": 9
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.8888888888888888,
+            "macro_f1": 0.8,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 9,
+              "3": 9,
+              "5": 9
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 1.0,
+            "macro_f1": 0.9,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.4345549139998184
+        },
+        "blank": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.008989093000309367
+        },
+        "zero": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.009199808999255765
+        },
+        "static": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 3,
+              "3": 4,
+              "5": 4
+            },
+            "emite": 8,
+            "abstenciones": 2,
+            "cobertura": 0.8,
+            "precision_condicional": 0.375,
+            "macro_f1": 0.3,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 3,
+              "3": 3,
+              "5": 3
+            },
+            "emite": 8,
+            "abstenciones": 2,
+            "cobertura": 0.8,
+            "precision_condicional": 0.375,
+            "macro_f1": 0.3,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 4,
+              "3": 5,
+              "5": 5
+            },
+            "emite": 8,
+            "abstenciones": 2,
+            "cobertura": 0.8,
+            "precision_condicional": 0.5,
+            "macro_f1": 0.4,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 4,
+              "5": 5
+            },
+            "emite": 8,
+            "abstenciones": 2,
+            "cobertura": 0.8,
+            "precision_condicional": 0.25,
+            "macro_f1": 0.16666666666666666,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 4,
+              "5": 5
+            },
+            "emite": 8,
+            "abstenciones": 2,
+            "cobertura": 0.8,
+            "precision_condicional": 0.25,
+            "macro_f1": 0.16666666666666666,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 4,
+              "3": 5,
+              "5": 5
+            },
+            "emite": 8,
+            "abstenciones": 2,
+            "cobertura": 0.8,
+            "precision_condicional": 0.5,
+            "macro_f1": 0.4,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.22377026800040767
+        },
+        "reverse": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 5,
+              "5": 5
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.2222222222222222,
+            "macro_f1": 0.2,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 5,
+              "5": 6
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.2222222222222222,
+            "macro_f1": 0.2,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 5,
+              "5": 6
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.2222222222222222,
+            "macro_f1": 0.2,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 2,
+              "5": 5
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.1111111111111111,
+            "macro_f1": 0.1,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 2,
+              "5": 4
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.1111111111111111,
+            "macro_f1": 0.1,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 5,
+              "5": 6
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.2222222222222222,
+            "macro_f1": 0.2,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.19719120700028725
+        },
+        "shuffle": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 6,
+              "5": 7
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.2222222222222222,
+            "macro_f1": 0.2,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 6,
+              "3": 7,
+              "5": 7
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.6666666666666666,
+            "macro_f1": 0.6,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 4,
+              "3": 8,
+              "5": 8
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.4444444444444444,
+            "macro_f1": 0.4,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 5,
+              "3": 7,
+              "5": 7
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.5555555555555556,
+            "macro_f1": 0.4666666666666666,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 5,
+              "3": 6,
+              "5": 7
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.5555555555555556,
+            "macro_f1": 0.4666666666666666,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 4,
+              "3": 8,
+              "5": 8
+            },
+            "emite": 9,
+            "abstenciones": 1,
+            "cobertura": 0.9,
+            "precision_condicional": 0.4444444444444444,
+            "macro_f1": 0.4,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.24062225699981354
+        }
+      },
+      "entradas": {
+        "sign_550": {
+          "sha256_video": "884f34d68d7c17ddb6b5b5dd6f1006818327443357dd2cc88bb62a854d7fae9e",
+          "sha256_npz": "638e26f3e045db8db05e56bc51fee559ea0cb95a7d5dc4b018161f8ff3ab2fc5"
+        },
+        "sign_559": {
+          "sha256_video": "8e2f4feb26c643e113f6843c1833366f2417932ef98523011ab7752d19014e86",
+          "sha256_npz": "4314cc13d031d757d2d9ea6d71d0cacc5a63cefb3a1bdf8f8fc9aab742f7fa50"
+        },
+        "sign_034": {
+          "sha256_video": "d97c812a474cd5490885a728aa4befb69f6abcd584cb51d4a15dd1c6e20f70c5",
+          "sha256_npz": "9f918791ed649efea6df6291695fa1c3ab7613480eedbd1451134f6140f02bf7"
+        },
+        "sign_547": {
+          "sha256_video": "2011a48509336f8b640ee17961ef7bdc5fb7a1e5208845fade4c66deb4346d66",
+          "sha256_npz": "896f524c9da5057810a4b70d083db2adabbd7186502d3b2b886535ef8e7bd562"
+        },
+        "sign_251": {
+          "sha256_video": "8b4b0baa0cf865e49884e252e751ca83b6e3365b29b45dc74baed74464ffcda9",
+          "sha256_npz": null
+        },
+        "sign_294": {
+          "sha256_video": "8256024eb10906b60dc273c3090d85988c2afffb6512d741fa507d08719f3478",
+          "sha256_npz": "6bfabc2b468f5cec196c1f213002f7d44a281e3a5c727547f41344deed9c354c"
+        },
+        "sign_557": {
+          "sha256_video": "af5437588fb6412cc12020943222bc8f829817ce3c9badfaed757498f191d959",
+          "sha256_npz": "7b9bd2e9fa2d127e017581ff78ae3de8f20860a3b4898d382980abda553630f7"
+        },
+        "sign_285": {
+          "sha256_video": "2448448d35134fee28130780518d943978e94e73940a9746e05685a263a8c9a5",
+          "sha256_npz": "a390c2f8af8a58b8c413feaf7087eed51388340d5d101ca5b4071956a209e2fe"
+        },
+        "sign_147": {
+          "sha256_video": "6ac33446bfa0742da1e3aed00b2a541f7b45c9322e85ff7d9a2a5526c7d865ef",
+          "sha256_npz": "32b0b138dc74c1ee5d2ec5a3d1e48982134acc069b792e6f15d9200a509534cb"
+        },
+        "sign_445": {
+          "sha256_video": "1b04b5ce5b2da58f5d8e0ac9a13a9c2d2a89ef79c5f67cf53d672bed32ae8819",
+          "sha256_npz": "2428c3c3ddfafe6677989ec8e148bcce4732ec09494ad69710a7e3e960da4854"
+        }
+      },
+      "referencia_previa_sha256": "59477c39d052e905d5dd1dc9998e8baf6578b60da48c2c6dd787cfe480f6f981"
+    },
+    "suenaletras": {
+      "controles": {
+        "original": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 1,
+              "5": 1
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.04,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 3,
+              "5": 4
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.06666666666666667,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 3,
+              "5": 4
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.2,
+            "macro_f1": 0.16666666666666666,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 3,
+              "5": 4
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.1,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 2,
+              "5": 3
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.1,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 3,
+              "5": 4
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.2,
+            "macro_f1": 0.16666666666666666,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.05643497699929867
+        },
+        "blank": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.021534454000175174
+        },
+        "zero": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 10,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.01003823500013823
+        },
+        "static": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 4,
+              "3": 4,
+              "5": 5
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.4,
+            "macro_f1": 0.36666666666666664,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 4,
+              "3": 4,
+              "5": 4
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.4,
+            "macro_f1": 0.35,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 3,
+              "3": 3,
+              "5": 6
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.3,
+            "macro_f1": 0.26666666666666666,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 3,
+              "5": 3
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.1,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 3,
+              "5": 3
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.1,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 3,
+              "3": 3,
+              "5": 6
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.3,
+            "macro_f1": 0.26666666666666666,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.2338974349995624
+        },
+        "reverse": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 2,
+              "5": 2
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.05,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 2,
+              "3": 2,
+              "5": 2
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.2,
+            "macro_f1": 0.2,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 3,
+              "3": 3,
+              "5": 3
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.3,
+            "macro_f1": 0.21666666666666665,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 2,
+              "5": 3
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.1,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 3,
+              "5": 6
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.06666666666666667,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 3,
+              "3": 3,
+              "5": 3
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.3,
+            "macro_f1": 0.21666666666666665,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.06430802900013077
+        },
+        "shuffle": {
+          "stable": {
+            "n": 10,
+            "top_k": {
+              "1": 0,
+              "3": 1,
+              "5": 2
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.0,
+            "macro_f1": 0.0,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 4,
+              "5": 5
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.06666666666666667,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": 2
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 3,
+              "5": 3
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.06666666666666667,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 1,
+              "5": 2
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.06666666666666667,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 4
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 1,
+              "5": 2
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.06666666666666667,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": 5
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 10,
+            "top_k": {
+              "1": 1,
+              "3": 3,
+              "5": 3
+            },
+            "emite": 10,
+            "abstenciones": 0,
+            "cobertura": 1.0,
+            "precision_condicional": 0.1,
+            "macro_f1": 0.06666666666666667,
+            "por_clase": {
+              "aparecer": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "dar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "amargo": {
+                "emite": true,
+                "rango_verdadero_en_top5": 3
+              },
+              "barco": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "hombre": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "foto": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "copiar": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "lejos": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              },
+              "moneda": {
+                "emite": true,
+                "rango_verdadero_en_top5": 1
+              },
+              "perfume": {
+                "emite": true,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.10609759999988455
+        }
+      },
+      "entradas": {
+        "sign_550": {
+          "sha256_video": "303cd8247b29a943db9623559d4282e62f57a43cca383c14bf3c7bb9eb2766d6",
+          "sha256_npz": "c1ebfb52b521bd269a36b12c6d532375ac18cbde487fda1d8ccbcd1b642200bb"
+        },
+        "sign_559": {
+          "sha256_video": "3b4027081990e68ef1f2eac863cee89fb356e07040693cc013afda2251dff002",
+          "sha256_npz": "bff33f47e7ebfb58cc51bbc3567d65587a0926e5e7dec0797a39932a9192137c"
+        },
+        "sign_034": {
+          "sha256_video": "2210a301053416fb186b428aff25d1027439efd5ee9adbb06869b19383098b64",
+          "sha256_npz": "e4169f8b3847d7e64597516acce2faff0c9ce4512ecedb1f1d9b37a66a9afe1f"
+        },
+        "sign_547": {
+          "sha256_video": "55e4281330c2c0bd35b0d98b68a8575b290908fbe84b7dfa6575bc1dfc2370d6",
+          "sha256_npz": "51a629487fb3001f45959a736b38a58dfefe71461556b8d27f78c4d164b5ed75"
+        },
+        "sign_251": {
+          "sha256_video": "a6e634037e4072fe0fc085425f773fa1491340bf7c77c8964ada6b73534d685b",
+          "sha256_npz": "10f9b4d2d01c27170325f3cbf90802b8663750f5759643cb3f130a52ff5042e5"
+        },
+        "sign_294": {
+          "sha256_video": "7f6a802917ebbc811fcab1a64e58bef6fd393452b43327a1af6d6b0ce5387873",
+          "sha256_npz": "e6d2ee7fb26d2678aa9fd47ba15b2a6829dfae42d8909c1f812df710057d5255"
+        },
+        "sign_557": {
+          "sha256_video": "16f78be4818c41f324d71ce9c8500ccfcda1d50e481d338e8dc36716dc93d0f4",
+          "sha256_npz": "607ec131a59fa1de5ceb868424f63b5e04fa7b22f1336e2e4c61510a310308b6"
+        },
+        "sign_285": {
+          "sha256_video": "9c8bc81cf2a2aeba25a5d90d3a0b330d9156aef54552b7d73ecb6bccd438a456",
+          "sha256_npz": "481527828850eccce17c4b4bfa89c3c9786f33867eabb28f374cfcf61223d599"
+        },
+        "sign_147": {
+          "sha256_video": "810f8dabccea164ca78725e3057079008da37ca422635c48cf89981fd552f299",
+          "sha256_npz": "6c8da28d5ad80b9ab5b621c39b9656a7b96a75e3ed22c00799162bc5c3ee3a31"
+        },
+        "sign_445": {
+          "sha256_video": "797f08d1a79ed9ab1b5b1d85ac54ba838b4f7d3cf35e7de533076fa8af65daf8",
+          "sha256_npz": "cd1a45476e7ac894e9e5edde506d18ec6283fc0f371cd4a9b0d22ecc7a0e5d8e"
+        }
+      },
+      "referencia_previa_sha256": "6d11b7dabad0558824929a4bc1734364d3633526e157c5ca49e3355d689c249d"
+    },
+    "horas": {
+      "controles": {
+        "original": {
+          "stable": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.01500657099950331
+        },
+        "blank": {
+          "stable": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.007173654999860446
+        },
+        "zero": {
+          "stable": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.003131810000013502
+        },
+        "static": {
+          "stable": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.007053704999634647
+        },
+        "reverse": {
+          "stable": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.007323319000533957
+        },
+        "shuffle": {
+          "stable": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "best_RGB": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T2": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T3": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "T1_body": {
+            "n": 2,
+            "top_k": {
+              "1": 0,
+              "3": 0,
+              "5": 0
+            },
+            "emite": 0,
+            "abstenciones": 2,
+            "cobertura": 0.0,
+            "precision_condicional": null,
+            "macro_f1": null,
+            "por_clase": {
+              "dos horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              },
+              "tres horas": {
+                "emite": false,
+                "rango_verdadero_en_top5": null
+              }
+            }
+          },
+          "segundos_inferencia_seis_variantes": 0.007469086999662977
+        }
+      },
+      "entradas": {
+        "horas_2": {
+          "sha256_video": "d3c36b148176b2da841cee19facdeb69247a37e0f70d8f80eccf4957d3582bef",
+          "sha256_npz": "c85962500ea9016e3c69ebc79c53cfcce80f179b6ad7ec966b27a8281710f64a"
+        },
+        "horas_3": {
+          "sha256_video": "b314565c9a932b8ab619a7e3dba18fc1b9e7e202a65c6309a6c4f0f9a345119a",
+          "sha256_npz": "84a5404766de8158cb77efc5bba0ba53ce027b1561cd314fb5ea7966271bbb5a"
+        }
+      },
+      "referencia_previa_sha256": "7f63ed6ea2b2b8fc60f3a8af9f384a20f44badbd4c5dc06796f4581f2220478d"
+    }
+  },
+  "numpy": "2.3.5",
+  "torch": "2.10.0+cpu",
+  "max_rss_kib_linux": 483596
+}
