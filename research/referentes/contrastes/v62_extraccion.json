@@ -1,0 +1,84 @@
+{
+  "rows": [
+    {
+      "id": "franja_Cuaderno_0",
+      "sha256": "220b4c92ccf69ad6805423b5407790a185bc039dddb2ac7ee642bed6a086d906",
+      "seconds": 1.6231183870004315,
+      "frames": 47
+    },
+    {
+      "id": "franja_Cuaderno_1",
+      "sha256": "21e55d6b5510652555ac51e51524a1bf08a484ac8f1874ae52e9b0e971255945",
+      "seconds": 1.1491047090003121,
+      "frames": 36
+    },
+    {
+      "id": "franja_Cuaderno_2",
+      "sha256": "c84235266dbcd133a908fce24cbf617c020e423c6cec5d6cc7bc576d46e26517",
+      "seconds": 0.9813725570002134,
+      "frames": 35
+    },
+    {
+      "id": "saludo_HandUp_0",
+      "sha256": "cc5dce8b0c6d8b9609a404a6bc518c8ec9c94428ede84aaff96879b0cf01c708",
+      "seconds": 1.140137083000809,
+      "frames": 50
+    },
+    {
+      "id": "saludo_HandUp_1",
+      "sha256": "d1b28b8886a898c6227052680cf63b72cd63a393e618eb7b9d9275cc727bcc76",
+      "seconds": 1.6362615099997129,
+      "frames": 76
+    },
+    {
+      "id": "saludo_HandUp_2",
+      "sha256": "f5386e3e6995f3218a14848ca7c54673d6064fb53d02dc731625c5f70e13c791",
+      "seconds": 1.2195649049999702,
+      "frames": 54
+    },
+    {
+      "id": "saludo_HandUp_3",
+      "sha256": "a31a4047ca351172fddcd7f9f6cd7be7d1706560356e4b826a89746adad16aea",
+      "seconds": 0.9112744029998794,
+      "frames": 39
+    },
+    {
+      "id": "saludo_HandUp_4",
+      "sha256": "58733ff66e9369e70b17683f346b39e611765a6a92d70dd8585e91a9bdc78f63",
+      "seconds": 1.1470507760004693,
+      "frames": 52
+    },
+    {
+      "id": "saludo_HandUp_5",
+      "sha256": "691a2704566d077513b03d4e89763db77667b49891699962dbbd7831de5fa198",
+      "seconds": 1.2432777579997492,
+      "frames": 54
+    },
+    {
+      "id": "polaridad_UNCuyo_0",
+      "sha256": "8c5c0e9d95636c7c56ca07ea1596c42530d49360ce0f7a8ae7c9c0b343220ad9",
+      "seconds": 1.114581392999753,
+      "frames": 39
+    },
+    {
+      "id": "polaridad_HandUp_0",
+      "sha256": "fd28e3a4c5be47f1c6d99b48365508e24ffc8c6d3583be2068f40d5b589a0441",
+      "seconds": 1.8248572060001607,
+      "frames": 66
+    },
+    {
+      "id": "polaridad_HandUp_1",
+      "sha256": "8a69891491e0c77988be6a90e798076cf2434a099bb490b27e1195315035fd16",
+      "seconds": 0.8519311299996843,
+      "frames": 30
+    },
+    {
+      "id": "polaridad_UNCuyo_1",
+      "sha256": "d059af97e07804493cdde19d0c5b96adb0461a007baca80a45367ae472a8c162",
+      "seconds": 1.0582210450002094,
+      "frames": 39
+    }
+  ],
+  "mediapipe": "0.10.32",
+  "opencv": "4.13.0"
+}

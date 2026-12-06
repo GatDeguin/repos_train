@@ -1,0 +1,894 @@
+{
+  "source_role": "franja",
+  "interface": "V6.2 camera.video at 15 Hz; fewer than 12 frames abstain; original V6.2 top5 independently checked against per-clip predict; candidate selected with frozen 25% baseline and fallback as archived",
+  "version": {
+    "torch": "2.10.0+cpu",
+    "safetensors": "0.7.0",
+    "numpy": "2.3.5"
+  },
+  "source_manifest_sha256": "10342e52ecabdd4a88b03f34b485fc33f8d771cbf256836b80ebc66a8adfd6f6",
+  "candidate_selection_sha256": "8cae1af03c0c5e09db7253709df4c477858ce4326bd05bbf0a19a3af2f278dda",
+  "archives": {
+    "LSA64_V6_2_Windows_UTF8.zip": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "LSA64_V6_2_experimento_RGB_128.zip": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "results": {
+    "original": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": [
+              56,
+              49,
+              35,
+              45,
+              58
+            ]
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              56,
+              51,
+              49,
+              58,
+              35
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              32,
+              34,
+              51,
+              55,
+              49
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": [
+              45,
+              35,
+              56,
+              23,
+              53
+            ]
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              51,
+              63,
+              56,
+              53,
+              31
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              31,
+              55,
+              61,
+              35,
+              36
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.1572824179993404
+    },
+    "blank": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 3,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 3,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 3,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 3,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.0002575640000941348
+    },
+    "zero": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 3,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 3,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 3,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 3,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.0003659750000224449
+    },
+    "static": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 2,
+          "abstentions": 1,
+          "coverage": 0.6666666666666666,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 2,
+          "abstentions": 1,
+          "coverage": 0.6666666666666666,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              56,
+              35,
+              58,
+              29,
+              51
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              56,
+              35,
+              45,
+              58,
+              11
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 2,
+          "abstentions": 1,
+          "coverage": 0.6666666666666666,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 2,
+          "abstentions": 1,
+          "coverage": 0.6666666666666666,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": []
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              56,
+              45,
+              35,
+              23,
+              53
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              45,
+              56,
+              35,
+              23,
+              53
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.09079428099994402
+    },
+    "reverse": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": [
+              56,
+              49,
+              58,
+              45,
+              35
+            ]
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              51,
+              56,
+              49,
+              58,
+              57
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              56,
+              51,
+              32,
+              45,
+              34
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": [
+              45,
+              56,
+              35,
+              23,
+              53
+            ]
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              51,
+              31,
+              56,
+              53,
+              61
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              31,
+              61,
+              36,
+              51,
+              35
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.103110299999571
+    },
+    "shuffle": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": [
+              56,
+              49,
+              35,
+              58,
+              45
+            ]
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              51,
+              56,
+              49,
+              57,
+              58
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              35,
+              32,
+              56,
+              51,
+              36
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": [
+              45,
+              56,
+              35,
+              23,
+              53
+            ]
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              51,
+              31,
+              56,
+              53,
+              61
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              31,
+              36,
+              35,
+              61,
+              53
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.09402509000028658
+    },
+    "wrong_clip": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": [
+              56,
+              51,
+              49,
+              58,
+              35
+            ]
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              32,
+              34,
+              51,
+              55,
+              49
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              56,
+              49,
+              35,
+              45,
+              58
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 3,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "buenos d\u00edas": {
+            "expected": null,
+            "top5": [
+              51,
+              63,
+              56,
+              53,
+              31
+            ]
+          },
+          "buenas tardes": {
+            "expected": null,
+            "top5": [
+              31,
+              55,
+              61,
+              35,
+              36
+            ]
+          },
+          "buenas noches": {
+            "expected": null,
+            "top5": [
+              45,
+              35,
+              56,
+              23,
+              53
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.09368310199988628
+    }
+  },
+  "wall_seconds": 0.8988466740001968,
+  "peak_rss_kib": 446096
+}

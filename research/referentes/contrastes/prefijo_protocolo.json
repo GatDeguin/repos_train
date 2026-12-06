@@ -1,0 +1,7 @@
+{
+ "objective": "Transferir la construcción de saludo con franja temporal a otra fuente. Clasificación binaria de actos de diccionario. No acredita comprensión del valor ni traducción continua.",
+ "fit": "Cinco entradas de la clase 5 del Cuaderno. Tres expresiones horarias (desarrollo expuesto del primer ensayo) y dos usos distintos de Salud como negativos de esta construcción.",
+ "new_evaluation": "Seis videos HandUp de la categoría saludos y source LSA Database: buenos días, buenas tardes, buenas noches; chau, de nada y hola. Ningún video de validación del primer ensayo se usará como nueva evaluación. Conecta sigue cerrada.",
+ "candidate": "Comparar cada saludo con las ventanas de 20 a 55 por ciento de cada clip de ajuste como aproxima el prefijo, sin fronteras rotuladas. Buscar esa trayectoria dentro de cada ventana del 50 por ciento de la consulta. Voto por distancia media a ambas clases; controlar contra DTW a clip entero, reloj/máscaras y barajado, vacío, estático, invertido y donante. Se predefine el recorte frontal x .16-.62 sólo si inspección visual de montaje confirma multivista.",
+ "interpretation": "La prueba es exploratoria por tres positivos y tres negativos. Si no alcanza 5/6 y no supera barajado y duración en al menos un caso, conservar sólo como diagnóstico. Si supera la puerta, requerir otro conjunto antes de usar en cámara. Donante equivocado emparejado positivo/negativo."
+}

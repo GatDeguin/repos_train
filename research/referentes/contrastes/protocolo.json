@@ -1,0 +1,9 @@
+{
+  "fit": "Tres entradas aisladas de HandUp: Día, Tarde, Noche. Un prototipo por concepto. Segundo sentido de mañana apartado al fijar que la fuente descompone el primer saludo como buenos + días; ese medio nunca entró al extractor.",
+  "dev": "Cuaderno LSA, clase 5: buenos días, buenas tardes y buenas noches. Tres expresiones grabadas y rotuladas en la fuente. Hipótesis de composición respaldada por las descripciones editoriales; la segmentación interna exacta desconocida.",
+  "reserve": "ConectaLSA, buen día, buenas tardes y buenas noches. Sin descargar medios ni calcular rasgos antes de la selección.",
+  "method": "Mismo extractor Holistic y distancia de pose y forma manual en ambos métodos. Comparar alineación de clip completo y mínimo sobre subintervalos de 30, 45, 60, 75 y 100 % del saludo. El prototipo lleva todos sus cuadros con manos articulares, recortando un décimo a cada extremo. Sin reglas específicas por palabra.",
+  "controls": ["inverso","barajado","estático repetido","vacío","máscara y duración sin coordenadas","duración/visibilidad","donante léxico circular"],
+  "selection": "Sólo abrir Conecta si la búsqueda en subintervalos obtiene al menos 2/3 correctos, un acierto más que clip completo y duración/visibilidad, y no empata o empeora frente al control barajado. Vacío y máscara deben abstenerse en los tres. La etiqueta se recupera por geometría, nunca OCR ni texto de la imagen. No hay continuidad de cámara ni identidad independiente certificada.",
+  "comparison": "Extraer también las dos T52 congeladas en generación libre y elección entre las 3 alternativas y el T116 como referencia si es posible, sin seleccionar con ellas."
+}

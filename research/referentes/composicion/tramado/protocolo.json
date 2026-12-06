@@ -1,0 +1,9 @@
+{
+  "origen": "Decisión exploratoria tras la inspección de la paleta de dos GIF de desarrollo ya expuestos.",
+  "unidad": ["horas_2", "horas_3"],
+  "tratamiento": "Mediana RGB de 3×3 en tamaño nativo y luego cv2.INTER_LANCZOS4 a ancho 480 conservando proporciones.",
+  "comparador": "RGB nativo. Holistic modo VIDEO en ambos, sin fallback ni recorte. Umbrales de detección y seguimiento 0.5, model_complexity 1. Instancia limpia por video y tratamiento.",
+  "tiempo": "Misma selección determinista a partir de tiempos GIF que extraer.py, con separación al menos 1/12 s. Se preservan tiempos originales. Sin historias de otra toma.",
+  "salidas": "Dos manos × 21 puntos × 3 en coordenadas normalizadas por MediaPipe, lados izquierdo/derecho, ausencias NaN. Ambos tratamientos pasan por lector.py y por todas las comparaciones y controles. Verificar el hash de plantillas antes de puntuar.",
+  "interpretacion": "Cobertura de manos y efecto en las dos decisiones, prueba post hoc. Se cierra aquí la variante: no se prueban otros filtros o tamaños ni se abre reserva."
+}

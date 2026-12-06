@@ -1,0 +1,498 @@
+{
+  "whole": {
+    "real": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "alternative_windows": [
+        {
+          "0": [
+            0,
+            40,
+            40
+          ],
+          "1": [
+            0,
+            40,
+            40
+          ],
+          "2": [
+            0,
+            40,
+            40
+          ]
+        },
+        {
+          "0": [
+            0,
+            36,
+            36
+          ],
+          "1": [
+            0,
+            36,
+            36
+          ],
+          "2": [
+            0,
+            36,
+            36
+          ]
+        },
+        {
+          "0": [
+            0,
+            30,
+            30
+          ],
+          "1": [
+            0,
+            30,
+            30
+          ],
+          "2": [
+            0,
+            30,
+            30
+          ]
+        }
+      ]
+    },
+    "static": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "shuffle": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    "reverse": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "blank": {
+      "top1": 0,
+      "top3": 0,
+      "n": 3,
+      "coverage": 0.0,
+      "abstentions": 3,
+      "macro_f1": 0.0,
+      "conditional_accuracy": null,
+      "ranks": [
+        [],
+        [],
+        []
+      ]
+    },
+    "mask_only": {
+      "top1": 0,
+      "top3": 0,
+      "n": 3,
+      "coverage": 0.0,
+      "abstentions": 3,
+      "macro_f1": 0.0,
+      "conditional_accuracy": null,
+      "ranks": [
+        [],
+        [],
+        []
+      ]
+    },
+    "wrong_clip": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "subinterval": {
+    "real": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "alternative_windows": [
+        {
+          "0": [
+            28,
+            40,
+            40
+          ],
+          "1": [
+            28,
+            40,
+            40
+          ],
+          "2": [
+            22,
+            40,
+            40
+          ]
+        },
+        {
+          "0": [
+            20,
+            36,
+            36
+          ],
+          "1": [
+            17,
+            33,
+            36
+          ],
+          "2": [
+            17,
+            33,
+            36
+          ]
+        },
+        {
+          "0": [
+            0,
+            14,
+            30
+          ],
+          "1": [
+            0,
+            9,
+            30
+          ],
+          "2": [
+            16,
+            30,
+            30
+          ]
+        }
+      ]
+    },
+    "static": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "shuffle": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    "reverse": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    "blank": {
+      "top1": 0,
+      "top3": 0,
+      "n": 3,
+      "coverage": 0.0,
+      "abstentions": 3,
+      "macro_f1": 0.0,
+      "conditional_accuracy": null,
+      "ranks": [
+        [],
+        [],
+        []
+      ]
+    },
+    "mask_only": {
+      "top1": 0,
+      "top3": 0,
+      "n": 3,
+      "coverage": 0.0,
+      "abstentions": 3,
+      "macro_f1": 0.0,
+      "conditional_accuracy": null,
+      "ranks": [
+        [],
+        [],
+        []
+      ]
+    },
+    "wrong_clip": {
+      "top1": 1,
+      "top3": 3,
+      "n": 3,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "macro_f1": 0.16666666666666666,
+      "conditional_accuracy": 0.3333333333333333,
+      "ranks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "duration_visibility": {
+    "top1": 0,
+    "top3": 3,
+    "n": 3,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "macro_f1": 0.0,
+    "conditional_accuracy": 0.0,
+    "ranks": [
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ]
+  },
+  "qc": {
+    "HandUp": {
+      "0": {
+        "sha256": "e48c72930128196f4e4faceb68fe81f2ba4809c123487ec09f59294a094d22a6",
+        "sampled_frames": 35,
+        "one_or_more_hands": 35,
+        "extraction_seconds": 0.981297369999993
+      },
+      "1": {
+        "sha256": "1f233cb6a27fb52a8dd796c0002924b4de907d8bc03d25c53b8672f65ccae8be",
+        "sampled_frames": 57,
+        "one_or_more_hands": 57,
+        "extraction_seconds": 1.4365377789999911
+      },
+      "2": {
+        "sha256": "07b819a0173f806ebb6a049a9cfe51f3a951a794de810ccae5cb59b2a735ddfb",
+        "sampled_frames": 56,
+        "one_or_more_hands": 56,
+        "extraction_seconds": 1.4719868199999837
+      }
+    },
+    "Cuaderno": {
+      "0": {
+        "sha256": "220b4c92ccf69ad6805423b5407790a185bc039dddb2ac7ee642bed6a086d906",
+        "sampled_frames": 47,
+        "one_or_more_hands": 40,
+        "extraction_seconds": 1.2412941849997878
+      },
+      "1": {
+        "sha256": "21e55d6b5510652555ac51e51524a1bf08a484ac8f1874ae52e9b0e971255945",
+        "sampled_frames": 36,
+        "one_or_more_hands": 36,
+        "extraction_seconds": 0.9581446729998788
+      },
+      "2": {
+        "sha256": "c84235266dbcd133a908fce24cbf617c020e423c6cec5d6cc7bc576d46e26517",
+        "sampled_frames": 35,
+        "one_or_more_hands": 30,
+        "extraction_seconds": 1.0339279910003825
+      }
+    }
+  },
+  "scoring_seconds": 0.19577045899950463,
+  "peak_rss_KiB_score_linux": 31704
+}

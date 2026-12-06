@@ -1,0 +1,1022 @@
+{
+  "source_role": "polaridad",
+  "interface": "V6.2 camera.video at 15 Hz; fewer than 12 frames abstain; original V6.2 top5 independently checked against per-clip predict; candidate selected with frozen 25% baseline and fallback as archived",
+  "version": {
+    "torch": "2.10.0+cpu",
+    "safetensors": "0.7.0",
+    "numpy": "2.3.5"
+  },
+  "source_manifest_sha256": "b589103332b65650cf4559583a5841d6c2e46d6509a55c603edd2023457cf252",
+  "candidate_selection_sha256": "8cae1af03c0c5e09db7253709df4c477858ce4326bd05bbf0a19a3af2f278dda",
+  "archives": {
+    "LSA64_V6_2_Windows_UTF8.zip": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "LSA64_V6_2_experimento_RGB_128.zip": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "results": {
+    "original": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              23,
+              45,
+              61,
+              35,
+              57
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              31,
+              58,
+              23,
+              54,
+              35
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              23,
+              51,
+              31,
+              57,
+              58
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              61,
+              50,
+              31,
+              23,
+              12
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              35,
+              57,
+              50,
+              61,
+              45
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              54,
+              23,
+              50,
+              4,
+              10
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              35,
+              23,
+              45,
+              58,
+              61
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              35,
+              61,
+              53,
+              31,
+              58
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.1174693520006258
+    },
+    "blank": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": []
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": []
+          },
+          "gustar": {
+            "expected": null,
+            "top5": []
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": []
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": []
+          },
+          "gustar": {
+            "expected": null,
+            "top5": []
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.002046911000434193
+    },
+    "zero": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": []
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": []
+          },
+          "gustar": {
+            "expected": null,
+            "top5": []
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 4,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": []
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": []
+          },
+          "gustar": {
+            "expected": null,
+            "top5": []
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.0005826159995194757
+    },
+    "static": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              15,
+              50,
+              49,
+              58,
+              12
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              1,
+              39,
+              12,
+              3,
+              10
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              57,
+              58,
+              50,
+              35,
+              45
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              50,
+              49,
+              35,
+              31,
+              12
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              49,
+              35,
+              58,
+              53,
+              50
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              17,
+              3,
+              10,
+              58,
+              8
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              45,
+              35,
+              58,
+              23,
+              57
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              35,
+              11,
+              53,
+              31,
+              58
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.1365777769997294
+    },
+    "reverse": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              57,
+              23,
+              53,
+              61,
+              35
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              31,
+              48,
+              58,
+              23,
+              45
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              53,
+              57,
+              45,
+              35,
+              23
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              61,
+              23,
+              50,
+              31,
+              53
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              57,
+              35,
+              50,
+              53,
+              58
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              48,
+              23,
+              27,
+              4,
+              50
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              53,
+              45,
+              35,
+              23,
+              61
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              35,
+              53,
+              31,
+              50,
+              61
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.11124654600007489
+    },
+    "shuffle": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              53,
+              61,
+              45,
+              23,
+              31
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              50,
+              58,
+              48,
+              30,
+              23
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              53,
+              57,
+              23,
+              51,
+              45
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              53,
+              23,
+              11,
+              50,
+              35
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              53,
+              57,
+              35,
+              58,
+              50
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              48,
+              10,
+              50,
+              4,
+              58
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              53,
+              35,
+              45,
+              58,
+              50
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              35,
+              53,
+              11,
+              31,
+              61
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.11091376999956992
+    },
+    "wrong_clip": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              31,
+              58,
+              23,
+              54,
+              35
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              23,
+              45,
+              61,
+              35,
+              57
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              61,
+              50,
+              31,
+              23,
+              12
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              23,
+              51,
+              31,
+              57,
+              58
+            ]
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 4,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": 0.0,
+          "emitted": 4,
+          "abstentions": 0,
+          "coverage": 1.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "entender": {
+            "expected": null,
+            "top5": [
+              54,
+              23,
+              50,
+              4,
+              10
+            ]
+          },
+          "no entiendo": {
+            "expected": null,
+            "top5": [
+              35,
+              57,
+              50,
+              61,
+              45
+            ]
+          },
+          "gustar": {
+            "expected": null,
+            "top5": [
+              35,
+              61,
+              53,
+              31,
+              58
+            ]
+          },
+          "no gustar": {
+            "expected": null,
+            "top5": [
+              35,
+              23,
+              45,
+              58,
+              61
+            ]
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.1116388079999524
+    }
+  },
+  "wall_seconds": 0.8296946039999966,
+  "peak_rss_kib": 453444
+}

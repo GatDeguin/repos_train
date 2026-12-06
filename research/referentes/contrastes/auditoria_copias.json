@@ -1,0 +1,81 @@
+{
+  "file_entries": 27,
+  "distinct_sha256": 24,
+  "byte_identical": [
+    [
+      "media/Cuaderno/0.gif",
+      "prefijo_media/Cuaderno/0.gif"
+    ],
+    [
+      "media/Cuaderno/1.gif",
+      "prefijo_media/Cuaderno/1.gif"
+    ],
+    [
+      "media/Cuaderno/2.gif",
+      "prefijo_media/Cuaderno/2.gif"
+    ]
+  ],
+  "nearest_nonidentical_sequence_hashes": [
+    [
+      0.12169312169312169,
+      "prefijo_media/HandUp/0.mp4",
+      "prefijo_media/HandUp/2.mp4"
+    ],
+    [
+      0.1455026455026455,
+      "prefijo_media/HandUp/3.mp4",
+      "prefijo_media/HandUp/4.mp4"
+    ],
+    [
+      0.15343915343915343,
+      "prefijo_media/HandUp/1.mp4",
+      "prefijo_media/HandUp/3.mp4"
+    ],
+    [
+      0.15343915343915343,
+      "prefijo_media/HandUp/2.mp4",
+      "prefijo_media/HandUp/4.mp4"
+    ],
+    [
+      0.16666666666666666,
+      "prefijo_media/HandUp/0.mp4",
+      "prefijo_media/HandUp/4.mp4"
+    ],
+    [
+      0.17195767195767195,
+      "prefijo_media/HandUp/1.mp4",
+      "prefijo_media/HandUp/4.mp4"
+    ],
+    [
+      0.1746031746031746,
+      "prefijo_media/HandUp/0.mp4",
+      "prefijo_media/HandUp/1.mp4"
+    ],
+    [
+      0.1746031746031746,
+      "prefijo_media/HandUp/2.mp4",
+      "prefijo_media/HandUp/3.mp4"
+    ],
+    [
+      0.17724867724867724,
+      "prefijo_media/HandUp/1.mp4",
+      "prefijo_media/HandUp/2.mp4"
+    ],
+    [
+      0.18386243386243387,
+      "prefijo_media/HandUp/3.mp4",
+      "prefijo_media/HandUp/5.mp4"
+    ],
+    [
+      0.1917989417989418,
+      "prefijo_media/HandUp/2.mp4",
+      "prefijo_media/HandUp/5.mp4"
+    ],
+    [
+      0.19444444444444445,
+      "prefijo_media/HandUp/1.mp4",
+      "prefijo_media/HandUp/5.mp4"
+    ]
+  ],
+  "distance": "Mean fraction of differing bits over twelve relative times; minimum after optional mirror or reverse. Visual resemblance including shared backgrounds can lower this distance. This check cannot certify independent signers or sessions."
+}

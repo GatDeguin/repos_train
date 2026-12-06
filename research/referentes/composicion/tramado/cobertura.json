@@ -1,0 +1,100 @@
+{
+  "nativo": {
+    "horas_2": {
+      "gif_sha256": "d3c36b148176b2da841cee19facdeb69247a37e0f70d8f80eccf4957d3582bef",
+      "original_frames": 352,
+      "sampled_frames": 59,
+      "duration_s": 5.88,
+      "original_hw": [
+        176,
+        220
+      ],
+      "processed_hw": [
+        176,
+        220
+      ],
+      "with_either": 0,
+      "with_both": 0,
+      "left": 0,
+      "right": 0,
+      "coordinates_sha256": "9a6f7141860bc62639a1e2bacdd57e623076611e40b39adc0f2f5966478f3f83",
+      "times_sha256": "b6db1d0a77706729624a27da0d1f77a3c74cb17c05fd91b4942bc5001e0aa3fa",
+      "elapsed_s": 0.8392271350003284,
+      "average_ms_per_sample": 14.224188728819126
+    },
+    "horas_3": {
+      "gif_sha256": "b314565c9a932b8ab619a7e3dba18fc1b9e7e202a65c6309a6c4f0f9a345119a",
+      "original_frames": 256,
+      "sampled_frames": 43,
+      "duration_s": 4.26,
+      "original_hw": [
+        176,
+        220
+      ],
+      "processed_hw": [
+        176,
+        220
+      ],
+      "with_either": 9,
+      "with_both": 3,
+      "left": 3,
+      "right": 9,
+      "coordinates_sha256": "0774d1c9c2be4043e914ed10e268c9eb36681a0b57dd78c922205307a90ecf14",
+      "times_sha256": "a0076a6e22bf5d5e1305e9acde2cde01c11abc5927c3980dba97817ec716ed47",
+      "elapsed_s": 0.9814722089995485,
+      "average_ms_per_sample": 22.824935093012755
+    }
+  },
+  "mediana_lanczos": {
+    "horas_2": {
+      "gif_sha256": "d3c36b148176b2da841cee19facdeb69247a37e0f70d8f80eccf4957d3582bef",
+      "original_frames": 352,
+      "sampled_frames": 59,
+      "duration_s": 5.88,
+      "original_hw": [
+        176,
+        220
+      ],
+      "processed_hw": [
+        384,
+        480
+      ],
+      "with_either": 1,
+      "with_both": 0,
+      "left": 1,
+      "right": 0,
+      "coordinates_sha256": "9bf9651047af3291b1bebf56b1f7c784c5c28729e11337410b749dbad4d04a80",
+      "times_sha256": "b6db1d0a77706729624a27da0d1f77a3c74cb17c05fd91b4942bc5001e0aa3fa",
+      "elapsed_s": 1.4680052379999324,
+      "average_ms_per_sample": 24.88144471186326
+    },
+    "horas_3": {
+      "gif_sha256": "b314565c9a932b8ab619a7e3dba18fc1b9e7e202a65c6309a6c4f0f9a345119a",
+      "original_frames": 256,
+      "sampled_frames": 43,
+      "duration_s": 4.26,
+      "original_hw": [
+        176,
+        220
+      ],
+      "processed_hw": [
+        384,
+        480
+      ],
+      "with_either": 2,
+      "with_both": 0,
+      "left": 1,
+      "right": 1,
+      "coordinates_sha256": "d7cef3febb75eb5a7b2cf557532fcdb904793819ff3e3add3e3562aa9bf16154",
+      "times_sha256": "a0076a6e22bf5d5e1305e9acde2cde01c11abc5927c3980dba97817ec716ed47",
+      "elapsed_s": 1.1716465919998882,
+      "average_ms_per_sample": 27.247595162788098
+    }
+  },
+  "software": {
+    "mediapipe": "0.10.21",
+    "opencv": "4.10.0",
+    "numpy": "1.26.4"
+  },
+  "peak_rss_KiB_linux": 591448
+}

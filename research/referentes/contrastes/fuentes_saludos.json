@@ -1,0 +1,184 @@
+{
+  "media": {
+    "HandUp": [
+      {
+        "source": "HandUp",
+        "label": 0,
+        "source_label": "Día",
+        "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+        "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/tiempo/dia.mp4",
+        "oid": "3b43c33c104df61291cbc93c2b4f681276a29546",
+        "sha256": "e48c72930128196f4e4faceb68fe81f2ba4809c123487ec09f59294a094d22a6",
+        "bytes": 63695
+      },
+      {
+        "source": "HandUp",
+        "label": 1,
+        "source_label": "TARDE",
+        "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+        "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/tiempo/tarde.mp4",
+        "oid": "558f198f5fc41a155e94a76604db4cb9b6eb34a9",
+        "sha256": "1f233cb6a27fb52a8dd796c0002924b4de907d8bc03d25c53b8672f65ccae8be",
+        "bytes": 84242
+      },
+      {
+        "source": "HandUp",
+        "label": 2,
+        "source_label": "Noche",
+        "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+        "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/tiempo/noche.mp4",
+        "oid": "2ec3765833dffa657e45e53aa9c9b2d08630157c",
+        "sha256": "07b819a0173f806ebb6a049a9cfe51f3a951a794de810ccae5cb59b2a735ddfb",
+        "bytes": 107805
+      }
+    ],
+    "Cuaderno": [
+      {
+        "source": "Cuaderno",
+        "label": 0,
+        "source_label": "Buenos días",
+        "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+        "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mubwn0w0_g6pgei.gif",
+        "oid": "67c4d9de6d018ffc4f282cd1c09c164e17b3c672",
+        "sha256": "220b4c92ccf69ad6805423b5407790a185bc039dddb2ac7ee642bed6a086d906",
+        "bytes": 2060656
+      },
+      {
+        "source": "Cuaderno",
+        "label": 1,
+        "source_label": "Buenas tardes",
+        "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+        "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mubwnynp_rxsui8.gif",
+        "oid": "22487ed0f4a96136334d1386b2d93848348f8327",
+        "sha256": "21e55d6b5510652555ac51e51524a1bf08a484ac8f1874ae52e9b0e971255945",
+        "bytes": 1681977
+      },
+      {
+        "source": "Cuaderno",
+        "label": 2,
+        "source_label": "Buenas noches",
+        "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+        "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mubworik_o3yfs9.gif",
+        "oid": "d56e03decc5b45ed9a4241a02ef80c676cf120bb",
+        "sha256": "c84235266dbcd133a908fce24cbf617c020e423c6cec5d6cc7bc576d46e26517",
+        "bytes": 1584845
+      }
+    ]
+  },
+  "prefijo_media": {
+    "HandUp": [
+      {
+        "source": "HandUp",
+        "label": 0,
+        "source_label": "Buenos días",
+        "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+        "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/saludos/buenos_dias.mp4",
+        "oid": "88fc691e7f65451661845068b263ba351cd41b7c",
+        "sha256": "cc5dce8b0c6d8b9609a404a6bc518c8ec9c94428ede84aaff96879b0cf01c708",
+        "bytes": 135121
+      },
+      {
+        "source": "HandUp",
+        "label": 1,
+        "source_label": "Buenas tardes",
+        "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+        "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/saludos/buenas_tardes.mp4",
+        "oid": "ca6836cc70d02634ae6e5a0dab974d74f23e05ed",
+        "sha256": "d1b28b8886a898c6227052680cf63b72cd63a393e618eb7b9d9275cc727bcc76",
+        "bytes": 177911
+      },
+      {
+        "source": "HandUp",
+        "label": 2,
+        "source_label": "Buenas noches",
+        "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+        "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/saludos/buenas_noches.mp4",
+        "oid": "1d3014a5335f756fdc3d5947de1c28ec61cbf847",
+        "sha256": "f5386e3e6995f3218a14848ca7c54673d6064fb53d02dc731625c5f70e13c791",
+        "bytes": 138219
+      },
+      {
+        "source": "HandUp",
+        "label": 3,
+        "source_label": "Chau",
+        "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+        "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/saludos/chau.mp4",
+        "oid": "5abf0655f2992707d595e270f4792594a3804e4b",
+        "sha256": "a31a4047ca351172fddcd7f9f6cd7be7d1706560356e4b826a89746adad16aea",
+        "bytes": 89274
+      },
+      {
+        "source": "HandUp",
+        "label": 4,
+        "source_label": "De nada",
+        "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+        "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/saludos/de_nada.mp4",
+        "oid": "6c0aa94dd55df929106f5e91f1af5ca461097a18",
+        "sha256": "58733ff66e9369e70b17683f346b39e611765a6a92d70dd8585e91a9bdc78f63",
+        "bytes": 135616
+      },
+      {
+        "source": "HandUp",
+        "label": 5,
+        "source_label": "Hola",
+        "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+        "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/saludos/hola.mp4",
+        "oid": "23e9bf09cbf395a97fd24ece67d43095801ce3c3",
+        "sha256": "691a2704566d077513b03d4e89763db77667b49891699962dbbd7831de5fa198",
+        "bytes": 132965
+      }
+    ],
+    "Cuaderno": [
+      {
+        "source": "Cuaderno",
+        "label": 0,
+        "source_label": "Buenos días",
+        "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+        "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mubwn0w0_g6pgei.gif",
+        "oid": "67c4d9de6d018ffc4f282cd1c09c164e17b3c672",
+        "sha256": "220b4c92ccf69ad6805423b5407790a185bc039dddb2ac7ee642bed6a086d906",
+        "bytes": 2060656
+      },
+      {
+        "source": "Cuaderno",
+        "label": 1,
+        "source_label": "Buenas tardes",
+        "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+        "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mubwnynp_rxsui8.gif",
+        "oid": "22487ed0f4a96136334d1386b2d93848348f8327",
+        "sha256": "21e55d6b5510652555ac51e51524a1bf08a484ac8f1874ae52e9b0e971255945",
+        "bytes": 1681977
+      },
+      {
+        "source": "Cuaderno",
+        "label": 2,
+        "source_label": "Buenas noches",
+        "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+        "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mubworik_o3yfs9.gif",
+        "oid": "d56e03decc5b45ed9a4241a02ef80c676cf120bb",
+        "sha256": "c84235266dbcd133a908fce24cbf617c020e423c6cec5d6cc7bc576d46e26517",
+        "bytes": 1584845
+      },
+      {
+        "source": "Cuaderno",
+        "label": 3,
+        "source_label": "¡Salud! (De cuando alguien estornuda)",
+        "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+        "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mubwqjvm_dct49b.gif",
+        "oid": "9caa42766518521a90309890fe6eb0918ee22bc5",
+        "sha256": "3be3f905c46065cc93470740b84dd6ae99ea8c0508caae5bc2085933c5e5ac75",
+        "bytes": 1333981
+      },
+      {
+        "source": "Cuaderno",
+        "label": 4,
+        "source_label": "Salud (Bienestar)",
+        "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+        "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mubwrnhc_3odctz.gif",
+        "oid": "e225e07fa87ed4f44d12450e0debea24541a4235",
+        "sha256": "6944bb262e8bbdd99e83eaf395d609b503b35617fa3df80f286989115863c600",
+        "bytes": 1616549
+      }
+    ]
+  }
+}

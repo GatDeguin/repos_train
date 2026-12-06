@@ -1,0 +1,106 @@
+{
+  "Cuaderno": [
+    {
+      "source": "Cuaderno",
+      "label": 0,
+      "source_label": "Hay / Estar / Tener",
+      "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mula01yr_63k09i.gif",
+      "oid": "895841c5e06e88b495b92c8e0c46ec882c7d352b",
+      "sha256": "809ba2172b21c2ab68b6c875875152ec4ceb3ed7b274186d298034773ecfb799",
+      "bytes": 1324983
+    },
+    {
+      "source": "Cuaderno",
+      "label": 1,
+      "source_label": "No hay / No estar / No tener",
+      "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mula1fkb_wigafs.gif",
+      "oid": "393cefede75d931b8e6aa0daabe87f3e771bd2b3",
+      "sha256": "798b3aaa1e920317f258c8eeaab1f69ad6b3345d878bb1fad336db657c71e142",
+      "bytes": 1887762
+    },
+    {
+      "source": "Cuaderno",
+      "label": 2,
+      "source_label": "Entender",
+      "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mul9k3yq_tz3ub2.gif",
+      "oid": "de16ad2103035a85f9d8bd7d53ffc4652c28b0f9",
+      "sha256": "add9aad3663fb38e63f74234e4b235cdfe41c3d594384dbc990acd476a71693b",
+      "bytes": 1882049
+    },
+    {
+      "source": "Cuaderno",
+      "label": 3,
+      "source_label": "No entender",
+      "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mul9kpli_tef4gl.gif",
+      "oid": "195dddd978f62791cb02f1c1fdc0d18e41504d5d",
+      "sha256": "b2fd0f40598a35d0cdfb7f360e291f0d675105470e076b35c672b6be059b6538",
+      "bytes": 1429568
+    },
+    {
+      "source": "Cuaderno",
+      "label": 4,
+      "source_label": "Gustar",
+      "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mula2ec6_2lkzo9.gif",
+      "oid": "2a109751325ccb1dbcbe8d2a85b2672b1e9adf90",
+      "sha256": "a66ccf9c55e1edc5ee37c5c344c8868dc5355a1ad5a4b14c01a40d1dc66e7c65",
+      "bytes": 634541
+    },
+    {
+      "source": "Cuaderno",
+      "label": 5,
+      "source_label": "No gustar",
+      "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+      "url": "https://raw.githubusercontent.com/SantiagoLAguirre/lsa_dicc/22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2/media/s_mula2wo2_a3y4py.gif",
+      "oid": "fcb48bd2f64355ec38d03126fb8529b89cf7143b",
+      "sha256": "14dc90a1f0aca83e6b1c039b3e9724e374833c184eeeb299da803539c490590e",
+      "bytes": 2303400
+    }
+  ],
+  "HandUp": [
+    {
+      "source": "HandUp",
+      "label": 0,
+      "source_label": "No entiendo",
+      "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+      "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/frases_comunes/no_entiendo.mp4",
+      "oid": "8295357e218db6c2afce2b2e7a32349e93bba746",
+      "sha256": "fd28e3a4c5be47f1c6d99b48365508e24ffc8c6d3583be2068f40d5b589a0441",
+      "bytes": 349747
+    },
+    {
+      "source": "HandUp",
+      "label": 1,
+      "source_label": "Gustar",
+      "commit": "f6baaae16df94e8a58b0efeef378de09ac221ce3",
+      "url": "https://raw.githubusercontent.com/Avril2304/HandUp/f6baaae16df94e8a58b0efeef378de09ac221ce3/ProyectoFinal/Assets/signs/acciones_tiempo/gustar.mp4",
+      "oid": "ed0fd943f36e76d3c6f5c022c03abfcaa3f8552b",
+      "sha256": "8a69891491e0c77988be6a90e798076cf2434a099bb490b27e1195315035fd16",
+      "bytes": 222261
+    }
+  ],
+  "UNCuyo": [
+    {
+      "source": "UNCuyo",
+      "label": "ENTENDER.gif",
+      "page": "https://web.archive.org/web/20250803122408id_/https://www.diccionariodigitallsa.com/b-4",
+      "page_sha256": "1f9f4717b296bd3d9fc7b1caedac169692eaaa08be57407fbe726ee8ab54d3b4",
+      "url": "https://static.wixstatic.com/media/012694_c0c3325dcc2f42b9aca85a7dc82c1856~mv2.gif",
+      "sha256": "8c5c0e9d95636c7c56ca07ea1596c42530d49360ce0f7a8ae7c9c0b343220ad9",
+      "bytes": 678578
+    },
+    {
+      "source": "UNCuyo",
+      "label": "NO- GUSTAR.gif",
+      "page": "https://web.archive.org/web/20250803103758id_/https://www.diccionariodigitallsa.com/1-7",
+      "page_sha256": "0da997cc37aa8651731ed38cf24a17204ac389b9de9983a04f4f979c6c4614a3",
+      "url": "https://static.wixstatic.com/media/012694_7823c64b164f4da2b07181dca6370df5~mv2.gif",
+      "sha256": "d059af97e07804493cdde19d0c5b96adb0461a007baca80a45367ae472a8c162",
+      "bytes": 841982
+    }
+  ]
+}

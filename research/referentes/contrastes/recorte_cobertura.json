@@ -1,0 +1,68 @@
+{
+  "Cuaderno": [
+    {
+      "before": 32,
+      "after": 32,
+      "n": 32,
+      "extra_seconds": 2.999995558639057e-07
+    },
+    {
+      "before": 44,
+      "after": 44,
+      "n": 44,
+      "extra_seconds": 4.61000126961153e-07
+    },
+    {
+      "before": 44,
+      "after": 44,
+      "n": 44,
+      "extra_seconds": 1.0999974620062858e-07
+    },
+    {
+      "before": 34,
+      "after": 34,
+      "n": 34,
+      "extra_seconds": 1.6000012692529708e-07
+    },
+    {
+      "before": 15,
+      "after": 15,
+      "n": 15,
+      "extra_seconds": 1.7999991541728377e-07
+    },
+    {
+      "before": 55,
+      "after": 55,
+      "n": 55,
+      "extra_seconds": 1.5000023267930374e-07
+    }
+  ],
+  "UNCuyo": [
+    {
+      "before": 6,
+      "after": 8,
+      "n": 52,
+      "extra_seconds": 1.2421619729993836
+    },
+    {
+      "before": 28,
+      "after": 30,
+      "n": 52,
+      "extra_seconds": 0.6725978490003399
+    }
+  ],
+  "HandUp": [
+    {
+      "before": 53,
+      "after": 53,
+      "n": 53,
+      "extra_seconds": 1.7999991541728377e-07
+    },
+    {
+      "before": 22,
+      "after": 22,
+      "n": 24,
+      "extra_seconds": 0.3937774120004178
+    }
+  ]
+}

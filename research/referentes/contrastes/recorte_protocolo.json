@@ -1,0 +1,5 @@
+{
+  "motivacion": "La detección facial en dos GIF externos dio 6/52 y 28/52 cuadros. Medir si un segundo pase de cara centrado en nariz y escalado por los hombros recupera geometría visual real.",
+  "procedimiento": "Para todos los videos, mantener todas las detecciones originales y rellenar exclusivamente los cuadros faciales ausentes con FaceMesh en un recorte cuadrado de lado 1.35 anchos de hombros centrado en la nariz de Pose; reconvertir a coordenadas de hombros. Mismo umbral de confianza 0.5, sin umbral ajustado por palabra o por fuente.",
+  "evaluacion": "Evaluar recuperación de geometría y costo en las copias ya expuestas del desarrollo. Reentrenar el mismo clasificador sin cambio. Informar rendimiento exploratorio y controles. Estos datos no pueden confirmar mejora semántica robusta."
+}
