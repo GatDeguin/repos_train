@@ -1,0 +1,37 @@
+{
+  "id": "T129",
+  "prior": "1b77565f27263d5481eefa82a91cfdfa68625a20",
+  "source": "3d96957e4931dede612558a0712c47e7f507357a",
+  "catalog": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+  "classes": [
+    55,
+    56
+  ],
+  "rep": 3,
+  "fit": [
+    1,
+    2,
+    3
+  ],
+  "dev": [
+    4,
+    5,
+    6
+  ],
+  "windows": 4,
+  "positions": [
+    0.2,
+    0.5,
+    0.8
+  ],
+  "epochs": 400,
+  "lr": 0.05,
+  "l2": 0.05,
+  "minCommonHand": 10,
+  "gate": "fit learned >=75% of all intended triplets and >= one correct in each clip; dev only if fit gate passes; advancement requires dev >=75%, >=10 percentage points over simple linear midpoint, improvement in >=2 of 3 signers, no negative controls above baseline; no promotion",
+  "budget": "12 NPY reads, local JS, no paid Actions",
+  "objective": "self-supervised middle-frame identification among three actual frames; same frame set, common observed mask and no timing metadata per candidate; reversal invariance intentionally not directional linguistic evidence",
+  "control": "unlearned linear interpolation residual, invariant/masks-only tie, static and blank abstain; shuffled presentation must preserve identity of predicted middle, not serve as negative",
+  "selection": "new classes 55 Atrapar, 56 Ayudar, rep 3; no semantic labels used for fitting; historical participants, no official test",
+  "contract": "offline XYZ75 from third-party NPY; XY normalized shoulders, common mask, no PTS or camera parity; no production change"
+}
