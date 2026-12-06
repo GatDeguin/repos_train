@@ -1,0 +1,25 @@
+{
+  "id": "T130",
+  "prior": "5ef562e7c3719166916c652ba138fdbb074e37f0",
+  "catalog": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+  "source": "3d96957e4931dede612558a0712c47e7f507357a",
+  "classes": [
+    57,
+    58
+  ],
+  "rep": 4,
+  "fit": [
+    1,
+    2,
+    3
+  ],
+  "dev": [
+    4,
+    5,
+    6
+  ],
+  "objective": "cross-subject matched reference retrieval on isolated signs; learn distance weights over local and global geometry; not continuous semantic evidence",
+  "gate": "fit >=9/12 and strictly beat duration/mask; dev only after gate; dev >=9/12, gain >=2/12 over unlearned geometry and masks, gain in >=2 of 3 query signers; blank abstain; static/shuffle/reverse descriptive; no promotion",
+  "budget": "12 NPY reads, no Actions, no test",
+  "contract": "offline XYZ75 third-party f64; XY shoulder normalized; inferred masks; no physical FPS/PTS or parity"
+}
