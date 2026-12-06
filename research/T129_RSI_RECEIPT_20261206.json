@@ -1,0 +1,6921 @@
+{
+  "config": {
+    "id": "T129",
+    "prior": "1b77565f27263d5481eefa82a91cfdfa68625a20",
+    "source": "3d96957e4931dede612558a0712c47e7f507357a",
+    "catalog": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+    "classes": [
+      55,
+      56
+    ],
+    "rep": 3,
+    "fit": [
+      1,
+      2,
+      3
+    ],
+    "dev": [
+      4,
+      5,
+      6
+    ],
+    "windows": 4,
+    "positions": [
+      0.2,
+      0.5,
+      0.8
+    ],
+    "epochs": 400,
+    "lr": 0.05,
+    "l2": 0.05,
+    "minCommonHand": 10,
+    "gate": "fit learned >=75% of all intended triplets and >= one correct in each clip; dev only if fit gate passes; advancement requires dev >=75%, >=10 percentage points over simple linear midpoint, improvement in >=2 of 3 signers, no negative controls above baseline; no promotion",
+    "budget": "12 NPY reads, local JS, no paid Actions",
+    "objective": "self-supervised middle-frame identification among three actual frames; same frame set, common observed mask and no timing metadata per candidate; reversal invariance intentionally not directional linguistic evidence",
+    "control": "unlearned linear interpolation residual, invariant/masks-only tie, static and blank abstain; shuffled presentation must preserve identity of predicted middle, not serve as negative",
+    "selection": "new classes 55 Atrapar, 56 Ayudar, rep 3; no semantic labels used for fitting; historical participants, no official test",
+    "contract": "offline XYZ75 from third-party NPY; XY normalized shoulders, common mask, no PTS or camera parity; no production change"
+  },
+  "config_sha256": "04dcebff88fe36f78ff2bc75aff980dd947aa29f474a7360ceb4766454da60de",
+  "protocol_commit": "33820a0670b2694b869a93e9541f898b42e13104",
+  "code_commit": "ba646f2a71d65e5eb02a24857ba78ca42baafada",
+  "code_sha256": "ff6c3aaa04e6981e58ca69b852e7053fcb156c1c1a99da2bc9972198cf6b2bee",
+  "inputs": [
+    {
+      "id": "055_001_003",
+      "class": 55,
+      "signer": 1,
+      "frames": 74,
+      "bytes": 133328,
+      "git_blob": "0ec0a22b63db905c78c700e48082402be9452d45",
+      "sha256": "80c2eff61eb78c21a941e845fd0985460040fcf6d5652f3eba16b9464201bab1"
+    },
+    {
+      "id": "056_001_003",
+      "class": 56,
+      "signer": 1,
+      "frames": 57,
+      "bytes": 102728,
+      "git_blob": "191684be260ea6fb14c237aa29e73cb2edcbf2a1",
+      "sha256": "8a10a9d9d647c73916a275a1210c5bba44157a4e516c4c7a1fd83523fb12542a"
+    },
+    {
+      "id": "055_002_003",
+      "class": 55,
+      "signer": 2,
+      "frames": 45,
+      "bytes": 81128,
+      "git_blob": "32230f08ca15e5e2cc407a63fd6ec8655a6ed1c3",
+      "sha256": "d62c0bf804a21f4876a903b558be7d6e3d28f5ee6cef9e104325ea2fa05534dc"
+    },
+    {
+      "id": "056_002_003",
+      "class": 56,
+      "signer": 2,
+      "frames": 110,
+      "bytes": 198128,
+      "git_blob": "034ec07d63a9862871c9c035adbf5ecf2aa4516e",
+      "sha256": "c85a5d59a5100e3804128c5da6f5bd0ee99c5514f5a0fbc0b07cccf062751fa5"
+    },
+    {
+      "id": "055_003_003",
+      "class": 55,
+      "signer": 3,
+      "frames": 113,
+      "bytes": 203528,
+      "git_blob": "521f6a990935d9dd6290c00b8ad54fffb05472ac",
+      "sha256": "4f70903903ab0fa5a23ef7ee7558604134adf3eac80f7c0f6d8b5a605971cd1c"
+    },
+    {
+      "id": "056_003_003",
+      "class": 56,
+      "signer": 3,
+      "frames": 52,
+      "bytes": 93728,
+      "git_blob": "10065edab9374c8d710a73d379149ed5eb37e412",
+      "sha256": "7aa83810f981b018579343d1c47e961b66b5bcd7db6f9d5d6784503de199316f"
+    },
+    {
+      "id": "055_004_003",
+      "class": 55,
+      "signer": 4,
+      "frames": 67,
+      "bytes": 120728,
+      "git_blob": "c6f257e86436bc103839f189fb3e9c3ffb03d574",
+      "sha256": "2938dd2e354b160594d17ca8097c93682ee63ea10ca4e077ea6e1a40a111aad5"
+    },
+    {
+      "id": "056_004_003",
+      "class": 56,
+      "signer": 4,
+      "frames": 80,
+      "bytes": 144128,
+      "git_blob": "413ff31a29aab513ffa838d603c219b2bc0affa1",
+      "sha256": "ac562173d222a0fc237480bbbf96bb012aea95b4c0294e40f6d1e13ca7827610"
+    },
+    {
+      "id": "055_005_003",
+      "class": 55,
+      "signer": 5,
+      "frames": 57,
+      "bytes": 102728,
+      "git_blob": "3f22dba298f83754222c75f21d4d27821f959acc",
+      "sha256": "4075b35bdd325b3daed5d4882c27a102d3aee998655fa477d52baca9007b8467"
+    },
+    {
+      "id": "056_005_003",
+      "class": 56,
+      "signer": 5,
+      "frames": 53,
+      "bytes": 95528,
+      "git_blob": "23b356ac2bc3f6a0f7a3665adf666b9eb7a8e668",
+      "sha256": "9f23a5f113eb826b748428b5ab4cb9d9d1c49db049c0179d5b67752ef7712883"
+    },
+    {
+      "id": "055_006_003",
+      "class": 55,
+      "signer": 6,
+      "frames": 105,
+      "bytes": 189128,
+      "git_blob": "632022fe91df03d79ca0242b41dfc3b6bd81cd66",
+      "sha256": "252bda2ec7fcfc8f9d5245c8d96f2e2e33c3ee53d57f7b0d38d27316c6e3af5c"
+    },
+    {
+      "id": "056_006_003",
+      "class": 56,
+      "signer": 6,
+      "frames": 76,
+      "bytes": 136928,
+      "git_blob": "0f77d3c17d3c48369fe9ba97fdd55c043eb139e1",
+      "sha256": "84d0540dce0c0c9cd73f2ad41616a5b3e38f61bac38d2b29e6162e2eb55caa14"
+    }
+  ],
+  "failures": [],
+  "results": {
+    "learned": {
+      "fit": {
+        "n": 24,
+        "correct": 21,
+        "accuracy": 0.875,
+        "coverage": 0.9166666666666666,
+        "conditional_accuracy": 0.9545454545454546,
+        "per_signer": {
+          "1": {
+            "n": 8,
+            "correct": 5,
+            "active": 6
+          },
+          "2": {
+            "n": 8,
+            "correct": 8,
+            "active": 8
+          },
+          "3": {
+            "n": 8,
+            "correct": 8,
+            "active": 8
+          }
+        },
+        "per_clip": {
+          "055_001_003": {
+            "n": 4,
+            "correct": 3,
+            "active": 4
+          },
+          "056_001_003": {
+            "n": 4,
+            "correct": 2,
+            "active": 2
+          },
+          "055_002_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_002_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "055_003_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_003_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              8,
+              13
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "8",
+            "target": 8,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.8350600415375915,
+              5.056185810907607,
+              -3.444465629570412
+            ]
+          },
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              21,
+              27,
+              32
+            ],
+            "common": 54,
+            "pred": 2,
+            "literal": "32",
+            "target": 27,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0.5770839235149479,
+              0.9168975363376967,
+              0.9826741769658067
+            ]
+          },
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              40,
+              45,
+              50
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "45",
+            "target": 45,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.7211131232359933,
+              4.150262551859347,
+              -0.9148373639687754
+            ]
+          },
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              58,
+              64,
+              69
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "64",
+            "target": 64,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              0.776238179078979,
+              3.079263417489812,
+              -2.132236225461122
+            ]
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "34",
+            "target": 34,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.9412588769349689,
+              5.175281991457957,
+              -1.7061201023021975
+            ]
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "49",
+            "target": 49,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.303848900997261,
+              3.9316753123799644,
+              -1.0635011532099259
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              5,
+              8
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "5",
+            "target": 5,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.6353345174178346,
+              4.325575189590599,
+              -1.8646353490767082
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              13,
+              16,
+              19
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "16",
+            "target": 16,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.738830334877524,
+              4.608129414526339,
+              -1.6989178791788937
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              24,
+              27,
+              30
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "27",
+            "target": 27,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -3.646165229581529,
+              4.788700589804605,
+              -1.8958107450646686
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              35,
+              38,
+              41
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "38",
+            "target": 38,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.9098579320808073,
+              4.503060943341906,
+              -3.0956640288531108
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              5,
+              13,
+              20
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "13",
+            "target": 13,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -3.680488121675443,
+              2.0600488583998238,
+              -0.1799297897550067
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              32,
+              40,
+              48
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "40",
+            "target": 40,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.7696504484012907,
+              1.976201715051232,
+              -1.3860519051594138
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              60,
+              68,
+              75
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "68",
+            "target": 68,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.7750916367824201,
+              3.8420177281347745,
+              -2.2013933928056577
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              87,
+              95,
+              103
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "95",
+            "target": 95,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.8287022805971873,
+              2.2938460495505435,
+              -0.8210421170895336
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              13,
+              21
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "13",
+            "target": 13,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.8352938460912006,
+              1.5602159018192931,
+              -1.0207741600157711
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              33,
+              41,
+              49
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "41",
+            "target": 41,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.8139160575395321,
+              1.6063485983840637,
+              -3.3017695022535416
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              61,
+              69,
+              77
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "69",
+            "target": 69,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.6164898186243235,
+              3.5888001740149478,
+              -1.6514890707795993
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              89,
+              98,
+              106
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "98",
+            "target": 98,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -4.572674160267277,
+              2.1590866284796237,
+              -1.219090184130224
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "6",
+            "target": 6,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.560157719943399,
+              5.391060394823387,
+              -1.5885811120778495
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "19",
+            "target": 19,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.076088849485805,
+              5.459921439324627,
+              -1.3197404620167974
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "32",
+            "target": 32,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.420654892357987,
+              2.002537645461273,
+              -0.1345816380361034
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              48
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "45",
+            "target": 45,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.5603051052473624,
+              3.151784552944851,
+              -0.08128501916190647
+            ]
+          }
+        ]
+      },
+      "original": {
+        "n": 24,
+        "correct": 23,
+        "accuracy": 0.9583333333333334,
+        "coverage": 1,
+        "conditional_accuracy": 0.9583333333333334,
+        "per_signer": {
+          "4": {
+            "n": 8,
+            "correct": 8,
+            "active": 8
+          },
+          "5": {
+            "n": 8,
+            "correct": 8,
+            "active": 8
+          },
+          "6": {
+            "n": 8,
+            "correct": 7,
+            "active": 8
+          }
+        },
+        "per_clip": {
+          "055_004_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_004_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "055_005_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_005_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "055_006_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_006_003": {
+            "n": 4,
+            "correct": 3,
+            "active": 4
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              7,
+              12
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "7",
+            "target": 7,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -3.0374136502522813,
+              4.975226629259694,
+              -3.126857961162814
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              19,
+              24,
+              28
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "24",
+            "target": 24,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -3.3604893877709383,
+              4.663941404364131,
+              -2.921367557811043
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              36,
+              41,
+              45
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "41",
+            "target": 41,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -3.4269272260434676,
+              0.915641637046982,
+              -2.1551869071056617
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              53,
+              58,
+              62
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "58",
+            "target": 58,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -3.3811070229180853,
+              3.751059463744341,
+              -1.72450358228645
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              15
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "9",
+            "target": 9,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.1847999738626704,
+              4.414150046108844,
+              -0.921753248361793
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              23,
+              29,
+              35
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "29",
+            "target": 29,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -4.048715885291482,
+              5.460134391292814,
+              -2.0708089535557486
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              43,
+              49,
+              55
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "49",
+            "target": 49,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.7787253264900323,
+              2.5025925822681616,
+              -1.7547906830772433
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              63,
+              69,
+              75
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "69",
+            "target": 69,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.001819737652594,
+              4.712609881306899,
+              0.27061408581276114
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "6",
+            "target": 6,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.308344210526604,
+              4.948965450467113,
+              -2.1671895558120937
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "20",
+            "target": 20,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -3.9203784115131834,
+              3.098505496182772,
+              -1.2948379888362227
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "34",
+            "target": 34,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.0632434546579113,
+              2.332322225153106,
+              -1.4792922917650175
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "49",
+            "target": 49,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.7591209563350356,
+              2.016616711876267,
+              -1.1304399603728852
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "6",
+            "target": 6,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.1980971788103574,
+              4.61903844760595,
+              -1.377957746055296
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "19",
+            "target": 19,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.7561477782927701,
+              6.153503555012887,
+              -1.850339075333498
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "32",
+            "target": 32,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -3.0023417772494514,
+              4.887150530415524,
+              -0.3201011987811615
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              49
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "45",
+            "target": 45,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.0606804996646315,
+              3.667559180301219,
+              -0.14244667065307431
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              12,
+              20
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "12",
+            "target": 12,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.9578992744925334,
+              3.415807608878309,
+              -1.6084071183202089
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              31,
+              38,
+              46
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "38",
+            "target": 38,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -3.414163733174822,
+              5.6954624856618805,
+              -2.8973831055399164
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              57,
+              64,
+              72
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "64",
+            "target": 64,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.442429041463932,
+              4.0942627404801,
+              -1.922448357326393
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              83,
+              91,
+              98
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "91",
+            "target": 91,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.7978241918893447,
+              2.6864730269439354,
+              -1.483851324039593
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              14
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "9",
+            "target": 9,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.557738025331957,
+              3.9138777319353815,
+              -3.4104049355756594
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              22,
+              28,
+              33
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "28",
+            "target": 28,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -2.706878967931042,
+              5.30146064422488,
+              -3.2173055002985538
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              41,
+              47,
+              52
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "47",
+            "target": 47,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -1.1121046348378365,
+              5.7098768124336186,
+              -0.12857435334006562
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              60,
+              66,
+              71
+            ],
+            "common": 54,
+            "pred": 2,
+            "literal": "71",
+            "target": 66,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              -1.4069651396242748,
+              0.5602287650660733,
+              1.4751594368250314
+            ]
+          }
+        ]
+      },
+      "static": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0,
+        "coverage": 0,
+        "conditional_accuracy": null,
+        "per_signer": {
+          "4": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "5": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "6": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "per_clip": {
+          "055_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              7,
+              12
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 7,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              19,
+              24,
+              28
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 24,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              36,
+              41,
+              45
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 41,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              53,
+              58,
+              62
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 58,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              15
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              23,
+              29,
+              35
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 29,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              43,
+              49,
+              55
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              63,
+              69,
+              75
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 69,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 34,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 19,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 32,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              49
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 45,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              12,
+              20
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 12,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              31,
+              38,
+              46
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 38,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              57,
+              64,
+              72
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 64,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              83,
+              91,
+              98
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 91,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              14
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              22,
+              28,
+              33
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 28,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              41,
+              47,
+              52
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 47,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              60,
+              66,
+              71
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 66,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              7.403598922106191,
+              7.403598922106191,
+              7.403598922106191
+            ]
+          }
+        ]
+      },
+      "blank": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0,
+        "coverage": 0,
+        "conditional_accuracy": null,
+        "per_signer": {
+          "4": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "5": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "6": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "per_clip": {
+          "055_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              7,
+              12
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 7,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              19,
+              24,
+              28
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 24,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              36,
+              41,
+              45
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 41,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              53,
+              58,
+              62
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 58,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              15
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              23,
+              29,
+              35
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 29,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              43,
+              49,
+              55
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              63,
+              69,
+              75
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 69,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 34,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 19,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 32,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              49
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 45,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              12,
+              20
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 12,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              31,
+              38,
+              46
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 38,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              57,
+              64,
+              72
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 64,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              83,
+              91,
+              98
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 91,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              14
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              22,
+              28,
+              33
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 28,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              41,
+              47,
+              52
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 47,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              60,
+              66,
+              71
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 66,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          }
+        ]
+      }
+    },
+    "linear": {
+      "fit": {
+        "n": 24,
+        "correct": 21,
+        "accuracy": 0.875,
+        "coverage": 0.9166666666666666,
+        "conditional_accuracy": 0.9545454545454546,
+        "per_signer": {
+          "1": {
+            "n": 8,
+            "correct": 5,
+            "active": 6
+          },
+          "2": {
+            "n": 8,
+            "correct": 8,
+            "active": 8
+          },
+          "3": {
+            "n": 8,
+            "correct": 8,
+            "active": 8
+          }
+        },
+        "per_clip": {
+          "055_001_003": {
+            "n": 4,
+            "correct": 3,
+            "active": 4
+          },
+          "056_001_003": {
+            "n": 4,
+            "correct": 2,
+            "active": 2
+          },
+          "055_002_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_002_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "055_003_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_003_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              8,
+              13
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "8",
+            "target": 8,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.5060901034257868,
+              -0.08776872668182113,
+              -0.5623360774729772
+            ]
+          },
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              21,
+              27,
+              32
+            ],
+            "common": 54,
+            "pred": 0,
+            "literal": "21",
+            "target": 27,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              -0.02268874974580763,
+              -0.02423589318534904,
+              -0.02624153945427301
+            ]
+          },
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              40,
+              45,
+              50
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "45",
+            "target": 45,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.01602989346394603,
+              -0.004720408198971047,
+              -0.013561980336889145
+            ]
+          },
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              58,
+              64,
+              69
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "64",
+            "target": 64,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.009187822679391002,
+              -0.007735850327432194,
+              -0.015123468078572073
+            ]
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "34",
+            "target": 34,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.11592361644450629,
+              -0.037356581337949814,
+              -0.1203751288592545
+            ]
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "49",
+            "target": 49,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.2390377182098879,
+              -0.0642115233740361,
+              -0.181104806035415
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              5,
+              8
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "5",
+            "target": 5,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.07882598081882282,
+              -0.029804654543336345,
+              -0.06969294027198848
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              13,
+              16,
+              19
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "16",
+            "target": 16,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.26407539800415136,
+              -0.059501420318295535,
+              -0.23147636098916233
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              24,
+              27,
+              30
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "27",
+            "target": 27,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.024689605212299123,
+              -0.005260569067604146,
+              -0.024312082449542447
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              35,
+              38,
+              41
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "38",
+            "target": 38,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.02210262679590807,
+              -0.005134786279125566,
+              -0.020509907913976343
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              5,
+              13,
+              20
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "13",
+            "target": 13,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.024691592164930096,
+              -0.011528909071566073,
+              -0.017384381748508117
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              32,
+              40,
+              48
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "40",
+            "target": 40,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.17213985207692298,
+              -0.07284951369654728,
+              -0.12770907211923294
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              60,
+              68,
+              75
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "68",
+            "target": 68,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.22870173028483393,
+              -0.11895800225978787,
+              -0.3316887500329012
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              87,
+              95,
+              103
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "95",
+            "target": 95,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.12093088647805336,
+              -0.04015171395643056,
+              -0.08418309144881012
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              13,
+              21
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "13",
+            "target": 13,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.020142351576260258,
+              -0.01636084666031824,
+              -0.021574140296565368
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              33,
+              41,
+              49
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "41",
+            "target": 41,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.032802266651316005,
+              -0.017733477936828612,
+              -0.04528620758984837
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              61,
+              69,
+              77
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "69",
+            "target": 69,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.20819096856058877,
+              -0.07801371792639368,
+              -0.26848168764748714
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              89,
+              98,
+              106
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "98",
+            "target": 98,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.12278187720409903,
+              -0.0490750856422277,
+              -0.0835354030058346
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "6",
+            "target": 6,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.09921814915461173,
+              -0.016435155123859707,
+              -0.09119430820358294
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "19",
+            "target": 19,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.2914037179062995,
+              -0.04485644088933344,
+              -0.30628975227954064
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "32",
+            "target": 32,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.06878622047990476,
+              -0.0298954946121239,
+              -0.04219028135312196
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              48
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "45",
+            "target": 45,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.02735834127337795,
+              -0.009035694585545574,
+              -0.01959296591485893
+            ]
+          }
+        ]
+      },
+      "original": {
+        "n": 24,
+        "correct": 24,
+        "accuracy": 1,
+        "coverage": 1,
+        "conditional_accuracy": 1,
+        "per_signer": {
+          "4": {
+            "n": 8,
+            "correct": 8,
+            "active": 8
+          },
+          "5": {
+            "n": 8,
+            "correct": 8,
+            "active": 8
+          },
+          "6": {
+            "n": 8,
+            "correct": 8,
+            "active": 8
+          }
+        },
+        "per_clip": {
+          "055_004_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_004_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "055_005_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_005_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "055_006_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          },
+          "056_006_003": {
+            "n": 4,
+            "correct": 4,
+            "active": 4
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              7,
+              12
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "7",
+            "target": 7,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.35653298901157887,
+              -0.06975611573764129,
+              -0.39739026243469944
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              19,
+              24,
+              28
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "24",
+            "target": 24,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.2829414741687823,
+              -0.04694282621426324,
+              -0.24276440636172783
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              36,
+              41,
+              45
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "41",
+            "target": 41,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.07063747776880662,
+              -0.027893257423743024,
+              -0.04495777973038101
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              53,
+              58,
+              62
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "58",
+            "target": 58,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.012457216684684977,
+              -0.0036906840945700498,
+              -0.0111427896991417
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              15
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "9",
+            "target": 9,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.07629611248723708,
+              -0.023251000579640115,
+              -0.0836404645253207
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              23,
+              29,
+              35
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "29",
+            "target": 29,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.29288941966251736,
+              -0.03711913545539296,
+              -0.2741251160693347
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              43,
+              49,
+              55
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "49",
+            "target": 49,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.04055469072573397,
+              -0.016545168919904183,
+              -0.029746254914485824
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              63,
+              69,
+              75
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "69",
+            "target": 69,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.02633219363038705,
+              -0.01069694630877615,
+              -0.021238867179494556
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "6",
+            "target": 6,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.34894920991460743,
+              -0.06612667642063881,
+              -0.3147273089862677
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "20",
+            "target": 20,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.11485982214104318,
+              -0.04139235647929963,
+              -0.08059419012484555
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "34",
+            "target": 34,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.01474908074966019,
+              -0.009685794634583187,
+              -0.017637591994229308
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "49",
+            "target": 49,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.022224216554631655,
+              -0.01198297176201369,
+              -0.017476456130009574
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "6",
+            "target": 6,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.05963027733003135,
+              -0.020969087930599112,
+              -0.0622948669332622
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "19",
+            "target": 19,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.21498472064585547,
+              -0.025442784752388127,
+              -0.2196484975891328
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "32",
+            "target": 32,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.2346145900349229,
+              -0.04252555797995878,
+              -0.1996328117941963
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              49
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "45",
+            "target": 45,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.07119536939952752,
+              -0.0300177567139115,
+              -0.0505903466853557
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              12,
+              20
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "12",
+            "target": 12,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.03024193796292646,
+              -0.01051848879371751,
+              -0.024990654851096302
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              31,
+              38,
+              46
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "38",
+            "target": 38,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.5117266216315515,
+              -0.07321092274124606,
+              -0.524000549324599
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              57,
+              64,
+              72
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "64",
+            "target": 64,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.14661063095737792,
+              -0.03345393470234578,
+              -0.1251317012209579
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              83,
+              91,
+              98
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "91",
+            "target": 91,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.03533273612434349,
+              -0.012270934162233781,
+              -0.025083862754351434
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              14
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "9",
+            "target": 9,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.10475285222706968,
+              -0.029973765585141882,
+              -0.11805607776847403
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              22,
+              28,
+              33
+            ],
+            "common": 75,
+            "pred": 1,
+            "literal": "28",
+            "target": 28,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.24652964457520643,
+              -0.032042248199110605,
+              -0.24702116930696094
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              41,
+              47,
+              52
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "47",
+            "target": 47,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.13302582577729785,
+              -0.028629186954810606,
+              -0.11754113174460752
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              60,
+              66,
+              71
+            ],
+            "common": 54,
+            "pred": 1,
+            "literal": "66",
+            "target": 66,
+            "correct": true,
+            "permutation_consistent": true,
+            "scores": [
+              -0.019745383851652115,
+              -0.016460167094751194,
+              -0.020789091631472845
+            ]
+          }
+        ]
+      },
+      "static": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0,
+        "coverage": 0,
+        "conditional_accuracy": null,
+        "per_signer": {
+          "4": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "5": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "6": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "per_clip": {
+          "055_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              7,
+              12
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 7,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              19,
+              24,
+              28
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 24,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              36,
+              41,
+              45
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 41,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              53,
+              58,
+              62
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 58,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              15
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              23,
+              29,
+              35
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 29,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              43,
+              49,
+              55
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              63,
+              69,
+              75
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 69,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 34,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 19,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 32,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              49
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 45,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              12,
+              20
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 12,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              31,
+              38,
+              46
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 38,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              57,
+              64,
+              72
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 64,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              83,
+              91,
+              98
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 91,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              14
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              22,
+              28,
+              33
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 28,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              41,
+              47,
+              52
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 47,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              60,
+              66,
+              71
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 66,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "blank": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0,
+        "coverage": 0,
+        "conditional_accuracy": null,
+        "per_signer": {
+          "4": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "5": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "6": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "per_clip": {
+          "055_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              7,
+              12
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 7,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              19,
+              24,
+              28
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 24,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              36,
+              41,
+              45
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 41,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              53,
+              58,
+              62
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 58,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              15
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              23,
+              29,
+              35
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 29,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              43,
+              49,
+              55
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              63,
+              69,
+              75
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 69,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 34,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 19,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 32,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              49
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 45,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              12,
+              20
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 12,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              31,
+              38,
+              46
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 38,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              57,
+              64,
+              72
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 64,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              83,
+              91,
+              98
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 91,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              14
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              22,
+              28,
+              33
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 28,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              41,
+              47,
+              52
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 47,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              60,
+              66,
+              71
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 66,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          }
+        ]
+      }
+    },
+    "mask": {
+      "fit": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0,
+        "coverage": 0,
+        "conditional_accuracy": null,
+        "per_signer": {
+          "1": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "2": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "3": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "per_clip": {
+          "055_001_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_001_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_002_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_002_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_003_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_003_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              8,
+              13
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 8,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              21,
+              27,
+              32
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 27,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              40,
+              45,
+              50
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 45,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_001_003",
+            "signer": 1,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              58,
+              64,
+              69
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 64,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 34,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_001_003",
+            "signer": 1,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              5,
+              8
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 5,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              13,
+              16,
+              19
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 16,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              24,
+              27,
+              30
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 27,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_002_003",
+            "signer": 2,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              35,
+              38,
+              41
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 38,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              5,
+              13,
+              20
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 13,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              32,
+              40,
+              48
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 40,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              60,
+              68,
+              75
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 68,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_002_003",
+            "signer": 2,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              87,
+              95,
+              103
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 95,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              13,
+              21
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 13,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              33,
+              41,
+              49
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 41,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              61,
+              69,
+              77
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 69,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_003_003",
+            "signer": 3,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              89,
+              98,
+              106
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 98,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 19,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 32,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_003_003",
+            "signer": 3,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              48
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 45,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "original": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0,
+        "coverage": 0,
+        "conditional_accuracy": null,
+        "per_signer": {
+          "4": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "5": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "6": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "per_clip": {
+          "055_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              7,
+              12
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 7,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              19,
+              24,
+              28
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 24,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              36,
+              41,
+              45
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 41,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              53,
+              58,
+              62
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 58,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              15
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              23,
+              29,
+              35
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 29,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              43,
+              49,
+              55
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              63,
+              69,
+              75
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 69,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 34,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 19,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 32,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              49
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 45,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              12,
+              20
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 12,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              31,
+              38,
+              46
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 38,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              57,
+              64,
+              72
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 64,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              83,
+              91,
+              98
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 91,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              14
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              22,
+              28,
+              33
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 28,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              41,
+              47,
+              52
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 47,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              60,
+              66,
+              71
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 66,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "static": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0,
+        "coverage": 0,
+        "conditional_accuracy": null,
+        "per_signer": {
+          "4": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "5": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "6": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "per_clip": {
+          "055_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              7,
+              12
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 7,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              19,
+              24,
+              28
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 24,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              36,
+              41,
+              45
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 41,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              53,
+              58,
+              62
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 58,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              15
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              23,
+              29,
+              35
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 29,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              43,
+              49,
+              55
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              63,
+              69,
+              75
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 69,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 34,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 19,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 32,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              49
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 45,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              12,
+              20
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 12,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              31,
+              38,
+              46
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 38,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              57,
+              64,
+              72
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 64,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              83,
+              91,
+              98
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 91,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              14
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              22,
+              28,
+              33
+            ],
+            "common": 75,
+            "pred": null,
+            "literal": "",
+            "target": 28,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              41,
+              47,
+              52
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 47,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              60,
+              66,
+              71
+            ],
+            "common": 54,
+            "pred": null,
+            "literal": "",
+            "target": 66,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "blank": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0,
+        "coverage": 0,
+        "conditional_accuracy": null,
+        "per_signer": {
+          "4": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "5": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          },
+          "6": {
+            "n": 8,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "per_clip": {
+          "055_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_004_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_005_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "055_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          },
+          "056_006_003": {
+            "n": 4,
+            "correct": 0,
+            "active": 0
+          }
+        },
+        "permutation_consistent": true,
+        "output": [
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              3,
+              7,
+              12
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 7,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              19,
+              24,
+              28
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 24,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              36,
+              41,
+              45
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 41,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_004_003",
+            "signer": 4,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              53,
+              58,
+              62
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 58,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              15
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              23,
+              29,
+              35
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 29,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              43,
+              49,
+              55
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_004_003",
+            "signer": 4,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              63,
+              69,
+              75
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 69,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              10
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              16,
+              20,
+              24
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 20,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              30,
+              34,
+              38
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 34,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_005_003",
+            "signer": 5,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              44,
+              49,
+              53
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 49,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              2,
+              6,
+              9
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 6,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              15,
+              19,
+              22
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 19,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              28,
+              32,
+              35
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 32,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_005_003",
+            "signer": 5,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              41,
+              45,
+              49
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 45,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 0,
+            "indices": [
+              5,
+              12,
+              20
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 12,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 1,
+            "indices": [
+              31,
+              38,
+              46
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 38,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 2,
+            "indices": [
+              57,
+              64,
+              72
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 64,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "055_006_003",
+            "signer": 6,
+            "clipClass": 55,
+            "window": 3,
+            "indices": [
+              83,
+              91,
+              98
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 91,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 0,
+            "indices": [
+              3,
+              9,
+              14
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 9,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 1,
+            "indices": [
+              22,
+              28,
+              33
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 28,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 2,
+            "indices": [
+              41,
+              47,
+              52
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 47,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          },
+          {
+            "id": "056_006_003",
+            "signer": 6,
+            "clipClass": 56,
+            "window": 3,
+            "indices": [
+              60,
+              66,
+              71
+            ],
+            "common": 0,
+            "pred": null,
+            "literal": "",
+            "target": 66,
+            "correct": false,
+            "permutation_consistent": true,
+            "scores": null
+          }
+        ]
+      }
+    }
+  },
+  "checks": {
+    "fitGate": true,
+    "dev": true,
+    "gain": false,
+    "groups": false,
+    "negatives": true,
+    "permutation": true
+  },
+  "decision": "change objective or representation; no promotion",
+  "elapsed_ms": 139,
+  "model_sha256": "18ca75d5edf8412e9034f025f8a58bed15129ae3315b680a414db3eaed88538d",
+  "integration": {
+    "role": "experimental offline diagnostic only",
+    "weights_export": null,
+    "contract": "third-party NPY v1 little-endian float64 T x 225 reshaped T x 75 x 3; inferred common binary mask of three frames; XY centered on shoulders and divided by shoulder distance, clipped +/-8; z not used; no timestamps or physical units verified; order pose33+two hand21 assumed from prior code; lateral/mirror not certified; four nonoverlapping windows; output midpoint index or abstention, not Spanish; no production compatibility asserted",
+    "replay": "node research/t129_temporal_triplets.mjs",
+    "V6_2": "unchanged; no Windows access"
+  },
+  "limitations": [
+    "not a lexical or semantic task; direction of time unidentifiable under endpoint swap",
+    "historical signers, no new signer claim",
+    "triplets within a clip are correlated",
+    "V6.2/RGB not comparable on midpoint task and not replayed",
+    "no official test, no camera, no extraction of videos, no LSA-T training, no paid CI",
+    "independent network replay not executed; no GPU or camera latency measured"
+  ],
+  "external_runs": "global status not established"
+}
