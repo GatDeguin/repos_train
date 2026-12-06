@@ -1,4 +1,4 @@
-name: Verificar catálogo público de UNCuyo
+name: Reproducir cantidades en las entradas de UNCuyo
 on:
   push:
     branches: [investigacion-referentes-lsa-20261205]
@@ -6,9 +6,23 @@ on:
 permissions:
   contents: read
 jobs:
-  consultar:
+  reproducir:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUTF8: '1'
     steps:
       - uses: actions/checkout@v4
-      - run: python research/referentes/catalogo_uncuyo.py "$RUNNER_TEMP/entradas.json"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check 'numpy==1.26.4' 'opencv-contrib-python==4.10.0.84' 'mediapipe==0.10.21' 'scipy==1.17.1'
+      - name: Reproducir el contraste de dos y tres horas
+        run: |
+          export PYTHONPATH="$GITHUB_WORKSPACE/research/numerales"
+          python research/numerales/referencias_numericas/adquirir.py "$RUNNER_TEMP/base"
+          python research/numerales/extract.py "$RUNNER_TEMP/base/fit" "$RUNNER_TEMP/pose_a"
+          python research/numerales/extract.py "$RUNNER_TEMP/base/val" "$RUNNER_TEMP/pose_b" --front-panel
+          python research/referentes/composicion/repetir.py "$RUNNER_TEMP/horas" "$RUNNER_TEMP/pose_a" "$RUNNER_TEMP/pose_b"
