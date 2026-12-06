@@ -1,0 +1,18 @@
+{
+  "horas_2": {
+    "source_sha256": "d3c36b148176b2da841cee19facdeb69247a37e0f70d8f80eccf4957d3582bef",
+    "distinct_observations": 88,
+    "valid_shoulders": 0,
+    "hand_observations": 0,
+    "face_observations": 0,
+    "extraction_seconds": 0.9750264200001766
+  },
+  "horas_3": {
+    "source_sha256": "b314565c9a932b8ab619a7e3dba18fc1b9e7e202a65c6309a6c4f0f9a345119a",
+    "distinct_observations": 64,
+    "valid_shoulders": 64,
+    "hand_observations": 13,
+    "face_observations": 13,
+    "extraction_seconds": 1.469056136999825
+  }
+}

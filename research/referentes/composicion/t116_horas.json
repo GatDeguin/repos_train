@@ -1,0 +1,145 @@
+{
+  "sha256": "103b30f14157bb1479ff56925a5e8b6128650120ddb4a57001f531bc9766f133",
+  "target_pairs": 45,
+  "distinguishable_pairs": 9,
+  "nonzero_by_phrase": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "comparison": {
+    "original": [
+      {
+        "reference": 2,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 3.402540999559278
+      },
+      {
+        "reference": 3,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.4497889997073798
+      }
+    ],
+    "static": [
+      {
+        "reference": 2,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.9596419997469638
+      },
+      {
+        "reference": 3,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.3975809997646138
+      }
+    ],
+    "shuffle": [
+      {
+        "reference": 2,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 7.3223680001319735
+      },
+      {
+        "reference": 3,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.4423189995795838
+      }
+    ],
+    "reverse": [
+      {
+        "reference": 2,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.821054999709304
+      },
+      {
+        "reference": 3,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.3513219992091763
+      }
+    ],
+    "blank": [
+      {
+        "reference": 2,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.8030580004051444
+      },
+      {
+        "reference": 3,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.333284999418538
+      }
+    ],
+    "zero": [
+      {
+        "reference": 2,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.901345000078436
+      },
+      {
+        "reference": 3,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.352033000330266
+      }
+    ],
+    "wrong_source": [
+      {
+        "reference": 2,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.3708110000152374
+      },
+      {
+        "reference": 3,
+        "rank_best": 1,
+        "rank_worst": 9,
+        "top_tie_size": 9,
+        "predicted_if_unique": null,
+        "elapsed_ms": 1.8344350000916165
+      }
+    ]
+  }
+}

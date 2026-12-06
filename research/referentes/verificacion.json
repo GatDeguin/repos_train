@@ -1,0 +1,39 @@
+{
+  "pares_correctos_lexico": {
+    "all": {
+      "n": 14,
+      "before": 4,
+      "after": 10,
+      "gains": 7,
+      "losses": 1,
+      "exact_p_two_sided_unadjusted": 0.0703125
+    },
+    "colored_gloves": {
+      "n": 10,
+      "before": 3,
+      "after": 8,
+      "gains": 5,
+      "losses": 0,
+      "exact_p_two_sided_unadjusted": 0.0625
+    },
+    "single_view_ungloved": {
+      "n": 4,
+      "before": 1,
+      "after": 2,
+      "gains": 2,
+      "losses": 1,
+      "exact_p_two_sided_unadjusted": 1
+    }
+  },
+  "poses_fit_dev_recibidas": 161,
+  "grabaciones_dev": 8,
+  "extracciones_primarias_horas": 2,
+  "sonda_repetida": {
+    "identicas": true,
+    "campos_excluidos": [
+      "elapsed_seconds",
+      "peak_rss_KiB_linux"
+    ],
+    "sha256_de_metricas_y_pesos": "7594cfa68edf75eca6e2bde0937331c594221489c84e9daa7bd8c8501a40c6eb"
+  }
+}

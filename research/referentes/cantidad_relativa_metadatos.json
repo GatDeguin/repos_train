@@ -1,0 +1,42 @@
+{
+  "estado": "Sólo metadatos, sin lectura de medios ni puntuación",
+  "fuentes": {
+    "CEDETi": "https://www.cedeti.cl/recursos-gratuitos/tecnologias-inclusivas/suenaletras/",
+    "HandUp": "https://github.com/Avril2304/HandUp/tree/f6baaae16df94e8a58b0efeef378de09ac221ce3"
+  },
+  "pares": [
+    {
+      "etiqueta": "mucho",
+      "CEDETi": {
+        "miembro": "media/languages/ar/letras/m/mucho/sign.avi",
+        "bytes": 307200,
+        "crc32": "0xed997437"
+      },
+      "HandUp": {
+        "id": "sign_628",
+        "ruta": "ProyectoFinal/Assets/signs/acciones_tiempo/mucho.mp4",
+        "bytes": 315360,
+        "git_oid": "bee6dc790b48486057b6b1d66a138b3464c2086a",
+        "credito": "Prof. Fabián Gervasoni - Adverbios de cantidad",
+        "movimiento_descrito": "Cruce y apertura"
+      }
+    },
+    {
+      "etiqueta": "poco",
+      "CEDETi": {
+        "miembro": "media/languages/ar/letras/p/poco/sign.avi",
+        "bytes": 169984,
+        "crc32": "0x2c6210ce"
+      },
+      "HandUp": {
+        "id": "sign_629",
+        "ruta": "ProyectoFinal/Assets/signs/acciones_tiempo/poco.mp4",
+        "bytes": 264215,
+        "git_oid": "61aab668c4ae18d005a02d89e7fa0e8d2bdc26d6",
+        "credito": "Prof. Fabián Gervasoni - Adverbios de cantidad",
+        "movimiento_descrito": "Cierre del índice y el pulgar"
+      }
+    }
+  ],
+  "límite": "Dos realizaciones por fuente en un par lexical. También pueden distinguirse por postura; no es un par mínimo temporal demostrado. El origen de cada toma y la independencia de los emisores requieren verificación."
+}

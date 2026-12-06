@@ -1,0 +1,842 @@
+{
+  "source_role": "horas",
+  "interface": "Standalone replay of source GIF presentation times on a 15 Hz grid; archived V6.2 Extractor.process on original BGR and original milliseconds. Frozen rankings checked against stable.predict.",
+  "version": {
+    "torch": "2.10.0+cpu",
+    "safetensors": "0.7.0",
+    "numpy": "2.3.5"
+  },
+  "source_manifest_sha256": "95a7dab73eee94d4c18eea6797cd00fe859bf3b4de0c0098d4f419bed26da5ec",
+  "candidate_selection_sha256": "8cae1af03c0c5e09db7253709df4c477858ce4326bd05bbf0a19a3af2f278dda",
+  "archives": {
+    "LSA64_V6_2_Windows_UTF8.zip": "e0ff0ff1412ad8b72e3a3ab911ea6e5fedf8f7633c71b746345470b929bff2e3",
+    "LSA64_V6_2_experimento_RGB_128.zip": "d1f3f63f24da32b8c8a888b5bc7925c372a5ff49c7309fe29ff78b945bab5f04"
+  },
+  "results": {
+    "original": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.000400648999857367
+    },
+    "blank": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.00015319900012400467
+    },
+    "zero": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.0001712260000203969
+    },
+    "static": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.00016712999968149234
+    },
+    "reverse": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.00016574800065427553
+    },
+    "shuffle": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.00019189699924027082
+    },
+    "wrong_clip": {
+      "stable": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "best_RGB": {
+        "compatible": {
+          "n": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 0,
+          "coverage": null,
+          "macro_f1_over_reference_labels": null
+        },
+        "out_of_vocabulary": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "all": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "correct_top1_vs_emitted": null,
+          "emitted": 0,
+          "abstentions": 2,
+          "coverage": 0.0,
+          "macro_f1_over_reference_labels": 0.0
+        },
+        "per_label": {
+          "dos horas": {
+            "expected": null,
+            "top5": []
+          },
+          "tres horas": {
+            "expected": null,
+            "top5": []
+          }
+        }
+      },
+      "combined_batch_seconds_two_models_after_extraction": 0.00016235300063272007
+    }
+  },
+  "wall_seconds": 0.08544538400019519,
+  "peak_rss_kib": 525788,
+  "input_receipts": {
+    "horas_2": {
+      "sha256": "d3c36b148176b2da841cee19facdeb69247a37e0f70d8f80eccf4957d3582bef",
+      "opencv_nominal_fps": 100.0,
+      "input_frames": 88,
+      "seconds": 2.5268573809998998,
+      "gif_duration": 5.88,
+      "source_timestamps_ms": [
+        0,
+        70,
+        150,
+        200,
+        270,
+        350,
+        400,
+        470,
+        550,
+        600,
+        670,
+        750,
+        800,
+        870,
+        950,
+        1000,
+        1070,
+        1150,
+        1200,
+        1270,
+        1350,
+        1400,
+        1470,
+        1550,
+        1600,
+        1670,
+        1740,
+        1800,
+        1870,
+        1940,
+        2000,
+        2070,
+        2140,
+        2200,
+        2270,
+        2340,
+        2400,
+        2470,
+        2540,
+        2600,
+        2670,
+        2740,
+        2800,
+        2870,
+        2940,
+        3000,
+        3070,
+        3140,
+        3200,
+        3270,
+        3340,
+        3400,
+        3470,
+        3540,
+        3600,
+        3670,
+        3740,
+        3800,
+        3870,
+        3940,
+        4000,
+        4070,
+        4140,
+        4200,
+        4270,
+        4340,
+        4400,
+        4470,
+        4540,
+        4600,
+        4670,
+        4740,
+        4800,
+        4870,
+        4940,
+        5010,
+        5070,
+        5140,
+        5210,
+        5270,
+        5340,
+        5410,
+        5470,
+        5540,
+        5610,
+        5670,
+        5740,
+        5810
+      ]
+    },
+    "horas_3": {
+      "sha256": "b314565c9a932b8ab619a7e3dba18fc1b9e7e202a65c6309a6c4f0f9a345119a",
+      "opencv_nominal_fps": 100.0,
+      "input_frames": 64,
+      "seconds": 1.7379648850001104,
+      "gif_duration": 4.26,
+      "source_timestamps_ms": [
+        0,
+        70,
+        150,
+        200,
+        270,
+        350,
+        400,
+        470,
+        550,
+        600,
+        670,
+        750,
+        800,
+        870,
+        950,
+        1000,
+        1070,
+        1150,
+        1200,
+        1270,
+        1350,
+        1400,
+        1470,
+        1550,
+        1600,
+        1670,
+        1740,
+        1800,
+        1870,
+        1940,
+        2000,
+        2070,
+        2140,
+        2200,
+        2270,
+        2340,
+        2400,
+        2470,
+        2540,
+        2600,
+        2670,
+        2740,
+        2800,
+        2870,
+        2940,
+        3000,
+        3070,
+        3140,
+        3200,
+        3270,
+        3340,
+        3400,
+        3470,
+        3540,
+        3600,
+        3670,
+        3740,
+        3800,
+        3870,
+        3940,
+        4000,
+        4070,
+        4140,
+        4200
+      ]
+    }
+  }
+}
