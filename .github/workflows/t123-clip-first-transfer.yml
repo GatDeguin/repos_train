@@ -2,7 +2,7 @@ name: T123 Clip First Transfer
 on:
   push:
     branches: [t123-clip-first-transfer]
-    paths: ['.github/workflows/t123-clip-first-transfer.yml']
+    paths: ['.github/workflows/t123-clip-first-transfer.yml', 'research/t123_clip_first_transfer.py', 'research/T123_T122_BLOCKED_PREREG.json']
 permissions:
   contents: read
 concurrency:
