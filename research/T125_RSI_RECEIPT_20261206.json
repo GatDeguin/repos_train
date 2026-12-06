@@ -1,0 +1,266 @@
+{
+  "schema": "slt-lsa/research-receipt/v1",
+  "id": "T125",
+  "date_utc": "2026-12-06",
+  "role": "research_diagnostic_not_model",
+  "status": "new second-source lexical candidate located; metadata control executed; no visual admission",
+  "base_receipt_commit": "aaf9fc9000666fc9e1f1c795e5d13e6f0c174add",
+  "code_commit": "ea149125919875b302c59d3b36be19709e0b27ea",
+  "code_git_blob_sha": "9de4cfa817e4613ff2807498a9b2e6f18a9ac1ca",
+  "execution": {
+    "kind": "JS audit on actual pinned dictionary metadata and public video-description list",
+    "workflow_run_id": null,
+    "prior_T123": {
+      "id": 47585755725,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "queued_or_in_progress_checked": {
+      "repos_train": 0,
+      "SLT_v2": 0
+    },
+    "no_ci_requested": true
+  },
+  "inputs": [
+    {
+      "repo": "SantiagoLAguirre/lsa_dicc",
+      "commit": "22b3ef97aaa4a93ac6a0b5b4aae8043983989ed2",
+      "path": "data/diccionario.json",
+      "git_blob_sha": "22924503b1b4df1390f4391b3a90f5a9ef945752",
+      "scope": "exact lexical labels and list positions only"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1ICc2IZuy6A",
+      "title": "Categorías de VERBOS (LSA)",
+      "published": "2023-06-23",
+      "publisher": "Signs of Love (Señas de Amor)",
+      "scope": "description only; no media downloaded; timestamps and signer identity unverified; no license for training established",
+      "list": [
+        "gustar",
+        "gustar-no",
+        "poder",
+        "poder-no",
+        "tener / haber",
+        "tener-no / haber-no",
+        "saber",
+        "saber-no",
+        "entender",
+        "entender-no"
+      ]
+    }
+  ],
+  "configuration": {
+    "target": "lexical polarity only, not scope",
+    "label_map": {
+      "0": "affirmative",
+      "1": "negative"
+    },
+    "strict_shared_predicates": [
+      "entender",
+      "gustar"
+    ],
+    "ambiguous_excluded_from_strict": [
+      "haber_tener (different bundled senses)"
+    ],
+    "fit": "choose sign of ordinal-within-pair using training rows; leave one predicate out across all 16 list entries; leave one publication out on 8 shared entries",
+    "control": "constant affirmative and source×predicate single-output oracle ceiling; no source/order provided to a future vision model",
+    "test_opened": false,
+    "weights_path": null,
+    "weights_sha256": null,
+    "config_sha256": null
+  },
+  "result": {
+    "candidate_pairs": {
+      "cuaderno": 3,
+      "new_video_description": 5,
+      "combined": 8,
+      "unambiguous_shared": 4,
+      "strict_shared_clips_metadata": 8,
+      "admitted_visual_clips": 0,
+      "admitted_scope_pairs": 0
+    },
+    "strict_cell_counts": {
+      "cuaderno/entender": [
+        1,
+        1
+      ],
+      "video/entender": [
+        1,
+        1
+      ],
+      "cuaderno/gustar": [
+        1,
+        1
+      ],
+      "video/gustar": [
+        1,
+        1
+      ]
+    },
+    "list_indices": {
+      "cuaderno": {
+        "entender": [
+          81,
+          82
+        ],
+        "gustar": [
+          98,
+          99
+        ],
+        "haber_tener": [
+          95,
+          96
+        ]
+      },
+      "video_description_subset": {
+        "entender": [
+          8,
+          9
+        ],
+        "gustar": [
+          0,
+          1
+        ],
+        "haber_tener": [
+          4,
+          5
+        ],
+        "poder": [
+          2,
+          3
+        ],
+        "saber": [
+          6,
+          7
+        ]
+      }
+    },
+    "all_order_leave_predicate_out": {
+      "n": 16,
+      "correct": 16,
+      "macro_f1": 1,
+      "coverage": 1,
+      "conditional_accuracy": 1,
+      "reciprocal": 8,
+      "pairs": 8,
+      "pred": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "shared_order_leave_source_out": {
+      "n": 8,
+      "correct": 8,
+      "macro_f1": 1,
+      "coverage": 1,
+      "conditional_accuracy": 1,
+      "reciprocal": 4,
+      "pairs": 4,
+      "pred": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "shared_constant": {
+      "n": 8,
+      "correct": 4,
+      "macro_f1": 0.3333333333333333,
+      "coverage": 1,
+      "conditional_accuracy": 0.5,
+      "reciprocal": 0,
+      "pairs": 4,
+      "pred": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "shared_source_predicate_oracle_ceiling": {
+      "n": 8,
+      "correct": 4,
+      "reciprocal": 0
+    },
+    "interpretation": "T124 source×predicate alias removed at label-list level, but order alone is sufficient on candidate lists. This is NOT a video-time control, nor evidence a vision model sees list order. No new recording or signer claim. No translation outputs or latency measured."
+  },
+  "acquisition": {
+    "cuaderno_media_git_blobs": [
+      {
+        "id": "s_mul9k3yq_tz3ub2",
+        "sha": "de16ad2103035a85f9d8bd7d53ffc4652c28b0f9",
+        "bytes": 1882049
+      },
+      {
+        "id": "s_mul9kpli_tef4gl",
+        "sha": "195dddd978f62791cb02f1c1fdc0d18e41504d5d",
+        "bytes": 1429568
+      },
+      {
+        "id": "s_mula2ec6_2lkzo9",
+        "sha": "2a109751325ccb1dbcbe8d2a85b2672b1e9adf90",
+        "bytes": 634541
+      },
+      {
+        "id": "s_mula2wo2_a3y4py",
+        "sha": "fcb48bd2f64355ec38d03126fb8529b89cf7143b",
+        "bytes": 2303400
+      },
+      {
+        "id": "s_mula01yr_63k09i",
+        "sha": "895841c5e06e88b495b92c8e0c46ec882c7d352b",
+        "bytes": 1324983
+      },
+      {
+        "id": "s_mula1fkb_wigafs",
+        "sha": "393cefede75d931b8e6aa0daabe87f3e771bd2b3",
+        "bytes": 1887762
+      }
+    ],
+    "note": "tree metadata, not downloaded bytes or verified SHA-256; no license file found in tree by name",
+    "local_dns": "github.com, raw.githubusercontent.com, www.youtube.com resolution failed",
+    "rgb_zip": "not found in returned library search or repos_train artifact list (5 listed, none matching); not proof absent elsewhere",
+    "codex_parity": "not recovered in library search; needs signed schema, coordinate and frame parity, actual extractor version and hashes"
+  },
+  "integration": {
+    "interface_changed": false,
+    "stable": "V6.2 untouched in this run; rollback not physically checked",
+    "tensor_schema": null,
+    "axes_units": null,
+    "fps_pts": null,
+    "laterality_mirror": null,
+    "masks": null,
+    "normalization": null,
+    "windows": null,
+    "shapes_dtypes": null,
+    "labels": "metadata polarity only; not an inference vocabulary",
+    "output": "audit JSON, no weights, no translator",
+    "replay": "node research/t125_paired_source.mjs diccionario.json (retrieve dictionary at immutable commit in inputs)",
+    "compatibility": "no deployment or interface change"
+  },
+  "decision": "CHANGE acquisition route, not the visual architecture. A second publication has both polarities but list order alias persists. Keep both as candidate references; do not train on historical four clips or treat public description as adjudicated intervals. No promotion.",
+  "next": "Obtain authorized independently isolated clips or permitted remote extraction with verified media hashes, exact intervals, recording IDs, visible signer and no embedded text/audio. Prefer counterbalanced original production order; otherwise remove recording position/filename/list order from inputs and explicitly assess residual position leakage. First fit-only geometry (manual plus nonmanual) vs identical-capacity clock/mask and static controls; advance to grouped development only if reciprocal separation passes. No more local DNS retries as primary route; no reservation opened."
+}
