@@ -1,0 +1,407 @@
+{
+  "id": "T131",
+  "date": "2026-12-06",
+  "status": "historical artifact recovery and diagnostic evaluation completed; new visual training blocked; not a candidate",
+  "prior": {
+    "commit": "a4e0d8765a6327376f8b3a5a8335a8cd33fd9698",
+    "blob": "db5d89d634e513b2969312d9a551abfc1e7dfd04",
+    "verified": true
+  },
+  "code": {
+    "commit": "3e4313a260b651841afe74c172ed4b3a5d50258a",
+    "path": "research/t131_audit.py",
+    "blob": "7cbb564bdb5ebc6cded9e6a0b0c7726e6d2d6b11",
+    "sha256": "36041e431415b86dc10925306ed4d4d4551776aadc176a8c02ebde7f7f182766",
+    "replay": "python research/t131_audit.py /path/to/downloaded/artifacts > T131_RESULTS.json",
+    "results_sha256": "633a80d12b8bb42377a01520cb005cef2347a8365881fe1c256a91a8e4c09054",
+    "replay_verified_twice": true
+  },
+  "hypothesis": "A historical visual CE model may have informative relative scores but an input-independent preference for one caption may dominate both decisions. Test decomposition against no-prior ablation, static, shuffled, reversed, zero and independently trained nuisance controls; a contrast objective provides an alternative. Compare teacher-forced NLL sensitivity with actual free-output hash and edit-distance sensitivity under matched wrong clips. Diagnostic only, never fit thresholds to this historical DEV.",
+  "sample": {
+    "pairs": 119,
+    "clips": 238,
+    "recordings": 7,
+    "source_revision": "2d50746aac2d6640a5d955e26264424b93401a28",
+    "annotation_sha256": "4c22709b73110c615763eeb3152cf8e6a803f3c345363f2a07f4f2f29b6f32fb",
+    "same_ordered_pairs_T41_T49": true,
+    "signers_verified": false,
+    "dev_historically_reused": true,
+    "test_opened_this_run": false,
+    "raw_tensors_recovered": 0
+  },
+  "artifacts": [
+    {
+      "name": "T49",
+      "id": 15683015974,
+      "run": 47027163645,
+      "commit": "e913d90a6b88d175428322f7b434ca5724f39172",
+      "sha256": "eb7566d7e3d7cde28caf85d5fdabdfb6315cb306489b6d59747fb14f90428017",
+      "members_verified": 18,
+      "members_total": 20
+    },
+    {
+      "name": "T49R",
+      "id": 15681194346,
+      "run": 47026943644,
+      "commit": "805d4a58f13c6b3f734395d6a581d1906512c115",
+      "sha256": "46c6c0c31af9c49a351c54cbc2e0a340b52cad67dc42e3c3fbc6be9ab7d12073",
+      "members_verified": 62,
+      "members_total": 63
+    },
+    {
+      "name": "T41",
+      "id": 15670114468,
+      "run": 46996035305,
+      "commit": "88c5b3632e52af2d287e9cb6819578bb5dfc656e",
+      "sha256": "d3b7810efcdf03f21df35241297396f31a6eac972a345ec168ce7a4ce1919f28",
+      "members_verified": 53,
+      "members_total": 54
+    }
+  ],
+  "metrics": {
+    "definition": "a=s_A(x_A)-s_B(x_A), b=s_B(x_B)-s_A(x_B), g=(a+b)/2, c=(a-b)/2. Zero-margin reciprocal iff g>|c|. Pair-dependent additive caption-score offset can succeed iff g>0; this oracle uses BOTH inputs, is not a realizable free translator. Historical strict counts kept separately, not overwritten; thresholds not identical to zero-margin criterion.",
+    "T49_columns": [
+      "seed",
+      "condition",
+      "zero_margin_reciprocal",
+      "historical_strict",
+      "oracle_ceiling",
+      "mean_abs_bias",
+      "mean_abs_interaction"
+    ],
+    "T49": [
+      [
+        491203,
+        "original",
+        1,
+        0,
+        72,
+        0.62405,
+        0.01896
+      ],
+      [
+        491204,
+        "original",
+        2,
+        1,
+        79,
+        0.63296,
+        0.02083
+      ],
+      [
+        491203,
+        "without_prior",
+        5,
+        1,
+        72,
+        0.25351,
+        0.02093
+      ],
+      [
+        491204,
+        "without_prior",
+        6,
+        5,
+        78,
+        0.24079,
+        0.0216
+      ],
+      [
+        491203,
+        "static",
+        0,
+        0,
+        70,
+        0.62317,
+        0.0188
+      ],
+      [
+        491204,
+        "static",
+        1,
+        0,
+        79,
+        0.63317,
+        0.02081
+      ],
+      [
+        491203,
+        "shuffle",
+        1,
+        0,
+        73,
+        0.62391,
+        0.0191
+      ],
+      [
+        491204,
+        "shuffle",
+        1,
+        0,
+        78,
+        0.63264,
+        0.02056
+      ],
+      [
+        491203,
+        "reverse",
+        1,
+        0,
+        73,
+        0.62265,
+        0.01814
+      ],
+      [
+        491204,
+        "reverse",
+        0,
+        0,
+        76,
+        0.63318,
+        0.01977
+      ],
+      [
+        491203,
+        "zero",
+        1,
+        0,
+        63,
+        0.61334,
+        0.00834
+      ],
+      [
+        491204,
+        "zero",
+        2,
+        0,
+        64,
+        0.61646,
+        0.00942
+      ],
+      [
+        491203,
+        "nuisance_zero",
+        0,
+        0,
+        65,
+        0.64174,
+        0.01087
+      ],
+      [
+        491204,
+        "nuisance_zero",
+        0,
+        0,
+        63,
+        0.65218,
+        0.00884
+      ]
+    ],
+    "T49_WER_original": [
+      0.9986214502343534,
+      0.9944858009374138
+    ],
+    "T49_WER_without_prior": [
+      2.223876481940998,
+      3.454645712710229
+    ],
+    "T41_columns": [
+      "seed",
+      "view",
+      "original_zero_margin",
+      "nuisance_zero_margin",
+      "reverse_zero_margin",
+      "original_historical_strict",
+      "nuisance_historical_strict",
+      "reverse_historical_strict"
+    ],
+    "T41": [
+      [
+        411202,
+        "fixed48",
+        40,
+        37,
+        46,
+        27,
+        26,
+        32
+      ],
+      [
+        411202,
+        "physical16",
+        40,
+        33,
+        43,
+        26,
+        21,
+        33
+      ],
+      [
+        411203,
+        "fixed48",
+        44,
+        40,
+        48,
+        34,
+        25,
+        35
+      ],
+      [
+        411203,
+        "physical16",
+        55,
+        32,
+        45,
+        44,
+        21,
+        35
+      ]
+    ],
+    "T49R_columns": [
+      "seed",
+      "arm",
+      "cap",
+      "nll_original_better",
+      "same_output_despite_nll_gain",
+      "output_changed",
+      "original_better_edit",
+      "wrong_better_edit",
+      "wrong_minus_original_WER",
+      "original_better_recordings",
+      "wrong_better_recordings"
+    ],
+    "T49R": [
+      [
+        461202,
+        "visual",
+        2,
+        137,
+        112,
+        36,
+        4,
+        6,
+        0,
+        2,
+        3
+      ],
+      [
+        461202,
+        "visual",
+        8,
+        137,
+        112,
+        36,
+        6,
+        6,
+        0.0008271298593879239,
+        2,
+        2
+      ],
+      [
+        461203,
+        "visual",
+        2,
+        147,
+        116,
+        55,
+        11,
+        9,
+        0.0011028398125172319,
+        3,
+        2
+      ],
+      [
+        461203,
+        "visual",
+        8,
+        147,
+        113,
+        54,
+        12,
+        10,
+        0.0016542597187758478,
+        3,
+        1
+      ],
+      [
+        461202,
+        "nuisance",
+        2,
+        127,
+        102,
+        55,
+        11,
+        7,
+        0.0019299696719051558,
+        4,
+        1
+      ],
+      [
+        461202,
+        "nuisance",
+        8,
+        132,
+        105,
+        53,
+        10,
+        7,
+        0.0016542597187758478,
+        4,
+        1
+      ],
+      [
+        461203,
+        "nuisance",
+        2,
+        128,
+        93,
+        60,
+        9,
+        9,
+        -0.006065618968844775,
+        2,
+        4
+      ],
+      [
+        461203,
+        "nuisance",
+        8,
+        126,
+        91,
+        61,
+        10,
+        10,
+        -0.0013785497656465398,
+        3,
+        3
+      ]
+    ],
+    "note": "T49R each row denominator 238; recordings denominator 7, remainder ties. Output literal not present, only hashes and edit distance. Original metrics all exact=0. The full replay generates per-recording metrics and original WER/CER/chrF++/BLEU as archived. No BERTScore or fact-level certification."
+  },
+  "integration": {
+    "role": "diagnostic only; no new weights or interface changes",
+    "effective_input": "Historical JSON score matrices, output hashes and edit counts; raw pose files not recovered. GloSL source catalog states 543 landmarks, xyz + confidence; T41 historical subset 104 XY landmarks, boolean masks, shoulder normalization, 48-frame or physical16 views. Not an H553 or XY75 parity test.",
+    "source_contract_blob": "43bb54eaea856b0fb28366ff4b37b96e4edc3ec6",
+    "weights_config": "Archived heads verified via source manifests; not deployed; complete parent LM/tokenizer and raw pose bytes absent. No new weights.",
+    "latency": "Not measured for camera or model; diagnostic CPU replay only.",
+    "compatibility": "No change to V6.2, H553, XY75 or application; local Windows rollback not reverified.",
+    "output": "Aggregate retrospective diagnostic JSON; no translation model."
+  },
+  "decision": "CHANGE objective: before a new decoder or language-prior tuning, require reciprocal contrast learning from real continuous geometry on anchored clips with exact matched nuisance arm, then free-text fidelity on disjoint recordings. Do not calibrate with historical pairs or treat oracle ceiling as performance. T41 is an alternative but reversal often matches/exceeds original and no semantic claim is justified. A new acquisition batch must have verifiable clip and annotation identity; start on FIT only; fail if control matches or free output lacks contrast. No new LSA64 binary pilots as primary route.",
+  "blockers": [
+    "Direct HF annotations.csv DNS failed (temporary resolution failure). Downloaded audit artifacts contain heads/reports, no raw poses. No new visual fit possible on these artifacts.",
+    "Requested RGB ZIP absent from exact-name library search, available Actions artifact names and releases in both repos. Not proof of nonexistence elsewhere.",
+    "Codex audit recovered; actual parity tensors not recovered.",
+    "No new benchmark, semantic improvement, promotion, V6.2 comparison or physical camera evaluation. No private corpus or weights published."
+  ],
+  "operations": {
+    "repo_runs_queued_or_in_progress_at_start": {
+      "repos_train": 0,
+      "SLT_v2": 0
+    },
+    "actions_launched": 0,
+    "new_spend": 0,
+    "main_modified": false,
+    "base_commit": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520"
+  }
+}
