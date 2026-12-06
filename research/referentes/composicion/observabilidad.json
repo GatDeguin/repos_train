@@ -1,0 +1,24 @@
+{
+  "horas_2": {
+    "frames": 352,
+    "sampled": 59,
+    "hand_frames": 5,
+    "two_hand_frames": 0,
+    "source_sha256": "d3c36b148176b2da841cee19facdeb69247a37e0f70d8f80eccf4957d3582bef",
+    "source_seconds": 5.88,
+    "extraction_seconds": 1.4026546270006293,
+    "from_holistic": 5,
+    "from_wrist_crop": 0
+  },
+  "horas_3": {
+    "frames": 256,
+    "sampled": 43,
+    "hand_frames": 7,
+    "two_hand_frames": 0,
+    "source_sha256": "b314565c9a932b8ab619a7e3dba18fc1b9e7e202a65c6309a6c4f0f9a345119a",
+    "source_seconds": 4.26,
+    "extraction_seconds": 1.5042452319994482,
+    "from_holistic": 7,
+    "from_wrist_crop": 0
+  }
+}

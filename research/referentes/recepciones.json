@@ -1,0 +1,968 @@
+{
+  "001209d9c165d12b66e7329f21221c3508f64f8ba4fd1bf58340310cfa85e1f3": {
+    "fps": 29.969999313354492,
+    "native_frames": 140,
+    "sha256": "6765ab9f1506eb2c2fbb6ce4d8e306e7b8307cb12d01697974f5e8b7a6582b9e",
+    "source_bytes": 1230533
+  },
+  "012b14c6c56c52c09bad03a0beb700d72120f717193cd0fe07c9caa51c43d02f": {
+    "fps": 29.969999313354492,
+    "native_frames": 62,
+    "sha256": "e626a2b8bd934dd10c2fd216cac169bec80725555c4ab9f7f0e78096e18dccc7",
+    "source_bytes": 552869
+  },
+  "0372ae818a0ce3f95c71765a457c1f19a4a686fc38e9b1eaa4be8aa850e5d018": {
+    "fps": 29.969999313354492,
+    "native_frames": 251,
+    "sha256": "305eb9a52707ef325a5c377695169fe02cfca35f11b8bfeeaaada1321eb2640a",
+    "source_bytes": 2194901
+  },
+  "07811e6f4df05922b1f2e425c185dd918cb2590197ca577f894d09a023bc81a4": {
+    "fps": 29.969999313354492,
+    "native_frames": 439,
+    "sha256": "a1ac1324700e76da57ff8d7e95af7a772dfca765eb61a77fb2abeea933ec4714",
+    "source_bytes": 3828245
+  },
+  "08927cf1f705930457a76694fe3c5023a576bc69b04b5ce06541edf3d8f30ef4": {
+    "fps": 29.969999313354492,
+    "native_frames": 119,
+    "sha256": "ca9a3216b3b6c4de2ac93af42e2dfcdee0f9a461f8727c336db0683f8cd35a7b",
+    "source_bytes": 1048085
+  },
+  "0943f8721755ca59ea8d99f6c0dd25f03c11118f22fcf3e6daa2c1902f8d185b": {
+    "fps": 29.969999313354492,
+    "native_frames": 122,
+    "sha256": "a3436c1a91785cd136f6676e209d594d0671fd182c7b5e341aa977faade8c326",
+    "source_bytes": 1074149
+  },
+  "0a99a59958b21eade5040946f4fa87084968593dd680dcfdb41d988a640f680c": {
+    "fps": 29.969999313354492,
+    "native_frames": 159,
+    "sha256": "46998c8f74caf427433377168dafd100584249e3c838ed3fe31b253261b1bdac",
+    "source_bytes": 1395605
+  },
+  "0b1f1e2fe64940272dde010204ae18143d264068bcccb0c2d95724142bddcae6": {
+    "fps": 29.969999313354492,
+    "native_frames": 131,
+    "sha256": "6b5188b5a79ac79b91bb5618eafc9cc3be3e4b5b11f57d8f497ca81b693eee1e",
+    "source_bytes": 1152341
+  },
+  "0b51d7e92d14d17c62651da7ae3a5140e3c9db328c5d9834d6fffb5e5e3e39ae": {
+    "fps": 29.969999313354492,
+    "native_frames": 240,
+    "sha256": "ecf05b132d9df14361765bc27aabb35a132cdc5c157a98b43acf2a31aea35854",
+    "source_bytes": 2099333
+  },
+  "10700bd21aa2f4fcf1d1258894f90bc840fb8e9aac065020f45a943113104579": {
+    "fps": 29.969999313354492,
+    "native_frames": 439,
+    "sha256": "b864b302af99622efd83c5a80fc350baafd631a3059daf89e8f7d7b1e1a283d5",
+    "source_bytes": 3828245
+  },
+  "10ce39e65cf68ef40ff3e5c56f58f93b1d023648b2464328a5bba46e33cd6497": {
+    "fps": 29.969999313354492,
+    "native_frames": 90,
+    "sha256": "bbbef6802efbd9a4bfc3a5b00864439646b8f59b955bf875399c68c1c6ab66ee",
+    "source_bytes": 796133
+  },
+  "13b53d221132da9ee4bc417008d422414fdb08a55bd6d96691d99e993e668fb9": {
+    "fps": 29.969999313354492,
+    "native_frames": 301,
+    "sha256": "cc705a5a83809153e3d05638f13c4d30313fa7ba8beb3fcc5115ed86d9794344",
+    "source_bytes": 2629301
+  },
+  "14c5dd9a81fdd8e24828cd3c226141c2c5769170b0176ac2abd097c42b4220fa": {
+    "fps": 29.969999313354492,
+    "native_frames": 77,
+    "sha256": "39aef9c2d6ab1e94a754372bf91dc79461bd81a2322ae2b3fce7197dec00a9d4",
+    "source_bytes": 683189
+  },
+  "1588e877f10af42178f3628728b050b2f56d581dceea9aa96ceecde4b4e1c2cf": {
+    "fps": 29.969999313354492,
+    "native_frames": 90,
+    "sha256": "1487a78fb122a344af47aa83718541b2398fd4b32fc829c9082a5a74614f0047",
+    "source_bytes": 796133
+  },
+  "17d5708be01147f140081aece08c39dc8c2938157094e2578bc9d18b3680e16a": {
+    "fps": 29.969999313354492,
+    "native_frames": 97,
+    "sha256": "cd4b3293a8eb8c6df776b770b0803ba5a2d2952b2bfe18bd662efad8d00e2c5f",
+    "source_bytes": 856949
+  },
+  "194b37224f0c27e11911beab743354dc25642e8533a358b63bc835b2e5e12b54": {
+    "fps": 29.969999313354492,
+    "native_frames": 402,
+    "sha256": "eb33b38f7fc94a48ed014adc1e00ceef9e298e00d092918e8141c1412fc84cd2",
+    "source_bytes": 3506789
+  },
+  "1cd54936d2953c88ad3c7b449651313f1bcf44ac82367a6ed886a10aea916821": {
+    "fps": 29.969999313354492,
+    "native_frames": 150,
+    "sha256": "2b3c6d3f92e20f249cbd15aafd13baf6dd95a61eaaeb25ce59c1bd0a7ce4aff9",
+    "source_bytes": 1317413
+  },
+  "1e070139b6a2de0f298c9ba971da147879e44d7fe13abe3d35523c1fbb5408ca": {
+    "fps": 29.969999313354492,
+    "native_frames": 129,
+    "sha256": "e58becaad7890f469d7d58b551c712591dd64ec9025bf25f39e4a4c44ab8fc67",
+    "source_bytes": 1134965
+  },
+  "204be3d18240843461bcec23f5f1d512e1f25d5712c778eb6da93bebbecc20c2": {
+    "fps": 29.969999313354492,
+    "native_frames": 247,
+    "sha256": "a7697aec3fd657fed5cd0b0109d9ff0055aa8f8f01379a472e5ae06bc747d5f0",
+    "source_bytes": 2160149
+  },
+  "232bc68042bf69e7b80b265a3de59296406934d0616b674475e22402edf3d511": {
+    "fps": 29.969999313354492,
+    "native_frames": 118,
+    "sha256": "a84b7c33c9d0a7aba4cc7c3e73de3a4662d279d7ae355b41fd318565ad97e6b8",
+    "source_bytes": 1039397
+  },
+  "249a6f231ddbc87bc5c37690876472552902fc93272720937029530e303c3e45": {
+    "fps": 29.969999313354492,
+    "native_frames": 84,
+    "sha256": "b4cff30fb1ff6877ebdb94046ba69ad715baacb1fa857532b6d4f18d0233ee86",
+    "source_bytes": 744005
+  },
+  "2513f5a2b0b2ec896dba6d40a387b4f140c2f7b9ed8f32bb4f6e2f02434b4545": {
+    "fps": 29.969999313354492,
+    "native_frames": 203,
+    "sha256": "72cf4c5799c663402cb2cb100a44bc668eb2e600621e0bcb73b5a23980efcecd",
+    "source_bytes": 1777877
+  },
+  "253cc3af45749e9a7db89643d748410a3c5b2241d5709ab4ca7e4a2e64e25dc2": {
+    "fps": 29.969999313354492,
+    "native_frames": 142,
+    "sha256": "7405763198b9a43f83a959ee40fadd71ee3f06c09dc41998549853c82f1dff37",
+    "source_bytes": 1247909
+  },
+  "259ab56c9205172bb437f0a9d7cd9f06aa6fe3914e89e1107a59782a50657e5d": {
+    "fps": 29.969999313354492,
+    "native_frames": 357,
+    "sha256": "84df53f8490a79bf6c97c995a03f067033374bcca2fce347d61faa1943fc0b8c",
+    "source_bytes": 3115829
+  },
+  "2bfd39165d16b717bc6e696e52dee6c0e9c30c1966ac0296e4d5b3c8cf39d47f": {
+    "fps": 29.969999313354492,
+    "native_frames": 251,
+    "sha256": "aec1828917acbf25c0e27b0e2d382ffaede891f14abe57d94b1b616ff2cc80bc",
+    "source_bytes": 2194901
+  },
+  "2ce1f604f1c36dfb471867f3cf83591c20d6143394d442127573c725ec66aa33": {
+    "fps": 29.969999313354492,
+    "native_frames": 178,
+    "sha256": "712070b9a265df7bbf6d943748f2ada1d087194ef7976a8d2fbbc3d146d36546",
+    "source_bytes": 1560677
+  },
+  "2e4598b65100bb06c861692f40490bc0d90821584ca2a87e708d9135d8868e87": {
+    "fps": 30.0,
+    "native_frames": 233,
+    "sha256": "979dde758fbc8d47c0c976a11521079c95dd68852807425bb0ab0987016e83ab",
+    "source_bytes": 2038517
+  },
+  "2e9ea9378523e41f6abc07f8f83f17773bf7b3c217cbbf7d2d7e1be7d60b9c3c": {
+    "fps": 29.969999313354492,
+    "native_frames": 87,
+    "sha256": "2f345d3eedc54fb433de0a6d96c06a4b87bfd16ea35ef7b6087766689441c5bc",
+    "source_bytes": 770069
+  },
+  "2fb4f543f286b6fb1b0f21cb0a80b67d4ec11d5725857a660728db300c90a271": {
+    "fps": 29.969999313354492,
+    "native_frames": 208,
+    "sha256": "2e6a11936e6cb65f8a2baa266d3922f804199c4298efa806b0e37e316836a3b0",
+    "source_bytes": 1821317
+  },
+  "301063de546e51a34c6ad343f8bbfab995a2c086ede7cc15fb99b80fc3abf190": {
+    "fps": 29.969999313354492,
+    "native_frames": 133,
+    "sha256": "12549d0c21ce16b8c533bd567a366ca378cd28034ef89591235b432c95744a9d",
+    "source_bytes": 1169717
+  },
+  "3053dc5faf802b144006bebc07400b67d8bcd719a4e33e5ad91f2e3851683397": {
+    "fps": 29.969999313354492,
+    "native_frames": 165,
+    "sha256": "9cc170c17dbe69ba03859240ee77ed2f1c1f887ec35511e43e1c503d4e8d6faf",
+    "source_bytes": 1447733
+  },
+  "362c931d2f808280e1b2fca3f7dab90a0ff8693965eba07efe3bd8e989ff6534": {
+    "fps": 29.969999313354492,
+    "native_frames": 85,
+    "sha256": "d3a9e612847969b5e831a2c9b8f3be4166e22057e597e8ab7ac9d9206dc4d512",
+    "source_bytes": 752693
+  },
+  "36c2935eca9ca04e63eeafc2ab1e2a3da5043bf0e8391bff219aa064c1df7b8d": {
+    "fps": 29.969999313354492,
+    "native_frames": 384,
+    "sha256": "b677796d085a260415f028a950022c3a2f82bf82264da2156a3be23a26c4bccf",
+    "source_bytes": 3350405
+  },
+  "39a8d73138051062d355d15c1d34f3c4882f357382591759bd8c75cd0a4d2b24": {
+    "fps": 29.969999313354492,
+    "native_frames": 97,
+    "sha256": "435ba8cdc07e8ad85e3c2916b0bed2ead019b8233ca543b7de8d8b5da58e8fb1",
+    "source_bytes": 856949
+  },
+  "3a602978f1fecfc224a53ccef64269a301da92d7d91f2bbf3f4b3555a837a716": {
+    "fps": 29.969999313354492,
+    "native_frames": 207,
+    "sha256": "2b6fcf6b4882c0a5529fe01c094dc25d47698f1d03ae6bce1723cedf8eca43e5",
+    "source_bytes": 1812629
+  },
+  "3c79daa122d0f96cf53c1a3871ba1b31f7b702b0804a96de377754eeab3cfbc3": {
+    "fps": 29.969999313354492,
+    "native_frames": 348,
+    "sha256": "be82415b0bef32387ffcf9ad1ee45aa894c0832f7273c8d4bce11eff719b1d03",
+    "source_bytes": 3037637
+  },
+  "3c9e91c79c41668e97a081bf2f6c2c39617dd522cc1e369d6631ed361cc4f9db": {
+    "fps": 29.969999313354492,
+    "native_frames": 151,
+    "sha256": "3d55222c2c1e26c2ab72df5ff854a4a1c64700dda54cb4b193026b20cfc23931",
+    "source_bytes": 1326101
+  },
+  "3d262c17755117c3494a22c014060a472d9457aa084cb733086f17b24f7a8171": {
+    "fps": 29.969999313354492,
+    "native_frames": 119,
+    "sha256": "a0b66a6c3b22583cc1461c5a6857892d4025072d9e3145c1a291b1db24fef0fc",
+    "source_bytes": 1048085
+  },
+  "3fac38983ee64acd19df4995a29938761da02ca0a4ef01c2f6a566d463519ccd": {
+    "fps": 29.969999313354492,
+    "native_frames": 114,
+    "sha256": "f616b992a7f552fd198923641d72b9d0a8bd09624fa025e87f28fb6fa504c23d",
+    "source_bytes": 1004645
+  },
+  "3fdfabbafb50a8583623c1c3729e9e17806443d99a12465fa509c3f1488f2008": {
+    "fps": 24.0,
+    "native_frames": 357,
+    "sha256": "f5cf4768227481ccf8a41735838a790d1a38facd24723b4a35ea5666bcb4b06c",
+    "source_bytes": 3115829
+  },
+  "406079bfe69494dc01fe09adcd3bdad172b04d22785cafa16142bb44d02e156a": {
+    "fps": 30.0,
+    "native_frames": 138,
+    "sha256": "43203b4809d37ff1a73b5bf26e65e92c94bfeb23c50187d7cfa0b260b6e47822",
+    "source_bytes": 1213157
+  },
+  "42821767d02e7534f25556ce4fa14e21751ef1a2e1b2c9f356060dc2b6ad8520": {
+    "fps": 29.969999313354492,
+    "native_frames": 110,
+    "sha256": "6b1cc0b3e023905a350e6d0ae84c4d7e326e45dab9ef6591a2dc0fa6335ac636",
+    "source_bytes": 969893
+  },
+  "430f7993b1bbfdaf8c77dca723afc83f1036821b167d1cf9344e0a721025a470": {
+    "fps": 29.969999313354492,
+    "native_frames": 278,
+    "sha256": "34c335ccea6996184e34d6f9cd1c3042feb5861578ca9618685aba67d394d8fb",
+    "source_bytes": 2429477
+  },
+  "44d577d20586d5cf211613b6ac6f6f769626d30c11f6eadf3eed66bd60cd3aaa": {
+    "fps": 29.969999313354492,
+    "native_frames": 137,
+    "sha256": "dff7575d63c84450374b5b22012a3620de8f2bf7285b898360f0d7146035042e",
+    "source_bytes": 1204469
+  },
+  "48444974a4589abc4366c9cc9bc9fb15309e8fe655ee8e6c714f9bdce0ff2144": {
+    "fps": 29.969999313354492,
+    "native_frames": 97,
+    "sha256": "cf28e48f5d09030428995c60ec553ec8d635cab838b7b73077cad372f9f05752",
+    "source_bytes": 856949
+  },
+  "49cdbd809f91c9cc5673973174dfbe0037726d210e35b4cf08db33674b830451": {
+    "fps": 29.969999313354492,
+    "native_frames": 68,
+    "sha256": "5b63b554c5ef2c722de400dcb4989b2dcfe37c1c75102153bd7b18b109e2c546",
+    "source_bytes": 604997
+  },
+  "4aaa828d260772287208b6906c46dc6aa7125630748457b5a83a475c29d7bfd9": {
+    "fps": 29.969999313354492,
+    "native_frames": 210,
+    "sha256": "90e86b15b8f393cbf64ff37b91a51f214a1ebb0a80ee0d16f10a3b93b2ba8452",
+    "source_bytes": 1838693
+  },
+  "4acd44e358f0fb4cef2b822b3dbd349d1322cd1524c5ff95147f94b2ab33a5e5": {
+    "fps": 29.969999313354492,
+    "native_frames": 252,
+    "sha256": "9d52f5e5450286ae4b6010f659488c9b504d60f0773a63d3a0786184aed94574",
+    "source_bytes": 2203589
+  },
+  "4b3c3691269a29fc1c6f78a4e9686e63b39074d3952a7d70f41b6deb1d3219a9": {
+    "fps": 29.969999313354492,
+    "native_frames": 450,
+    "sha256": "1c3bd9025ed025e611091746befa4fb4336f4adb0dacd47624009462e529766d",
+    "source_bytes": 3923813
+  },
+  "4ecb5277f068cf53ae7c78c57cef1488cee4dc3835034ac5c22cd5c727982721": {
+    "fps": 29.969999313354492,
+    "native_frames": 216,
+    "sha256": "3634e4cb184e243709d6c7e5ba305209e20d495912c181d4821cecd8bb347cad",
+    "source_bytes": 1890821
+  },
+  "519eba974bce92bea6fd9ccfa622cef2168018d64e5b38a2ecbb1dc369235996": {
+    "fps": 30.0,
+    "native_frames": 147,
+    "sha256": "0f81039aa5adae62bc2baf985f056c8bc599be7089e366bccbc757cf81ded35e",
+    "source_bytes": 1291349
+  },
+  "521dc94a17c2a21d9d7ab8a38d6fb6e5dca8be99b13205b5e5c5c12d6d799235": {
+    "fps": 29.969999313354492,
+    "native_frames": 170,
+    "sha256": "3f5f3c8cd31fc94e6126c9cac23f1d58bd66a5057ed051607d1f32fd2c119877",
+    "source_bytes": 1491173
+  },
+  "52e2a5e6e41fc0dfc7f017661b6c3e361a4e5615fc51a4467d421160cd6184cf": {
+    "fps": 29.969999313354492,
+    "native_frames": 231,
+    "sha256": "38f99b7e4e90c4e68859470b9d287e56f26e3ffaa67c67cbb657d141debd8d2f",
+    "source_bytes": 2021141
+  },
+  "53773bac93f69604e41e5a55fc4d7c69b4c67123eb1ea32909644a3b9758aed0": {
+    "fps": 29.969999313354492,
+    "native_frames": 111,
+    "sha256": "7873188b8d5a072700fa5dea92dc3d6724c88e4ded10958ca3941ab175a8472e",
+    "source_bytes": 978581
+  },
+  "5531fa1c0f03b412dee9bd309a56d423e928566b3fb3b42ad3388b8ad869d3bf": {
+    "fps": 29.969999313354492,
+    "native_frames": 352,
+    "sha256": "2504dbe00ee0d862386774e2213796d62a08cc796bf3737ef9f419ccb43eaa3b",
+    "source_bytes": 3072389
+  },
+  "56c4159d22668e625a8b1dd64c45c9070a758ec3f002c85c63b210b580817023": {
+    "fps": 29.969999313354492,
+    "native_frames": 173,
+    "sha256": "bbf073f23194d951b8694f5218760df78754a915afdfd6505fab4d47da5d888e",
+    "source_bytes": 1517237
+  },
+  "56e5464b953cabab6a3389bfe2633acd391032bbdc36eb9261e40828edb17605": {
+    "fps": 29.969999313354492,
+    "native_frames": 94,
+    "sha256": "157a3e5f5d50d21e6b863e325e0d623e051a19f508305cd0acabf4e3d4d2e61d",
+    "source_bytes": 830885
+  },
+  "57a8b5916c39f2f3b512a9ee3ebd4000cc941cef52c33cd6ffad75bada6eb77e": {
+    "fps": 29.969999313354492,
+    "native_frames": 245,
+    "sha256": "e7444b1433c6d7cf6c4d322cfab3d9d40a9366db3e135a881522d82bedb44012",
+    "source_bytes": 2142773
+  },
+  "5aab169cbb5f590d96743ad6ea20525299bad1a2ad2c278efc1915817b8ac0e8": {
+    "fps": 29.969999313354492,
+    "native_frames": 65,
+    "sha256": "4de7d09b49fa8a8a5f3b9e1083cd0a7e658aaa357559afac67c01617af4741fc",
+    "source_bytes": 578933
+  },
+  "5d18b146d24e8292067c2504a98ed555d9e38299a6d40589293aad9f480b3259": {
+    "fps": 29.969999313354492,
+    "native_frames": 432,
+    "sha256": "a4f484ad51e16132e821d9baf836d2e9bccad40f0eb6dc5bc481336d6a8a7946",
+    "source_bytes": 3767429
+  },
+  "5d9ff9e59d50fc1d90b8363d160e7f8bb32b917dfcd553b9136e7d16342dfe83": {
+    "fps": 29.969999313354492,
+    "native_frames": 349,
+    "sha256": "fd93fd1244823569a14111e0e38041380ed5c150aae72a511e4770c322d29d41",
+    "source_bytes": 3046325
+  },
+  "5dc318a3c3cbc620be85ce0896afa480b6269eeb2b356e2941f889785288b5dc": {
+    "fps": 29.969999313354492,
+    "native_frames": 335,
+    "sha256": "9c47c426c3e480673cc5ab3ffd798022bfd6b0a1de11e9ccc70d35c7ac5af99e",
+    "source_bytes": 2924693
+  },
+  "5e8c0bdafe4aca279f7575df816eafb0167c7ac098e48ab714fe6962ae1410cc": {
+    "fps": 29.969999313354492,
+    "native_frames": 274,
+    "sha256": "5af00a793eb9ea03326073fb70b68e8be8d05801bb809f4c3d90ea317b70b789",
+    "source_bytes": 2394725
+  },
+  "60284a3b2a760014c3280d6d0aa69420c5b7bcbb67fb3c775ee7a7137f70dbe8": {
+    "fps": 29.969999313354492,
+    "native_frames": 87,
+    "sha256": "93b8a523491dc348b0f5cb3d3910a2a4106a70481985908cfff523b111ceaa4c",
+    "source_bytes": 770069
+  },
+  "62312a78cf0ad89c6ae34040555bb02310e735464a5a04322cdaee9236be4c31": {
+    "fps": 29.969999313354492,
+    "native_frames": 339,
+    "sha256": "947fcef20fa08429c84c5518c44d3cb07ea3e88078113cd0510c42c0e147cc07",
+    "source_bytes": 2959445
+  },
+  "6418ee50f3791a66e69005c8ea729aa96bd2c7791a20a88c7607ea0e9bea4962": {
+    "fps": 29.969999313354492,
+    "native_frames": 161,
+    "sha256": "e30196055a23f0f6c3a73e614e69fc31820fa80ada9192c0f88255c725d90376",
+    "source_bytes": 1412981
+  },
+  "6483340dc37fda8c5e3c0fb423c87be4271485e5deca69ce5b020c352a4d5144": {
+    "fps": 30.0,
+    "native_frames": 313,
+    "sha256": "34a3f9b0df8d5d69fbde15b6b9e99c53862be027e948365e74dc181cfedd6c96",
+    "source_bytes": 2733557
+  },
+  "662e767ac258c168a46d8430f2365582ba562e471168cbc12fe7e97b26d87b26": {
+    "fps": 29.969999313354492,
+    "native_frames": 132,
+    "sha256": "df63ad2434e572e8dd1e39e2fe59a26a1c0ba0470486f5a4b4dca207a22b45e2",
+    "source_bytes": 1161029
+  },
+  "667d4eb73c5185bddb63dca8d66da7c8c3e08fadf307430dbb37d5b53fefb681": {
+    "fps": 29.969999313354492,
+    "native_frames": 108,
+    "sha256": "7ee93eda515704059db6585d325379b0a4113ad91589bfdd99a83e075c78830c",
+    "source_bytes": 952517
+  },
+  "695fb4038543f91f7900918c9e5a85405ca59ce0219b724f324d8fdbf374fedd": {
+    "fps": 29.969999313354492,
+    "native_frames": 101,
+    "sha256": "725a00a49eefdd6d14f3f98388c59c40f1f9c0e04d75ab8f91058c48edf2d1df",
+    "source_bytes": 891701
+  },
+  "6b01218246c2a3d331ae663347747c6374f11e10d1fac019fddbe2f09bf39082": {
+    "fps": 29.969999313354492,
+    "native_frames": 341,
+    "sha256": "bfd35301d0362ce109bdb7a4b5f30ee674b74dba4956651ce2975c1acb672575",
+    "source_bytes": 2976821
+  },
+  "6f8f1a1728e9e4ebd9bc7f4cbb8d9d205ca8d39f6e31ad4d4698e5e0bd2fafb9": {
+    "fps": 29.969999313354492,
+    "native_frames": 323,
+    "sha256": "24f31a6bb6f676f9f29c2c55480e5fa4b9e302c1a4f89b93cfa02ce8faf71f04",
+    "source_bytes": 2820437
+  },
+  "738c2271b618b0a119972972d46aa0cd79665f989bb0228af130e70f4cb9b5d7": {
+    "fps": 29.969999313354492,
+    "native_frames": 177,
+    "sha256": "f0d4011b5a78f05f39c9afa42e2ff75ab7d67011a7db02979e9310c632a87681",
+    "source_bytes": 1551989
+  },
+  "752c076960372eeafcf8c559cab1b7c9943defd02edba8a1aa231cad65148fac": {
+    "fps": 29.969999313354492,
+    "native_frames": 134,
+    "sha256": "268d1cf73068a4c29a4a889a9add28fa39471918765c1aed0d91ed1d5dd9e2cf",
+    "source_bytes": 1178405
+  },
+  "79b9d113e3b7bb9ce8596369a36d1a57a1ad5333d76a492dc2e19065f370a5cf": {
+    "fps": 29.969999313354492,
+    "native_frames": 215,
+    "sha256": "341153e18c49e1567a33b05de042e6dfad5eeb3475224ea8c646693f98d86aa5",
+    "source_bytes": 1882133
+  },
+  "79be51fbbcc9e1d2fe2f19fdc91fde361eee9bf4ed068e9ad010fccb92428361": {
+    "fps": 29.969999313354492,
+    "native_frames": 194,
+    "sha256": "02b6f18fcbbab4e0a8df284a428c4737cd674d3e3605229ed1d4c06a5cec3ce2",
+    "source_bytes": 1699685
+  },
+  "7b5dc41afd3bc9fab909917a6d7654fa3f4147f8443ffff849ef5f5740c31cfa": {
+    "fps": 29.969999313354492,
+    "native_frames": 215,
+    "sha256": "ad545db27c8136bae6baf3cdc59e1d02794713b618a7dc2d166d56550a658521",
+    "source_bytes": 1882133
+  },
+  "7c389869289bea34fb88b7da400c62fb92c74f81487adb0cf21f97c1e9b81c48": {
+    "fps": 29.969999313354492,
+    "native_frames": 194,
+    "sha256": "476843cbcaefefa91064a0b987d18f30a636052ddb385de102cbc34e166868c6",
+    "source_bytes": 1699685
+  },
+  "7c9134d3817c5223e6caa4f08d3382eebc50ccb467583438bbf7e79b09a141ea": {
+    "fps": 29.969999313354492,
+    "native_frames": 250,
+    "sha256": "36b487562afd22731d7bdaa2c6caf050125ba72882b1ebd87466bcf6383c86eb",
+    "source_bytes": 2186213
+  },
+  "7e3cb7b1f4a3a54ab6f3774c6a2a1ebaaaed8d60dd4a4aaa1b5015e244c08db7": {
+    "fps": 29.969999313354492,
+    "native_frames": 97,
+    "sha256": "e52df21c4b28dd786ba028fb2cd406a47c49db8e1d241175f6e38959741449f5",
+    "source_bytes": 856949
+  },
+  "803537347080ce2939faad256065bac8caa1a3100f984176630269c671e74040": {
+    "fps": 29.969999313354492,
+    "native_frames": 392,
+    "sha256": "e558f4d2ee80d75a7653d0e14183570b7ae28b7942a81594ba12413828a3457d",
+    "source_bytes": 3419909
+  },
+  "83ac84568eff07d1b462a46b62aa428d0a506821a4fdeb7301f694531e333737": {
+    "fps": 29.969999313354492,
+    "native_frames": 69,
+    "sha256": "84cdd9f8c11f88fbeb5623a733652ea9ffb1327357fca671eae60e2695bfe4ea",
+    "source_bytes": 613685
+  },
+  "8647792f8f9d31e4eb72388b4a3e98574cd06d4e16c7cbf597a74276de35252c": {
+    "fps": 29.969999313354492,
+    "native_frames": 164,
+    "sha256": "7da04449fec3f56d36d8c5d5905d521df010962f40cd1664e8552ac8b4604f1c",
+    "source_bytes": 1439045
+  },
+  "86d93b3c8f5237f6c5c7b511789b33f7d145984182dada457613deb3a24f2a2d": {
+    "fps": 29.969999313354492,
+    "native_frames": 257,
+    "sha256": "956e2fa51e890a4834cef309d63f69f8d7284edc9dae5744a020b9be24f080a7",
+    "source_bytes": 2247029
+  },
+  "8954336f65dc06a8b3bf733eb94474c6272ec1a6b6d1679bedb6388f6b424a35": {
+    "fps": 29.969999313354492,
+    "native_frames": 263,
+    "sha256": "7f27bacf520bc2a0d03655998b735425d96d8987ef9f2735e33eab3b7abd94ce",
+    "source_bytes": 2299157
+  },
+  "8b45c2460522c258f3dac74b9340b1087b3de2463cd777231b10055fb561c4cc": {
+    "fps": 29.969999313354492,
+    "native_frames": 141,
+    "sha256": "99424d8f26c794b44ea07c4ce6190aeb5550993802b2c818bc305bd2531f9d2b",
+    "source_bytes": 1239221
+  },
+  "8b716043168bb5a3484742c4eb417b3f8ab97d24d1dcb0ada1d7427f9175d16c": {
+    "fps": 29.969999313354492,
+    "native_frames": 186,
+    "sha256": "6c1dc7dd866fd4f4ef02f24caf9c18a232af7e5d3b543d3bc1461892e6748839",
+    "source_bytes": 1630181
+  },
+  "8cea3cc34554f76f2216b68b5f0f6c8d17ae118ec457ec9ce8909d7a1351a559": {
+    "fps": 30.0,
+    "native_frames": 118,
+    "sha256": "10f1a1bde74e832bbf92343a03d793d43c0d5167b535f1720fef15d8fba25d60",
+    "source_bytes": 1039397
+  },
+  "8dc3a42d7ab6139430e0c8c23467f6355105f091f3c680ddba79aca9ae2a34e3": {
+    "fps": 29.969999313354492,
+    "native_frames": 186,
+    "sha256": "8a2e64e72cae2aa4f9c80629b93abaab40f0db02a99f0f72426cc6d6fd23c353",
+    "source_bytes": 1630181
+  },
+  "8ee28d5b06ee3de65dbb174ebde70fd50be668ffafdcca9cb40522901645c98b": {
+    "fps": 29.969999313354492,
+    "native_frames": 191,
+    "sha256": "39066ae4f59c22fc45691dbaa82d8c0d9b40ba3f4f072c58456d254ee26b34fc",
+    "source_bytes": 1673621
+  },
+  "9252eebf40492e49a49e8ab3448380896ec5959c13c2b6954e5973990a225545": {
+    "fps": 29.969999313354492,
+    "native_frames": 391,
+    "sha256": "ef274c781de1e5622afdd2ac76a66342c37c4777a22e23425330cfa3fccc3a38",
+    "source_bytes": 3411221
+  },
+  "92797c082dcbe4c772e4f68d32deb606a3e79e3f2f46f31d6644ca52840f91a0": {
+    "fps": 29.969999313354492,
+    "native_frames": 68,
+    "sha256": "a807ac091d4d4269d8a05a07e6df2550a9bf470f312774986855fefe3ebf3ce4",
+    "source_bytes": 604997
+  },
+  "9354320862c624e803867d102fc88f7ab6c7067e13685f50af9a4d743e507c80": {
+    "fps": 29.969999313354492,
+    "native_frames": 151,
+    "sha256": "f592547fccaed7e081d1a2ac2b91e8a73b41b56787a8e062b1cb0a345c2e7715",
+    "source_bytes": 1326101
+  },
+  "9427f5613c416f11e636f1478da023cc20d31e9d4e1514a75fe7a413902c0d29": {
+    "fps": 29.969999313354492,
+    "native_frames": 161,
+    "sha256": "db8874b1e7b3c23c2a02cf2fed8ce0cdc75e34a0590a69ea47967c366ab7acc3",
+    "source_bytes": 1412981
+  },
+  "943b125a25e8e9c85ba4abdaca3840df198666900cda5fe81e31b591ff1fcd64": {
+    "fps": 29.969999313354492,
+    "native_frames": 124,
+    "sha256": "a13d782ef0a699d51ed6c49a4107cce425980b9e84ed66ccb05f121601db5d6d",
+    "source_bytes": 1091525
+  },
+  "94f55259d8e5a2bd5cba5df1ea045a94e217e0dff4b1ee8d3c5b8eb95e49e60e": {
+    "fps": 29.969999313354492,
+    "native_frames": 140,
+    "sha256": "33435b7e441ad7790463d07612a6a6521041f99ad6112dfdec9aa1cad03eebcb",
+    "source_bytes": 1230533
+  },
+  "952d4f00e3a3c22256e9eb6ef9376b0878b7882d2dc4c5d7a19a107269f1e06b": {
+    "fps": 29.969999313354492,
+    "native_frames": 138,
+    "sha256": "d191be0132463f6fa33a7880e3aa9ac2c11c3754323e5731a851bdfdc0560fae",
+    "source_bytes": 1213157
+  },
+  "9597e15a247a7254e6c86cf2b623e0fba8e0b90f828b91635b8dd5dcf4d20df8": {
+    "fps": 29.969999313354492,
+    "native_frames": 181,
+    "sha256": "0ab7b6b2b06fe13209358e9c19082c2db4bcc4eca6b92b7712242d8be0af10ce",
+    "source_bytes": 1586741
+  },
+  "95cfd2dc6cb841c44ad7cd61f20ebf8f32e57fca004c8a23dae77cedbda73e3f": {
+    "fps": 29.969999313354492,
+    "native_frames": 164,
+    "sha256": "1eba7c6978579ab904da18ca43f21eef7afa3a62f2dd6aea6cf6aa444c853291",
+    "source_bytes": 1439045
+  },
+  "96589fa1fd4f022bde954cbbdd76448bf528845e3bdfefd2f85b5745f3560510": {
+    "fps": 29.969999313354492,
+    "native_frames": 211,
+    "sha256": "f3259556cff38f02b1aec9136fd58752a81d1004cfc325df99730382aaec6d86",
+    "source_bytes": 1847381
+  },
+  "9791eef241fd376e062cc4112c932526023e669f41ff37059128489f22a61436": {
+    "fps": 29.969999313354492,
+    "native_frames": 345,
+    "sha256": "04bd5a17839bd3874affc51bf21e325920f81368778b95e06b200cfa95c4974c",
+    "source_bytes": 3011573
+  },
+  "9a9404c9e3a66580c727ed761ea17a562f4fc99a3327ae67b4a60f71d7c72ba7": {
+    "fps": 29.969999313354492,
+    "native_frames": 147,
+    "sha256": "ea7642841aefd6781fdf8172cc18ec31eb5de34ef68f875797cb65498bc34162",
+    "source_bytes": 1291349
+  },
+  "9abf19be63131a78e747064753b068ad42595ef410b3958671ad7ac534607ea4": {
+    "fps": 29.969999313354492,
+    "native_frames": 158,
+    "sha256": "b589d516f9005d8ccb5829d2bb451da7009aa42c1de92c1bcd408cef7d36db04",
+    "source_bytes": 1386917
+  },
+  "9b0feb5c40e466aeccf729bdd8d184f3aeafb71fe3b04ccecd555f8f463a3feb": {
+    "fps": 29.969999313354492,
+    "native_frames": 192,
+    "sha256": "0942745f9398dd1039525fc8d4f4a2bac6a3620a1054635665bcd66a79da7f22",
+    "source_bytes": 1682309
+  },
+  "9bd6d5608b5c4a8601d6c544f0d3c81fce0ffcae35008dc40d921a576fd207e7": {
+    "fps": 29.969999313354492,
+    "native_frames": 113,
+    "sha256": "f4408ff5291c66fdb9f045f77a2b73b17c0174df7237b3235de039aaba67c0c1",
+    "source_bytes": 995957
+  },
+  "9de895b54a9131879a5bec549dcfa7748fa4f32148815ad681eae272e01f620e": {
+    "fps": 29.969999313354492,
+    "native_frames": 99,
+    "sha256": "35c3b641e568f6bc896d7fe023ae44400003c526cec1575dc7996bf49ec24b22",
+    "source_bytes": 874325
+  },
+  "9edf9e5b3b56543083cf0affd2af42016c869d69e7743dc0dc0645f7507fcac8": {
+    "fps": 29.969999313354492,
+    "native_frames": 87,
+    "sha256": "7f7a87e0d1132f451677a0a2d80b18d9311448259bb9df15c827efd1176e8926",
+    "source_bytes": 770069
+  },
+  "a15dd34500347f542894898cb7d413f0b53121a16c5f47abb00491b3224501d3": {
+    "fps": 30.0,
+    "native_frames": 143,
+    "sha256": "2fc91d0b98be948726ce10981473ad0aa4a609530ee2799d239568863e14fd52",
+    "source_bytes": 1256597
+  },
+  "a1dcf6315ba3029341dc4fde6e861055620aeda8ab6bf8c5edb0f0fa0ccb63b0": {
+    "fps": 29.969999313354492,
+    "native_frames": 84,
+    "sha256": "86013ee72aa287079254c2bcd98c09d5c434218add2da064a7148b79e8eba67d",
+    "source_bytes": 744005
+  },
+  "a23e7f2a05470159cb9f10ca6330d7061c52dfe8d979b0051d9b19c6992bc873": {
+    "fps": 29.969999313354492,
+    "native_frames": 354,
+    "sha256": "2f87994dadc69ab513e048c0d076aadcfbd80ec80d18126eafe0828904f8296b",
+    "source_bytes": 3089765
+  },
+  "a2c17781a2de51a5efb241df200560fd6cbe29ddd1c9b499093fb36d57628210": {
+    "fps": 29.969999313354492,
+    "native_frames": 218,
+    "sha256": "fc5b3c8c110ad33b5070b77b3d048c3a39e83b5d99692b742b0a85920a6e3356",
+    "source_bytes": 1908197
+  },
+  "a3285693cb41c778bfa775337a15c4484566c8c8f5a59dcaa091829c6daeceb9": {
+    "fps": 29.969999313354492,
+    "native_frames": 100,
+    "sha256": "563da72389aabd6f1fdfd11c4667f515360726936812242cfb7379d7e1842b53",
+    "source_bytes": 883013
+  },
+  "a37e4448b1d4ce921ea7219bde75c2c533e5c853ef2d4a538876daef523c21b2": {
+    "fps": 29.969999313354492,
+    "native_frames": 52,
+    "sha256": "c9a989b47683efdd56de2dcbbcf34cb2afcc196b444d7f7c37e49e28814c086f",
+    "source_bytes": 465989
+  },
+  "a3a3a87fc953960f7d91786697fbd08769b32e4dd26fbb40d5988a34ab89ce50": {
+    "fps": 29.969999313354492,
+    "native_frames": 163,
+    "sha256": "f42f52f7673ebbdc54ac438fbb58c370979618a006ea9f4abc7f0fc437466950",
+    "source_bytes": 1430357
+  },
+  "a4f4309ec19ab10c066632d217ff640c2584d2172bd0f49b97bf49e14be7d23f": {
+    "fps": 29.969999313354492,
+    "native_frames": 353,
+    "sha256": "44be0687113b520d80ede77570134e210f619bfa5bf0db23f98008dc45c8aa9c",
+    "source_bytes": 3081077
+  },
+  "a88d2e501807f60d9a6b028b8d2148f76ab8778768a2a8b4f569ae9a3b7e3c1d": {
+    "fps": 29.969999313354492,
+    "native_frames": 372,
+    "sha256": "1e8167633d3eca000961decd4f5b0900945836980803a982de24230d8ce27828",
+    "source_bytes": 3246149
+  },
+  "abb0619feba4fb1b7a2cee672af028019c1429e44b7f03f830f2b55ef7463e5f": {
+    "fps": 29.969999313354492,
+    "native_frames": 120,
+    "sha256": "ddbfd5d06bbfe842bb8f105290640c60181f3854847c6d82b19167a49b56d149",
+    "source_bytes": 1056773
+  },
+  "b0bfd3751a528e6798a3e0948a01b17df16396f7883dc7e31d5aa6f9cd92ad81": {
+    "fps": 29.969999313354492,
+    "native_frames": 140,
+    "sha256": "359c1d43b104de46eafe090c714fb0f5b291f82e29c4069e33d0c27b4a7e9abf",
+    "source_bytes": 1230533
+  },
+  "b1c49d73037a189cea8da5b11368006c0bd9e02693c27a0b64838988fde908ab": {
+    "fps": 29.969999313354492,
+    "native_frames": 329,
+    "sha256": "1e3028d69d0804135bd79d766cce95b932e7dfac10c69c14fbefbb8f8a122439",
+    "source_bytes": 2872565
+  },
+  "b2a3bb439ac61a612743de8be0f339503354f4cfeaed564a0416edbaddb7c8fe": {
+    "fps": 29.969999313354492,
+    "native_frames": 98,
+    "sha256": "17e98eb169860f66790cc6edf5aed86d3ea535a6781b7ae0a695cfdccdd0e875",
+    "source_bytes": 865637
+  },
+  "b312bbc9f4db1fdd907368154529a08fd8a340965f5ab6e9e5e3bd0d63475949": {
+    "fps": 29.969999313354492,
+    "native_frames": 327,
+    "sha256": "8032d71bad362358bc12d09baba076f77c30771b8e0f801afd9419e81196506f",
+    "source_bytes": 2855189
+  },
+  "b9821baaded57c1d9f873e94b56ac76e8bf121c19d3a22ce48270f0dc625957b": {
+    "fps": 29.969999313354492,
+    "native_frames": 110,
+    "sha256": "d13e1d2c3490dd19ee1724da25eab86539cbee1d22b2e15f80301f4b95fef228",
+    "source_bytes": 969893
+  },
+  "ba3c7fc21c684f19cab2c4d0be38ba096156a065008081f4365ec07507d20058": {
+    "fps": 29.969999313354492,
+    "native_frames": 98,
+    "sha256": "aa3c13ccc6c67d5d75c6bec0be35dfd84b0d30fc06656fcf74f919066f89f6a7",
+    "source_bytes": 865637
+  },
+  "bb84268c9fa8a38ac7f706664bba7bed70a6e390e1486db33c035aa4a605bc61": {
+    "fps": 29.969999313354492,
+    "native_frames": 275,
+    "sha256": "fd295edf467a6b6b564394e17656399d32dc48063bdb82f32be517f1e8be6113",
+    "source_bytes": 2403413
+  },
+  "bcae87dff12cb94956b64481538b0bc444074c8cf687fe4018f176bbe72bf1bc": {
+    "fps": 29.969999313354492,
+    "native_frames": 391,
+    "sha256": "67c158b73e208d8727af0cf2b4587620f65debddb40e4eb4d06b68f6288443a8",
+    "source_bytes": 3411221
+  },
+  "bda6f944cf04962e97fb00d22a806b148a4b6b63690221a62210be11a34ab469": {
+    "fps": 29.969999313354492,
+    "native_frames": 131,
+    "sha256": "5b70c3482ae953054e408009c33f2a793f248ca8b3758f466d1963e08683de57",
+    "source_bytes": 1152341
+  },
+  "be38717007010c10f40dfc1e910303815de67ee70fe15203c2d467a69dae23c8": {
+    "fps": 29.969999313354492,
+    "native_frames": 337,
+    "sha256": "30eb8ff4bfa1de6f33cad0c396413673c58b8c6133ac437d417447eca8b12723",
+    "source_bytes": 2942069
+  },
+  "beb23069d298d88ce5e3caa03f60bcbc1359bbcf47ce9b259ffc37587f4f5cba": {
+    "fps": 29.969999313354492,
+    "native_frames": 202,
+    "sha256": "c15c13e677e99b9ce6e490568e3d7e41be8ddec64ab2bf9529f2abd0eeab7e0f",
+    "source_bytes": 1769189
+  },
+  "c0022e2d45edf21bd3bcc8d02c533c0cb7c16497e3ad105db176099f1fee793c": {
+    "fps": 29.969999313354492,
+    "native_frames": 186,
+    "sha256": "448db504296f376304b01a97408a36f5e63c0199acfa5a495be8ea27f866bf6e",
+    "source_bytes": 1630181
+  },
+  "c22969eceb362926e39acbea59f1e081b6daea34847fe0e7093370d1d6f9ea91": {
+    "fps": 29.969999313354492,
+    "native_frames": 110,
+    "sha256": "b69321aec67012ffd3705ca9c0fce0eb87b58ab56d6c4afc870212eb0310cfaf",
+    "source_bytes": 969893
+  },
+  "c2643163bb9669754d39bca17f0b836a71a6f72dbc431a8ddebc05e257e7aebe": {
+    "fps": 29.969999313354492,
+    "native_frames": 167,
+    "sha256": "46bc3f599b0197eb7ea1b4b9822f08687182a80e56752ebf25831cceb1ba0702",
+    "source_bytes": 1465109
+  },
+  "c3ba1fcf22ba92da20a3bb611059628412f2e9e42f27f880c62e212c068a8cec": {
+    "fps": 29.969999313354492,
+    "native_frames": 174,
+    "sha256": "b73f78a19c7432f0af06faf0d87ba833cd68ac64c71bb3997be14b4a6769d478",
+    "source_bytes": 1525925
+  },
+  "c49868a03b52d0ff3b749a661c13b077219d0a738086ea66cee1126d747c3d61": {
+    "fps": 29.969999313354492,
+    "native_frames": 143,
+    "sha256": "1ad565d8f5f4ecc0246ea1ce0184497a266f164a66122ffcd323ead54c351cdb",
+    "source_bytes": 1256597
+  },
+  "c6d133b1bbfdc2e2e47fadddaeab584737b2c10ff9c874db687c1628248fd4f8": {
+    "fps": 29.969999313354492,
+    "native_frames": 118,
+    "sha256": "e7a9b839f6d9db09d4862e129ad841d03242d1c1878bb8c1bfbc59b55f4c369c",
+    "source_bytes": 1039397
+  },
+  "cc20a9c991a8e897eeaa04decf9a1d93c9c5dbfdb50d6250efe3c2c4cb7abdc7": {
+    "fps": 29.969999313354492,
+    "native_frames": 162,
+    "sha256": "5532ff1d31088c273cb9a6e4f3aed05b24f03b32f21445513a3bb8ba5c7dcfe6",
+    "source_bytes": 1421669
+  },
+  "cd3e00511b509b450c21538eca6e7e460094639ba5719cdb8ed7653665236e76": {
+    "fps": 29.969999313354492,
+    "native_frames": 355,
+    "sha256": "eb3ded122ba761281a369b0813ba0eb49a0ce3d4fb71478de0c865ebb653cb3f",
+    "source_bytes": 3098453
+  },
+  "d018758256c7cd4eb4e049d86e8a06f0106a1ca838aa8ab3362c433e38217dbb": {
+    "fps": 29.969999313354492,
+    "native_frames": 466,
+    "sha256": "ea4e943ee75178803b414d9abf520713bca115dac49765fecf94dd1f99c5c33b",
+    "source_bytes": 4062821
+  },
+  "d1b0d1b2ebaaa0be06fdc20abd380d80dc1c88fe2177267167d0d179198b8652": {
+    "fps": 29.969999313354492,
+    "native_frames": 462,
+    "sha256": "d444b0447f521eb37b4727415c43cc41fb9865be73fd6e3a62d28d0bd5b07bed",
+    "source_bytes": 4028069
+  },
+  "d2004c718660d4b32fedc9731dddc2806d9968920788b926051f67f0e619a820": {
+    "fps": 29.969999313354492,
+    "native_frames": 385,
+    "sha256": "1b38035c501dbb06057125d6b6a012a8c61f43672ecd30be5c6ef647e184e347",
+    "source_bytes": 3359093
+  },
+  "db60bc9648102badc2dec5401e585e43a1d7874a5ca58661ef0ece7747f6e957": {
+    "fps": 29.969999313354492,
+    "native_frames": 286,
+    "sha256": "32a65bb4381e0a53b6e2e4bcb5604a24a68d372576fd4b292ebdde78faaba18e",
+    "source_bytes": 2498981
+  },
+  "db8277f2b022329c6974427cfad4ee5c3556a9065652d97cf66e77f8996cb034": {
+    "fps": 29.969999313354492,
+    "native_frames": 434,
+    "sha256": "0b74b9df1663f9b2dab5b3e4e102cf22972e2628ca9b3428bea419b56e36bec1",
+    "source_bytes": 3784805
+  },
+  "e0ad4c641a5833083e895f8517c5ea3b9acb7aff548fc405462f2693863ae8ff": {
+    "fps": 29.969999313354492,
+    "native_frames": 143,
+    "sha256": "c27e6fad2dac626d8753a1250134d788d362b4229d934b57c4842bb75407417b",
+    "source_bytes": 1256597
+  },
+  "e61b8c42cac2368efa895ea771dd719c7ff0865d546c341809724ab0627ec42e": {
+    "fps": 30.0,
+    "native_frames": 72,
+    "sha256": "14ecc77219ea194809e9339197dc018230b3d2f4e238cfc8c54d92f7321609a5",
+    "source_bytes": 639749
+  },
+  "e69ff31c417d491ba706b8552afe8ea473d64a613852622ec44ce92c3c1d3eb1": {
+    "fps": 29.969999313354492,
+    "native_frames": 193,
+    "sha256": "a77ced71cbebc876caa6709d79e69a17f95caca026195e93a9349de2504dfaef",
+    "source_bytes": 1690997
+  },
+  "e7a5d75665d78636bcee634853c9d5a915ea0871114c425902385a66333341fb": {
+    "fps": 29.969999313354492,
+    "native_frames": 407,
+    "sha256": "ad66760991c4cc8d85eba469f43140c459b8ef85821cdd8a702cdd781b58a5f4",
+    "source_bytes": 3550229
+  },
+  "e83eb1cd771782dcc19c6c2c656676c26310088f64259969ff35b7b08a77fb1c": {
+    "fps": 29.969999313354492,
+    "native_frames": 183,
+    "sha256": "5042b0c6719225fce6df4dbc74fc9f95114c44c6ac1e01428d68b5ca4ddec9d8",
+    "source_bytes": 1604117
+  },
+  "e87591088a746f77bc1b2647477dfaac5c39bfed3a39f89752cb38e5711fb341": {
+    "fps": 29.969999313354492,
+    "native_frames": 398,
+    "sha256": "ee16aab3dd021653c586603f8a7971121b2bf9de1c3ad09d74064cf9a6aaa581",
+    "source_bytes": 3472037
+  },
+  "e9aec402c44aad15d9019db569ee0414598c3dda92f67259daa5992770a5f9c8": {
+    "fps": 29.969999313354492,
+    "native_frames": 205,
+    "sha256": "e1ac9cd8c8b933edcac832fe78060360be0e9b207e95ac44c91b44d45b6112e5",
+    "source_bytes": 1795253
+  },
+  "ea1a60a8d27820ffe3d7040d468b4a06c1fc8620d6075ce8f11c92398831ebb1": {
+    "fps": 29.969999313354492,
+    "native_frames": 321,
+    "sha256": "3812d5c4beabc3d12e11b8ee8241d7d9a45fcf635e344724e61b8ad3fa59095b",
+    "source_bytes": 2803061
+  },
+  "ea9dbe47f64fd59d678a77617f1a88f4462d003e7e22afe93eab16045640bcc2": {
+    "fps": 29.969999313354492,
+    "native_frames": 133,
+    "sha256": "97c4547516dd9707667667ad66d27717a3e28cda2d73ef19d84474a66357d5d0",
+    "source_bytes": 1169717
+  },
+  "ede16612ef61ca3303e628abacbdeb076b430accc3dc3ece5e472e2bfec81c04": {
+    "fps": 29.969999313354492,
+    "native_frames": 355,
+    "sha256": "348a60b64ca577a9e3b5fa354cb43bdd4354fb127c01114f17fff3fe4d2ac4c6",
+    "source_bytes": 3098453
+  },
+  "efd21e42587c6b19f16aae333ab9c3985d010b2f0d308cabb2d658bfe290092b": {
+    "fps": 30.0,
+    "native_frames": 330,
+    "sha256": "6a707889148fa243a0bb341579697b06d8a8d994d44c86a28d816fe5cad599d3",
+    "source_bytes": 2881253
+  },
+  "f281d918b3d0cda356e1eea17ffcecfa4b613d6bbd6dd42e61e807f99baea702": {
+    "fps": 29.969999313354492,
+    "native_frames": 306,
+    "sha256": "d406f8057ae41fe629c3c2ed30f790cf0a947122f6d853d830534b06c2192e57",
+    "source_bytes": 2672741
+  },
+  "f2d2fa3e3d495df42331e2150c8272def29637c85a280b45af0a7fec2cc9bc8f": {
+    "fps": 29.969999313354492,
+    "native_frames": 147,
+    "sha256": "68fa980f324b181eca6be7c54725467aa961ce322476c4e34358b6b67bf21aea",
+    "source_bytes": 1291349
+  },
+  "f5eb28fb1daf3c517c2e00a1d52f4939fc9ebb4dad7ca90fa7f64f1935a2a1fe": {
+    "fps": 29.969999313354492,
+    "native_frames": 343,
+    "sha256": "eefe2875c52105ace368f3572197032016f64a0e1fe7ece725c05a182df7cd96",
+    "source_bytes": 2994197
+  },
+  "f608728719984465fe298ec7502c2bc3778f1a0727ac1559145feb954a920679": {
+    "fps": 30.0,
+    "native_frames": 213,
+    "sha256": "cc02903dee104d3da1b85a0c4f7b7022cf57bd7292a5f87b39c5e5e8094f735c",
+    "source_bytes": 1864757
+  },
+  "f86911c4b13d8b051646e140cc0473d3ff5cbc2ee659cc276b065f45448fc630": {
+    "fps": 29.969999313354492,
+    "native_frames": 254,
+    "sha256": "dd226988c8cd4d54cbb28206a8dd5e9df57117d2f8620ad95cbfdf2656f54905",
+    "source_bytes": 2220965
+  },
+  "f9aa3a5de0f4ab0d959027a0ed6bd821fc9aeb8798cb8968be73dc1ccad97246": {
+    "fps": 29.969999313354492,
+    "native_frames": 232,
+    "sha256": "561b728359f5a16a836c3bffd360fc070e58ef7a6dcc57990c27660f8eb85ee3",
+    "source_bytes": 2029829
+  },
+  "fa68cf189e67a54afd063fa2e8c4964128bce6547a93843d677ed8b5bfbb6866": {
+    "fps": 29.969999313354492,
+    "native_frames": 341,
+    "sha256": "5ed60b80b5c9608a81e8595a1ff268706d8c612f69d1f8f1b115c1cd400c27f5",
+    "source_bytes": 2976821
+  },
+  "fa870365d2f830ad646ff41f5ae6953bc2611b125ac6389939e64d9ecb8db27a": {
+    "fps": 29.969999313354492,
+    "native_frames": 303,
+    "sha256": "62416e149fbb389555cf851d38d886a5712a3369a7bc99947cd7c28ad52b0367",
+    "source_bytes": 2646677
+  },
+  "fb3813853e57297011ad416e5a55d21969dc343299b070e1ed50e516e64b2adc": {
+    "fps": 29.969999313354492,
+    "native_frames": 135,
+    "sha256": "276c6504685357953f27aab0caf626bae2e5dacc10089cdb564d9df6269649a9",
+    "source_bytes": 1187093
+  }
+}
