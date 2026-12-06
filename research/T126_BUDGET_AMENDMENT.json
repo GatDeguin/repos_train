@@ -1,0 +1,16 @@
+{
+  "original": "8ff80ce9e6d742c4ef4adba976166641ac25ea9f",
+  "cause": "First attempt exceeded Code Mode maximum tool calls; no metrics returned or result persisted; original gate cannot be evaluated",
+  "reduced": "same fixed six historical train signers, repetition 4 only (12 samples, 6 fit and 6 dev), no selection based on outcomes; preserve original gate as not evaluated; report exploratory results only",
+  "controls": [
+    "spatial",
+    "temporal",
+    "combined",
+    "mask_duration",
+    "static",
+    "reverse",
+    "shuffle",
+    "blank"
+  ],
+  "no_promotion": true
+}
