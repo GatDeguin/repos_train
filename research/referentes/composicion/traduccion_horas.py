@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 import resource
 import time
 from pathlib import Path
@@ -106,7 +107,7 @@ def measure(cache, weights, report, private):
                 hyp = sp.decode(net.greedy(hidden, limit=123)[0])
                 timings.append(1000*(time.perf_counter()-begin))
                 digits, negated = mark(hyp)
-                duration_unit = bool(set(norm(hyp).split()) & {"hora", "horas"})
+                duration_unit = bool(re.search(r"\bhoras?\b", norm(hyp)))
                 exact_value = digits == {str(value): 1}
                 rows.append((REFERENCES[value-1], hyp))
                 per_clip.append(dict(value=value, closed_top=rank[0], target_rank=rank.index(value)+1,

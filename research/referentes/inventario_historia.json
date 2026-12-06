@@ -1,0 +1,170 @@
+[
+  {
+    "archivo": "SLT_LSA_T81_auditoria_preprocesamiento.zip",
+    "sha256": "1495cfe057e95603739b137c697e5230258b0b7e32c0f50c43a604a28866d5db",
+    "bytes": 11087,
+    "miembros_archivo": 6
+  },
+  {
+    "archivo": "SLT_LSA_T82_evidencia_runtime.zip",
+    "sha256": "ec8ba0968ddd6ee9266c1040b38e1360738eff8282a0462603a0ed40438dff8e",
+    "bytes": 6187,
+    "miembros_archivo": 4
+  },
+  {
+    "archivo": "SLT_LSA_T83_evidencia.zip",
+    "sha256": "c188b2aece421726a8ffc6d7de1d2fa0253810a38a95a4394b1f268623b6c470",
+    "bytes": 23708,
+    "miembros_archivo": 11
+  },
+  {
+    "archivo": "SLT_LSA_T84_evidencia.zip",
+    "sha256": "7bb6b456794d9640d22331ae7c4b58882400688e356fe38c2a1f71dd1cbbe266",
+    "bytes": 29421,
+    "miembros_archivo": 14
+  },
+  {
+    "archivo": "SLT_LSA_T85_evidencia.zip",
+    "sha256": "313ba2ad11f9b416d7e9b39f6d25e157c6a4fda5876798a57173c538041c1131",
+    "bytes": 26096,
+    "miembros_archivo": 15
+  },
+  {
+    "archivo": "SLT_LSA_T86_evidencia.zip",
+    "sha256": "6a5419c627cec561db2afd55572d1a733c6bc34599f2552181fa2cecfab273b1",
+    "bytes": 30877,
+    "miembros_archivo": 9
+  },
+  {
+    "archivo": "SLT_LSA_T87_evidencia.zip",
+    "sha256": "48d5d95bec5295f4399e98c04fa976511ea06318342914960dd4c77c58c5a0c0",
+    "bytes": 20086,
+    "miembros_archivo": 14
+  },
+  {
+    "archivo": "SLT_LSA_T88_evidencia.zip",
+    "sha256": "6229a947708658ba503a1e7fe15a0adcd8be73caed79b8ab6524ce1c2281a791",
+    "bytes": 10164,
+    "miembros_archivo": 6
+  },
+  {
+    "archivo": "SLT_LSA_T89_evidencia.zip",
+    "sha256": "fc3bc8476f52dadecea8fcab90da75ce8f9a01a62dbe41e08c30e56fa8adf15b",
+    "bytes": 35184,
+    "miembros_archivo": 11
+  },
+  {
+    "archivo": "SLT_LSA_T91_evidencia.zip",
+    "sha256": "0ca3d192efc9eac804b532ed4d8e680ec08339266cfbd2df43ee821ba930ffe9",
+    "bytes": 42076,
+    "miembros_archivo": 14
+  },
+  {
+    "archivo": "SLT_LSA_T92_evidencia.zip",
+    "sha256": "d74478a117b63b50371163f4f958d6e1442b1f4c94e32157eb6d965714c0aedd",
+    "bytes": 10697,
+    "miembros_archivo": 11
+  },
+  {
+    "archivo": "SLT_LSA_T93_evidencia.zip",
+    "sha256": "b802665f7daffdb16b8c45b01d54242485b53fb804c69d02a7cf9a9f706bf499",
+    "bytes": 12645,
+    "miembros_archivo": 10
+  },
+  {
+    "archivo": "SLT_LSA_T94_evidencia.zip",
+    "sha256": "272b3bc7e198f3c390fbbe3ac2107a194b65fcff41f30d07084323852135535a",
+    "bytes": 47125,
+    "miembros_archivo": 12
+  },
+  {
+    "archivo": "SLT_LSA_T95_evidencia.zip",
+    "sha256": "3d91e8917ba0b4ce8c7b9c8385c2bba4a552a66504a1408d3bf545a4902dcb6b",
+    "bytes": 21321,
+    "miembros_archivo": 12
+  },
+  {
+    "archivo": "SLT_LSA_T96_evidencia.zip",
+    "sha256": "628e1aa45f651b2319b2bd8b727c059b7a183fe1467ad60995f86a4f5cb58819",
+    "bytes": 84075,
+    "miembros_archivo": 18
+  },
+  {
+    "archivo": "SLT_LSA_T97_evidencia.zip",
+    "sha256": "b0a7804ec9ebb74f65431c98ef92801b8a410039ad1ffb8d63d80f9e41929d4d",
+    "bytes": 86564,
+    "miembros_archivo": 16
+  },
+  {
+    "archivo": "SLT_LSA_T98_evidencia.zip",
+    "sha256": "2b7c0f75700d4436ac52c85badc16e78f165dbf6abc9cee7338cabc14d279be8",
+    "bytes": 102867,
+    "miembros_archivo": 16
+  },
+  {
+    "archivo": "SLT_LSA_T99_evidencia.zip",
+    "sha256": "4f45482e8ff7a9841e0b9ab668b9720de9c3fdd77e4ebba663313774a3098459",
+    "bytes": 7535,
+    "miembros_archivo": 9
+  },
+  {
+    "archivo": "LSA64_T12_decodificador_incremental.zip",
+    "sha256": "fea133dbd1664f7c6a6be821ad816794c29f655d5677f908bbe93e5d52d4208f",
+    "bytes": 37292,
+    "miembros_archivo": 16
+  },
+  {
+    "archivo": "LSA64_T1_codificador_temporal_auditoria.zip",
+    "sha256": "d0dd82a4392a80d0ba7a4db8903eb2ce7aa00a3b7812eae5091fe0007ec1ef4b",
+    "bytes": 790531,
+    "miembros_archivo": 21
+  },
+  {
+    "archivo": "LSA64_T1_validacion_RGB_256_y_orden.zip",
+    "sha256": "0dbbc114645d94382998444aca36311e3161b4b1fb1ebbfde7c6076ed212aa28",
+    "bytes": 37859,
+    "miembros_archivo": 18
+  },
+  {
+    "archivo": "LSA64_T21_aprendizaje_estructurado.zip",
+    "sha256": "8fe779b85d4fbd2dfa4099cc1058ba8e8a09490c8837f08c0025f82f983e5b73",
+    "bytes": 534400,
+    "miembros_archivo": 39
+  },
+  {
+    "archivo": "LSA64_T2_auditoria_completa.zip",
+    "sha256": "7e8cbb8a80a98a914480238ba35447aaae03e587cba2411ab9b03cef2f26b8c6",
+    "bytes": 1315479,
+    "miembros_archivo": 36
+  },
+  {
+    "archivo": "LSA64_T3_corpus_completo_recuperacion_corporal.zip",
+    "sha256": "8029c99b7b5222f367773dad6cf53fc70a1b4cc6ee1a8170e85f6555250b0ebb",
+    "bytes": 523429,
+    "miembros_archivo": 19
+  },
+  {
+    "archivo": "SLT_LSA_T22_incremental_validacion_natural.zip",
+    "sha256": "ad8433dc61eb869a5b61e2d47f3c1aefee91418e5102da5f699c9ff0cd7961c4",
+    "bytes": 562240,
+    "miembros_archivo": 56
+  },
+  {
+    "archivo": "SLT_LSA_T23_auditoria_semantica_natural.zip",
+    "sha256": "660a94f1c76f41a24d0d9d0beab05b11579c7851009577fb2d7db13b8dd63f2a",
+    "bytes": 19442,
+    "miembros_archivo": 10
+  },
+  {
+    "archivo": "SLT_LSA_T24_banco_contrastivo_admision.zip",
+    "sha256": "93117677dbdaec17cefe1612c6f2dbd416317cb69975cc928017db204d0fee3d",
+    "bytes": 17129,
+    "miembros_archivo": 11
+  },
+  {
+    "archivo": "SLT_LSA_T29_T29B_auditoria_factual.zip",
+    "sha256": "bbfaf1acf2199645cec70f1d67188bfaf333582828642a1e1783f79d445418ff",
+    "bytes": 38273,
+    "miembros_archivo": 12
+  }
+]
