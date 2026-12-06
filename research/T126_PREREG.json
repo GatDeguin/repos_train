@@ -1,0 +1,44 @@
+{
+  "id": "T126",
+  "base": "bca35c4d83750db7b7dddb2558773eda27b18ca8",
+  "role": "research-only lexical diagnostic; not negation or translation",
+  "reason": "T125 media rights/transport unresolved; change acquisition via connector to already catalogued LSA64 third-party research poses, not new raw extraction",
+  "catalog_commit": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+  "pose_revision": "3d96957e4931dede612558a0712c47e7f507357a",
+  "classes": [
+    24,
+    25
+  ],
+  "class_labels": [
+    "Argentina",
+    "Uruguay"
+  ],
+  "fit_signers": [
+    1,
+    2,
+    3
+  ],
+  "dev_signers": [
+    4,
+    5,
+    6
+  ],
+  "repetitions": [
+    4,
+    5
+  ],
+  "planned_n": 24,
+  "official_test": false,
+  "new_signers": false,
+  "method": "fixed nearest class centroid in standardized features; no hyperparameter search, pose XY shoulder center/scale, hand slots kept as upstream unverified slots; separate static geometry, temporal deltas, combined, and mask/length only; use same fit/dev and frozen input perturbations; reject all promotion",
+  "controls": [
+    "static",
+    "shuffle",
+    "reverse",
+    "blank",
+    "mask_duration"
+  ],
+  "gate": "fit geometry must reach >=10/12 and >=4/6 reciprocal pairs; dev combined must beat nuisance and static on reciprocal pairs, no negative signer deltas vs nuisance, >=4/6 dev pairs and >=10/12 individual; if missing required sample report denominators and do not call gate passed; no reservation used",
+  "budget": "24 source reads, no Actions, no uploads of data or weights",
+  "note": "Subjects 1–6 belong to official train; previously used by project. This is exploratory and not a new held-out test. Pair repetition index is a design match, not linguistic minimal-pair certification. FPS unknown; no face mesh."
+}
