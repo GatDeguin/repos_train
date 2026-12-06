@@ -1,0 +1,31 @@
+{
+  "id": "T128",
+  "classes": [
+    53,
+    54
+  ],
+  "labels": [
+    "Aparecer",
+    "Aterrizar"
+  ],
+  "fit": [
+    1,
+    2,
+    3
+  ],
+  "dev": [
+    4,
+    5,
+    6
+  ],
+  "rep": 2,
+  "bins": 12,
+  "sdFloor": 0.1,
+  "maskFrames": 256,
+  "source": "3d96957e4931dede612558a0712c47e7f507357a",
+  "catalog": "0f28c0ed9c9950a843aba86506b3fa9c7ea7a520",
+  "prior": "c8b17c44a3b884be4f88665cdbe6dfb7b6707796",
+  "gate": "fit phase 6/6; dev phase >=5/6 and >=2/6 better than invariant and full mask, positive gain in >=2/3 groups vs each; reverse and shuffle each >=2/6 below original; no test or promotion",
+  "selection": "new two-handed classes with plausible motion differences; directional minimal pair NOT linguistically certified",
+  "budget": "12 existing NPY reads; local JS; no Actions or new media"
+}
