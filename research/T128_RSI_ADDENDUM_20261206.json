@@ -1,0 +1,15 @@
+{
+  "prior_receipt": "14d5f9be22920f75a44db9deb0fbc45098d64e89",
+  "issue": "Original phase comparator's hard bin assignment is not exactly reversal-equivariant at boundary ties; receipt records maximum symmetric-feature discrepancy 0.19324070528073156. Spatial comparator was invariant to floating error <=1.56e-15 and matched 6/6; masks also matched 6/6. Rejection is unchanged, but do not treat sym as exact.",
+  "correction": "Use integer overlap weights between frame and normalized phase intervals, with validity-weighted mean. Fixture only; corrected comparator has not been fitted on real clips.",
+  "fixture_result": {
+    "cases": 200,
+    "max_abs_error": 2.220446049250313e-16,
+    "threshold": 1e-12,
+    "fixture": "synthetic varying length and missingness; no linguistic or real-data accuracy claim"
+  },
+  "replay_commit": "45ef3ce732243a956cf47eb9ad09b1bf0cb63c09",
+  "replay_command": "node research/t128_exact_phase_bins_fixture.mjs",
+  "decision": "Do not optimize the same lexical pair. Shift from unverified directional labels to genuine LSA-T contrast with independently anchored temporal meaning and within-recording controls; compare full mask sequence plus metadata-only baseline, exact invariant geometry and causal ordered geometry. Do not open reserves. If no admissible contrast is available, acquire annotation or identify a source rather than train on arbitrary labels.",
+  "interface": "No change to V6.2, XY75, H553 or application. No weights published."
+}
