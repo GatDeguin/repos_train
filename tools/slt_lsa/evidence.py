@@ -78,6 +78,15 @@ def audit_one(out, model, source):
     return reported, scored
 
 
+def align_rows(group, order):
+    # Generation sorts by input length, while audit rows follow the pair order.
+    # Join by the original key, reject collisions and leave sealed output untouched.
+    index = {r["key"]: r for r in group}
+    if len(index) != len(group) or len(group) != len(order) or set(index) != set(order):
+        raise ValueError("missing or duplicate prediction key")
+    return [index[k] for k in order]
+
+
 def validate(results, runs, names, source):
     sets = {}
     for name in names:
@@ -95,8 +104,7 @@ def validate(results, runs, names, source):
             if any(source[k]["split"] != split for k in order):
                 raise ValueError("wrong split")
             for group in scored.values():
-                if order != [r["key"] for r in group]:
-                    raise ValueError("prediction order")
+                align_rows(group, order)
             if sets.setdefault(split, report) != report:
                 raise ValueError("incomparable inputs")
         training = read_json(model / "training.json")
@@ -140,7 +148,9 @@ def main():
         comparison = {}
         for mode, rows in scored.items():
             if mode != "swap":
-                transcripts[name, mode] = [r["hypothesis"] for r in rows]
+                transcripts[name, mode] = [
+                    r["hypothesis"] for r in align_rows(rows, order)
+                ]
             comparison[mode] = {
                 "full": aggregate(rows),
                 "extra": metrics[mode]["extra"],

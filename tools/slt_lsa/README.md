@@ -85,3 +85,42 @@ python tools/slt_lsa_cli.py series ../repeticion --audit-only
 ```
 
 Con el caché de entrenamiento ya construido, `python tools/slt_lsa_cli.py trajectory ../repeticion/annotations.csv ../repeticion/store ../otra_corrida --arm trajectory_rank` permite reentrenar solo el adaptador de contraste. Los subcomandos `reserve`, `paircheck`, `recheck` y `pixels` permiten ejecutar cada prueba por separado. Los tres modelos nuevos recibieron únicamente matrices visuales en la generación. La evaluación de asignaciones con subtítulos se guarda por separado en `assignment.json`.
+
+## Tercera serie con 2.474 secuencias
+
+[Protocolo](../../research/SLT_SEMANTIC_PROTOCOL.md) y [resultados](../../research/SLT_SEMANTIC_RESULTS.md). Las versiones 1, 2 y 3 comparten la interfaz `Predictor`. Para inspeccionar la corrida principal, descomprimir el paquete privado en una carpeta hermana llamada `semantica`. Desde la raíz del repositorio, con Python 3.12 en un entorno aislado, ejecutar lo siguiente.
+
+```bash
+python -m pip install -r tools/slt_lsa/requirements.txt
+python tools/slt_lsa_cli.py transfer ../semantica/weights
+python tools/slt_lsa_cli.py camera ../semantica/runs/plus3 ../semantica/weights --video muestra.mp4 --whole --experimental
+```
+
+El texto de la cámara está desactivado por defecto. La inferencia no necesita el codificador de español. Para auditar las predicciones del paquete, recuperar la tabla de la revisión fijada y ejecutar el cotejo. La rutina valida las huellas, las asignaciones por clave, la ausencia de archivos repetidos y las métricas globales. No vuelve a entrenar.
+
+```bash
+python -c "import urllib.request as u; u.urlretrieve('https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/annotations.csv','../semantica/annotations.csv')"
+python tools/slt_lsa_cli.py evidence ../semantica/annotations.csv ../semantica/runs ../semantica/round3 plus3 base3 initial3 trajectory_rank trajectory_pose --save ../semantica/revision.json
+```
+
+Para reconstruir la tercera serie desde una carpeta de trabajo nueva, primero reconstruir el caché original con `replay`. Si ya se hizo, omitir ese paso. Los siguientes comandos suponen Bash. Los medios, los pesos y las salidas deben quedar fuera del repositorio. Para reproducir la comparación histórica de dos modelos previos se utilizan sus adaptadores incluidos en el paquete privado.
+
+```bash
+python -m pip install -r tools/slt_lsa/semantic-requirements.txt
+W=../repeticion
+P=../semantica
+python tools/slt_lsa_cli.py replay "$W" --cohort-file "$P/t73_ids.json"
+C="$W/annotations.csv"
+T="$W/runs/fusion/training.json"
+E="$W/extended"
+python tools/slt_lsa_cli.py expand "$C" "$T" "$E"
+python tools/slt_lsa_cli.py enrich "$C" "$T" "$E" "$W/weights" --train-count 80
+python tools/slt_lsa_cli.py language "$C" "$T" "$W/language" "$E/es.npz"
+python tools/slt_lsa_cli.py grounded "$C" "$T" "$W/store" "$E" "$W/runs/initial3" --add 0
+python tools/slt_lsa_cli.py grounded "$C" "$T" "$W/store" "$E" "$W/runs/base3" --without-teacher
+python tools/slt_lsa_cli.py grounded "$C" "$T" "$W/store" "$E" "$W/runs/plus3"
+python tools/slt_lsa_cli.py assessment "$C" "$T" "$E" --controls "$W/weights" --out "$W/round3" --models "$W/runs/plus3" "$W/runs/base3" "$W/runs/initial3" "$P/runs/trajectory_rank" "$P/runs/trajectory_pose"
+python tools/slt_lsa_cli.py evidence "$C" "$W/runs" "$W/round3" plus3 base3 initial3 --language "$W/language" --save "$W/revision.json"
+```
+
+El último comando resume las tres variantes reentrenadas. Las referencias históricas están en las carpetas de evaluación respectivas. La opción `--language` añade las comparaciones por similitud con MiniLM. Las descargas de modelos se verifican con SHA-256 y la carga usa pesos locales de tipo safetensors. Esta serie hereda los límites de uso y las fuentes de LSA-T, GloSL y SHuBERT indicados anteriormente.

@@ -8,7 +8,7 @@ Catálogo versionado y acceso bajo demanda para investigación de Lengua de Señ
 
 ## Traducción experimental de LSA continua
 
-El [módulo SLT-LSA](tools/slt_lsa/README.md) integra video, manos, rostro y movimiento con el catálogo y las poses T73D. Incluye entrenamiento, inferencia local, controles y revisión de frases. La evaluación detectó errores críticos de significado. Se mantiene fuera de producción. Ver los [resultados iniciales](research/SLT_MULTIMODAL_RESULTS.md) y la [segunda serie con contrastes](research/SLT_TRAJECTORY_RESULTS.md).
+El [módulo SLT-LSA](tools/slt_lsa/README.md) integra video, manos, rostro y movimiento con el catálogo y las poses T73D. Incluye entrenamiento, inferencia local, controles y revisión de frases. La evaluación detectó errores críticos de significado. Se mantiene fuera de producción. Ver los [resultados iniciales](research/SLT_MULTIMODAL_RESULTS.md), la [segunda serie con contrastes](research/SLT_TRAJECTORY_RESULTS.md) y la [ampliación a 2.474 clips](research/SLT_SEMANTIC_RESULTS.md).
 
 ## Uso
 

@@ -82,6 +82,16 @@ class GroundedTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             difference({"a": 1}, {"b": 0})
 
+    def test_order_after_length_sorted_generation(self):
+        from .evidence import align_rows
+
+        z = [{"key": "b"}, {"key": "a"}]
+        self.assertEqual(align_rows(z, ["a", "b"]), z[::-1])
+        with self.assertRaises(ValueError):
+            align_rows(z * 2, ["a", "b"])
+        with self.assertRaises(ValueError):
+            align_rows(z, ["a", "c"])
+
     def test_occurrence(self):
         result = presence(
             np.eye(2), ["uno", "dos"], [{"text": "uno"}, {"text": "dos"}], set()
