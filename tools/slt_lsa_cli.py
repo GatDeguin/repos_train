@@ -43,6 +43,7 @@ COMMANDS = (
     "v6_pixels",
     "v6_score",
     "v6_replay",
+    "v6_marks",
     "evaluate",
     "benchmark",
     "probe",

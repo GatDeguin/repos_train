@@ -233,3 +233,66 @@ El análisis exploratorio `unit_ablation` vuelve a calcular el F1 con cada modal
 La opción `--language` necesita las dependencias de `semantic-requirements.txt` y comprueba la descarga de MiniLM. Es un diagnóstico posterior a la generación. Para omitirlo en otra ejecución, usar `unit_audit` sin esa opción en un directorio nuevo. El control basado solo en duración usa frecuencias de TRAIN ponderadas por una gaussiana sobre el logaritmo de la duración, con ancho 0,30.
 
 El modo `--staged` guarda un punto de continuación al completar cada época y lo elimina al finalizar correctamente. Para retomar una ejecución interrumpida con el mismo conjunto y las mismas opciones, añadir `--resume`. Se validan la semilla, la configuración, los textos, el tokenizador y el manifiesto acumulado. La opción `--wait` permite esperar hasta la cantidad indicada de segundos por cada archivo aún en preparación. La secuencia de etapas es independiente del orden de descarga. Se puede usar `unit_assessment --rescore` para volver a puntuar predicciones selladas y `--check` para comprobar que coinciden con las métricas guardadas.
+
+## SLT-LSA V6
+
+El [informe de las dos comparaciones](../../research/SLT_V6_RESULTS.md) detalla los resultados en LSA-T, con [protocolo principal](../../research/SLT_V6_PROTOCOL.md) y [ajuste adicional de signos](../../research/SLT_V6_PUNCTUATION.md). El modo de investigación incluye tres variantes con tres semillas cada una. La variante C usa los 729 puntos de GNM Prediction GLR v4 EDGE_XXS y su incertidumbre. No se detectó una ventaja estable en traducción continua.
+
+### Verificar los pesos y las métricas guardadas
+
+Los comandos siguientes se ejecutan en Bash desde la raíz del repositorio, con Python 3.12. Extraer la carpeta privada `v6` junto al repositorio. Para instalación CPU se puede instalar primero PyTorch 2.7.1 desde el índice CPU correspondiente. Los modelos se probaron en Linux.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r tools/slt_lsa/requirements.txt -r tools/slt_lsa/gnm-requirements.txt
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+W=../v6
+P="$W/prior"
+C="$W/annotations.csv"
+cli() { python tools/slt_lsa_cli.py "$@"; }
+(cd "$W" && sha256sum -c SHA256SUMS.txt)
+python -c "import urllib.request as u; u.urlretrieve('https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/annotations.csv','$C')"
+cli v6_score "$C" "$P" "$W/run6" --pixels --check
+cli v6_score "$C" "$P" "$W/marks" --pixels --check
+```
+
+Los dos comandos comprueban los modelos, la separación de grabaciones y las salidas guardadas, incluidas las intervenciones y el control por duración. Para reconstruir las salidas a partir de los videos se requiere descargar los extractores externos y los clips.
+
+### Video o cámara
+
+```bash
+cli transfer "$W/weights"
+PYTHONPATH=tools python -c "from pathlib import Path; from slt_lsa.v6_gnm import install; install(Path('$W/glr'))"
+cli camera "$W/run6/C61201" "$W/weights" --glr "$W/glr" --video muestra.mp4 --whole --experimental
+cli camera "$W/marks/C61201" "$W/weights" --glr "$W/glr" --video muestra.mp4 --whole --experimental
+cli camera "$W/run6/B61201" "$W/weights" --video muestra.mp4 --whole --experimental
+cli camera "$W/run6/C61201" "$W/weights" --glr "$W/glr" --camera 0 --seconds 12 --hop 2 --experimental
+```
+
+Se muestra la primera semilla por orden, sin elegirla por sus resultados. Cambiar 61201 por 61202 o 61203 para repetir con las demás. Los directorios `run6` y `marks` distinguen el protocolo principal del exploratorio. El campo `prob_neg_question` contiene dos salidas auxiliares en orden de negación e interrogación. No son probabilidades calibradas de traducción correcta. El campo `glr_coverage` indica en cuántos instantes hubo recorte. Se omite el texto sin `--experimental` o si la captura no supera los controles de seguimiento. La latencia informada como `compute_ms` excluye la captura y el rastreo. El procesamiento de cámara no tiene garantía de tiempo real.
+
+### Reproducir el ajuste completo
+
+Se necesita el paquete privado como fuente de los pesos de V5 y el manifiesto. Usar directorios nuevos para evitar mezclar resultados. Los comandos descargan 560 MP4 y sus poses. Se mantienen fuera del repositorio. La versión fijada del modelo y las huellas de los extractores se validan antes de usarlos.
+
+```bash
+D="$W/data"
+R="$W/reproduction"
+M="$W/reproduction-marks"
+cli v6_data "$C" "$P" "$D" --fetch --jobs 8
+cli v6_gnm "$C" "$D" "$W/glr" --jobs 6
+cli v6_base "$C" "$D" "$W/weights"
+cli v6_train "$C" "$P" "$D" "$R"
+cli v6_predict "$C" "$P" "$D" "$R"
+cli v6_pixels "$C" "$P" "$D" "$W/weights" "$W/glr" "$R"
+cli v6_score "$C" "$P" "$R" --pixels
+cli v6_replay "$C" "$P" "$D" "$R" --pixels
+cli v6_marks "$C" "$P" "$D" "$R" "$M"
+cli v6_predict "$C" "$P" "$D" "$M"
+cli v6_pixels "$C" "$P" "$D" "$W/weights" "$W/glr" "$M"
+cli v6_score "$C" "$P" "$M" --pixels
+cli v6_replay "$C" "$P" "$D" "$M" --pixels
+```
+
+El comando `v6_pixels` vuelve a rastrear sin poses del catálogo y reutiliza esa extracción en la segunda comparación. El comando `v6_replay` valida los archivos fuente y repite la generación con características verificadas y lotes invertidos. Para auditar archivos de caché se debe conservar el mismo directorio de extracción. Si se reconstruyen en otro equipo, los hashes de contenedores y cálculos en coma flotante pueden variar. El protocolo no supone identidad binaria entre plataformas.

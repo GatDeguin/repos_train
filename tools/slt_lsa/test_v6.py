@@ -163,3 +163,28 @@ class MarkerTests(unittest.TestCase):
         for field in sample("a"):
             with self.assertRaises(ValueError):
                 check_groups([[sample("a")], [{**sample("b"), field: "a"}]])
+
+
+class PunctuationTests(unittest.TestCase):
+    def test_output_rows_learn_both_symbols(self):
+        from .v6_marks import adjust
+
+        x = torch.tensor(
+            [[1.0, 0.0], [0.0, 1.0], [-1.0, -1.0]] * 4, dtype=torch.float64
+        )
+        scores = torch.tensor([[0.0, -6.0, -6.0]] * 12, dtype=torch.float64)
+        labels = torch.tensor([1, 2, 0] * 4)
+        w, b = adjust(x, scores, labels)
+        after = scores.clone()
+        after[:, 1:] += x @ w.double().T + b
+        torch.testing.assert_close(after.argmax(1), labels)
+        torch.testing.assert_close(after[:, 0], scores[:, 0])
+
+    def test_signs_are_not_added_during_decoding(self):
+        from .v6 import Vocabulary
+
+        vocab = Vocabulary.__new__(Vocabulary)
+        vocab.table = ["", "", "", "", "por", "qué", "¿", "?"]
+        self.assertEqual(vocab.decode([4, 5, 2]), "por qué")
+        self.assertEqual(vocab.decode([6, 4, 5, 7, 2]), "¿por qué?")
+        self.assertEqual(vocab.decode([6, 4, 5, 2]), "¿por qué")

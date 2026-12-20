@@ -10,6 +10,8 @@ Catálogo versionado y acceso bajo demanda para investigación de Lengua de Señ
 
 El [módulo SLT-LSA](tools/slt_lsa/README.md) integra video, manos, rostro y movimiento con el catálogo y las poses T73D. Incluye entrenamiento, inferencia local, controles y revisión de frases. La evaluación detectó errores críticos de significado. Se mantiene fuera de producción. Ver los [resultados iniciales](research/SLT_MULTIMODAL_RESULTS.md), la [segunda serie con contrastes](research/SLT_TRAJECTORY_RESULTS.md), la [ampliación a 2.474 clips](research/SLT_SEMANTIC_RESULTS.md) y la [prueba de localización en 198 clips](research/SLT_LOCALIZATION_RESULTS.md). La [quinta serie con 6.744 clips de entrenamiento](research/SLT_UNITS_RESULTS.md) evalúa unidades visuales recurrentes y mide el efecto de intercambiar las señales de dos clips.
 
+La [V6 con GNM Prediction](research/SLT_V6_RESULTS.md) compara tres variantes sobre videos de LSA-T y evalúa negaciones y preguntas. Los controles no confirman una ventaja de GNM. Consultar la [guía de verificación y uso experimental](tools/slt_lsa/README.md#slt-lsa-v6).
+
 ## Uso
 
 Interfaz Pages: https://gatdeguin.github.io/repos_train/ (requiere habilitar Pages en Settings → Pages → Source: GitHub Actions, si aún no está habilitado).
