@@ -175,8 +175,13 @@ def main():
     version = json.loads((Path(a.model) / "model.json").read_bytes()).get("version")
     v6 = version == 6
     v7 = version == 7
+    v8 = version == 8
     glr = None
-    if v7:
+    if v8:
+        from .v8 import Translator as V8
+
+        model = V8(a.model, a.device)
+    elif v7:
         from .v7 import Translator as V7
 
         model = V7(a.model, a.device)
@@ -193,7 +198,7 @@ def main():
         model = Predictor(a.model, a.device)
     explain = a.unit_peaks or a.unit_cuts
     if explain and (
-        v6 or v7 or not a.experimental or not model.units or not model.net.enabled
+        v6 or v7 or v8 or not a.experimental or not model.units or not model.net.enabled
     ):
         p.error("unit diagnostics require --experimental and a trained local model")
     vision = Vision(a.weights, a.device)
@@ -214,7 +219,7 @@ def main():
         good = len(window) >= 12 and support >= 0.125 and np.quantile(dt, 0.9) < 0.2
         packed = pack(d, temp) if good else None
         extras = {}
-        if v7:
+        if v7 or v8:
             pred = model.infer(packed.astype("f2")) if good else None
         elif v6:
             raw = box = None
