@@ -144,7 +144,20 @@ class Predictor:
         self.sp = sp.SentencePieceProcessor(model_file=str(folder / "es.model"))
         version = self.info.get("version", 1)
         self.trajectory = version in (2, 3, 4)
-        if version == 4:
+        self.units = version == 5
+        if self.units:
+            from .units import UnitTranslator
+
+            if (
+                self.info["rate"] != 4
+                or [self.sp.decode([i]) for i in self.info["unit_ids"]]
+                != self.info["words"]
+            ):
+                raise ValueError("unit vocabulary mismatch")
+            self.net = UnitTranslator(
+                len(self.sp), self.info["unit_ids"], self.info["enabled"]
+            ).to(device)
+        elif version == 4:
             from .temporal import STEPS, TimedTranslator
 
             if self.info["steps"] != STEPS:
@@ -169,7 +182,13 @@ class Predictor:
 
     def infer(self, visual):
         # The public prediction interface receives only numeric arrays.
-        if self.trajectory:
+        if self.units:
+            from .units import bins, collate
+
+            ids, logs, aux = self.net.generate(
+                *collate([bins(x).half() for x in visual], self.device)
+            )
+        elif self.trajectory:
             from .trajectory import summarize
 
             xx = torch.stack(
