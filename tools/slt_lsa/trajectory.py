@@ -22,7 +22,7 @@ STEPS = 20
 H = 128
 
 
-def summarize(sequence):
+def summarize(sequence, steps=STEPS):
     x = torch.as_tensor(sequence, dtype=torch.float32, device="cpu")
     if x.ndim != 2 or x.shape[1] != WIDTH or not len(x) or not x.isfinite().all():
         raise ValueError("invalid visual sequence")
@@ -41,7 +41,7 @@ def summarize(sequence):
     z = torch.cat([arm, x[:, :202], motion, motion.abs(), x[:, 508:]], 1)
 
     def pool(t):
-        return F.adaptive_avg_pool1d(t.T[None], STEPS)[0].T
+        return F.adaptive_avg_pool1d(t.T[None], steps)[0].T
 
     mean = pool(z)
     std = (pool(z[:, :246].square()) - mean[:, :246].square()).clamp_min(0).sqrt()

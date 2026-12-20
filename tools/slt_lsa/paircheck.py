@@ -87,9 +87,12 @@ def nll(model, visual, captions):
             batch_first=True,
         )
         if model.trajectory:
-            logits = model.net(torch.stack([summarize(x) for x in visual]), y[:, :-1])[
-                0
-            ]
+            logits = model.net(
+                torch.stack(
+                    [summarize(x, model.info.get("steps", 20)) for x in visual]
+                ),
+                y[:, :-1],
+            )[0]
         else:
             x, mask = pad([compact(x) for x in visual], "cpu")
             logits = model.net(x, mask, y[:, :-1])[0]

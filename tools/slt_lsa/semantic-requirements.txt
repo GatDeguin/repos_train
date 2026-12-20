@@ -1,0 +1,4 @@
+-r requirements.txt
+# Training and optional semantic analysis only. Not required by camera inference.
+transformers==4.55.4
+tokenizers==0.21.4

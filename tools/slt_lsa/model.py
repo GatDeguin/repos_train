@@ -142,8 +142,15 @@ class Predictor:
             if digest(folder / name) != h:
                 raise ValueError("model digest")
         self.sp = sp.SentencePieceProcessor(model_file=str(folder / "es.model"))
-        self.trajectory = self.info.get("version", 1) == 2
-        if self.trajectory:
+        version = self.info.get("version", 1)
+        self.trajectory = version in (2, 3)
+        if version == 3:
+            from .grounded import STEPS, Grounded
+
+            if self.info["steps"] != STEPS:
+                raise ValueError("wrong temporal resolution")
+            self.net = Grounded(len(self.sp), len(self.info["words"])).to(device)
+        elif self.trajectory:
             from .trajectory import Trajectory
 
             self.net = Trajectory(len(self.sp), self.info["arm"]).to(device)
@@ -159,7 +166,9 @@ class Predictor:
         if self.trajectory:
             from .trajectory import summarize
 
-            xx = torch.stack([summarize(x) for x in visual]).to(self.device)
+            xx = torch.stack(
+                [summarize(x, self.info.get("steps", 20)) for x in visual]
+            ).to(self.device)
             ids, logs, aux = self.net.generate(xx)
         else:
             xx, mask = pad([compact(x) for x in visual], self.device)
