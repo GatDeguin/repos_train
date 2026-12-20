@@ -157,6 +157,17 @@ class Pipeline(unittest.TestCase):
         np.testing.assert_array_equal(design(x, "support"), design(z, "support"))
         self.assertFalse(np.array_equal(design(x, "geometry"), design(z, "geometry")))
 
+    def test_padding_invariance(self):
+        for arm in ["mask", "fusion", "pose"]:
+            net = SLT(16, 6, arm).eval()
+            x = torch.randn(1, 14, WIDTH)
+            single = net.encode(x[:, :7], torch.zeros(1, 7, dtype=torch.bool))[0]
+            batched = net.encode(
+                torch.cat([x, x], 0),
+                torch.arange(14)[None, :] >= torch.tensor([[7], [14]]),
+            )[0]
+            torch.testing.assert_close(single[0], batched[0, :7], rtol=1e-4, atol=2e-6)
+
     def test_train_reload(self):
         with tempfile.TemporaryDirectory() as folder:
             p = Path(folder) / "unit"

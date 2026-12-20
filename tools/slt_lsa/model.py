@@ -86,7 +86,11 @@ class SLT(nn.Module):
                     z = z * (torch.rand(len(z), 1, 1, device=z.device) > 0.12)
                 h = h + z
         h = h.masked_fill(mask.unsqueeze(-1), 0)
-        h = self.norm(h + self.local(h.transpose(1, 2)).transpose(1, 2))
+        # The first convolution produces nonzero boundaries even on padded steps.
+        # Suppress them before the second one, as for single-clip inference.
+        edge = self.local[1](self.local[0](h.transpose(1, 2)))
+        edge = edge.masked_fill(mask[:, None, :], 0)
+        h = self.norm(h + self.local[2](edge).transpose(1, 2))
         memory = self.context(position(h), src_key_padding_mask=mask)
         mean = memory.masked_fill(mask.unsqueeze(-1), 0).sum(1) / (~mask).sum(
             1, keepdim=True

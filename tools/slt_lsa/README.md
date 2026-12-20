@@ -26,7 +26,7 @@ El modo de clip completo está pensado para un enunciado ya recortado. Sin `--wh
 
 ## Reproducción
 
-Para repetir el experimento, utilizar otro directorio nuevo y suficiente espacio para las descargas. El siguiente comando recupera medios públicos de la revisión fijada, entrena desde cero los tres adaptadores y genera controles y evaluaciones. El entrenamiento ignora los archivos del conjunto TEST. Para reproducir la parte de los diez MP4 se puede agregar `--water-videos RUTA` con los archivos originales y sus nombres de catálogo.
+Para entrenar con el tratamiento corregido del relleno, utilizar otro directorio nuevo y suficiente espacio para las descargas. El siguiente comando recupera medios públicos de la revisión fijada, entrena desde cero los tres adaptadores y genera controles y evaluaciones. El entrenamiento ignora los archivos del conjunto TEST. Para reproducir la parte de los diez MP4 se puede agregar `--water-videos RUTA` con los archivos originales y sus nombres de catálogo.
 
 ```bash
 python tools/slt_lsa_cli.py replay ../repeticion --cohort-file ../experimento/t73_ids.json
@@ -58,3 +58,8 @@ Tras reproducir la ejecución y conservar los conjuntos separados, se pueden rep
 python tools/slt_lsa_cli.py probe ../repeticion/annotations.csv ../repeticion/store ../repeticion/independent ../repeticion/results/probe.json
 python tools/slt_lsa_cli.py contrast ../repeticion/independent ../repeticion/weights ../repeticion/runs/fusion ../repeticion/results/fusion/test ../repeticion/results/contrast.json
 ```
+
+
+### Historial de la corrida
+
+El ajuste de los pesos entregados se realizó con el [código original](https://github.com/GatDeguin/repos_train/tree/eb084a829ff8f257bd7a135b65819ddfc99d1737). Tras identificar una dependencia del relleno, se repitieron las mediciones sin volver a ajustar los pesos. Los resultados publicados se calculan con la máscara corregida. Para reproducir la ejecución histórica, se debe entrenar con esa revisión y evaluar con la actual. El comando de repetición de la revisión actual aplica la corrección también en el entrenamiento.
