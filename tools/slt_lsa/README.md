@@ -360,3 +360,88 @@ slt_lsa_v7 v7_diagnostic "$C" "$P" "$D" "$B" "$M" "$NEW"
 ```
 
 La primera ejecución genera los cinco modos. El intercambio simple permuta las traducciones de videos completos. La versión remuestreada interpola las representaciones visuales del otro video hasta la longitud del original. La inversión cambia el orden de los intervalos de 250 ms ya codificados. No reconstruye los fotogramas dentro de cada intervalo ni recalcula el codificador congelado en sentido inverso. La repetición modifica el orden y el tamaño de lote de las entradas reales. La auditoría visual busca segmentos de movimiento similares entre archivos aunque no coincida su huella.
+
+## SLT-LSA V8
+
+El [protocolo](../../research/SLT_V8_PROTOCOL.md) y el [informe de resultados](../../research/SLT_V8_RESULTS.md) explican la separación entre clasificación con referencias conocidas y traducción libre. V8 permanece en investigación. La validación fue exclusivamente automática.
+
+### Verificar la entrega
+
+La carpeta privada descomprimida es `v8`. Contiene los tres modelos completos V, los controles Z y las referencias históricas B, P y T. Para verificar los resultados se necesita el CSV publicado de la revisión de LSA-T indicada abajo. No hacen falta los MP4 ni los extractores para este recuento. Ejecutar con Python 3.12 desde la raíz de este repositorio. Ajustar W a la ruta correspondiente.
+
+```bash
+W="$(cd ../v8 && pwd)"
+C="$W/annotations.csv"
+P="$W/prior"
+B="$W/run6"
+M="$W/marks"
+R="$W/run7"
+D="$W/data"
+X="$W/extra"
+U="$W/unseen8"
+O="$W/run8"
+slt_lsa_v8() { python tools/slt_lsa_cli.py "$@"; }
+(cd "$W" && sha256sum -c SHA256SUMS.txt)
+python -m pip install -r tools/slt_lsa/requirements.txt -r tools/slt_lsa/v7-requirements.txt
+python -c "import urllib.request as u; u.urlretrieve('https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/annotations.csv','$C')"
+slt_lsa_v8 v8_score "$C" "$P" "$B" "$M" "$R" "$O" --check
+(cd "$W" && python verificacion/audit8.py --prior prior/units5 > recuento.json)
+```
+
+La primera evaluación verifica también pesos congelados, paneles, controles y análisis de dependencias del español. El segundo auditor usa la biblioteca estándar y recalcula las métricas léxicas y de marcas de B, P, T y V, incluidas las comparaciones por emisión. El informe original de ese auditor incluye comprobación de medios. Para repetirla con los archivos originales se agrega `--media`.
+
+### Inferencia experimental
+
+```bash
+slt_lsa_v8 transfer "$W/weights"
+slt_lsa_v8 camera "$O/V61201" "$W/weights" --video muestra.mp4 --whole --experimental
+slt_lsa_v8 camera "$O/V61201" "$W/weights" --camera 0 --seconds 12 --hop 2
+```
+
+La primera semilla se usa por orden. Sin `--experimental` se mantiene la abstención. La ruta de cámara se ensayó con un MP4 local. La extracción de píxeles usa MediaPipe y las redes de visión externas. V8 no activa el canal GLR. La inferencia por clip no necesita el CSV, spaCy, candidatos de texto ni etiquetas.
+
+### Reentrenar con los datos de origen
+
+Los medios y los pesos de terceros están fuera del paquete. Sólo para reproducir desde los archivos originales, instalar las dependencias adicionales y generar las cachés. El registro multimodal histórico incluye huellas de GNM. Se requiere conservar o reproducir esa parte de V6 para repetir los paneles históricos exactamente, aunque la rama GLR esté desactivada en los modelos comparados. Las extracciones se comprueban por huella y pueden variar entre plataformas. Trabajar en rutas nuevas para evitar sobrescribir evidencias. Los tamaños de lote e hilos de entrenamiento se fijan en el código.
+
+```bash
+python -m pip install -r tools/slt_lsa/gnm-requirements.txt
+slt_lsa_v8 transfer "$W/weights"
+slt_lsa_v8 v6_data "$C" "$P" "$D" --fetch --jobs 8
+slt_lsa_v8 v6_gnm "$C" "$D" "$W/glr" --jobs 6
+slt_lsa_v8 v6_base "$C" "$D" "$W/weights"
+slt_lsa_v8 v6_pixels "$C" "$P" "$D" "$W/weights" "$W/glr" "$B" --prepare-only
+slt_lsa_v8 v7_panel "$C" "$P" "$X" --fetch --jobs 8
+slt_lsa_v8 v6_base "$C" "$X" "$W/weights"
+slt_lsa_v8 v8_reserve "$C" "$P" "$U" --fetch
+slt_lsa_v8 v6_base "$C" "$U" "$W/weights"
+slt_lsa_v8 v8_reserve "$C" "$P" "$U" --verify
+A="$W/pose8"
+K="$W/cache8"
+N="$W/repeticion8"
+slt_lsa_v8 v8_data "$C" "$P/units5/training.json" "$A" --poses "$D/pose"
+slt_lsa_v8 v8_labels "$C" "$P" "$K"
+slt_lsa_v8 v8_cache "$C" "$P" "$A" "$D" "$M" "$K" "$N"
+slt_lsa_v8 v8_ssl "$C" "$P" "$A" "$K" "$N"
+slt_lsa_v8 v8_teacher "$M" "$K"
+slt_lsa_v8 v8_train "$K" "$M" "$N" --prepare
+slt_lsa_v8 v8_train "$K" "$M" "$N"
+```
+
+### Predicciones, controles y diagnósticos
+
+Para ejecutar esta parte con el modelo entregado y las cachés originales, definir N igual a O. Para una repetición desde cero, conservar la ruta N de la etapa anterior. Las predicciones originales se verifican antes de aceptar una repetición. El siguiente bloque usa arreglos de Bash.
+
+```bash
+args8=("$C" "$D" "$X" "$U" "$B" "$M" "$R" "$N")
+slt_lsa_v8 v8_predict "${args8[@]}"
+slt_lsa_v8 v8_predict "${args8[@]}" --replay
+slt_lsa_v8 v8_score "$C" "$P" "$B" "$M" "$R" "$N"
+slt_lsa_v8 v8_probe "${args8[@]}"
+slt_lsa_v8 v8_assignment "${args8[@]}" "$P"
+slt_lsa_v8 v8_controls "${args8[@]}" "$P"
+slt_lsa_v8 v8_localization "${args8[@]}" "$P"
+slt_lsa_v8 v8_fit "${args8[@]}" "$P"
+```
+
+La inferencia libre termina antes de la prueba con los dos subtítulos conocidos. El diagnóstico de ajuste usa sólo los 360 clips RGB de entrenamiento. La última época se conserva para todos los modelos. La prueba de localización mide la sensibilidad interna al ocultar un intervalo, sin marcas temporales de señas individuales.
