@@ -34,6 +34,7 @@ COMMANDS = (
     "unit_train",
     "unit_assessment",
     "unit_audit",
+    "unit_ablation",
     "evaluate",
     "benchmark",
     "probe",

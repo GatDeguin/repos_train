@@ -175,7 +175,7 @@ La opción `--rescore` de `localization` verifica los archivos sellados y recalc
 
 ## Quinta serie · Unidades visuales recurrentes
 
-Consultar el [protocolo](../../research/SLT_UNITS_PROTOCOL.md) y la [configuración de las comparaciones](../../research/SLT_UNITS_CONFIGURATION.md). La versión 5 usa segmentos de duración física fija y prototipos de palabras con supervisión débil. Cada hipótesis se genera en español sin transcripción de entrada. El modelo tiene vocabulario cerrado y puede producir errores de sentido aun cuando el español resulte plausible. La salida de la cámara continúa desactivada por defecto.
+Consultar el [protocolo](../../research/SLT_UNITS_PROTOCOL.md), la [configuración de las comparaciones](../../research/SLT_UNITS_CONFIGURATION.md) y los [resultados de los siete modelos](../../research/SLT_UNITS_RESULTS.md). La versión 5 usa segmentos de duración física fija y prototipos de palabras con supervisión débil. Cada hipótesis se genera en español sin transcripción de entrada. El modelo tiene vocabulario cerrado y puede producir errores de sentido aun cuando el español resulte plausible. La salida de la cámara continúa desactivada por defecto.
 
 ### Usar los adaptadores y verificar la entrega
 
@@ -224,8 +224,11 @@ python tools/slt_lsa_cli.py unit_assessment "$C" "$T" "$D" "$W/round5dev" "${mod
 python tools/slt_lsa_cli.py unit_assessment "$C" "$T" "$F" "$W/round5" "${models[@]}"
 python tools/slt_lsa_cli.py unit_audit "$C" "$W" --language "$W/language"
 python tools/slt_lsa_cli.py unit_audit "$C" "$W" --check
+python tools/slt_lsa_cli.py unit_ablation "$W"
 python tools/slt_lsa_cli.py pixels "$C" "$W/independent" "$W/weights" "$W/repixels" "$W/raw5" "$S/units5" "$S/global5"
 ```
+
+El análisis exploratorio `unit_ablation` vuelve a calcular el F1 con cada modalidad y la salida del clip vecino. Escribe `ablation.json` a partir de las predicciones guardadas. También puede ejecutarse sobre la entrega descomprimida con `python tools/slt_lsa_cli.py unit_ablation ../unidades`.
 
 La opción `--language` necesita las dependencias de `semantic-requirements.txt` y comprueba la descarga de MiniLM. Es un diagnóstico posterior a la generación. Para omitirlo en otra ejecución, usar `unit_audit` sin esa opción en un directorio nuevo. El control basado solo en duración usa frecuencias de TRAIN ponderadas por una gaussiana sobre el logaritmo de la duración, con ancho 0,30.
 

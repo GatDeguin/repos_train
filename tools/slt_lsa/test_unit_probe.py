@@ -41,6 +41,25 @@ class ProbeTests(unittest.TestCase):
 
 
 class AuditTests(unittest.TestCase):
+    def test_ablated_predictions_keep_the_same_pairs(self):
+        from .unit_ablation import contrast
+
+        rows = [
+            {"episode": "a", "reference": "el " + w, "hypothesis": w}
+            for w in ["sol", "mar"]
+        ]
+        m = contrast(rows, {"el"})
+        self.assertEqual((m["f1"], m["exchanged"], m["clips_with_hits"]), (1, 0, 2))
+        self.assertEqual(m["pairs"]["wins"], 1)
+        rows[0]["hypothesis"], rows[1]["hypothesis"] = "mar", "sol"
+        m = contrast(rows, {"el"})
+        self.assertEqual((m["f1"], m["exchanged"], m["clips_with_hits"]), (0, 1, 0))
+        self.assertEqual(m["pairs"]["losses"], 1)
+        rows[1]["episode"] = "b"
+        for invalid in [rows, rows[:1], []]:
+            with self.assertRaises(ValueError):
+                contrast(invalid, {"el"})
+
     def test_text_assignment(self):
         from .unit_audit import semantic
 
