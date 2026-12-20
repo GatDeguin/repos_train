@@ -13,6 +13,8 @@ COMMANDS = (
     "train",
     "evaluate",
     "benchmark",
+    "probe",
+    "contrast",
     "camera",
     "replay",
 )

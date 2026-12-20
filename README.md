@@ -6,6 +6,10 @@ Catálogo versionado y acceso bajo demanda para investigación de Lengua de Señ
 - LSA-T: 8.459 muestras de la versión actual; GloSL `2d50746aac2d6640a5d955e26264424b93401a28`, partición por episodios 6747/898/814. Archivos .pose y MP4 individuales, texto de referencia desde el CSV original. No confundir .pose 543 con H553 ni con H5 oficial.
 - Fuente y licencias: [LSA64](https://facundoq.github.io/datasets/lsa64/), [LSA-T](https://midusi.github.io/LSA-T/), [GloSL](https://huggingface.co/datasets/pedroodb/glosl-lsat). Consultar `docs/catalog/sources.json`. Las licencias de LSA64 publicadas por Quiroga y MIDUSI difieren respecto de derivados; evitar republicarlos. Los datos LSA-T no están cubiertos por la licencia MIT del código. La autorización a GloSL no se presume transferible. No usar con fines comerciales sin autorización.
 
+## Traducción experimental de LSA continua
+
+El [módulo SLT-LSA](tools/slt_lsa/README.md) integra video, manos, rostro y movimiento con el catálogo y las poses T73D. Incluye entrenamiento, inferencia local, controles y revisión de frases. La evaluación detectó errores críticos de significado. Se mantiene fuera de producción. Ver los [resultados](research/SLT_MULTIMODAL_RESULTS.md).
+
 ## Uso
 
 Interfaz Pages: https://gatdeguin.github.io/repos_train/ (requiere habilitar Pages en Settings → Pages → Source: GitHub Actions, si aún no está habilitado).

@@ -135,6 +135,28 @@ class Pipeline(unittest.TestCase):
             with self.assertRaises(ValueError):
                 catalog(p)
 
+    def test_matched_streams(self):
+        from .contrast import fixed, mix
+
+        host = fixed(self.d)
+        donor = fixed(transform(self.d, "blank"))
+        self.assertEqual(len(host["rgb"]), 16)
+        self.assertEqual(len(host["pos"]), 64)
+        mixed = mix(host, donor)
+        np.testing.assert_array_equal(mixed["mask"][:, :9], host["mask"][:, :9])
+        np.testing.assert_array_equal(mixed["mask"][:, 17:59], donor["mask"][:, 17:59])
+        self.assertTrue(host["mask"][:, 17:59].all())
+        np.testing.assert_array_equal(mixed["body"][:, 6:], donor["body"][:, 6:])
+
+    def test_probe_features(self):
+        from .probe import design
+
+        x = pack(self.d, None)
+        z = x.copy()
+        z[:, :404] += 2
+        np.testing.assert_array_equal(design(x, "support"), design(z, "support"))
+        self.assertFalse(np.array_equal(design(x, "geometry"), design(z, "geometry")))
+
     def test_train_reload(self):
         with tempfile.TemporaryDirectory() as folder:
             p = Path(folder) / "unit"

@@ -1,0 +1,60 @@
+# SLT-LSA experimental
+
+Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se integra con el catálogo de repos_train, con el decodificador de poses de LSA-T y con las cuatro partes privadas de T73D. Los modelos previos siguen disponibles y la aplicación pública conserva su configuración.
+
+**Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
+
+## Ejecución local
+
+Usar Python 3.12 en un entorno aislado. Ejecutar desde la raíz del repositorio. Los comandos usan la carpeta privada `../experimento` con los archivos de la entrega descomprimidos. Mantener los pesos y datos fuera de Git.
+
+```bash
+python -m venv .venv
+# Linux o macOS
+source .venv/bin/activate
+# Windows PowerShell
+# .venv\Scripts\Activate.ps1
+python -m pip install -r tools/slt_lsa/requirements.txt
+python tools/slt_lsa_cli.py transfer ../experimento/weights
+python tools/slt_lsa_cli.py camera ../experimento/runs/fusion ../experimento/weights --video muestra.mp4 --whole --experimental
+python tools/slt_lsa_cli.py camera ../experimento/runs/fusion ../experimento/weights --camera 0 --experimental
+```
+
+La primera descarga obtiene los tres checkpoints originales de SHuBERT, alrededor de 1,28 GB. Se valida el SHA-256 antes de cargar con `weights_only=True`. Para PyTorch en CPU Linux se probó la rueda 2.7.1+cpu. Se puede instalar primero con `python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu`. No hace falta enviar videos a ninguna API. La captura local procesa una persona a la vez. Salir con Ctrl+C.
+
+El modo de clip completo está pensado para un enunciado ya recortado. Sin `--whole`, el sistema vuelve a estimar los últimos 12 segundos cada 2 segundos y emite una línea JSON. Estos tiempos se cambian con `--seconds` y `--hop`. Las hipótesis de ventanas superpuestas pueden repetirse. No hay segmentación lingüística automática ni garantía de latencia. Al no indicar `--experimental`, el sistema informa calidad y mantiene el texto oculto. El filtro de visibilidad es técnico y no calibra la corrección semántica.
+
+## Reproducción
+
+Para repetir el experimento, utilizar otro directorio nuevo y suficiente espacio para las descargas. El siguiente comando recupera medios públicos de la revisión fijada, entrena desde cero los tres adaptadores y genera controles y evaluaciones. El entrenamiento ignora los archivos del conjunto TEST. Para reproducir la parte de los diez MP4 se puede agregar `--water-videos RUTA` con los archivos originales y sus nombres de catálogo.
+
+```bash
+python tools/slt_lsa_cli.py replay ../repeticion --cohort-file ../experimento/t73_ids.json
+python -m unittest discover -s tools -p 'test_*.py'
+python -m unittest discover -s tests
+```
+
+Se puede sustituir `--cohort-file` por `--archives RUTA` si están disponibles las cuatro partes originales. Se puede inspeccionar cada etapa con `python tools/slt_lsa_cli.py` y el argumento `--help` del subcomando. La opción de piloto permite entrenar un subconjunto con otra finalidad, sin entrar a la evaluación fija. La ejecución en GPU con `--device cuda` requiere una versión compatible de PyTorch. La reproducción exacta puede variar según decodificador de video, sistema y hardware.
+
+## Qué se entrenó
+
+- Entrada de pose de GloSL con 543 puntos. A 16 Hz se conservan 17 puntos de torso y cabeza, 42 de manos y 42 faciales, con máscaras, desplazamientos entre observaciones válidas y postura de siete puntos. El video aporta recortes locales de cada mano y de la cara.
+- Adaptación de SHuBERT con pesos congelados de dos ViT-S/14 DINOv2 y 12 capas temporales. Para la CPU se utilizan recortes RGB de 56 × 56 a 4 Hz, posiciones interpoladas y retención del último descriptor durante cuatro pasos. Se promedian los estados normalizados de las capas 6, 9 y 12. La resolución, el muestreo, las máscaras y la preparación difieren del sistema original. En los ejemplos sin RGB se anula esta rama. No se atribuye competencia en LSA al preentrenamiento en ASL.
+- Fusión de postura, desplazamiento, visibilidad y representación transferida a 96 dimensiones. Convolución temporal y dos capas Transformer sobre la ventana completa, con un clasificador auxiliar de presencia de palabras. El decodificador autorregresivo de dos capas genera subpalabras en español sin lista de frases candidatas. Los subtítulos supervisan la secuencia entera. La máscara causal del texto no vuelve causal al codificador visual.
+- El modo de cámara usa MediaPipe Holistic local. Puede diferir del estimador de GloSL. Las asociaciones de identidad y los movimientos finos de dedos son fuentes de error. El modelo no incorpora pesos internos de ChatGPT ni usa traducciones generadas por un asistente para etiquetar el corpus.
+
+## Procedencia y límites
+
+Los datos, pesos de terceros y código tienen condiciones de uso separadas. Los medios y checkpoints de terceros se recuperan de las fuentes, no se redistribuyen en GitHub. Las referencias del conjunto de noticias no constituyen una certificación de fidelidad lingüística.
+
+- [LSA-T · MIDUSI](https://midusi.github.io/lsa-t/) y [revisión GloSL](https://huggingface.co/datasets/pedroodb/glosl-lsat/tree/2d50746aac2d6640a5d955e26264424b93401a28). Dal Bianco y colaboradores, IBERAMIA 2022.
+- [SHuBERT · Gueuwou y colaboradores, ACL 2025](https://shubert.pals.ttic.edu/), [código de referencia](https://github.com/ShesterG/SHuBERT/tree/cc1929326075bfbad7ad73159b2acf84356059bb) y [pesos publicados por sus autores](https://drive.google.com/drive/folders/1aOZEkENp2B-5sRq5F67dYsirnHwsFjKV).
+
+### Diagnósticos complementarios
+
+Tras reproducir la ejecución y conservar los conjuntos separados, se pueden repetir los dos diagnósticos exploratorios. No actualizan pesos del traductor.
+
+```bash
+python tools/slt_lsa_cli.py probe ../repeticion/annotations.csv ../repeticion/store ../repeticion/independent ../repeticion/results/probe.json
+python tools/slt_lsa_cli.py contrast ../repeticion/independent ../repeticion/weights ../repeticion/runs/fusion ../repeticion/results/fusion/test ../repeticion/results/contrast.json
+```
