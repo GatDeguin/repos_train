@@ -43,6 +43,11 @@ def main():
     for k in ["csv", "prior", "root", "weights", "glr", "out"]:
         p.add_argument(k, type=Path)
     p.add_argument("--wait", type=int, default=0)
+    p.add_argument(
+        "--prepare-only",
+        action="store_true",
+        help="cache MP4 inputs without loading translators or writing predictions",
+    )
     a = p.parse_args()
     torch.set_num_threads(1)
     cv2.setNumThreads(1)
@@ -100,6 +105,8 @@ def main():
         print(k, n, observed, flush=True)
     del temp, tracker, vision
     gc.collect()
+    if a.prepare_only:
+        return
     write(a.out / "pixel_ids.json", [key(r) for r in clips])
     deadline = time.monotonic() + a.wait
     while (

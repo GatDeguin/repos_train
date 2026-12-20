@@ -12,6 +12,8 @@ El [módulo SLT-LSA](tools/slt_lsa/README.md) integra video, manos, rostro y mov
 
 La [V6 con GNM Prediction](research/SLT_V6_RESULTS.md) compara tres variantes sobre videos de LSA-T y evalúa negaciones y preguntas. Los controles no confirman una ventaja de GNM. Consultar la [guía de verificación y uso experimental](tools/slt_lsa/README.md#slt-lsa-v6).
 
+La [V7](research/SLT_V7_RESULTS.md) estudia la negación, el contenido de las preguntas y la dependencia visual. Se compararon cinco variantes con V6-B original y con signos. La prueba filtrada detectó cero contrastes estrictos resueltos entre 39 pares. La [guía de V7](tools/slt_lsa/README.md#slt-lsa-v7) permite comprobar el resultado y ejecutar los modelos experimentales.
+
 ## Uso
 
 Interfaz Pages: https://gatdeguin.github.io/repos_train/ (requiere habilitar Pages en Settings → Pages → Source: GitHub Actions, si aún no está habilitado).

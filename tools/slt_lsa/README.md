@@ -296,3 +296,67 @@ cli v6_replay "$C" "$P" "$D" "$M" --pixels
 ```
 
 El comando `v6_pixels` vuelve a rastrear sin poses del catálogo y reutiliza esa extracción en la segunda comparación. El comando `v6_replay` valida los archivos fuente y repite la generación con características verificadas y lotes invertidos. Para auditar archivos de caché se debe conservar el mismo directorio de extracción. Si se reconstruyen en otro equipo, los hashes de contenedores y cálculos en coma flotante pueden variar. El protocolo no supone identidad binaria entre plataformas.
+
+## SLT-LSA V7
+
+El [protocolo](../../research/SLT_V7_PROTOCOL.md) y el [informe](../../research/SLT_V7_RESULTS.md) describen el estudio con 15 adaptadores y 6 referencias. V7 conserva el modelo V6-B con puntuación ajustada como base congelada. El entrenamiento de N, Q y D estudia la negación, la interrogación y la dependencia visual. T reúne los tres objetivos. El control 0 recibe el mismo presupuesto y sólo la pérdida de traducción. Los cinco usan los mismos tamaños y un módulo temporal de 108.585 parámetros. Las salidas están restringidas al modo experimental.
+
+### Verificación de la entrega privada
+
+Extraer la carpeta v7 al lado del repositorio. En Bash desde la raíz del repositorio, usar Python 3.12 y el entorno del proyecto. El archivo v7-requirements.txt incorpora el analizador de español para obtener etiquetas débiles y evaluar las hipótesis. La inferencia por cámara funciona sin el analizador.
+
+```bash
+python -m pip install -r tools/slt_lsa/requirements.txt -r tools/slt_lsa/v7-requirements.txt
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+W=../v7
+C="$W/annotations.csv"
+P="$W/prior"
+B="$W/run6"
+M="$W/marks"
+R="$W/run7"
+D="$W/data"
+X="$W/extra"
+slt_lsa_v7() { python tools/slt_lsa_cli.py "$@"; }
+(cd "$W" && sha256sum -c SHA256SUMS.txt)
+python -c "import urllib.request as u; u.urlretrieve('https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/annotations.csv','$C')"
+slt_lsa_v7 v7_score "$C" "$P" "$B" "$M" "$R" --check
+PYTHONPATH=tools python "$W/verificacion/coverage7.py" "$C" "$R"
+(cd "$W" && python verificacion/audit7.py --prior prior/units5 --check-v7 > recuento.json)
+```
+
+El auditor independiente usa la biblioteca estándar de Python. Comprueba 945 series, sin el análisis sintáctico de spaCy. Las siglas B y P corresponden a V6-B original y V6-B con el ajuste posterior de signos. Las carpetas que comienzan con cero son el control V7-0. Las métricas por entrada y semilla se guardan en run7/summary.json. El diagnóstico sobre los 360 clips de ajuste se guarda aparte en run7/fit.json.
+
+### Inferencia por MP4 y cámara
+
+```bash
+slt_lsa_v7 transfer "$W/weights"
+slt_lsa_v7 camera "$R/T61201" "$W/weights" --video muestra.mp4 --whole --experimental
+slt_lsa_v7 camera "$R/T61201" "$W/weights" --camera 0 --seconds 12 --hop 2
+```
+
+El segundo ejemplo de inferencia mantiene la abstención. Sólo agregar --experimental para inspeccionar hipótesis sin validar. Se usa la primera semilla por orden. V7 trabaja con las trayectorias direccionales de V6-B. La cámara no utiliza GNM. Las ventanas se recalculan y no ofrecen garantía de traducción en tiempo real.
+
+### Repetir el entrenamiento y los controles
+
+Se requieren los MP4, las poses y los extractores externos. La entrega contiene los pesos iniciales de V6-B. Para repetir desde los medios, conservar la extracción original de V6 o reconstruirla con los siguientes comandos. El manifiesto de 360 ejemplos incluye las huellas del canal GNM de V6 aunque esté inactivo en B. La reconstrucción de los cachés y la inferencia pueden variar por plataforma. Los comandos de verificación anteriores no requieren reconstruirlos.
+
+```bash
+python -m pip install -r tools/slt_lsa/gnm-requirements.txt
+slt_lsa_v7 transfer "$W/weights"
+slt_lsa_v7 v6_data "$C" "$P" "$D" --fetch --jobs 8
+slt_lsa_v7 v6_gnm "$C" "$D" "$W/glr" --jobs 6
+slt_lsa_v7 v6_base "$C" "$D" "$W/weights"
+slt_lsa_v7 v6_pixels "$C" "$P" "$D" "$W/weights" "$W/glr" "$B" --prepare-only
+slt_lsa_v7 v7_panel "$C" "$P" "$X" --fetch --jobs 8
+slt_lsa_v7 v6_base "$C" "$X" "$W/weights"
+NEW="$W/repeticion7"
+slt_lsa_v7 v7_train "$C" "$P" "$D" "$M" "$NEW" --threads 1
+slt_lsa_v7 v7_predict "$C" "$P" "$D" "$X" "$B" "$M" "$NEW"
+slt_lsa_v7 v7_predict "$C" "$P" "$D" "$X" "$B" "$M" "$NEW" --replay
+slt_lsa_v7 v7_score "$C" "$P" "$B" "$M" "$NEW"
+slt_lsa_v7 v7_diagnostic "$C" "$P" "$D" "$B" "$M" "$NEW"
+(cd "$W" && python verificacion/motion7.py > movimiento.json)
+(cd "$W" && python verificacion/copies7.py --jobs 3 > barrido.json)
+```
+
+La primera ejecución genera los cinco modos. El intercambio simple permuta las traducciones de videos completos. La versión remuestreada interpola las representaciones visuales del otro video hasta la longitud del original. La inversión cambia el orden de los intervalos de 250 ms ya codificados. No reconstruye los fotogramas dentro de cada intervalo ni recalcula el codificador congelado en sentido inverso. La repetición modifica el orden y el tamaño de lote de las entradas reales. La auditoría visual busca segmentos de movimiento similares entre archivos aunque no coincida su huella.
