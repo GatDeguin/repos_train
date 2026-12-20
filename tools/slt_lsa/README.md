@@ -63,3 +63,25 @@ python tools/slt_lsa_cli.py contrast ../repeticion/independent ../repeticion/wei
 ### Historial de la corrida
 
 El ajuste de los pesos entregados se realizó con el [código original](https://github.com/GatDeguin/repos_train/tree/eb084a829ff8f257bd7a135b65819ddfc99d1737). Tras identificar una dependencia del relleno, se repitieron las mediciones sin volver a ajustar los pesos. Los resultados publicados se calculan con la máscara corregida. Para reproducir la ejecución histórica, se debe entrenar con esa revisión y evaluar con la actual. El comando de repetición de la revisión actual aplica la corrección también en el entrenamiento.
+
+## Segunda serie de traducción
+
+[Resultados, controles y límites de la segunda serie](../../research/SLT_TRAJECTORY_RESULTS.md). La interfaz de cámara reconoce las dos generaciones de pesos. Para usar el paquete privado de contrastes, descomprimirlo en una carpeta hermana llamada `contrastes`. Los comandos siguientes suponen que se instalaron las dependencias anteriores. No se envían imágenes a servicios externos.
+
+```bash
+python tools/slt_lsa_cli.py transfer ../contrastes/weights
+python tools/slt_lsa_cli.py camera ../contrastes/runs/trajectory_rank ../contrastes/weights --video muestra.mp4 --whole --experimental
+python tools/slt_lsa_cli.py camera ../contrastes/runs/trajectory ../contrastes/weights --camera 0 --experimental
+```
+
+La salida experimental puede contener datos inventados. La ruta de cámara omite el texto salvo que se solicite explícitamente. Los nombres de modelo disponibles incluyen `trajectory`, `trajectory_pose` y `trajectory_rank`.
+
+Para repetir la serie completa desde una carpeta nueva fuera de Git, ejecutar una vez cada comando. La primera etapa reconstruye los medios y los controles del estudio anterior. La segunda entrena los tres adaptadores y ejecuta la reserva, los emparejamientos, la repetición exploratoria y la prueba desde MP4. La última vuelve a cotejar las predicciones con los archivos de evaluación. La fusión que se entrena actualmente incluye la corrección de relleno descrita arriba y puede diferir de la fusión histórica del paquete.
+
+```bash
+python tools/slt_lsa_cli.py replay ../repeticion --cohort-file ../contrastes/t73_ids.json
+python tools/slt_lsa_cli.py series ../repeticion
+python tools/slt_lsa_cli.py series ../repeticion --audit-only
+```
+
+Con el caché de entrenamiento ya construido, `python tools/slt_lsa_cli.py trajectory ../repeticion/annotations.csv ../repeticion/store ../otra_corrida --arm trajectory_rank` permite reentrenar solo el adaptador de contraste. Los subcomandos `reserve`, `paircheck`, `recheck` y `pixels` permiten ejecutar cada prueba por separado. Los tres modelos nuevos recibieron únicamente matrices visuales en la generación. La evaluación de asignaciones con subtítulos se guarda por separado en `assignment.json`.

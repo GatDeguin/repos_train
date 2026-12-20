@@ -29,13 +29,14 @@ def main():
     p.add_argument("--device", default="cpu")
     p.add_argument("--jobs", type=int, default=4)
     a = p.parse_args()
-    root = a.root
+    acquire(panel(catalog(a.csv)), a.root, a.weights, a.device, a.jobs)
+
+
+def acquire(selected, root, weights, device, jobs):
     cv2.setNumThreads(1)
     for sub in ["pose", "rgb", "features", "packed"]:
         (root / sub).mkdir(exist_ok=True, parents=True)
-    rows = catalog(a.csv)
-    selected = panel(rows)
-    if set(q.stem for q in (root / "pose").glob("*.pose")) - {key(r) for r in selected}:
+    if {q.stem for q in (root / "pose").glob("*.pose")} - {key(r) for r in selected}:
         raise ValueError("separate test folder required")
 
     def pair(r):
@@ -44,9 +45,9 @@ def main():
                 raise RuntimeError("incomplete test input")
         return r
 
-    model = Vision(a.weights, a.device)
-    temp = Temporal(a.weights, a.device)
-    with ThreadPoolExecutor(a.jobs) as workers:
+    model = Vision(weights, device)
+    temp = Temporal(weights, device)
+    with ThreadPoolExecutor(jobs) as workers:
         for r in workers.map(pair, selected):
             k = key(r)
             one(root, r, model)

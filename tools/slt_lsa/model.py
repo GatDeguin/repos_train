@@ -142,25 +142,37 @@ class Predictor:
             if digest(folder / name) != h:
                 raise ValueError("model digest")
         self.sp = sp.SentencePieceProcessor(model_file=str(folder / "es.model"))
-        self.net = SLT(len(self.sp), len(self.info["words"]), self.info["arm"]).to(
-            device
-        )
+        self.trajectory = self.info.get("version", 1) == 2
+        if self.trajectory:
+            from .trajectory import Trajectory
+
+            self.net = Trajectory(len(self.sp), self.info["arm"]).to(device)
+        else:
+            self.net = SLT(len(self.sp), len(self.info["words"]), self.info["arm"]).to(
+                device
+            )
         self.net.load_state_dict(load_file(str(folder / "adapter.safetensors")))
         self.net.eval()
 
     def infer(self, visual):
         # The public prediction interface receives only numeric arrays.
-        xx, mask = pad([compact(x) for x in visual], self.device)
-        ids, logs, aux = self.net.generate(xx, mask)
+        if self.trajectory:
+            from .trajectory import summarize
+
+            xx = torch.stack([summarize(x) for x in visual]).to(self.device)
+            ids, logs, aux = self.net.generate(xx)
+        else:
+            xx, mask = pad([compact(x) for x in visual], self.device)
+            ids, logs, aux = self.net.generate(xx, mask)
         out = []
         for seq, log, word_logits in zip(ids, logs, aux):
             n = seq.index(EOS) if EOS in seq else len(seq)
             out.append(
-                dict(
-                    text=self.sp.decode(seq[:n]).strip(),
-                    ending=EOS in seq,
-                    mean_logp=float(np.mean(log[: n + 1])),
-                    aux_logits=word_logits.tolist(),
-                )
+                {
+                    "text": self.sp.decode(seq[:n]).strip(),
+                    "ending": EOS in seq,
+                    "mean_logp": float(np.mean(log[: n + 1])),
+                    "aux_logits": word_logits.tolist(),
+                }
             )
         return out
