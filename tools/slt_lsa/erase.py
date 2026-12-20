@@ -81,11 +81,19 @@ def main():
     p = argparse.ArgumentParser()
     for k in ["csv", "base", "root", "weights"]:
         p.add_argument(k, type=Path)
-    p.add_argument("--replication", action="store_true")
-    a = p.parse_args()
-    rows = (replication if a.replication else heldout)(
-        catalog(a.csv), json.loads(a.base.read_bytes())
+    g = p.add_mutually_exclusive_group()
+    g.add_argument("--replication", action="store_true")
+    g.add_argument(
+        "--units", action="store_true", help="120-clip unit evaluation panel"
     )
+    a = p.parse_args()
+    if a.units:
+        from .unit_panel import fresh
+
+        select = fresh
+    else:
+        select = replication if a.replication else heldout
+    rows = select(catalog(a.csv), json.loads(a.base.read_bytes()))
     controls(a.root, rows, a.weights)
 
 

@@ -38,9 +38,12 @@ def tracked(frame, tracker):
         part(q.left_hand_landmarks, 21),
         part(q.right_hand_landmarks, 21),
     )
-    return dict(
-        xy=np.concatenate(xy), mask=np.concatenate(m), face_xy=face, face_mask=fm
-    )
+    return {
+        "xy": np.concatenate(xy),
+        "mask": np.concatenate(m),
+        "face_xy": face,
+        "face_mask": fm,
+    }
 
 
 def sequence(frames, vision):
@@ -131,6 +134,16 @@ def main():
         action="store_true",
         help="permit display of unverified hypothesis",
     )
+    p.add_argument(
+        "--unit-peaks",
+        action="store_true",
+        help="inspect pose windows of emitted terms, requires experimental unit model",
+    )
+    p.add_argument(
+        "--unit-cuts",
+        action="store_true",
+        help="add four erasures and rerun the visual encoder per clip",
+    )
     p.add_argument("--device", default="cpu")
     a = p.parse_args()
     if a.camera is not None and a.whole:
@@ -138,6 +151,9 @@ def main():
     if not 0 < a.hop <= a.seconds:
         p.error("invalid hop or window")
     model = Predictor(a.model, a.device)
+    explain = a.unit_peaks or a.unit_cuts
+    if explain and (not a.experimental or not model.units or not model.net.enabled):
+        p.error("unit diagnostics require --experimental and a trained local model")
     vision = Vision(a.weights, a.device)
     temp = Temporal(a.weights, a.device)
     if not a.experimental:
@@ -150,7 +166,15 @@ def main():
         support = float(d["mask"][:, 17:59].mean())
         dt = np.diff(d["times"])
         good = len(window) >= 12 and support >= 0.125 and np.quantile(dt, 0.9) < 0.2
-        pred = model.infer([pack(d, temp)])[0] if good else None
+        packed = pack(d, temp) if good else None
+        pred = model.infer([packed])[0] if good else None
+        extras = {}
+        if explain and pred is not None:
+            from .unit_probe import probe
+
+            extras["unit_diagnostics"] = probe(
+                model, packed, d, temp, pred["text"], a.unit_cuts
+            )
         print(
             json.dumps(
                 dict(
@@ -160,6 +184,7 @@ def main():
                     status="experimental" if good and a.experimental else "abstencion",
                     hypothesis=pred["text"] if a.experimental and pred else None,
                     compute_ms=round(1000 * (time.monotonic() - start)),
+                    **extras,
                 ),
                 ensure_ascii=False,
             ),

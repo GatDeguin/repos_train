@@ -172,3 +172,61 @@ python tools/slt_lsa_cli.py pixels "$C" "$W/independent" "$W/weights" "$W/repixe
 ```
 
 La opción `--rescore` de `localization` verifica los archivos sellados y recalcula costos y diagnósticos desde el caché sin generar de nuevo. Las cuatro ventanas se intervienen antes del codificador temporal congelado. El control de mapa ajeno intercambia únicamente propuestas. El control de entrada ajena intercambia los clips completos. Las sustituciones parciales remuestrean puntos y características de recortes RGB del donante, con desplazamiento nulo en las uniones. Son estímulos artificiales para investigación.
+
+## Quinta serie · Unidades visuales recurrentes
+
+Consultar el [protocolo](../../research/SLT_UNITS_PROTOCOL.md) y la [configuración de las comparaciones](../../research/SLT_UNITS_CONFIGURATION.md). La versión 5 usa segmentos de duración física fija y prototipos de palabras con supervisión débil. Cada hipótesis se genera en español sin transcripción de entrada. El modelo tiene vocabulario cerrado y puede producir errores de sentido aun cuando el español resulte plausible. La salida de la cámara continúa desactivada por defecto.
+
+### Usar los adaptadores y verificar la entrega
+
+Descomprimir el paquete privado en una carpeta llamada `unidades` al lado del repositorio. Se necesita Python 3.12 y el entorno de `requirements.txt` descrito arriba. Para comprobar los experimentos conservados sin reconstruir los videos, usar la tabla de la revisión fijada. Omitir la descarga si ya se dispone del archivo.
+
+```bash
+python -c "import urllib.request as u; u.urlretrieve('https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/annotations.csv','../unidades/annotations.csv')"
+python tools/slt_lsa_cli.py unit_audit ../unidades/annotations.csv ../unidades --check
+```
+
+El control revisa las huellas de modelos, textos libres y mapas. Comprueba la alineación por clave, la ampliación de TRAIN y la separación por grabación y por archivo. Recalcula métricas, asignaciones y diagnósticos a partir de las salidas guardadas. Para repetir la inferencia local sobre un MP4, recuperar primero los pesos visuales compartidos.
+
+```bash
+python tools/slt_lsa_cli.py transfer ../unidades/weights
+python tools/slt_lsa_cli.py camera ../unidades/runs/units5 ../unidades/weights --video muestra.mp4 --whole --experimental --unit-cuts
+python tools/slt_lsa_cli.py camera ../unidades/runs/units5 ../unidades/weights --camera 0 --seconds 12 --hop 2 --experimental --unit-peaks
+```
+
+Con `--unit-peaks` se informan el instante de mayor activación por término emitido y el primer y último cuadro de pose en la ventana alrededor del máximo. Las marcas usan el reloj observado y quedan referidas al comienzo de la captura. Con `--unit-cuts` también se vuelve a ejecutar el codificador temporal cuatro veces. El índice de intervalo va de 0 a 3. Se contrasta la pérdida del término al anular por separado tramos de igual longitud. Algunos cuadros pueden quedar fuera de los tramos. La activación completa puede depender de contexto más amplio por la rama transferida. No equivale a una anotación lingüística. Las opciones requieren el modelo con supervisión local y el indicador experimental. La ejecución en cámara utiliza ventanas móviles sin confirmar límites de frases.
+
+### Reproducir el ajuste
+
+Los comandos suponen Bash en la raíz del repositorio. Se reutiliza la preparación de la tercera serie hasta `plus3` inclusive, con la lista privada de la cohorte histórica. Si ya hay cachés verificados, no hace falta repetirlos. Se deben mantener fuera de Git los modelos y los archivos de datos. Los comandos siguientes suponen `../repeticion` como carpeta de trabajo y los modelos históricos `plus3`, `timed4` y `plain4` ya disponibles en `runs`. El paquete de la quinta serie también los contiene. No mezclar la lista de fuentes de un procesamiento con otro diferente.
+
+```bash
+W=../repeticion
+C="$W/annotations.csv"
+S="$W/runs"
+T="$S/fusion/training.json"
+R="$S/plus3/training.json"
+M="$W/more5"
+F="$W/test5"
+D="$W/panel4dev"
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+python tools/slt_lsa_cli.py unit_data "$C" "$R" "$M"
+python tools/slt_lsa_cli.py unit_panel "$C" "$T" "$F" "$W/weights"
+python tools/slt_lsa_cli.py erase "$C" "$T" "$F" "$W/weights" --units
+python tools/slt_lsa_cli.py temporal_panel "$C" "$T" "$D" "$W/weights" --replication
+python tools/slt_lsa_cli.py erase "$C" "$T" "$D" "$W/weights" --replication
+python tools/slt_lsa_cli.py unit_train "$C" "$T" "$R" "$W/store" "$W/extended" "$M" "$S/pilot5" --count 0
+python tools/slt_lsa_cli.py unit_train "$C" "$T" "$R" "$W/store" "$W/extended" "$M" "$S/pilotglobal5" --count 0 --global-only
+python tools/slt_lsa_cli.py unit_train "$C" "$T" "$R" "$W/store" "$W/extended" "$M" "$S/units5" --staged
+python tools/slt_lsa_cli.py unit_train "$C" "$T" "$R" "$W/store" "$W/extended" "$M" "$S/global5" --staged --global-only
+models=("$S/units5" "$S/global5" "$S/pilot5" "$S/pilotglobal5" "$S/plus3" "$S/timed4" "$S/plain4")
+python tools/slt_lsa_cli.py unit_assessment "$C" "$T" "$D" "$W/round5dev" "${models[@]}" --dev
+python tools/slt_lsa_cli.py unit_assessment "$C" "$T" "$F" "$W/round5" "${models[@]}"
+python tools/slt_lsa_cli.py unit_audit "$C" "$W" --language "$W/language"
+python tools/slt_lsa_cli.py unit_audit "$C" "$W" --check
+python tools/slt_lsa_cli.py pixels "$C" "$W/independent" "$W/weights" "$W/repixels" "$W/raw5" "$S/units5" "$S/global5"
+```
+
+La opción `--language` necesita las dependencias de `semantic-requirements.txt` y comprueba la descarga de MiniLM. Es un diagnóstico posterior a la generación. Para omitirlo en otra ejecución, usar `unit_audit` sin esa opción en un directorio nuevo. El control basado solo en duración usa frecuencias de TRAIN ponderadas por una gaussiana sobre el logaritmo de la duración, con ancho 0,30.
+
+El modo `--staged` guarda un punto de continuación al completar cada época y lo elimina al finalizar correctamente. Para retomar una ejecución interrumpida con el mismo conjunto y las mismas opciones, añadir `--resume`. Se validan la semilla, la configuración, los textos, el tokenizador y el manifiesto acumulado. La opción `--wait` permite esperar hasta la cantidad indicada de segundos por cada archivo aún en preparación. La secuencia de etapas es independiente del orden de descarga. Se puede usar `unit_assessment --rescore` para volver a puntuar predicciones selladas y `--check` para comprobar que coinciden con las métricas guardadas.

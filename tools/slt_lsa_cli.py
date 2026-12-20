@@ -33,6 +33,7 @@ COMMANDS = (
     "unit_panel",
     "unit_train",
     "unit_assessment",
+    "unit_audit",
     "evaluate",
     "benchmark",
     "probe",

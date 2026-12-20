@@ -160,3 +160,57 @@ class UnitTests(unittest.TestCase):
             (root / "training.json").write_text("[]")
             with self.assertRaises(ValueError):
                 Predictor(root)
+
+
+class RecoveryTest(unittest.TestCase):
+    def test_restore_epoch(self):
+        from unittest.mock import patch
+
+        from safetensors.torch import load_file
+
+        from . import unit_train as trainer
+
+        with tempfile.TemporaryDirectory() as d:
+            base = Path(d)
+            captions = [
+                "agua" if i % 25 < 2 else "fuego" if i % 25 < 4 else "casa"
+                for i in range(2474)
+            ]
+            records = [
+                {"key": str(i), "episode": str(i % 3), "video": "", "pose": str(i)}
+                for i in range(2474)
+            ]
+            data = [
+                torch.ones(2, FEATURES).half() * (i % 90) / 100 for i in range(2474)
+            ]
+
+            def replay(out, resume=False):
+                fit(
+                    data.copy(),
+                    records.copy(),
+                    captions.copy(),
+                    out,
+                    staged=(base, []),
+                    resume=resume,
+                )
+
+            actual = trainer.Sampler.batches
+
+            def fail_after_first(self, e, seed):
+                if e == 1:
+                    raise InterruptedError()
+                return actual(self, e, seed)
+
+            with patch.object(trainer, "SCHEDULE", ((0, 2),)):
+                with (
+                    patch.object(trainer.Sampler, "batches", fail_after_first),
+                    self.assertRaises(InterruptedError),
+                ):
+                    replay(base / "restored")
+                self.assertTrue((base / "restored" / "progress.pt").exists())
+                replay(base / "restored", True)
+                replay(base / "clean")
+            clean = load_file(str(base / "clean" / "adapter.safetensors"))
+            restored = load_file(str(base / "restored" / "adapter.safetensors"))
+            for name, t in clean.items():
+                torch.testing.assert_close(t, restored[name], rtol=0, atol=0)
