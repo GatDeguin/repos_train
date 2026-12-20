@@ -1,0 +1,3 @@
+# Additional packages for Spanish labels and evaluation, unnecessary for inference
+spacy==3.8.7
+es_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.8.0/es_core_news_sm-3.8.0-py3-none-any.whl

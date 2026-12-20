@@ -172,9 +172,15 @@ def main():
         p.error("camera needs a finite buffer")
     if not 0 < a.hop <= a.seconds:
         p.error("invalid hop or window")
-    v6 = json.loads((Path(a.model) / "model.json").read_bytes()).get("version") == 6
+    version = json.loads((Path(a.model) / "model.json").read_bytes()).get("version")
+    v6 = version == 6
+    v7 = version == 7
     glr = None
-    if v6:
+    if v7:
+        from .v7 import Translator as V7
+
+        model = V7(a.model, a.device)
+    elif v6:
         from .v6 import Translator
         from .v6_gnm import GLR
 
@@ -187,7 +193,7 @@ def main():
         model = Predictor(a.model, a.device)
     explain = a.unit_peaks or a.unit_cuts
     if explain and (
-        v6 or not a.experimental or not model.units or not model.net.enabled
+        v6 or v7 or not a.experimental or not model.units or not model.net.enabled
     ):
         p.error("unit diagnostics require --experimental and a trained local model")
     vision = Vision(a.weights, a.device)
@@ -208,7 +214,9 @@ def main():
         good = len(window) >= 12 and support >= 0.125 and np.quantile(dt, 0.9) < 0.2
         packed = pack(d, temp) if good else None
         extras = {}
-        if v6:
+        if v7:
+            pred = model.infer(packed.astype("f2")) if good else None
+        elif v6:
             raw = box = None
             if glr is not None:
                 raw, box = glr_sequence(window)

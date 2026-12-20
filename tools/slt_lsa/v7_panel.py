@@ -5,7 +5,7 @@ import json
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from .corpus import catalog, key, sha, fetch
+from .corpus import catalog, fetch, key, sha
 from .train import tokens
 from .v6_data import build, historical, labels, seconds, seen_water
 
@@ -66,7 +66,7 @@ def main():
                 sum(labels(r["text"]) == mark for r in rs)
                 for mark in ([1, 0], [0, 1], [1, 1])
             ],
-            len(set(r["video_ref"] for r in rs)),
+            len({r["video_ref"] for r in rs}),
             round(sum(map(seconds, rs))),
             sha("".join(map(key, rs)).encode()),
             flush=True,
