@@ -1,0 +1,10 @@
+# Python 3.12, CPU tested. For an appropriate CUDA wheel, install torch separately.
+torch==2.7.1
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+pose-format==0.10.5
+sentencepiece==0.2.3
+safetensors==0.8.0
+jax==0.7.1
+jaxlib==0.7.1

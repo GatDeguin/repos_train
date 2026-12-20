@@ -1,0 +1,25 @@
+"""Front door to the SLT-LSA pipeline. Invoke from the repository root."""
+
+import os
+import runpy
+import sys
+
+COMMANDS = (
+    "corpus",
+    "transfer",
+    "prepare",
+    "encode",
+    "heldout",
+    "train",
+    "evaluate",
+    "benchmark",
+    "camera",
+    "replay",
+)
+if __name__ == "__main__":
+    os.environ.setdefault("OMP_NUM_THREADS", "2")
+    os.environ.setdefault("MKL_NUM_THREADS", "2")
+    if len(sys.argv) < 2 or sys.argv[1] not in COMMANDS:
+        print("python tools/slt_lsa_cli.py {" + ", ".join(COMMANDS) + "} --help")
+        sys.exit(0 if len(sys.argv) > 1 and sys.argv[1] in ["--help", "-h"] else 2)
+    runpy.run_module("slt_lsa." + sys.argv.pop(1), run_name="__main__")
