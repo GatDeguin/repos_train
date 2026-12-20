@@ -37,13 +37,42 @@ def heldout(rows, base):
     return result
 
 
+def replication(rows, base):
+    from .corpus import cohort
+
+    skip = {key(r) for r in cohort(rows) + selection(rows, base, 1536)["dev"]}
+    by = defaultdict(list)
+    for r in rows.values():
+        if (
+            r["split"] == "dev"
+            and key(r) not in skip
+            and not seen_water(r)
+            and int(r["n_frames"]) / float(r["fps"]) > 1.2
+        ):
+            by[r["video_ref"]].append(r)
+    result = []
+    for ep, items in sorted(by.items()):
+        sub = sorted(items, key=lambda r: sha(("replicate4/" + r["id"]).encode()))[:14]
+        if len(sub) != 14:
+            raise ValueError("insufficient replication cases")
+        result += sorted(
+            sub, key=lambda r: (int(r["n_frames"]) / float(r["fps"]), key(r))
+        )
+    if len(result) != 98:
+        raise ValueError("unexpected replication size")
+    return result
+
+
 def main():
     p = argparse.ArgumentParser()
     for k in ["csv", "base", "root", "weights"]:
         p.add_argument(k, type=Path)
     p.add_argument("--jobs", type=int, default=6)
+    p.add_argument("--replication", action="store_true")
     a = p.parse_args()
-    rows = heldout(catalog(a.csv), json.loads(a.base.read_bytes()))
+    rows = (replication if a.replication else heldout)(
+        catalog(a.csv), json.loads(a.base.read_bytes())
+    )
     print("panel", len(rows), sha("".join(key(r) for r in rows).encode()), flush=True)
     prepare(a.root, a.weights, rows, a.jobs)
 

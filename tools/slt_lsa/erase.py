@@ -8,7 +8,7 @@ import numpy as np
 
 from .corpus import catalog, key
 from .encode import pack, read
-from .temporal_panel import heldout
+from .temporal_panel import heldout, replication
 from .transfer import Temporal, digest
 
 MODES = (
@@ -81,8 +81,11 @@ def main():
     p = argparse.ArgumentParser()
     for k in ["csv", "base", "root", "weights"]:
         p.add_argument(k, type=Path)
+    p.add_argument("--replication", action="store_true")
     a = p.parse_args()
-    rows = heldout(catalog(a.csv), json.loads(a.base.read_bytes()))
+    rows = (replication if a.replication else heldout)(
+        catalog(a.csv), json.loads(a.base.read_bytes())
+    )
     controls(a.root, rows, a.weights)
 
 

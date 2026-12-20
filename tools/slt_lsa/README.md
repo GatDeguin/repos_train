@@ -124,3 +124,51 @@ python tools/slt_lsa_cli.py evidence "$C" "$W/runs" "$W/round3" plus3 base3 init
 ```
 
 El último comando resume las tres variantes reentrenadas. Las referencias históricas están en las carpetas de evaluación respectivas. La opción `--language` añade las comparaciones por similitud con MiniLM. Las descargas de modelos se verifican con SHA-256 y la carga usa pesos locales de tipo safetensors. Esta serie hereda los límites de uso y las fuentes de LSA-T, GloSL y SHuBERT indicados anteriormente.
+
+## Cuarta serie · Evidencia temporal
+
+[Protocolo](../../research/SLT_LOCALIZATION_PROTOCOL.md), [réplica en desarrollo](../../research/SLT_LOCALIZATION_REPLICATION.md) y [resultados](../../research/SLT_LOCALIZATION_RESULTS.md). La interfaz de inferencia admite la versión 4. Ninguna variante está validada para interpretar conversaciones.
+
+### Comprobación del paquete privado
+
+Descomprimir `SLT-LSA-Tramos.zip` junto al repositorio para obtener `../tramos`. Con Python 3.12 y las dependencias de `requirements.txt`, los siguientes comandos permiten auditar los resultados sin descargar videos. Solo se necesita la tabla de anotaciones de la revisión fijada. Si ya está disponible, omitir la descarga y pasar su ruta al segundo comando.
+
+```bash
+python -c "import urllib.request as u; u.urlretrieve('https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/2d50746aac2d6640a5d955e26264424b93401a28/annotations.csv','../tramos/annotations.csv')"
+python tools/slt_lsa_cli.py check_localization ../tramos/annotations.csv ../tramos --save ../tramos/revision.json
+```
+
+Se verifican pesos, claves, huellas de contenido, mapas, predicciones y métricas de los dos paneles. Se vuelven a calcular los criterios de sustitución desde el texto guardado y la especificidad desde los costos archivados. Volver a producir esos costos sí requiere las representaciones visuales. Para probar el traductor en un video acotado, descargar los codificadores compartidos una sola vez.
+
+```bash
+python tools/slt_lsa_cli.py transfer ../tramos/weights
+python tools/slt_lsa_cli.py camera ../tramos/runs/timed4 ../tramos/weights --video muestra.mp4 --whole --experimental
+```
+
+La cámara admite `--camera 0` en lugar de `--video muestra.mp4 --whole`. El indicador `--experimental` permite inspeccionar hipótesis sin validar. Se usa una ventana móvil cuando no se especifica `--whole`.
+
+### Reentrenamiento y pruebas con intervención
+
+Ejecutar en Bash desde la raíz del repositorio. Preparar primero el caché de la tercera serie hasta entrenar `plus3`, inclusive. Se puede pasar `../tramos/t73_ids.json` a `replay` y omitir los modelos `initial3` y `base3`. Cada salida nueva de entrenamiento o generación necesita una ruta sin resultados anteriores. El verificador debe tener la misma lista de ajuste, los mismos archivos de origen y el mismo tokenizador.
+
+```bash
+W=../repeticion
+C="$W/annotations.csv"
+T="$W/runs/fusion/training.json"
+S="$W/runs"
+F="$W/panel4"
+D="$W/panel4dev"
+python tools/slt_lsa_cli.py temporal "$C" "$T" "$W/store" "$W/extended" "$S/plus3" "$S/timed4"
+python tools/slt_lsa_cli.py temporal "$C" "$T" "$W/store" "$W/extended" "$S/plus3" "$S/plain4" --without-ctc
+python tools/slt_lsa_cli.py temporal_panel "$C" "$T" "$F" "$W/weights"
+python tools/slt_lsa_cli.py erase "$C" "$T" "$F" "$W/weights"
+python tools/slt_lsa_cli.py localization "$C" "$T" "$F" "$S/plus3" "$W/round4" "$S/timed4" "$S/plain4"
+python tools/slt_lsa_cli.py substitute "$C" "$T" "$F" "$W/weights" "$S/plus3" "$W/round4" "$S/timed4"
+python tools/slt_lsa_cli.py temporal_panel "$C" "$T" "$D" "$W/weights" --replication
+python tools/slt_lsa_cli.py erase "$C" "$T" "$D" "$W/weights" --replication
+python tools/slt_lsa_cli.py localization "$C" "$T" "$D" "$S/plus3" "$W/round4dev" "$S/timed4" "$S/plain4" --replication
+python tools/slt_lsa_cli.py check_localization "$C" "$W" --save "$W/revision4.json"
+python tools/slt_lsa_cli.py pixels "$C" "$W/independent" "$W/weights" "$W/repixels" "$W/raw4" "$S/timed4" "$S/plain4" "$S/plus3"
+```
+
+La opción `--rescore` de `localization` verifica los archivos sellados y recalcula costos y diagnósticos desde el caché sin generar de nuevo. Las cuatro ventanas se intervienen antes del codificador temporal congelado. El control de mapa ajeno intercambia únicamente propuestas. El control de entrada ajena intercambia los clips completos. Las sustituciones parciales remuestrean puntos y características de recortes RGB del donante, con desplazamiento nulo en las uniones. Son estímulos artificiales para investigación.
