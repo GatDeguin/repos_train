@@ -143,8 +143,14 @@ class Predictor:
                 raise ValueError("model digest")
         self.sp = sp.SentencePieceProcessor(model_file=str(folder / "es.model"))
         version = self.info.get("version", 1)
-        self.trajectory = version in (2, 3)
-        if version == 3:
+        self.trajectory = version in (2, 3, 4)
+        if version == 4:
+            from .temporal import STEPS, TimedTranslator
+
+            if self.info["steps"] != STEPS:
+                raise ValueError("wrong temporal resolution")
+            self.net = TimedTranslator(len(self.sp), len(self.info["words"])).to(device)
+        elif version == 3:
             from .grounded import STEPS, Grounded
 
             if self.info["steps"] != STEPS:
