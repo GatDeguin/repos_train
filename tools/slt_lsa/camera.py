@@ -56,7 +56,7 @@ def sequence(frames, vision):
     return d
 
 
-def capture(src, seconds=12, hop=2):
+def capture(src, seconds=12, hop=2, glr=None):
     import mediapipe as mp
 
     camera = isinstance(src, int)
@@ -71,6 +71,7 @@ def capture(src, seconds=12, hop=2):
     n = 0
     target = 0
     last = 0
+    kept = 0
     buffer = deque(maxlen=round(seconds * RATE) if seconds else None)
     try:
         with mp.solutions.holistic.Holistic(
@@ -90,7 +91,16 @@ def capture(src, seconds=12, hop=2):
                 target = stamp + 1 / RATE if camera else target + 1 / RATE
                 pose = tracked(frame, model)
                 patch = patches(frame, {k: v[None] for k, v in pose.items()}, 0)
-                buffer.append((stamp, pose, frame.shape[1::-1], patch))
+                item = (stamp, pose, frame.shape[1::-1], patch)
+                if glr is not None:
+                    sample = None
+                    if kept % 2 == 0:
+                        sample = glr.sample(frame, pose["face_xy"], pose["face_mask"])
+                        if sample is None:
+                            sample = (np.zeros((729, 3), "f"), np.zeros(3, "f"))
+                    item += (sample,)
+                kept += 1
+                buffer.append(item)
                 if seconds:
                     while len(buffer) > 1 and buffer[0][0] < stamp - seconds:
                         buffer.popleft()
@@ -101,6 +111,15 @@ def capture(src, seconds=12, hop=2):
             yield list(buffer)
     finally:
         cap.release()
+
+
+def glr_sequence(window):
+    if not window or any(
+        (item[4] is None) != (i % 2 == 1) for i, item in enumerate(window)
+    ):
+        raise ValueError("invalid GLR clock")
+    xy, box = zip(*(item[4] for item in window[::2]), strict=True)
+    return np.stack(xy).astype("f2"), np.stack(box)
 
 
 def prepare_folder(src, root, weights):
@@ -145,30 +164,61 @@ def main():
         help="add four erasures and rerun the visual encoder per clip",
     )
     p.add_argument("--device", default="cpu")
+    p.add_argument(
+        "--glr", type=Path, help="Local directory with GLR EDGE_XXS for V6 C"
+    )
     a = p.parse_args()
     if a.camera is not None and a.whole:
         p.error("camera needs a finite buffer")
     if not 0 < a.hop <= a.seconds:
         p.error("invalid hop or window")
-    model = Predictor(a.model, a.device)
+    v6 = json.loads((Path(a.model) / "model.json").read_bytes()).get("version") == 6
+    glr = None
+    if v6:
+        from .v6 import Translator
+        from .v6_gnm import GLR
+
+        model = Translator(a.model, a.device)
+        if model.net.arm == "C":
+            if not a.glr:
+                p.error("V6 C requires --glr")
+            glr = GLR(a.glr)
+    else:
+        model = Predictor(a.model, a.device)
     explain = a.unit_peaks or a.unit_cuts
-    if explain and (not a.experimental or not model.units or not model.net.enabled):
+    if explain and (
+        v6 or not a.experimental or not model.units or not model.net.enabled
+    ):
         p.error("unit diagnostics require --experimental and a trained local model")
     vision = Vision(a.weights, a.device)
     temp = Temporal(a.weights, a.device)
     if not a.experimental:
         print("Modo de diagnóstico. Subtítulos deshabilitados por falta de validación.")
     for window in capture(
-        a.video if a.video else a.camera, None if a.whole else a.seconds, a.hop
+        a.video if a.video else a.camera, None if a.whole else a.seconds, a.hop, glr=glr
     ):
         start = time.monotonic()
+        if glr is not None and window[0][4] is None:
+            window = window[1:]
+            if not window:
+                continue
         d = sequence(window, vision)
         support = float(d["mask"][:, 17:59].mean())
         dt = np.diff(d["times"])
         good = len(window) >= 12 and support >= 0.125 and np.quantile(dt, 0.9) < 0.2
         packed = pack(d, temp) if good else None
-        pred = model.infer([packed])[0] if good else None
         extras = {}
+        if v6:
+            raw = box = None
+            if glr is not None:
+                raw, box = glr_sequence(window)
+                extras["glr_coverage"] = float((box[:, 2] > 0).mean())
+                good = good and extras["glr_coverage"] > 0
+            pred = model.infer(packed.astype("f2"), raw, box) if good else None
+            if pred and a.experimental:
+                extras["prob_neg_question"] = pred["prob"]
+        else:
+            pred = model.infer([packed])[0] if good else None
         if explain and pred is not None:
             from .unit_probe import probe
 

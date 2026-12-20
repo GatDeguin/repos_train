@@ -143,13 +143,16 @@ class UnitTranslator(nn.Module):
             .clamp_min(0.025)
         )
 
-    def encode(self, x, sizes):
-        valid = torch.arange(x.shape[1], device=x.device)[None] < sizes[:, None]
+    def visual_stream(self, x):
         visible = x[:, :, POSE:].ne(0).any(-1, keepdim=True)
         if self.training:
             visible = visible & (torch.rand(len(x), 1, 1, device=x.device) > 0.25)
         z = ((x - self.offset) / self.scale).clamp(-4, 4)
-        h = self.geometry(z[:, :, :POSE]) + 0.45 * self.rgb(z[:, :, POSE:]) * visible
+        return self.geometry(z[:, :, :POSE]) + 0.45 * self.rgb(z[:, :, POSE:]) * visible
+
+    def encode(self, x, sizes):
+        valid = torch.arange(x.shape[1], device=x.device)[None] < sizes[:, None]
+        h = self.visual_stream(x)
         h = h + self.windows(neighbor(h, sizes))
         if self.enabled or not self.training:
             vectors = F.normalize(self.project(h), dim=-1)
