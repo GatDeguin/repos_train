@@ -16,6 +16,8 @@ La [V7](research/SLT_V7_RESULTS.md) estudia la negación, el contenido de las pr
 
 La [V8](research/SLT_V8_RESULTS.md) incorpora preentrenamiento de movimiento, composición y soporte visual para el español. Los 39 pares principales y los 32 de reserva no registraron aciertos semánticos completos. Sigue habilitada únicamente para investigación. Ver la [guía de V8](tools/slt_lsa/README.md#slt-lsa-v8).
 
+La [V9](research/SLT_V9_RESULTS.md) distingue dos referentes de entrenamiento y reproduce también su inversión deliberada. No se confirmó el cambio de significado en prueba ni en reserva. Se conserva la abstención por defecto. Ver la [guía de V9](tools/slt_lsa/README.md#slt-lsa-v9).
+
 ## Uso
 
 Interfaz Pages: https://gatdeguin.github.io/repos_train/ (requiere habilitar Pages en Settings → Pages → Source: GitHub Actions, si aún no está habilitado).

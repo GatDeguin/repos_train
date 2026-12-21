@@ -445,3 +445,85 @@ slt_lsa_v8 v8_fit "${args8[@]}" "$P"
 ```
 
 La inferencia libre termina antes de la prueba con los dos subtítulos conocidos. El diagnóstico de ajuste usa sólo los 360 clips RGB de entrenamiento. La última época se conserva para todos los modelos. La prueba de localización mide la sensibilidad interna al ocultar un intervalo, sin marcas temporales de señas individuales.
+
+## SLT-LSA V9
+
+El [protocolo](../../research/SLT_V9_PROTOCOL.md) y el [informe](../../research/SLT_V9_RESULTS.md) distinguen ajuste, generalización y controles posteriores. Las hipótesis experimentales pueden inventar nombres, cantidades, negaciones y preguntas. La ruta habitual se abstiene de emitir subtítulos. No se habilitó una evaluación humana.
+
+### Verificar resultados sin descargar los videos
+
+Usar Python 3.12 y Bash desde la raíz del repositorio. W apunta al directorio privado v9 descomprimido. También se puede trabajar desde su carpeta codigo, definiendo W como la ruta absoluta de la carpeta superior. El CSV fuente se obtiene de la revisión fijada. Los comandos de puntuación verifican la tabla, los pesos y las huellas de entradas y predicciones. La verificación física de las señales requiere los medios.
+
+```bash
+W="$(cd ../v9 && pwd)"
+C="$W/annotations.csv"
+B="$W/v8"
+O="$W/run9"
+export PYTHONPATH="$PWD/tools"
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+slt_lsa_v9() { python tools/slt_lsa_cli.py "$@"; }
+(cd "$W" && sha256sum -c SHA256SUMS.txt)
+python -m pip install -r tools/slt_lsa/requirements.txt -r tools/slt_lsa/v7-requirements.txt
+REV=2d50746aac2d6640a5d955e26264424b93401a28
+curl -fL "https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/$REV/annotations.csv" -o "$C"
+slt_lsa_v9 v9_score "$C" "$B" "$W/data" "$O" --check
+slt_lsa_v9 v9_open_score "$C" "$B" "$W/data" "$O" --check
+(cd "$W" && python verificacion/audit9.py > recuento.json && cmp recuento.json verificacion/audit9.json)
+```
+
+El archivo de resultados reúne métricas por panel, modelo, condición y semilla. Las filas de B, P y T son medias históricas. El auditor independiente usa Python estándar y cubre las 888 series de V8 y K, L, C. Para repetir el censo textual, ejecutar `python "$W/verificacion/pares9.py" "$C"` con las dependencias lingüísticas. Para comprobar la cobertura original usar `slt_lsa_v9 v9_coverage "$C" "$B" "$W/cobertura_nueva"`.
+
+### Usar un MP4 local en modo experimental
+
+Se toma la primera semilla según el orden fijado. El modo de diagnóstico suprime la hipótesis. El siguiente bloque también muestra cómo activar la salida experimental con un archivo. Los extractores se obtienen por separado.
+
+```bash
+slt_lsa_v9 transfer "$W/weights"
+slt_lsa_v9 camera "$O/C61201" "$W/weights" --video muestra.mp4 --whole
+slt_lsa_v9 camera "$O/C61201" "$W/weights" --video muestra.mp4 --whole --experimental
+```
+
+### Preparar señales y entrenar desde V8
+
+Se requieren las tres bases V8 del paquete. Usar rutas nuevas para las salidas y mantener la evidencia original intacta. Las cachés se verifican por hash. Diferencias de plataforma, ruedas numéricas y decodificación pueden impedir la reproducción exacta. Las descargas de medios, su procesamiento y los pesos externos requieren varios GB adicionales. El archivo de metadatos aporta las huellas LFS de MP4 y poses.
+
+```bash
+D="$W/data"
+S="$W/stress9"
+M="$W/meta9.json"
+N="$W/repeticion9"
+curl -fL "https://huggingface.co/api/datasets/pedroodb/glosl-lsat/revision/$REV?blobs=true" -o "$M"
+slt_lsa_v9 v9_fetch "$C" "$B" "$D" --metadata "$M" --jobs 8
+slt_lsa_v9 v6_base "$C" "$D" "$W/weights"
+slt_lsa_v9 v9_reserve "$C" "$B" "$D" --metadata "$M" --fetch --weights "$W/weights"
+slt_lsa_v9 v9_stress "$C" "$B" "$D" "$W/weights" "$M" "$S"
+for seed in 61201 61202 61203
+do
+    slt_lsa_v9 v9_train "$C" "$B" "$D" "$N" --seed "$seed"
+    slt_lsa_v9 v9_predict "$C" "$B" "$D" "$S" "$N" --seed "$seed"
+    slt_lsa_v9 v9_predict "$C" "$B" "$D" "$S" "$N" --seed "$seed" --replay
+done
+slt_lsa_v9 v9_score "$C" "$B" "$D" "$N"
+```
+
+### Diagnósticos adicionales
+
+Para evaluar directamente los modelos entregados, definir N igual a O tras preparar los medios. Omitir el entrenamiento de D sin la bandera de reproducción si ya existe el modelo. La variante D se entrenó después del protocolo inicial. El ensayo con subtítulos invertidos guarda resultados y descarta sus pesos temporales. El control de recuperación en pantalla partida se limita a los videos en que falló la verificación inicial de manos.
+
+```bash
+slt_lsa_v9 v9_swap "$C" "$B" "$D" "$N"
+for seed in 61201 61202 61203
+do
+    slt_lsa_v9 v9_flip "$C" "$B" "$D" "$N" --seed "$seed"
+    if [ ! -d "$N/open/D$seed" ]; then
+        slt_lsa_v9 v9_open "$C" "$B" "$D" "$S" "$N/open" --seed "$seed"
+    fi
+    slt_lsa_v9 v9_open "$C" "$B" "$D" "$S" "$N/open" --seed "$seed" --replay
+done
+slt_lsa_v9 v9_open_score "$C" "$B" "$D" "$N"
+slt_lsa_v9 v9_pixels "$B" "$D" "$W/weights" "$N" --panel focus
+slt_lsa_v9 v9_pixels "$B" "$D" "$W/weights" "$N" --panel prospect
+slt_lsa_v9 v9_recover "$B" "$D" "$W/weights" "$N"
+```
+
+Los scripts privados de sensibilidad y exportación usan rutas relativas a W y las predicciones entregadas en run9. Con las cachés ya preparadas se puede repetir el análisis desde W con `python verificacion/quality9.py`. Luego `python verificacion/export9.py` produce la tabla desde las métricas principales, de fragmentos y de sensibilidad. La reproducción de los resultados de captura usa MP4 locales. No se necesita convocar participantes.
