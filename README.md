@@ -22,6 +22,8 @@ La [V10](research/SLT_V10_RESULTS.md) entrena detectores temporales en cuatro ni
 
 La [V11](research/SLT_V11_RESULTS.md) mejora la reconstrucción de español cuando conoce las palabras y sus funciones. Desde el video sigue sin recuperar los cambios de significado. La [guía de V11](tools/slt_lsa/README.md#slt-lsa-v11) permite verificar los resultados, reproducir el entrenamiento y probar la cámara en modo de investigación.
 
+La [V12.1](research/SLT_V12_RESULTS.md) mide las relaciones recuperadas desde el video y agrupa las emisiones con tramos repetidos. La variante por acuerdo recupera 160 relaciones frente a 88 de V11, con más falsas negaciones y preguntas. El panel de 78 clips da cero aciertos de 184 en V12-A. La [interfaz experimental](tools/slt_lsa/README.md#slt-lsa-v12) devuelve eventos y mantiene el texto desactivado.
+
 ## Uso
 
 Interfaz Pages: https://gatdeguin.github.io/repos_train/ (requiere habilitar Pages en Settings → Pages → Source: GitHub Actions, si aún no está habilitado).

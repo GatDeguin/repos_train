@@ -631,3 +631,55 @@ python tools/slt_lsa_cli.py v11_face "$C" "$B" "$W/repeticion11-face" --poses "$
 El ciclo ejecuta extracción de eventos de TRAIN, seis ajustes, repetición con lotes invertidos, decisión interna, aprendizaje visual, predicción, controles y decisión. La opción `--close` verifica una corrida ya puntuada y registra su cierre. Los resultados no se reemplazan si difieren. El ensayo inicial ejecutó algunos ajustes en paralelo. La comparación de detectores usa datos históricos. La validación por emisión de V11.1 es un diagnóstico separado de la decisión principal.
 
 Los scripts [links11.py](../../research/v11/links11.py) y [transfer11.py](../../research/v11/transfer11.py) se ejecutan desde W, con PYTHONPATH apuntando al directorio tools. Usar `python links11.py --check` y `python transfer11.py --check` sobre los archivos privados. La primera comprobación usa sólo TRAIN. La segunda cambia los enlaces de eventos visuales ya congelados, sin reentrenar. Para repetirlos desde cero usar una copia nueva con los mismos insumos, la carpeta links11 con sólo PROTOCOL.md y sin la carpeta transfer11. Mantener todos los datos, registros por clip y pesos fuera del repositorio.
+
+## SLT-LSA V12
+
+Leer los [resultados y limitaciones de V12.1](../../research/SLT_V12_RESULTS.md) antes de interpretar los eventos. Para los comandos siguientes, partir de la raíz del repositorio con Python 3.12, las dependencias anteriores de V11 y una copia privada de SLT-LSA-V12 en el directorio superior. Para la verificación integral se necesita annotations.csv de la revisión GloSL indicada en el proyecto. El paquete contiene el subconjunto necesario de los registros de V11. No agregarlo a Git.
+
+```bash
+export REPO="$PWD"
+export PYTHONPATH="$REPO/tools"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+cd ../SLT-LSA-V12
+python -B check12.py --files-only
+python -B check12.py --jobs 2
+```
+
+La API V12-A necesita sólo el directorio transfer y las dependencias de inferencia. El primer comando lee un archivo entero y el segundo mantiene una ventana finita. Ambos requieren aceptación explícita del modo experimental. Si la cobertura es insuficiente se devuelve una lista vacía. El campo text es nulo con cualquier entrada y release es falso. No se establece precisión semántica ni latencia de cámara.
+
+```bash
+python "$REPO/tools/slt_lsa_cli.py" v12 r12/transfer --video video.mp4 --whole --experimental
+python "$REPO/tools/slt_lsa_cli.py" v12 r12/transfer --camera 0 --seconds 12 --hop 2 --experimental
+```
+
+Para recalcular en una carpeta privada desde los insumos archivados, usar destinos vacíos. Los cinco pliegues originales se sellan antes de puntuar. La auditoría V12.1 verifica la huella de la partición y recalcula tablas y pesos con las emisiones agrupadas.
+
+```bash
+for kind in main agreement
+do
+  dest="nuevo-$kind"
+  bash run12.sh "$kind" "$dest"
+  python -m slt_lsa.v12_score annotations.csv SLT-LSA-V11 "$dest" --kind "$kind"
+done
+python -m slt_lsa.v12_train annotations.csv SLT-LSA-V11 nuevo-main --capture capture12
+bash compose12.sh main nuevo-d
+python components12.py --check
+for j in 0 1 2 3 4
+do
+  python -m slt_lsa.v12_components annotations.csv SLT-LSA-V11 nuevo-121 --fold "$j"
+done
+python -m slt_lsa.v12_components annotations.csv SLT-LSA-V11 nuevo-121 --seal
+python -m slt_lsa.v12_components annotations.csv SLT-LSA-V11 nuevo-121 --score
+```
+
+B requiere las poses restauradas y verificadas de acuerdo con pose12/RECAPTURE.md. Para la ampliación hay que comprobar el informe de visibilidad y el de calidad antes de recalcular las características. Los controles de B modifican la secuencia antes de codificar.
+
+```bash
+bash run12.sh local nuevo-b
+python -m slt_lsa.v12_score annotations.csv SLT-LSA-V11 nuevo-b --kind local
+python -m slt_lsa.v12_features annotations.csv SLT-LSA-V11 nuevo-full --kind full
+bash run12.sh full nuevo-full
+python -m slt_lsa.v12_score annotations.csv SLT-LSA-V11 nuevo-full --kind full
+```
+
+Los archivos de V12.1 incluyen los resultados por emisión. En la comparación principal se remuestrean los componentes completos. Las claves de sensibilidad al excluir un grupo corresponden a la huella SHA-256 del primer identificador de emisión ya seudonimizado de ese grupo. Los datos de otras versiones y los pesos no se publican.
