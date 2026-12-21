@@ -194,8 +194,13 @@ def main():
     v8 = version == 8
     v9 = version == 9
     v10 = version == 10
+    v11 = version == 11
     glr = None
-    if v10:
+    if v11:
+        from .v11 import Translator as V11
+
+        model = V11(a.model, a.device)
+    elif v10:
         from .v10 import Translator as V10
 
         model = V10(a.model, a.device)
@@ -229,14 +234,15 @@ def main():
         or v8
         or v9
         or v10
+        or v11
         or not a.experimental
         or not model.units
         or not model.net.enabled
     ):
         p.error("unit diagnostics require --experimental and a trained local model")
-    # The V10 primary arm only consumes geometry. It needs no external RGB weights.
-    vision = None if v10 else Vision(a.weights, a.device)
-    temp = None if v10 else Temporal(a.weights, a.device)
+    # V10 and V11 use geometry without external RGB weights.
+    vision = None if v10 or v11 else Vision(a.weights, a.device)
+    temp = None if v10 or v11 else Temporal(a.weights, a.device)
     if not a.experimental:
         print("Modo de diagnóstico. Subtítulos deshabilitados por falta de validación.")
     for window in capture(
@@ -253,7 +259,7 @@ def main():
         good = len(window) >= 12 and support >= 0.125 and np.quantile(dt, 0.9) < 0.2
         packed = pack(d, temp) if good else None
         extras = {}
-        if v7 or v8 or v9 or v10:
+        if v7 or v8 or v9 or v10 or v11:
             pred = model.infer(packed.astype("f2")) if good else None
         elif v6:
             raw = box = None
