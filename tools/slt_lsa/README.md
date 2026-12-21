@@ -600,3 +600,34 @@ slt_lsa_v10 v10_bridge "$C" "$B/prior/units5/training.json" "$T" "$H" "$D" "$O" 
 ```
 
 El diagnóstico `slt_lsa_v10 v10_capacity "$C" "$H" "$O" "$W/capacity10.json" --check` utiliza exclusivamente 360 referencias de TRAIN. Compara conservar palabras por función gramatical o al azar con el mismo número por clip. La puntuación y el orden provienen de la referencia. El mismo analizador interviene al seleccionar y al puntuar, lo que puede favorecer esa selección. Es una prueba de pérdida de información en español.
+
+## SLT-LSA V11
+
+Ver el [informe y las limitaciones](../../research/SLT_V11_RESULTS.md) y los protocolos de [realización](../../research/SLT_V11_PROTOCOL.md), [percepción](../../research/SLT_V11_VISION.md) y [dinámica facial](../../research/SLT_V11_FACE.md). El modelo devuelto por la cámara es V11. La variante de enlaces aprendidos se conserva como diagnóstico. No se habilitaron subtítulos públicos ni validación con personas.
+
+Desde la raíz del repositorio, con Python 3.12, usar la ruta absoluta de la carpeta privada descomprimida para W. Para el recuento semántico se requiere el analizador español de V7. Para probar la cámara bastan los pesos privados de V11 y el entorno de inferencia. El segundo argumento de cámara se conserva por compatibilidad y se ignora en esta versión.
+
+```bash
+python -m pip install -r tools/slt_lsa/requirements.txt -r tools/slt_lsa/v7-requirements.txt
+export PYTHONPATH="$PWD/tools" OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+W="$(cd ../SLT-LSA-V11 && pwd)"
+C="$W/annotations.csv"
+B="$W/v8/prior/units5/training.json"
+REV=2d50746aac2d6640a5d955e26264424b93401a28
+test -f "$C" || curl -fL "https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/$REV/annotations.csv" -o "$C"
+python tools/slt_lsa_cli.py v11_rsi "$C" "$B" "$W/run9" "$W/r10" "$W/r11" --check
+python tools/slt_lsa_cli.py v11_face "$C" "$B" "$W/face11" --check
+python tools/slt_lsa_cli.py camera "$W/r11" unused --video muestra.mp4 --whole
+python tools/slt_lsa_cli.py camera "$W/r11" unused --video muestra.mp4 --whole --experimental
+```
+
+La comprobación sin archivos de video reproduce las seis redes de español en emisiones apartadas, recalcula medidas de ambos recorridos, verifica los pesos visuales y regenera el texto de todas las condiciones desde los eventos sellados. Para volver a ejecutar el detector visual con los 493 medios verificados agregar `--data "$D"` al comando de verificación. Para entrenar de cero usar las cachés de V10, incluida la reserva adicional, y las 6.744 poses de TRAIN con manifiesto de cierre. D y T indican esas dos rutas. Los directorios de resultados nuevos deben estar libres.
+
+```bash
+python tools/slt_lsa_cli.py v11_rsi "$C" "$B" "$W/run9" "$W/r10" "$W/repeticion11" --run --poses "$T" --data "$D"
+python tools/slt_lsa_cli.py v11_face "$C" "$B" "$W/repeticion11-face" --poses "$T"
+```
+
+El ciclo ejecuta extracción de eventos de TRAIN, seis ajustes, repetición con lotes invertidos, decisión interna, aprendizaje visual, predicción, controles y decisión. La opción `--close` verifica una corrida ya puntuada y registra su cierre. Los resultados no se reemplazan si difieren. El ensayo inicial ejecutó algunos ajustes en paralelo. La comparación de detectores usa datos históricos. La validación por emisión de V11.1 es un diagnóstico separado de la decisión principal.
+
+Los scripts [links11.py](../../research/v11/links11.py) y [transfer11.py](../../research/v11/transfer11.py) se ejecutan desde W, con PYTHONPATH apuntando al directorio tools. Usar `python links11.py --check` y `python transfer11.py --check` sobre los archivos privados. La primera comprobación usa sólo TRAIN. La segunda cambia los enlaces de eventos visuales ya congelados, sin reentrenar. Para repetirlos desde cero usar una copia nueva con los mismos insumos, la carpeta links11 con sólo PROTOCOL.md y sin la carpeta transfer11. Mantener todos los datos, registros por clip y pesos fuera del repositorio.

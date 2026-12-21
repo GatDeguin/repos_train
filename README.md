@@ -20,6 +20,8 @@ La [V9](research/SLT_V9_RESULTS.md) distingue dos referentes de entrenamiento y 
 
 La [V10](research/SLT_V10_RESULTS.md) entrena detectores temporales en cuatro niveles, conserva o descarta cambios según desarrollo y audita la traducción con videos reales y controles de movimiento. El [ciclo reproducible](tools/slt_lsa/README.md#slt-lsa-v10) deja desactivada la salida pública.
 
+La [V11](research/SLT_V11_RESULTS.md) mejora la reconstrucción de español cuando conoce las palabras y sus funciones. Desde el video sigue sin recuperar los cambios de significado. La [guía de V11](tools/slt_lsa/README.md#slt-lsa-v11) permite verificar los resultados, reproducir el entrenamiento y probar la cámara en modo de investigación.
+
 ## Uso
 
 Interfaz Pages: https://gatdeguin.github.io/repos_train/ (requiere habilitar Pages en Settings → Pages → Source: GitHub Actions, si aún no está habilitado).
