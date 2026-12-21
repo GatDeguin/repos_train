@@ -6,6 +6,8 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 ## SLT-LSA V15
 
+[Resultados de V15 y V15-T](../../research/SLT_V15_RESULTS.md) · Se integra el control de movimiento. La traducción sigue desactivada.
+
 Versión de investigación con [detección por ventanas](../../research/SLT_V15_PROTOCOL.md) y una [prueba de generación offline](../../research/SLT_V15_TEXT_PROTOCOL.md). Admite un solo señante por toma. El modo de calidad suma un control de movimiento sostenido a la cobertura y continuidad de V14. El control distingue el desplazamiento de las manos y el rostro del ruido de seguimiento medido al repetir una imagen. Su aprobación sólo indica que hay movimiento observable. El umbral se calibró en 16 grupos individuales. Las métricas de los modelos se calculan con decisiones forzadas, sin este filtro.
 
 Con Python 3.12 y las dependencias de requirements.txt, ubicarse en la raíz descomprimida del paquete privado de V15. Ajustar REPO a la copia local del proyecto.
