@@ -58,10 +58,30 @@ def decode(models, dec, x, w, budget, individual):
     return result
 
 
-def extend(a, root, keys, t, v, table, y, x, result, budget):
-    manifest = load(a.prior / "pose10/through-6744.json")
-    wt = [windows(z) for z in inputs(a.poses, keys, t, manifest)]
-    val = inputs(a.poses, keys, v, manifest)
+def extend(a, root, keys, t, v, table, y, x, result, budget, features=None):
+    if features is None:
+        manifest = load(a.prior / "pose10/through-6744.json")
+        wt = [windows(z) for z in inputs(a.poses, keys, t, manifest)]
+        val = inputs(a.poses, keys, v, manifest)
+    else:
+        from .v12_features import certified, raw_path
+
+        manifest = certified(a)
+        ix = features["index"]
+        wt = [features["windows"][ix[i] : ix[i + 1]] for i in t]
+        val = []
+        for i in v:
+            with np.load(raw_path(a.poses, keys[i]), allow_pickle=False) as f:
+                z = f["x"]
+            if (
+                manifest[i]["key"] != keys[i]
+                or sha(z.tobytes()) != manifest[i]["x_sha"]
+                or not np.array_equal(
+                    windows(z), features["windows"][ix[i] : ix[i + 1]]
+                )
+            ):
+                raise ValueError("local feature drift")
+            val.append(z)
     if not np.array_equal(matrix(val)["real"], x[v]):
         raise ValueError("visual input drift")
     state = fit_local(x[t], wt, y)

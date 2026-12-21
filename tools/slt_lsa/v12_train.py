@@ -126,6 +126,15 @@ def fold(a):
     )
     data = load_file(str(a.prior / "face11/features.safetensors"))
     x, c = data["base"], data["availability"]
+    if a.kind == "full":
+        meta = load(a.out / "recapture.json")
+        path = a.out / "ridge.safetensors"
+        if meta["features"] != digest(path) or meta["manifest"] != digest(
+            a.poses / "through-reextracted-6744.json"
+        ):
+            raise ValueError("unverified inputs")
+        features = load_file(str(path))
+        x, c = features["base"], features["availability"]
     fit = ridge(x[t], y, ep[t])
     avail = ridge(c[t], y)
     if a.kind == "agreement":
@@ -137,7 +146,19 @@ def fold(a):
     if a.kind in ("local", "full"):
         from .v12_temporal import extend
 
-        extend(a, root, keys, t, v, table, y, x, result, n)
+        extend(
+            a,
+            root,
+            keys,
+            t,
+            v,
+            table,
+            y,
+            x,
+            result,
+            n,
+            features if a.kind == "full" else None,
+        )
     save(root / "predictions.json", packet([keys[i] for i in v], result, n))
     print(
         "done",
