@@ -56,7 +56,17 @@ def sequence(frames, vision):
     return d
 
 
-def capture(src, seconds=12, hop=2, glr=None):
+def split_screen(frame, side):
+    """Central 60 percent of a side-by-side broadcast, for offline diagnostics."""
+    if side not in ("left", "right"):
+        raise ValueError("unknown screen side")
+    height, width = frame.shape[:2]
+    x = width // 2
+    y = height // 5
+    return frame[y : height - y, :x] if side == "left" else frame[y : height - y, x:]
+
+
+def capture(src, seconds=12, hop=2, glr=None, *, side=None):
     import mediapipe as mp
 
     camera = isinstance(src, int)
@@ -89,6 +99,8 @@ def capture(src, seconds=12, hop=2, glr=None):
                 if stamp + 1e-6 < target:
                     continue
                 target = stamp + 1 / RATE if camera else target + 1 / RATE
+                if side is not None:
+                    frame = split_screen(frame, side)
                 pose = tracked(frame, model)
                 patch = patches(frame, {k: v[None] for k, v in pose.items()}, 0)
                 item = (stamp, pose, frame.shape[1::-1], patch)

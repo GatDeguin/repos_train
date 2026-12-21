@@ -73,6 +73,7 @@ COMMANDS = (
     "v9_swap",
     "v9_flip",
     "v9_pixels",
+    "v9_recover",
     "v9_open",
     "v9_open_score",
     "evaluate",

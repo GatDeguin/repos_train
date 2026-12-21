@@ -9,6 +9,7 @@ from types import SimpleNamespace
 
 import torch
 
+from .camera import split_screen
 from .model import BOS, EOS, WIDTH
 from .units import collate
 from .v6 import assemble
@@ -139,6 +140,16 @@ class ControlTests(unittest.TestCase):
         self.assertEqual(x.count_nonzero().item(), 0)
         with self.assertRaises(ValueError):
             swap(x[:, :505], y, hands)
+
+
+class SplitScreenTests(unittest.TestCase):
+    def test_separate_sides_and_reject_unknown(self):
+        x = torch.arange(110).reshape(10, 11)
+        a, b = (split_screen(x, side) for side in ("left", "right"))
+        torch.testing.assert_close(a, x[2:8, :5])
+        torch.testing.assert_close(b, x[2:8, 5:])
+        with self.assertRaises(ValueError):
+            split_screen(x, "unknown")
 
 
 if __name__ == "__main__":
