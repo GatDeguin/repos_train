@@ -33,6 +33,8 @@ El paquete privado conserva las poses compactas admitidas, las revisiones y los 
 ```bash
 python -B -m slt_lsa.v14_train work r14 --check
 python -B -m slt_lsa.v14_direction work v13 r14 --check
+python -B -m slt_lsa.v14_local . local14 --check
+python -B -m slt_lsa.v14_local_score . local14
 python -B recount14/recount14.py --root . --out recount14/recount14.json
 ```
 
@@ -44,6 +46,8 @@ python -B -m slt_lsa.v14_train work replica
 python -B -m slt_lsa.v14_score v13 replica ann.csv replica/informe.json
 python -B -m slt_lsa.v14_direction work v13 replica
 ```
+
+Para repetir [V14-L](../../research/SLT_V14_LOCAL.md) en otro directorio, ejecutar los dos comandos de localización con una ruta nueva en lugar de local14 y omitir --check. Usan el plan de tiempos congelado y la referencia r14 del paquete original. El barrido recorre todo el clip sin consultar cortes de subtítulo.
 
 Los protocolos de [V14](../../research/SLT_V14_PROTOCOL.md) y [V14-D](../../research/SLT_V14_DIRECTION.md) fijan los límites de interpretación. Los controles en reversa, con cuadros mezclados y en blanco responden a preguntas diferentes. Una corrección de detección no valida una traducción ni habilita pruebas con personas.
 

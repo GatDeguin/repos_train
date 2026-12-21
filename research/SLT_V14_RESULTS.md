@@ -129,8 +129,24 @@ Se repitió la extracción desde cinco MP4, uno por pliegue, con selección prev
 1. Ningún eje llegó a 100 pares. En negación el orden de V14 retrocedió frente a V13 histórica. En pregunta, incluso el control con etiquetas permutadas obtuvo 29/49 frente a 26/49 de V14. La mejora en exactitud balanceada de preguntas frente a V13 histórica tiene un intervalo positivo, pero el intervalo frente al reentrenamiento comparable incluye cero. En ambos ejes aumentaron las falsas alarmas frente a la referencia histórica.
 2. V14-D cambia decisiones al invertir el video. Los intervalos no establecen una ventaja de usar el sentido correcto. Tampoco hay evidencia suficiente para atribuir el efecto a una región corporal específica.
 3. Los 1.008 candidatos restantes del filtro inicial carecen de positivos conocidos en ambos ejes. Incluso si se admitieran todos como controles, el emparejamiento fijado daría 115 pares de negación y 56 de pregunta. Sólo hay 72 preguntas positivas con la otra marca conocida. Hacen falta al menos 28 positivas adicionales para llegar a 100 pares aun en el mejor caso.
-4. La decisión siguiente es probar aprendizaje temporal local con supervisión débil en tomas individuales, con presupuesto de falsas alarmas fijado en calibración. Las 56 tomas ya inspeccionadas sirven para desarrollo. Una confirmación requiere nuevas grabaciones, con referencia temporal que permita separar la marca del contenido afectado. El criterio final sigue siendo el cambio correcto en una frase generada libremente conservando el resto del significado.
+4. Se probó el aprendizaje temporal local con supervisión débil en la ampliación V14-L que sigue. Las 56 tomas ya inspeccionadas sirven para desarrollo. Una confirmación requiere nuevas grabaciones, con referencia temporal que permita separar la marca del contenido afectado. El criterio final sigue siendo el cambio correcto en una frase generada libremente conservando el resto del significado.
+
+## V14-L · ¿Ayuda enseñar al modelo dónde buscar?
+
+El [experimento local](SLT_V14_LOCAL.md) se fijó después de conocer el 28/56 de V14 y antes de ajustar esta variante. Se reutilizaron las tomas de desarrollo, separando por grupo los ejemplos de cada ajuste y evaluación. En lugar de entrenar con una etiqueta para la toma entera se aprendió a asignar un puntaje mayor al fragmento con marca negativa que al otro fragmento de esa toma. Se conservaron los rasgos de V14. Según el pliegue, hubo entre 26 y 40 ejemplos de ajuste. El modelo puntúa cada fragmento por separado.
+
+| Prueba de negación | V14 | V14-L | V14-L con cuadros mezclados |
+|---|---:|---:|---:|
+| Ordenar dos ventanas dadas dentro de la toma | 28/56 | 29/56 | 23/56 |
+| Localizar el segmento en el barrido sin cortes dados | 27/56 | 22/56 | 20/56 |
+| Ordenar dos tomas por su máximo en el barrido | 63/94 | 58/94 | 55/94 |
+
+Con los recortes dados, la diferencia frente a V14 fue de +1,79 puntos porcentuales, con intervalo del 95 % de −18,33 a +21,43. Las orientaciones aleatorias de ajuste dieron 25/56. Con la marca al principio V14-L acertó 16/32 y al final 13/24. En la comparación de posición logró 22/42 frente a 17/42 en los controles. La entrada vacía y el cuadro repetido siempre empataron.
+
+El barrido procesó 6.786 ventanas de 1,5 segundos en 453 tomas con paso de medio segundo y una última ventana ajustada al final. Sólo después de elegir la ventana de puntaje máximo se comprobó si su centro caía dentro del segmento con marca. Elegir una ventana al azar por toma habría dado en promedio 44,49 %. V14-L logró 39,29 %, con una diferencia de −5,20 puntos frente a ese control e intervalo de −15,95 a +4,99. Frente a V14 el intervalo de la diferencia fue de −25,00 a +6,00 puntos. Los máximos entre tomas pueden depender de la duración y no prueban una localización correcta.
+
+**Decisión adicional.** No se cumplieron los criterios de comparación ni de barrido. El aprendizaje local ensayado no justifica cambiar la interfaz. Se necesitan referencias temporales más precisas para distinguir el error de alineación del error del detector. No se elegirán desfases ni recortes en función de estas 56 respuestas. El segundo ajuste reprodujo los pesos y las predicciones. Un recuento independiente confirmó los resultados de las tres pruebas y sus controles.
 
 ## Verificación
 
-El recuento independiente contrastó 1.159 campos por informe. Un segundo entrenamiento desde cero reprodujo los informes y sellos de predicción de ambas variantes. Pasaron 265 pruebas del módulo y diez pruebas adicionales de localización. El paquete privado conserva los manifiestos, las poses, los pesos, los márgenes, el plan temporal y las instrucciones de reproducción. En esta rama sólo se publican código y resultados agregados.
+El recuento independiente contrastó 1.159 campos por informe. Un segundo entrenamiento desde cero reprodujo los informes y sellos de predicción de ambas variantes. Pasaron 269 pruebas del módulo, incluidas cuatro de V14-L, y diez pruebas adicionales de localización. El paquete privado conserva los manifiestos, las poses, los pesos, los márgenes, el plan temporal y las instrucciones de reproducción. En esta rama sólo se publican código y resultados agregados.
