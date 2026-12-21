@@ -52,7 +52,11 @@ def sequence(frames, vision):
     pose["source_dimensions"] = np.array(frames[0][2], "f")
     d = geometry(pose, np.arange(len(frames)))
     d["times"] = np.array([f[0] for f in frames], "f")
-    d["rgb"] = encode_chunks(vision, [f[3] for f in frames[::4]]).astype("f2")
+    d["rgb"] = (
+        encode_chunks(vision, [f[3] for f in frames[::4]]).astype("f2")
+        if vision is not None
+        else np.zeros(((len(frames) + 3) // 4, 3, 384), "f2")
+    )
     return d
 
 
@@ -189,8 +193,13 @@ def main():
     v7 = version == 7
     v8 = version == 8
     v9 = version == 9
+    v10 = version == 10
     glr = None
-    if v9:
+    if v10:
+        from .v10 import Translator as V10
+
+        model = V10(a.model, a.device)
+    elif v9:
         from .v9 import Translator as V9
 
         model = V9(a.model, a.device)
@@ -219,13 +228,15 @@ def main():
         or v7
         or v8
         or v9
+        or v10
         or not a.experimental
         or not model.units
         or not model.net.enabled
     ):
         p.error("unit diagnostics require --experimental and a trained local model")
-    vision = Vision(a.weights, a.device)
-    temp = Temporal(a.weights, a.device)
+    # The V10 primary arm only consumes geometry. It needs no external RGB weights.
+    vision = None if v10 else Vision(a.weights, a.device)
+    temp = None if v10 else Temporal(a.weights, a.device)
     if not a.experimental:
         print("Modo de diagnóstico. Subtítulos deshabilitados por falta de validación.")
     for window in capture(
@@ -242,7 +253,7 @@ def main():
         good = len(window) >= 12 and support >= 0.125 and np.quantile(dt, 0.9) < 0.2
         packed = pack(d, temp) if good else None
         extras = {}
-        if v7 or v8 or v9:
+        if v7 or v8 or v9 or v10:
             pred = model.infer(packed.astype("f2")) if good else None
         elif v6:
             raw = box = None
