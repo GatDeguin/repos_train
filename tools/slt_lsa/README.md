@@ -6,6 +6,8 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 ## SLT-LSA V14
 
+Los [resultados y controles](../../research/SLT_V14_RESULTS.md) mantienen cerrada la generación de texto. La interfaz se abstiene cuando la cobertura es insuficiente, se interrumpe el seguimiento o los rasgos no registran movimiento. Los controles experimentales conservan la decisión forzada para hacer visibles los errores.
+
 **Ámbito vigente**. Trabajar con una sola persona señando durante toda la toma. El material con varias personas, relevos o incertidumbre queda fuera. Las secciones de versiones anteriores se conservan para reproducir resultados históricos. V14 no ejecuta seguimiento por mitades ni identifica a las personas. Los pesos de esta versión se ajustan desde cero. Los resultados anteriores de V13 se consultan únicamente como referencia de comparación sobre la selección admisible.
 
 Esta versión estudia si se pueden detectar dos marcas del subtítulo desde puntos de cuerpo, manos y cara. Los puntajes son márgenes experimentales y el modelo no genera español. Una detección facial única no asegura que no haya más personas en el plano.

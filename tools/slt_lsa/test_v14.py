@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from .v13_train import split
-from .v14 import abstain
+from .v14 import abstain, evidence
 from .v14_data import load_pose, sha
 from .v14_direction import arrow, assemble, signed
 from .v14_model import descriptors, features, load_model, score, train
@@ -32,6 +32,16 @@ def clip(n=60):
 
 
 class SingleTest(unittest.TestCase):
+    def test_no_motion_no_operators(self):
+        x = clip()
+        self.assertEqual(
+            evidence(np.repeat(x[0:1], 60, axis=0)), (None, "sin_movimiento_observable")
+        )
+        self.assertEqual(evidence(np.zeros_like(x)), (None, "cobertura_insuficiente"))
+        self.assertIsNone(evidence(x)[1])
+        x[:18, 421:463] = 0
+        self.assertEqual(evidence(x), (None, "interrupcion_de_seguimiento"))
+
     def test_pending_is_not_single(self):
         f, d = trace()
         s = {**statistics(f, d), "faces": f, "delta": d, "ok": True, "fps": 30.0}

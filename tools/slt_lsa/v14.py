@@ -23,6 +23,23 @@ def abstain(reason):
     }
 
 
+def evidence(x):
+    """Interface-only abstention. Do not alter sealed forced-choice evaluations."""
+    if x.ndim != 2 or x.shape[1] < 505:
+        raise ValueError("invalid pose shape")
+    m = x[:, 404:505]
+    if not 24 <= len(m) <= 400 or m[:, 17:59].mean() < 0.25 or m[:, 59:].mean() < 0.8:
+        return None, "cobertura_insuficiente"
+    for section in (m[:, 17:59], m[:, 59:]):
+        anchors = np.r_[-1, np.flatnonzero(section.any(axis=1)), len(m)]
+        if (np.diff(anchors) > 17).any():
+            return None, "interrupcion_de_seguimiento"
+    vector = features(x)
+    if not np.any(vector):
+        return None, "sin_movimiento_observable"
+    return vector, None
+
+
 def replay(out, x, fold, index):
     seal = read(out / "seal.json")
     name = f"fold-{fold}/model.json"
@@ -40,14 +57,10 @@ def replay(out, x, fold, index):
     path = out / f"fold-{fold}/model.npz"
     if digest(path) != card["weights"]["model.npz"]:
         raise ValueError("invalid V14 model")
-    m = x[:, 404:505]
-    if not 24 <= len(m) <= 400 or m[:, 17:59].mean() < 0.25 or m[:, 59:].mean() < 0.8:
-        return abstain("cobertura_insuficiente")
-    for section in (m[:, 17:59], m[:, 59:]):
-        anchors = np.r_[-1, np.flatnonzero(section.any(axis=1)), len(m)]
-        if (np.diff(anchors) > 17).any():
-            return abstain("interrupcion_de_seguimiento")
-    z = score(load_model(path), features(x))
+    vector, reason = evidence(x)
+    if reason:
+        return abstain(reason)
+    z = score(load_model(path), vector)
     return {
         "status": "experimental",
         "release": False,

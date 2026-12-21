@@ -26,7 +26,7 @@ La [V12.1](research/SLT_V12_RESULTS.md) mide las relaciones recuperadas desde el
 
 La [V13](research/SLT_V13_RESULTS.md) mide negación y pregunta por separado. En negación ordena correctamente 497 de 745 pares internos. La decisión por clip no alcanza el objetivo y el alcance de la marca sigue abierto. La [guía de V13](tools/slt_lsa/README.md#slt-lsa-v13) permite reproducir la prueba histórica.
 
-**SLT-LSA V14.** La [interfaz de investigación](tools/slt_lsa/README.md#slt-lsa-v14) trabaja exclusivamente con una persona señando por toma. Los casos dudosos se excluyen antes de entrenar. El [protocolo](research/SLT_V14_PROTOCOL.md) conserva los grupos de emisión e incorpora una [prueba de dirección temporal](research/SLT_V14_DIRECTION.md).
+**[SLT-LSA V14](research/SLT_V14_RESULTS.md).** La [interfaz de investigación](tools/slt_lsa/README.md#slt-lsa-v14) trabaja exclusivamente con una persona señando por toma. Los casos dudosos se excluyen antes de entrenar. El [protocolo](research/SLT_V14_PROTOCOL.md) conserva los grupos de emisión e incorpora una [prueba de dirección temporal](research/SLT_V14_DIRECTION.md).
 
 ## Uso
 
