@@ -4,6 +4,41 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V15
+
+Versión de investigación con [detección por ventanas](../../research/SLT_V15_PROTOCOL.md) y una [prueba de generación offline](../../research/SLT_V15_TEXT_PROTOCOL.md). Admite un solo señante por toma. El modo de calidad suma un control de movimiento sostenido a la cobertura y continuidad de V14. El control distingue el desplazamiento de las manos y el rostro del ruido de seguimiento medido al repetir una imagen. Su aprobación sólo indica que hay movimiento observable. El umbral se calibró en 16 grupos individuales. Las métricas de los modelos se calculan con decisiones forzadas, sin este filtro.
+
+Con Python 3.12 y las dependencias de requirements.txt, ubicarse en la raíz descomprimida del paquete privado de V15. Ajustar REPO a la copia local del proyecto.
+
+```bash
+export REPO=/ruta/repos_train
+export PYTHONPATH="$REPO/tools"
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+python "$REPO/tools/slt_lsa_cli.py" v15 --screen toma.mp4
+INPUT=$(find work/x -name '*.npz' | sort | head -1)
+python "$REPO/tools/slt_lsa_cli.py" v15 . --pose "$INPUT"
+python "$REPO/tools/slt_lsa_cli.py" v15 . --pose "$INPUT" --probe
+```
+
+La primera orden es sólo para la criba previa del encuadre. Las otras admiten exclusivamente material verificado de la selección individual de TRAIN. Para repetir la extracción con un MP4 original de esa lista se puede sustituir --pose por --video. En el modo normal se informa calidad. Con --probe se obtienen márgenes experimentales y ventanas de máximo puntaje en segundos, sin texto. Un pico puede tener margen negativo. Se usa el pliegue que excluye la emisión de la toma del ajuste y la calibración del detector.
+
+### Repetición de las mediciones
+
+```bash
+python -B -m slt_lsa.v15_train . r15 --check
+python -B -m slt_lsa.v15_score . r15
+python -B -m slt_lsa.v15_dev . r15
+python -B -m slt_lsa.v15_score . r15 --dev
+python -B -m slt_lsa.v15_text . r15/text train
+python -B -m slt_lsa.v15_text_score . r15/text
+python -B -m slt_lsa.v15_text . r15/text dev
+python -B -m slt_lsa.v15_text_score . r15/text --dev
+```
+
+La primera orden repite el ajuste del detector y exige identidad con los pesos archivados. El texto se genera por separado y se sella antes de unir las referencias. En la orden de texto, train mide el ajuste, dev mide transferencia a las emisiones históricas apartadas y refit repite el entrenamiento con ambas semillas. Los archivos privados tienen huellas de integridad y no se sobrescriben. Para otra ejecución elegí una carpeta nueva en lugar de r15, omití --check y usá el modo fit antes de las órdenes de texto.
+
+El control de movimiento se presenta en la interfaz experimental de V15. V14 queda intacta para replicar la comparación. Ninguno de estos comandos habilita subtítulos en la aplicación pública ni afirma operación continua en vivo.
+
 ## SLT-LSA V14
 
 Los [resultados y controles](../../research/SLT_V14_RESULTS.md) mantienen cerrada la generación de texto. La interfaz se abstiene cuando la cobertura es insuficiente, se interrumpe el seguimiento o los rasgos no registran movimiento. Los controles experimentales conservan la decisión forzada para hacer visibles los errores.
