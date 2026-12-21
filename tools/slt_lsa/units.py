@@ -198,8 +198,10 @@ class UnitTranslator(nn.Module):
         memory, _local, units, _ = self.encode(x, sizes)
         state = memory[1][None].contiguous()
         expected = self.length(memory[1]).squeeze(1).exp().clamp(1, limit)
-        current = torch.full((len(x), 1), BOS, dtype=torch.long, device=x.device)
-        done = torch.zeros(len(x), dtype=torch.bool, device=x.device)
+        # Shared by raw sequences and a pre-encoded V9 memory tuple.
+        batch, device = len(memory[0]), memory[0].device
+        current = torch.full((batch, 1), BOS, dtype=torch.long, device=device)
+        done = torch.zeros(batch, dtype=torch.bool, device=device)
         ids = []
         logs = []
         for i in range(limit):
