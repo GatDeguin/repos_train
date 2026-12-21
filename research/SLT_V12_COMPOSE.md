@@ -1,0 +1,13 @@
+# V12-D · Composición de una relación inédita
+
+Prueba diagnóstica posterior al hallazgo de V12-A y C. Las dos rutas sólo podían emitir relaciones vistas previamente, por construcción. El cero en relaciones inéditas tenía una explicación mecánica. Este ensayo se compromete a medir si eliminar esa limitación permite recuperar alguna relación de manera reproducible. No modifica las decisiones de A, B o C. Se usa únicamente TRAIN con los cinco pliegues previos de emisiones. No se producirán frases ni se promoverá un modelo de cámara.
+
+## Ensayo de una pasada
+
+Aprender por separado la presencia de una palabra dependiente y de un núcleo para cada una de las cinco funciones de A. Cada extremo y función debe estar representado en dos emisiones del ajuste. No exigir presencia de la pareja. Regresión ridge y puntajes normalizados de A sobre 865 columnas. No usar datos del texto a evaluar, ni duración textual, identidad o pareja de comparación como entradas.
+
+Predecir una pareja nueva por función a partir de la suma de los dos puntajes. Excluir extremos iguales y ternas ya vistas en las emisiones de ajuste. Buscar de manera exacta el mejor par válido y resolver empates por orden canónico. No filtrar por el signo de los valores. Se mantienen cinco intentos por clip si todas las funciones tienen alguna pareja admisible. Este ensayo es de recuperación de propuestas, ajeno al presupuesto de un traductor. Sin selección de modelo ni ajuste de umbrales. Hasta cinco minutos CPU por pliegue.
+
+Comparar con frecuencias, duración y visibilidad, etiquetas permutadas dentro de emisión, e intercambio sólo del puntaje de núcleo con el de otro video de la misma emisión de duración similar. Los dos extremos deben proceder del clip correcto en la lectura principal. Sellar antes de puntuar. Contar elegibles y total de relaciones inéditas, número de aciertos exactos por función, precisión por intento y recuperación al excluir textos idénticos o secuencias de cinco palabras compartidas con el ajuste. Las etiquetas de función se deducen de las referencias en español, pueden ser incorrectas y no identifican señas individuales.
+
+La señal justificaría otro ensayo sólo con diez o más aciertos en al menos cinco emisiones distintas, precisión por intento y recuperación de inéditas superiores a los tres primeros controles, más aciertos que al intercambiar el núcleo en el subconjunto emparejado y límite inferior positivo al remuestrear emisiones para la diferencia de aciertos frente a disponibilidad. Usar 5.000 remuestreos y semilla 12000. No atribuir comprensión a una coincidencia aislada. Terminar esta serie aunque el resultado sea negativo.
