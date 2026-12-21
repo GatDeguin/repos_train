@@ -24,6 +24,8 @@ La [V11](research/SLT_V11_RESULTS.md) mejora la reconstrucción de español cuan
 
 La [V12.1](research/SLT_V12_RESULTS.md) mide las relaciones recuperadas desde el video y agrupa las emisiones con tramos repetidos. La variante por acuerdo recupera 160 relaciones frente a 88 de V11, con más falsas negaciones y preguntas. El panel de 78 clips da cero aciertos de 184 en V12-A. La [interfaz experimental](tools/slt_lsa/README.md#slt-lsa-v12) devuelve eventos y mantiene el texto desactivado.
 
+La [V13](research/SLT_V13_RESULTS.md) mide negación y pregunta por separado. En negación ordena correctamente 497 de 745 pares internos. La decisión por clip no alcanza el objetivo y el alcance de la marca sigue abierto. La [guía de V13](tools/slt_lsa/README.md#slt-lsa-v13) permite repetir la prueba y diagnosticar videos con dos pistas separadas.
+
 ## Uso
 
 Interfaz Pages: https://gatdeguin.github.io/repos_train/ (requiere habilitar Pages en Settings → Pages → Source: GitHub Actions, si aún no está habilitado).

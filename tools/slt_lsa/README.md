@@ -683,3 +683,56 @@ python -m slt_lsa.v12_score annotations.csv SLT-LSA-V11 nuevo-full --kind full
 ```
 
 Los archivos de V12.1 incluyen los resultados por emisión. En la comparación principal se remuestrean los componentes completos. Las claves de sensibilidad al excluir un grupo corresponden a la huella SHA-256 del primer identificador de emisión ya seudonimizado de ese grupo. Los datos de otras versiones y los pesos no se publican.
+
+## SLT-LSA V13
+
+Consultar el [protocolo](../../research/SLT_V13_PROTOCOL.md) y los [resultados](../../research/SLT_V13_RESULTS.md). Esta versión devuelve indicadores visuales de presencia de negación o pregunta con supervisión débil. El puntaje de una ventana depende de los bloques vecinos y la dinámica reciente. Los cortes se aplican al clip. No interpretar los puntajes como probabilidades ni como una alineación lingüística. No hay salida pública de texto.
+
+Desde la raíz del repositorio en Linux con las dependencias del proyecto para Python 3.12, y la carpeta privada descomprimida a la misma altura que el repositorio, se puede verificar la entrega sin obtener el catálogo. El control con catálogo reconstruye además las etiquetas, la selección de pares, el visor y el recuento independiente.
+
+```bash
+export REPO="$PWD"
+export PYTHONPATH="$REPO/tools"
+export MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+cd ../SLT-LSA-V13
+python -B check13.py --files-only
+python -B check13.py --no-csv --jobs 2
+REV=2d50746aac2d6640a5d955e26264424b93401a28
+test -f annotations.csv || curl -fL "https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/$REV/annotations.csv" -o annotations.csv
+python -B check13.py --jobs 2
+```
+
+### Diagnóstico local
+
+Elegir la entrada según el material disponible. El modo de cámara utiliza la ventana recibida hasta el momento. El modo de dos pistas necesita un archivo con personas en lados fijos. Cada mitad se sigue con un estado independiente y en toda su altura. Nunca se mezclan las puntuaciones de personas distintas. El sistema no identifica quién está expresando cada cláusula.
+
+```bash
+python "$REPO/tools/slt_lsa_cli.py" v13 r13 --experimental --video video.mp4 --whole
+python "$REPO/tools/slt_lsa_cli.py" v13 r13 --experimental --video dos_personas.mp4 --whole --two-tracks
+python "$REPO/tools/slt_lsa_cli.py" v13 r13 --experimental --camera 0 --seconds 12 --hop 2
+```
+
+Una pista necesita al menos 12 muestras, cobertura media de manos del 12,5 % y de cara del 50 %, con percentil 90 de separación temporal inferior a 0,2 s. Si no se cumplen esas condiciones se omiten los puntajes. El campo text permanece nulo y release permanece en falso. Estos controles de disponibilidad no garantizan que la cámara siga a la persona correcta. La puntuación de investigación incluye todos los clips con referencia conocida para no favorecer a un modelo que omita casos difíciles.
+
+### Reentrenamiento
+
+Para conservar la evidencia original, usar una carpeta de salida nueva. La restauración completa requiere descargar las poses del proveedor. La verificación se detiene si una huella no coincide. Conservar el protocolo sin cambios y los finales de línea de los archivos originales. Las cinco matrices temporales ocupan unos 5,3 GiB. Usar CPU y un proceso por vez para minimizar la memoria.
+
+```bash
+python -B pose12/restore_6744.py --fetch
+python -B -m slt_lsa.v13_data annotations.csv . nuevo13
+for mode in real static shuffle reverse blank
+do
+  python -B -m slt_lsa.v13_extract . pose12 nuevo13 --mode "$mode"
+done
+for j in 0 1 2 3 4
+do
+  python -B -m slt_lsa.v13_train nuevo13 --fold "$j"
+done
+python -B -m slt_lsa.v13_infer . nuevo13
+python -B -m slt_lsa.v13_replay nuevo13
+python -B -m slt_lsa.v13_score . nuevo13
+python -B recount13.py --root nuevo13 --out recuento-nuevo13.json
+```
+
+Las predicciones se guardan antes de puntuar. Cada carpeta fold contiene las dos redes principales, el control permutado, sus huellas, los umbrales, las salidas y las trazas individuales. La aplicación local sólo carga las dos redes principales por pliegue. Para validar se usaron predicciones de un solo pliegue por clip de TRAIN. No usar las diez redes reunidas para medir desempeño sobre el mismo TRAIN. Instrucciones de captura adicional y de verificación por caso en el material privado.
