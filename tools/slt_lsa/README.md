@@ -4,6 +4,34 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V16
+
+[Resultados y decisión](../../research/SLT_V16_RESULTS.md) · [Protocolo visual](../../research/SLT_V16_PROTOCOL.md) · [Protocolo de generación](../../research/SLT_V16_TEXT_PROTOCOL.md)
+
+V16 analiza trayectorias y V16-T explora la generación mediante fragmentos de palabras. La interfaz conserva el filtro de movimiento y restringe la ejecución a archivos revisados con un solo señante por toma. La opción `--probe` añade los márgenes experimentales y la cantidad de fragmentos generados. El texto permanece desactivado. No se habilita la cámara en vivo.
+
+Desde la raíz descomprimida del paquete privado V16, con Python 3.12 y las dependencias de este directorio, ajustar la ruta del repositorio.
+
+```bash
+export REPO=/ruta/repos_train
+export PYTHONPATH="$REPO/tools"
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+INPUT=$(find held15/x -name '*.npz' | sort | head -1)
+python -B "$REPO/tools/slt_lsa_cli.py" v16 . --pose "$INPUT" --probe
+python -B check16.py
+```
+
+Para un MP4 original ya admitido, sustituir `--pose "$INPUT"` por `--video "$VIDEO"`. Los pesos y los archivos privados de evidencia se mantienen fuera del repositorio. El paquete incluye la generación y puntuación de V16-T, una verificación desde las poses guardadas y el detalle de reproducción. Para recalcular la parte visual se puede ejecutar lo siguiente en una copia de trabajo del paquete.
+
+```bash
+python -B -m slt_lsa.v16_train . r16 --check
+python -B -m slt_lsa.v16_infer . r16
+python -B -m slt_lsa.v16_score . r16
+python -B -m slt_lsa.v16_infer . r16 --dev
+python -B -m slt_lsa.v16_score . r16 --dev
+python -B -m slt_lsa.v16_guard . r16
+```
+
 ## SLT-LSA V15
 
 [Resultados de V15 y V15-T](../../research/SLT_V15_RESULTS.md) · Se integra el control de movimiento. La traducción sigue desactivada.
