@@ -26,6 +26,8 @@ La [V12.1](research/SLT_V12_RESULTS.md) mide las relaciones recuperadas desde el
 
 La [V13](research/SLT_V13_RESULTS.md) mide negación y pregunta por separado. En negación ordena correctamente 497 de 745 pares internos. La decisión por clip no alcanza el objetivo y el alcance de la marca sigue abierto. La [guía de V13](tools/slt_lsa/README.md#slt-lsa-v13) permite reproducir la prueba histórica.
 
+**[SLT-LSA V18](research/SLT_V18_RESULTS.md).** El [visor y el detector de investigación](tools/slt_lsa/README.md#slt-lsa-v18) comparan el efecto del movimiento en tomas con y sin marca de negación. No se logró atribuir un cambio de significado a una trayectoria. Se conserva V17 como referencia.
+
 **[SLT-LSA V17](research/SLT_V17_RESULTS.md).** El [diagnóstico temporal](tools/slt_lsa/README.md#slt-lsa-v17) estabiliza trayectorias y propone tramos candidatos en tomas individuales. La localización del significado sigue abierta.
 
 **[SLT-LSA V16](research/SLT_V16_RESULTS.md).** Se compararon trayectorias, generación por fragmentos y repetición desde MP4 de tomas individuales. La [interfaz de investigación](tools/slt_lsa/README.md#slt-lsa-v16) mantiene desactivada la traducción.

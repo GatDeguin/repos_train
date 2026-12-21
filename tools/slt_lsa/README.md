@@ -4,6 +4,23 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V18
+
+[Resultados y límites](../../research/SLT_V18_RESULTS.md) · [Protocolo](../../research/SLT_V18_PROTOCOL.md) · [Movimientos](../../research/SLT_V18_MOTION.md) · [Transferencia](../../research/SLT_V18_TRANSFER.md)
+
+Detector experimental sin emisión de texto. Sólo admite las poses o videos registrados de una persona por toma completa. V18 no superó el criterio para reemplazar a V17. Para reproducir el análisis desde la raíz de la entrega privada, usar esta revisión de la rama de investigación en la subcarpeta `gitref` y las dependencias indicadas en la entrega.
+
+```bash
+export PYTHONPATH="$PWD/gitref/tools"
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+INPUT=$(find held15/x -name '*.npz' | sort | head -1)
+python -B gitref/tools/slt_lsa_cli.py v18 . --pose "$INPUT" --attribution
+python -B check18.py
+python -B check18.py --models
+```
+
+Para un MP4 aprobado, sustituir `--pose "$INPUT"` por `--video "$VIDEO"`. La opción `--native` sigue cada cuadro antes de seleccionar a 16 Hz. El puntaje global se calibra por pliegue. El máximo del conjunto puede estar presente incluso con margen negativo. En `replicas`, cada selector elige máximo y control disjunto por actividad, expresados en muestras. La otra réplica mide las caídas del margen de la toma al congelar cada región o atenuar el movimiento. Las dos posiciones de cada lista son máximo y control. Si falta control, el contraste queda sin evaluar. Las medidas de nariz y muñeca en `movement_q90` describen inversiones, velocidad y mezcla de cuadros. No constituyen traducciones ni reglas lingüísticas.
+
 ## SLT-LSA V17
 
 [Resultados y límites](../../research/SLT_V17_RESULTS.md) · [Protocolo principal](../../research/SLT_V17_PROTOCOL.md) · [Ensayo adicional de localización](../../research/SLT_V17_LOCAL.md)
