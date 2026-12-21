@@ -4,6 +4,27 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V17
+
+[Resultados y límites](../../research/SLT_V17_RESULTS.md) · [Protocolo principal](../../research/SLT_V17_PROTOCOL.md) · [Ensayo adicional de localización](../../research/SLT_V17_LOCAL.md)
+
+La interfaz de investigación analiza una toma completa ya admitida de un único señante. La duración de ventana es de 1,5 segundos y el paso nominal de 0,5 segundos. Se informa el intervalo que obtuvo el máximo para cada eje, incluso si el detector no reconoce la marca. El centro estimado se expresa en segundos nominales a 16 Hz. El intervalo es una hipótesis de exploración. El texto permanece desactivado.
+
+Desde la raíz del paquete privado de V17, con Python 3.12 y las dependencias de este directorio, ajustar la ruta del proyecto.
+
+```bash
+export REPO=/ruta/repos_train
+export PYTHONPATH="$REPO/tools"
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+INPUT=$(find held15/x -name '*.npz' | sort | head -1)
+python -B "$REPO/tools/slt_lsa_cli.py" v17 . --pose "$INPUT" --attribution
+python -B check17.py
+```
+
+Para un MP4 original registrado, sustituir `--pose "$INPUT"` por `--video "$VIDEO"`. El lector alinea la selección de cuadros con el reloj de archivo. La opción `--native` aplica seguimiento a todos los cuadros antes de muestrear. En `--attribution` la primera réplica elige el tramo y la segunda mide la reducción del margen al fijar cada región. Los índices start y control son muestras a 16 Hz. En effect aparecen las dos caídas, primero la del máximo y luego la del control. Pueden ser negativas. Un control ausente indica que no hay una ventana disjunta de igual duración.
+
+El paquete privado contiene la verificación de ambos detectores, el generador V17-T, las poses y las predicciones. `python -B check17.py --models` recalcula los resultados en una copia de trabajo. No se necesitan los MP4 para repetir la evaluación sobre las poses registradas. Los modos de diagnóstico no habilitan traducción en directo.
+
 ## SLT-LSA V16
 
 [Resultados y decisión](../../research/SLT_V16_RESULTS.md) · [Protocolo visual](../../research/SLT_V16_PROTOCOL.md) · [Protocolo de generación](../../research/SLT_V16_TEXT_PROTOCOL.md)
