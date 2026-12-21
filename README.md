@@ -18,6 +18,8 @@ La [V8](research/SLT_V8_RESULTS.md) incorpora preentrenamiento de movimiento, co
 
 La [V9](research/SLT_V9_RESULTS.md) distingue dos referentes de entrenamiento y reproduce también su inversión deliberada. No se confirmó el cambio de significado en prueba ni en reserva. Se conserva la abstención por defecto. Ver la [guía de V9](tools/slt_lsa/README.md#slt-lsa-v9).
 
+La [V10](research/SLT_V10_RESULTS.md) entrena detectores temporales en cuatro niveles, conserva o descarta cambios según desarrollo y audita la traducción con videos reales y controles de movimiento. El [ciclo reproducible](tools/slt_lsa/README.md#slt-lsa-v10) deja desactivada la salida pública.
+
 ## Uso
 
 Interfaz Pages: https://gatdeguin.github.io/repos_train/ (requiere habilitar Pages en Settings → Pages → Source: GitHub Actions, si aún no está habilitado).

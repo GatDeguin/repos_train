@@ -527,3 +527,76 @@ slt_lsa_v9 v9_recover "$B" "$D" "$W/weights" "$N"
 ```
 
 Los scripts privados de sensibilidad y exportación usan rutas relativas a W y las predicciones entregadas en run9. Con las cachés ya preparadas se puede repetir el análisis desde W con `python verificacion/quality9.py`. Luego `python verificacion/export9.py` produce la tabla desde las métricas principales, de fragmentos y de sensibilidad. La reproducción de los resultados de captura usa MP4 locales. No se necesita convocar participantes.
+
+## SLT-LSA V10
+
+Ciclo acotado para aprender asociaciones visuales de los subtítulos de LSA-T. El [protocolo de selección](../../research/SLT_V10_PROTOCOL.md) fija los cambios admitidos. El [informe](../../research/SLT_V10_RESULTS.md) distingue la traducción libre de los diagnósticos con palabras de referencia. La [prueba de localización](../../research/SLT_V10_LOCALIZE.md) controla el efecto de anular una ventana frente a otra de actividad similar.
+
+### Verificar un ciclo cerrado
+
+Usar Python 3.12 en la raíz del repositorio y definir W como ruta absoluta de la carpeta extraída del paquete privado. Las referencias externas se recuperan de la revisión fijada en el catálogo. Conservar los resultados originales sin cambios. El recuento independiente usa sólo Python y NumPy. La evaluación de estructura en español requiere también el modelo de spaCy.
+
+```bash
+export PYTHONPATH="$PWD/tools"
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+slt_lsa_v10() { python tools/slt_lsa_cli.py "$@"; }
+C="$W/annotations.csv"
+B="$W/v8"
+H="$W/run9"
+O="$W/r10"
+D="$W/data"
+T="$W/pose10"
+M="$W/meta9.json"
+REV=2d50746aac2d6640a5d955e26264424b93401a28
+(cd "$W" && sha256sum -c SHA256SUMS.txt)
+python -m pip install -r tools/slt_lsa/requirements.txt -r tools/slt_lsa/v7-requirements.txt
+curl -fL "https://huggingface.co/datasets/pedroodb/glosl-lsat/resolve/$REV/annotations.csv" -o "$C"
+slt_lsa_v10 v10_recount --self-test
+slt_lsa_v10 v10_recount --csv "$C" --run9 "$H" --r10 "$O" > "$W/recuento.json"
+slt_lsa_v10 v10_score "$C" "$H" "$O" --check
+slt_lsa_v10 v10_diagnose "$C" "$H" "$D" "$O" --check
+slt_lsa_v10 v10_rsi "$C" "$H" "$O" --check
+slt_lsa_v10 v10_repair "$C" "$W/dry10/trial.json" "$O/language" "$O/repair" --check
+```
+
+El primer recuento compara claves, sellos, contrastes léxicos, indicadores, F1 de contenido, WER y coincidencias exactas. La verificación del ciclo compara esas medidas automáticamente y recalcula la regla de decisión a partir del resumen. El módulo de diagnóstico usa también etiquetas tomadas de la referencia después del cierre. Nunca se pasan al traductor de cámara ni al selector.
+
+### Probar un MP4 sin publicar subtítulos
+
+El modelo principal acepta 505 componentes geométricos por muestra. La interfaz conserva el segundo argumento por compatibilidad. En V10 no descarga pesos externos para inferencia. La opción de salida experimental se limita a depuración. Cada clip completo utiliza también fotogramas futuros.
+
+```bash
+slt_lsa_v10 camera "$O" unused --video muestra.mp4 --whole
+slt_lsa_v10 camera "$O" unused --video muestra.mp4 --whole --experimental
+```
+
+### Reentrenar a partir del catálogo
+
+Reservar almacenamiento para los medios de V9, las poses de TRAIN y los extractores. La descarga de las poses se reanuda por archivo. Los manifiestos y resultados antiguos están en la entrega. Las cachés de video, detectores externos y el catálogo se obtienen aparte. Los cambios en versiones, plataformas o aritmética pueden producir diferencias de hash. Una discrepancia invalida la reproducción exacta y debe investigarse antes de comparar.
+
+```bash
+curl -fL "https://huggingface.co/api/datasets/pedroodb/glosl-lsat/revision/$REV?blobs=true" -o "$M"
+slt_lsa_v10 transfer "$W/weights"
+slt_lsa_v10 v9_fetch "$C" "$B" "$D" --metadata "$M" --jobs 8
+slt_lsa_v10 v6_base "$C" "$D" "$W/weights"
+slt_lsa_v10 v9_reserve "$C" "$B" "$D" --metadata "$M" --fetch --weights "$W/weights"
+slt_lsa_v10 v10_reserve "$C" "$B" "$D" "$W/reserva10" --metadata "$M" --fetch --weights "$W/weights"
+slt_lsa_v10 v8_data "$C" "$B/prior/units5/training.json" "$T" --poses "$D/pose" --jobs 8
+slt_lsa_v10 v10_rsi "$C" "$H" "$W/repeticion10" --run --v8 "$B" --data "$D" --poses "$T" --metadata "$M" --pilot "$W/piloto10"
+```
+
+La opción `--run` exige directorios nuevos para la réplica y su piloto. Ejecuta en orden los cuatro niveles de búsqueda, las réplicas y el control de etiquetas, el generador, la ruta directa, el especialista, el piloto, la reparación, la predicción sellada, la reproducción, la evaluación y los diagnósticos. El experimento de investigación original realizó algunas de estas tareas en paralelo. La réplica usa todos los bloques descargados antes de comenzar. Las decisiones dependen del desarrollo histórico y de los umbrales fijados. Ningún resultado externo realimenta los pesos.
+
+Si se interrumpe el detector se puede reanudar con `slt_lsa_v10 v10_loop "$C" "$B" "$H" "$D" "$T" "$W/repeticion10"`. Para repetir inferencia con los pesos entregados y las cachés reconstruidas, usar `slt_lsa_v10 v10_predict "$C" "$B" "$H" "$D" "$T" "$O" --replay`. Para repetir las oclusiones, usar `slt_lsa_v10 v10_localize "$C" "$B" "$H" "$D" "$T" "$O"`. Los archivos sellados no se sustituyen si cambian. Una nueva hipótesis requiere otro ciclo que conserve el historial de pruebas ya consultadas.
+
+### Comprobaciones posteriores
+
+[V10.1](../../research/SLT_V10_WITHIN.md) predice una vez cada clip de TRAIN con cuatro modelos ajustados sin su emisión. [V10.2](../../research/SLT_V10_BRIDGE.md) prueba los cuatro modelos lineales ajustados sobre todo TRAIN con el español de V10 congelado. Son experimentos separados del selector. Los resultados entregados de V10.2 se pueden puntuar de nuevo sin reconstruir los videos con el primer comando. Para los dos restantes se necesitan las cachés y directorios de salida nuevos.
+
+```bash
+slt_lsa_v10 v10_bridge "$C" "$B/prior/units5/training.json" "$T" "$H" "$D" "$O" "$W/bridge10" --check
+slt_lsa_v10 v10_within "$C" "$B/prior/units5/training.json" "$T" "$O/concepts.json" "$W/replica_within10"
+slt_lsa_v10 v10_bridge "$C" "$B/prior/units5/training.json" "$T" "$H" "$D" "$O" "$W/replica_bridge10"
+```
+
+El diagnóstico `slt_lsa_v10 v10_capacity "$C" "$H" "$O" "$W/capacity10.json" --check` utiliza exclusivamente 360 referencias de TRAIN. Compara conservar palabras por función gramatical o al azar con el mismo número por clip. La puntuación y el orden provienen de la referencia. El mismo analizador interviene al seleccionar y al puntuar, lo que puede favorecer esa selección. Es una prueba de pérdida de información en español.
