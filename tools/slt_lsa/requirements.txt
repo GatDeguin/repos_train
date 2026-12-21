@@ -8,3 +8,6 @@ sentencepiece==0.2.3
 safetensors==0.8.0
 jax==0.7.1
 jaxlib==0.7.1
+
+# Regularized single-signer diagnostic
+scipy==1.17.0

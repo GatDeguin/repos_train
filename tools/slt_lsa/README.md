@@ -4,7 +4,48 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
-## Ejecución local
+## SLT-LSA V14
+
+**Ámbito vigente**. Trabajar con una sola persona señando durante toda la toma. El material con varias personas, relevos o incertidumbre queda fuera. Las secciones de versiones anteriores se conservan para reproducir resultados históricos. V14 no ejecuta seguimiento por mitades ni identifica a las personas. Los pesos de esta versión se ajustan desde cero. Los resultados anteriores de V13 se consultan únicamente como referencia de comparación sobre la selección admisible.
+
+Esta versión estudia si se pueden detectar dos marcas del subtítulo desde puntos de cuerpo, manos y cara. Los puntajes son márgenes experimentales y el modelo no genera español. Una detección facial única no asegura que no haya más personas en el plano.
+
+### Interfaz local
+
+Instalar las dependencias de esta carpeta en Python 3.12. En Linux, desde la carpeta privada de V14, reemplazar la ruta de la primera línea por la del repositorio. Los archivos privados siguen fuera de Git.
+
+```bash
+export REPO=/ruta/a/repos_train
+export PYTHONPATH="$REPO/tools"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python "$REPO/tools/slt_lsa_cli.py" v14 --screen una_toma.mp4
+python "$REPO/tools/slt_lsa_cli.py" v14 r14 --pose "$(find work/x -name '*.npz' | sort | head -1)"
+```
+
+La primera orden revisa todos los cuadros, no usa pesos y siempre mantiene la abstención. Un resultado automático favorable deja pendiente la inspección visual. La segunda verifica el tensor en el manifiesto de tomas revisadas y aplica el modelo cuyo grupo de evaluación contiene ese clip. Para repetir la extracción desde un MP4 revisado, usar `v14 r14 --video ruta.mp4`. Un archivo desconocido devuelve abstención, incluso si tiene el mismo nombre que un original. La recaptura usa otro reloj y detector que la pose de origen y puede producir otro margen.
+
+### Reproducción
+
+El paquete privado conserva las poses compactas admitidas, las revisiones y los pesos. Estas órdenes comprueban las dos vías a partir de ese archivo, sin descargar los videos.
+
+```bash
+python -B -m slt_lsa.v14_train work r14 --check
+python -B -m slt_lsa.v14_direction work v13 r14 --check
+python -B recount14/recount14.py --root . --out recount14/recount14.json
+```
+
+Para entrenar de nuevo en una carpeta vacía se necesitan además los dos catálogos originales, con las huellas fijadas en v14_data.py. No reemplazar el resultado sellado.
+
+```bash
+python -B -m slt_lsa.v14_data v13 lineage14/meta.csv ann.csv work replica
+python -B -m slt_lsa.v14_train work replica
+python -B -m slt_lsa.v14_score v13 replica ann.csv replica/informe.json
+python -B -m slt_lsa.v14_direction work v13 replica
+```
+
+Los protocolos de [V14](../../research/SLT_V14_PROTOCOL.md) y [V14-D](../../research/SLT_V14_DIRECTION.md) fijan los límites de interpretación. Los controles en reversa, con cuadros mezclados y en blanco responden a preguntas diferentes. Una corrección de detección no valida una traducción ni habilita pruebas con personas.
+
+## Ejecución local de versiones históricas
 
 Usar Python 3.12 en un entorno aislado. Ejecutar desde la raíz del repositorio. Los comandos usan la carpeta privada `../experimento` con los archivos de la entrega descomprimidos. Mantener los pesos y datos fuera de Git.
 
