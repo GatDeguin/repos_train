@@ -14,7 +14,7 @@ from .v29_model import agree
 from .v29_tail import decide, restore_d
 
 
-def start(file, n, dx=0):
+def start(file, n, dx=0, reverse=None):
     import cv2 as cv
     import mediapipe as mp
 
@@ -38,7 +38,8 @@ def start(file, n, dx=0):
                 )
                 for _ in parts
             ]
-            for j in range(150):
+            images = []
+            for _ in range(150):
                 ok, im = v.read()
                 verify(ok)
                 h, w = im.shape[:2]
@@ -52,6 +53,12 @@ def start(file, n, dx=0):
                     (512, round(im.shape[0] * 512 / im.shape[1])),
                     interpolation=cv.INTER_AREA,
                 )
+                images.append(im)
+            if reverse is not None:
+                a, b = reverse
+                verify(0 <= a < b <= len(images))
+                images[a:b] = images[a:b][::-1]
+            for j, im in enumerate(images):
                 parts[j % 2].append(
                     (j / 25, tracked(im, trackers[j % 2]), im.shape[1::-1], None)
                 )
@@ -63,7 +70,7 @@ def start(file, n, dx=0):
         yield x
 
 
-def run(file, root, archived=False, reviewed=False, dx=0, version="E"):
+def run(file, root, archived=False, reviewed=False, dx=0, version="E", reverse=None):
     verify(
         archived or reviewed,
         "Se exige revisión completa de una sola persona, sin relevos ni texto en el recorte.",
@@ -80,7 +87,7 @@ def run(file, root, archived=False, reviewed=False, dx=0, version="E"):
         verify(version == "D")
         m = restore_d(root, FIT_D)
         reader = decide
-    pair = list(start(file, n, dx))
+    pair = list(start(file, n, dx, reverse))
     verify(digest(file) == sha)
     r = [reader(*m, x) for x in pair]
     return {
