@@ -4,6 +4,23 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V21
+
+[Resultados](../../research/SLT_V21_RESULTS.md) · [Contrato](../../research/SLT_V21_PROTOCOL.md) · [Comprobación de cinco pliegues](../../research/SLT_V21_FOLLOWUP.md)
+
+El modo recomendado es `guarded`. Compara hasta cinco candidatos, prueba el ganador en cinco particiones por grupo y registra el rechazo en `guard.json` si falta evidencia. En ese caso no ajusta con el conjunto completo ni genera hipótesis para DEV. El modo `all` reproduce el experimento original anterior a la corrección. Ambos requieren una carpeta nueva. Usar la raíz del paquete de investigación privado con el repositorio en `gitref` y Python 3.12.
+
+```bash
+source env14.sh
+python -B check21.py --files-only
+python -B gitref/tools/slt_lsa_cli.py v21 replay_guard .
+python -B gitref/tools/slt_lsa_cli.py v21 guarded . --out control_nuevo
+python -B check21.py --models
+python -B check21.py --fit
+```
+
+Para entrenar y evaluar por separado, `v21 train` emite la huella de modelos para `v21 predict --stamp`. Esa segunda etapa sella las hipótesis y emite la huella para `v21 score --stamp`. En cada etapa usar la misma raíz y carpeta de salida. La opción `v21 video . --video "$MP4" --stamp "$MODELOS"` acepta exclusivamente un MP4 de DEV previamente revisado y cotejado por su contenido. La hipótesis de diagnóstico se separa del campo de subtítulo que permanece nulo. La opción `--native` rastrea todos los cuadros antes de reducir la frecuencia. La herramienta no abastece la cámara de producción. Datos y modelos se conservan en privado. Los modelos de núcleos codifican posiciones y palabras que permiten reconstruir subtítulos de ajuste.
+
 ## SLT-LSA V20
 
 [Resultados](../../research/SLT_V20_RESULTS.md) · [Diseño inicial](../../research/SLT_V20_PROTOCOL.md) · [V20-B](../../research/SLT_V20_COMPLEMENT.md)

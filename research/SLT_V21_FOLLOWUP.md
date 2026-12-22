@@ -1,0 +1,10 @@
+# V21 · Comprobar la selección al fracasar la transferencia
+
+Se añade después de sellar V21, sin modificarla. El DEV histórico ya está abierto. El control de duración superó al candidato elegido en F1 y WER. El único acierto exacto del suplemento fue una bienvenida conocida. Se pone a prueba una decisión más conservadora para la vuelta siguiente, sin posibilidad de rescatar V21 ni de consultar DEV para elegir recetas.
+
+## Contrato de la comprobación
+
+1. Exclusivamente TRAIN y sus cinco pliegues fijos por grupo. Para el ganador neuronal de V21 repetir la primera semilla y todos los parámetros, dejando fuera sucesivamente cada pliegue. Reutilizar las salidas del pliegue cero bajo sello. Volver a ajustar en cada pliegue el control de duración sin pose. Mantener también cuadros mezclados, estáticos, vacíos y respuesta rotada dentro de la emisión.
+2. Sellar la generación sin opciones antes de puntuarla. Separar las referencias coincidentes en el lado de ajuste de las que nunca estuvieron completas en ese ajuste. Contar coincidencias exactas, palabras y pares históricos originales de V14. Verificar por separado las cinco bienvenidas de la serie recurrente y las presentaciones que añaden un tema. Una apertura de programa completa no acredita el tema siguiente.
+3. Si ya falló la prueba visual, bloquear la expansión automática de capacidad. Para ensayar un filtro previo a un futuro reajuste, exigir cobertura completa y en al menos cuatro de cinco pliegues una ventaja simultánea de F1 sobre duración, mezcla, fijo, vacío y rotación, y menor WER que duración, sólo sobre referencias nuevas para cada ajuste. Requerir además al menos un par bilateral de cada eje. Informar si el filtro habría evitado elegir este candidato. El análisis es retrospectivo y el filtro nuevo necesita datos futuros para ser validado.
+4. Límite de cuatro ajustes neuronales nuevos, cinco controles de duración y dos procesos concurrentes. Ninguna optimización de hiperparámetros, reglas para emitir frases o nuevas consultas de TEST.

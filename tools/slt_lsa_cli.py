@@ -150,6 +150,7 @@ COMMANDS = (
     "v20",
     "v20_complement",
     "v21",
+    "v21_check",
     "evaluate",
     "benchmark",
     "probe",
