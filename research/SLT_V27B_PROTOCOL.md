@@ -1,0 +1,20 @@
+# V27-B · Recombinar un destino y una bienvenida
+
+## Problema y separación
+
+V27 confundió dos parques. Su lector por posición carecía de palabras en las posiciones necesarias y la composición no discriminó los lugares. Esas reservas quedan cerradas. Esta extensión usa cuatro guías adicionales de [Nahuel Huapi](https://www.argentina.gob.ar/parquesnacionales/audioguias-y-signoguias/parque-nacional-nahuel-huapi) de la Administración de Parques Nacionales. Conserva los criterios de admisión y los dos rastreos de V27. Se inspeccionaron imágenes, rótulos y límites, sin elegir por predicciones. Una sola persona visible por toma. No se certifica identidad entre guías.
+
+Retirar dos grabaciones completas. Una tercera ofrece dos expresiones nominales en explicaciones del recorrido y una tercera en su propia bienvenida. Una cuarta empieza explicando un sendero sin saludar. Añadir a entrenamiento sólo las ocho guías de ajuste anteriores. No duplicar cuadros entre segmentos. Las salidas primarias se miden en los límites observados del texto en pantalla, que pueden desfasarse de las señas.
+
+## Hipótesis
+
+¿Puede la trayectoria de las manos en una explicación ayudar a traducir el lugar en una bienvenida nueva? El ajuste conoce dos destinos candidatos que aparecen en menciones pero carecen de bienvenida propia en entrenamiento. Las dos expresiones sólo tienen un ejemplo de apoyo cada una, tomados de la misma guía. Es un vocabulario acotado elegido para este contraste. Se medirá también el resultado con un tercer candidato. No se fuerza que las respuestas sean diferentes. Un mismo ajuste recibe cada segmento aislado. Ninguna otra consulta ni alternativa textual llega a la función de inferencia.
+
+- El lector principal usa el detector de V27 con calibración entre guías de entrenamiento. Estima la función, aprende el comienzo compartido con artículos expandidos, elige un sintagma de las menciones de entrenamiento por coincidencias de secuencias locales con escala aprendida y realiza la contracción española «a el» a «al». Para los cierres elige un cierre de ajuste por similitud visual. No se asigna un nombre a una seña con una regla. El lector por posición se conserva como referencia.
+- Controles de rechazo desactivado, duración, visibilidad, bolsa de posturas, cuadro central, inversión, mezcla de 32 muestras con semilla 2701, señal nula e intercambio de etiquetas de los dos apoyos. Además del tiempo aislado, declarar si el orden relativo de duraciones bastaría para distinguir los dos lugares con acceso al par. Medir por separado ventanas de 44 cuadros iniciales y finales a 25 Hz en la ruta densa. No usarlas para elegir la predicción.
+- Localizar sin texto el máximo de evidencia relativa del destino elegido. Intervenir ocho muestras en la vista densa y en otra ventana de energía próxima, elegidas con la vista de 32 muestras. Comparar ocultación, congelamiento, inversión y mezcla con semilla 2702. Una localización sólo será indicio de movimiento pertinente si altera selectivamente el destino, preserva el marco y se repite sin efecto equivalente en un control de actividad comparable.
+- Cerrar el código antes de puntuar. Conservar pesos, partición y predicciones, repetir en orden inverso. Las tres guías ya reservadas en V27 permanecen fuera. Presupuesto del ajuste y recuento de 15 minutos CPU y 6 GiB.
+
+## Criterio previo
+
+Éxito del contraste si las dos bienvenidas resultan literales con sus destinos en ambas extracciones, sin emisiones en diez negativos y con ventaja sobre duración, máscara, señal fija y mezcla. Informar aciertos con y sin rechazo, los dos cierres, las cuatro menciones interiores entre los negativos y los seis controles restantes. El objetivo de las cuatro menciones es evaluar el destino por separado y rechazar la fórmula completa. Puntuar los dos cierres literales y la equivalencia secundaria de V27. Medir por separado cuántos de los dos pares de apertura y cierre son exactos. Una variante elegida después de ver el resultado queda sólo para desarrollo. No habilitar subtitulado, uso en vivo ni validación humana. No inferir traducción abierta ni causalidad de un acierto en dos opciones.
