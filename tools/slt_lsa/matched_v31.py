@@ -54,7 +54,9 @@ def audit(root):
         for name, raw in d["pred"].items():
             delta = np.array(raw)[a, j] - np.array(raw)[b, j]
             val = (delta > 0) + 0.5 * (delta == 0)
-            macro = np.mean([val[episodes[a] == e].mean() for e in set(episodes[a])])
+            macro = np.mean(
+                [val[episodes[a] == e].mean() for e in np.unique(episodes[a])]
+            )
             stats[name] = {
                 "wins": int(sum(delta > 0)),
                 "ties": int(sum(delta == 0)),
