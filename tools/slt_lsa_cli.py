@@ -149,6 +149,7 @@ COMMANDS = (
     "v19_content",
     "v20",
     "v20_complement",
+    "v21",
     "evaluate",
     "benchmark",
     "probe",
