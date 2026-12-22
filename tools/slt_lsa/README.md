@@ -4,6 +4,23 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V22
+
+[Resultados de alineación y traducción](../../research/SLT_V22_RESULTS.md) · [Protocolo](../../research/SLT_V22_PROTOCOL.md) · [Prueba de dirección](../../research/SLT_V22_DIRECTION.md)
+
+Desde la raíz del paquete privado, con Python 3.12 y el repositorio en `gitref`, ejecutar el ciclo de cinco pliegues de TRAIN con una salida nueva. La ruta de decisión se guarda en `loop.json`. Si el generador falla, se comprueba la dirección de las marcas lingüísticas y se detiene el ajuste. Ninguna ruta activa la cámara ni consulta DEV o TEST. Los pesos previos se verifican con `replay`. La variante elástica se ensaya aparte y no modifica el generador.
+
+```bash
+source env14.sh
+python -B check22.py --files-only
+python -B gitref/tools/slt_lsa_cli.py v22 replay
+python -B gitref/tools/slt_lsa_cli.py v22 loop --out nuevo22
+python -B elastic22/run.py
+python -B elastic22/controls.py
+```
+
+La coincidencia binaria se comprobó en el entorno documentado. Los sellos estrictos impiden mezclar resultados de otras versiones de bibliotecas, datos o configuraciones. Ver `REPRODUCCION22.md` para las etapas, los controles y las limitaciones.
+
 ## SLT-LSA V21
 
 [Resultados](../../research/SLT_V21_RESULTS.md) · [Contrato](../../research/SLT_V21_PROTOCOL.md) · [Comprobación de cinco pliegues](../../research/SLT_V21_FOLLOWUP.md)
