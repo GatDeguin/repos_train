@@ -147,6 +147,8 @@ COMMANDS = (
     "v19_base",
     "v19_score",
     "v19_content",
+    "v20",
+    "v20_complement",
     "evaluate",
     "benchmark",
     "probe",
