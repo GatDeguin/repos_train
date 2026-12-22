@@ -97,7 +97,11 @@ class Places:
         self.ids = [
             j
             for j, name in self.all.items()
-            if not any(name in r["text"] for r in rows if r["job"] == "a")
+            if not any(
+                name in r["text"].replace(" al ", " a el ")
+                for r in rows
+                if r["job"] == "a"
+            )
         ]
         verify(
             len(self.ids) == 2
