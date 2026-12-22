@@ -4,6 +4,24 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V23
+
+[Resultado de movimiento y español](../../research/SLT_V23_RESULTS.md) · [Contrato](../../research/SLT_V23_PROTOCOL.md) · [Continuidad](../../research/SLT_V23_REVIEW.md) · [Sensibilidad](../../research/SLT_V23_SENSITIVITY.md)
+
+Desde la raíz privada de V23, con el repositorio en `gitref` y Python 3.12, se pueden repetir el ajuste por grupo y la intervención de los generadores congelados. El control final verifica los sellos del lector, el generador y el recuento. Para regenerar también los diagnósticos privados, consultar REPRODUCCION23.md y runs23/loop.sh.
+
+```bash
+source env14.sh
+python -B check23.py --files-only
+python -B gitref/tools/slt_lsa_cli.py v23 replay
+python -B -m slt_lsa.v23_sensitivity
+python -B -m slt_lsa.v23_transfer
+python -B -m lab23.link
+python -B gitref/tools/slt_lsa_cli.py v23 guard
+```
+
+El comando `v23 fit --out nuevo23` crea un ajuste separado. `v23 assess --out nuevo23` puntúa esas predicciones. El control reproducible corresponde exclusivamente al experimento sellado. El traductor permanece desactivado.
+
 ## SLT-LSA V22
 
 [Resultados de alineación y traducción](../../research/SLT_V22_RESULTS.md) · [Protocolo](../../research/SLT_V22_PROTOCOL.md) · [Prueba de dirección](../../research/SLT_V22_DIRECTION.md)
