@@ -15,3 +15,13 @@ Huella de fit_d.json
 ```
 ec91887c9747adc976681570b55b24b1a9366410f9092abb64a3475483c91c8d
 ```
+
+## Verificación final de desarrollo
+
+D recuperó las cuatro oraciones en su encuadre original pero perdió tres repeticiones al desplazar el recorte. No sostuvo un intercambio y respondió ante desplazamientos de control. Se cierra E antes de puntuar su salida final. Un clasificador logístico bilateral con ejemplos de interior e inversiones exige una puntuación superior a ln(9). Los prototipos centrados se confrontan con el percentil 99,9 del fondo. Al nivel se suma un tercio de la diferencia positiva entre la similitud de los dos apoyos intercalados y ese percentil. Se exige exactamente un destino por encima de su nivel y acuerdo de los dos rastreos. Todos los hiperparámetros son posteriores a la prueba A. Se mantiene el panel de D. Se agregan recortes a 24 píxeles en ambas direcciones y los doce trasplantes dirigidos entre los cuatro destinos, incluyendo los ocho cruces entre parques. Los controles y trasplantes se reportan incluso si fracasan.
+
+Huella de fit_e.json
+
+```
+49ceeddc7a3126e0433399f0948084c67f45eb286559421698f5e2613f503468
+```
