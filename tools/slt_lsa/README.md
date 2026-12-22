@@ -4,6 +4,23 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V19
+
+[Resultados por pares](../../research/SLT_V19_RESULTS.md) · [Protocolo](../../research/SLT_V19_PROTOCOL.md) · [Variante V19-C](../../research/SLT_V19_CONTENT.md)
+
+Comparador experimental para pares registrados de tomas con una sola persona visible señando. Usa poses y umbrales ajustados sin las dos emisiones consultadas. La salida informa distancia, umbral y decisión de equivalencia aproximada. No produce texto. Desde la raíz del paquete privado, con el repositorio en `gitref` y las variables `A` y `B` tomadas de una fila del plan principal, ejecutar
+
+```bash
+export PYTHONPATH="$PWD/gitref/tools:$PWD/gitref"
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B check19.py
+python -B gitref/tools/slt_lsa_cli.py v19 . --pair "$A" "$B"
+python -B gitref/tools/slt_lsa_cli.py v19 . --pair "$A" "$B" --native
+python -B check19.py --models
+```
+
+La opción `--native` lee las poses reextraídas del video completo. La última orden repite el entrenamiento, el contraste de contenido y los controles. Los datos, el visor y los pesos permanecen en la entrega privada.
+
 ## SLT-LSA V18
 
 [Resultados y límites](../../research/SLT_V18_RESULTS.md) · [Protocolo](../../research/SLT_V18_PROTOCOL.md) · [Movimientos](../../research/SLT_V18_MOTION.md) · [Transferencia](../../research/SLT_V18_TRANSFER.md)
