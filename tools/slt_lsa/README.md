@@ -4,6 +4,22 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V24
+
+[Informe de cantidades y español](../../research/SLT_V24_RESULTS.md) · [Protocolo visual](../../research/SLT_V24_PROTOCOL.md) · [Transferencia](../../research/SLT_V24_TRANSFER.md) · [Filtro](../../research/SLT_V24_STABILITY.md) · [Intervenciones por rama](../../research/SLT_V24_PATHS.md)
+
+Desde el paquete privado con este repositorio en `gitref` y Python 3.12 se reproducen los experimentos con poses de TRAIN y se verifican las predicciones guardadas.
+
+```bash
+source env14.sh
+python -B check24.py --files-only
+bash runs24/loop.sh
+bash runs24/private.sh
+python -B gitref/tools/slt_lsa_cli.py v24 guard
+```
+
+La orden `v24 replay` repite sólo el ensayo principal con el generador de referencia ya entrenado. El bucle incluye las extensiones posteriores. Las dos nuevas conexiones se evaluaron sobre material ya expuesto. El control final devuelve una decisión sin subtítulo.
+
 ## SLT-LSA V23
 
 [Resultado de movimiento y español](../../research/SLT_V23_RESULTS.md) · [Contrato](../../research/SLT_V23_PROTOCOL.md) · [Continuidad](../../research/SLT_V23_REVIEW.md) · [Sensibilidad](../../research/SLT_V23_SENSITIVITY.md)

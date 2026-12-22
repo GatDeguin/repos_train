@@ -1,0 +1,7 @@
+# V24 · Aislar el camino de la señal visual
+
+Este diagnóstico posterior congela las dos conexiones y todas las posiciones del ensayo anterior. No cambia ningún modelo. Se observó que la omisión amplia puede suprimir la cantidad en español aun si el lector la sigue emitiendo.
+
+En cada caso activo y cada extracción disponible comparar dos copias lógicas de la misma toma. El lector y el generador reciben por separado la señal completa o la señal con los dedos ocultos, tanto en el intervalo extendido de M como en su control. Se prueban las cuatro combinaciones. No se mezclan personas o grabaciones. Comprobar que los extremos reproducen las frases guardadas. Marcar por separado cada ruta en que basta perturbar el lector para perder la mención esperada mientras se conserva al perturbar sólo el generador, y exigir que los dos controles conserven la mención. Incluir las alarmas. Las menciones se evalúan sin la rival. Además se compara repetir la postura del pico de M sólo en la entrada del lector, dejando intacta la entrada del generador.
+
+Una lectura dependiente del canal identifica una vía de influencia sobre un término. La oclusión digital altera detecciones y puede dar señales poco naturales. La prueba no valida la unidad, el significado de la postura, el orden temporal ni el resto de la oración. Una falsa alarma que responda igual impide usar la sensibilidad para certificar un acierto.

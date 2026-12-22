@@ -153,6 +153,7 @@ COMMANDS = (
     "v21_check",
     "v22",
     "v23",
+    "v24",
     "evaluate",
     "benchmark",
     "probe",
