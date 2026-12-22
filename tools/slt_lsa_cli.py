@@ -156,6 +156,7 @@ COMMANDS = (
     "v24",
     "v25",
     "v26",
+    "v27",
     "evaluate",
     "benchmark",
     "probe",
