@@ -26,6 +26,8 @@ La [V12.1](research/SLT_V12_RESULTS.md) mide las relaciones recuperadas desde el
 
 La [V13](research/SLT_V13_RESULTS.md) mide negación y pregunta por separado. En negación ordena correctamente 497 de 745 pares internos. La decisión por clip no alcanza el objetivo y el alcance de la marca sigue abierto. La [guía de V13](tools/slt_lsa/README.md#slt-lsa-v13) permite reproducir la prueba histórica.
 
+**[SLT-LSA V20](research/SLT_V20_RESULTS.md).** El [experimento de referencia temporal y contenido](tools/slt_lsa/README.md#slt-lsa-v20) compara el mismo tema en el programa actual y el siguiente. La postura local explica más aciertos en seis anuncios que el desplazamiento. Falta demostrar qué movimiento cambia el sentido.
+
 **[SLT-LSA V19](research/SLT_V19_RESULTS.md).** El [comparador de pares](tools/slt_lsa/README.md#slt-lsa-v19) distingue tres fórmulas con 92,86 % de exactitud equilibrada en dos extracciones. Sólo detecta uno de ocho cambios de contenido. Continúa como experimento sin salida de texto.
 
 **[SLT-LSA V18](research/SLT_V18_RESULTS.md).** El [visor y el detector de investigación](tools/slt_lsa/README.md#slt-lsa-v18) comparan el efecto del movimiento en tomas con y sin marca de negación. No se logró atribuir un cambio de significado a una trayectoria. Se conserva V17 como referencia.

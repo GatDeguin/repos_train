@@ -4,6 +4,23 @@ Traducción de secuencias de Lengua de Señas Argentina a texto en español. Se 
 
 **Estado de investigación.** Las hipótesis pueden inventar personas, cantidades, acciones o negaciones. La salida de texto de la cámara se activa solo para inspección. Consultar el [protocolo](../../research/SLT_MULTIMODAL_PROTOCOL.md) y los [resultados](../../research/SLT_MULTIMODAL_RESULTS.md).
 
+## SLT-LSA V20
+
+[Resultados](../../research/SLT_V20_RESULTS.md) · [Diseño inicial](../../research/SLT_V20_PROTOCOL.md) · [V20-B](../../research/SLT_V20_COMPLEMENT.md)
+
+El detector estudia dos referencias temporales en tomas que ya contienen una de ellas. El comparador evalúa las tres particiones de cada grupo de cuatro. Se admiten sólo las tomas registradas en el paquete de investigación. Desde su raíz con el repositorio en `gitref`, para una toma central del plan identificada por la variable `A`, ejecutar
+
+```bash
+export PYTHONPATH="$PWD/gitref/tools:$PWD/gitref"
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B check20.py
+python -B gitref/tools/slt_lsa_cli.py v20 . --take "$A"
+python -B gitref/tools/slt_lsa_cli.py v20 . --take "$A" --native
+python -B check20.py --models
+```
+
+Un margen positivo favorece el programa próximo. La curva distribuye el margen entre 49 ventanas candidatas. La opción `--native` usa las poses reextraídas del video. El último comando repite los entrenamientos de V20 y V20-B y los controles de reasignación. El visor no genera traducciones. El material de investigación y las salidas por toma permanecen privados.
+
 ## SLT-LSA V19
 
 [Resultados por pares](../../research/SLT_V19_RESULTS.md) · [Protocolo](../../research/SLT_V19_PROTOCOL.md) · [Variante V19-C](../../research/SLT_V19_CONTENT.md)
